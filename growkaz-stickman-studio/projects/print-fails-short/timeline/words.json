@@ -1,0 +1,850 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Every",
+   "start": 0.0,
+   "end": 0.233
+  },
+  {
+   "word": "failed",
+   "start": 0.254,
+   "end": 0.52
+  },
+  {
+   "word": "print",
+   "start": 0.544,
+   "end": 0.777
+  },
+  {
+   "word": "leaves",
+   "start": 0.797,
+   "end": 1.064
+  },
+  {
+   "word": "clues",
+   "start": 1.087,
+   "end": 1.32
+  },
+  {
+   "word": "about",
+   "start": 1.341,
+   "end": 1.574
+  },
+  {
+   "word": "what",
+   "start": 1.594,
+   "end": 1.794
+  },
+  {
+   "word": "went",
+   "start": 1.812,
+   "end": 2.012
+  },
+  {
+   "word": "wrong.",
+   "start": 2.029,
+   "end": 2.296
+  },
+  {
+   "word": "Here",
+   "start": 2.499,
+   "end": 2.697
+  },
+  {
+   "word": "are",
+   "start": 2.714,
+   "end": 2.879
+  },
+  {
+   "word": "seven",
+   "start": 2.894,
+   "end": 3.125
+  },
+  {
+   "word": "of",
+   "start": 3.145,
+   "end": 3.277
+  },
+  {
+   "word": "them",
+   "start": 3.289,
+   "end": 3.487
+  },
+  {
+   "word": "and",
+   "start": 3.504,
+   "end": 3.669
+  },
+  {
+   "word": "what",
+   "start": 3.683,
+   "end": 3.882
+  },
+  {
+   "word": "each",
+   "start": 3.899,
+   "end": 4.097
+  },
+  {
+   "word": "one",
+   "start": 4.114,
+   "end": 4.279
+  },
+  {
+   "word": "means,",
+   "start": 4.294,
+   "end": 4.558
+  },
+  {
+   "word": "fast.",
+   "start": 4.581,
+   "end": 4.812
+  },
+  {
+   "word": "Faint",
+   "start": 5.462,
+   "end": 5.705
+  },
+  {
+   "word": "ripples",
+   "start": 5.726,
+   "end": 6.038
+  },
+  {
+   "word": "right",
+   "start": 6.065,
+   "end": 6.308
+  },
+  {
+   "word": "after",
+   "start": 6.329,
+   "end": 6.572
+  },
+  {
+   "word": "a",
+   "start": 6.593,
+   "end": 6.697
+  },
+  {
+   "word": "sharp",
+   "start": 6.706,
+   "end": 6.949
+  },
+  {
+   "word": "corner",
+   "start": 6.97,
+   "end": 7.248
+  },
+  {
+   "word": "are",
+   "start": 7.272,
+   "end": 7.445
+  },
+  {
+   "word": "ghosting.",
+   "start": 7.46,
+   "end": 7.842
+  },
+  {
+   "word": "The",
+   "start": 8.055,
+   "end": 8.232
+  },
+  {
+   "word": "printer",
+   "start": 8.248,
+   "end": 8.567
+  },
+  {
+   "word": "is",
+   "start": 8.595,
+   "end": 8.737
+  },
+  {
+   "word": "shaking,",
+   "start": 8.749,
+   "end": 9.104
+  },
+  {
+   "word": "so",
+   "start": 9.134,
+   "end": 9.276
+  },
+  {
+   "word": "slow",
+   "start": 9.289,
+   "end": 9.501
+  },
+  {
+   "word": "down",
+   "start": 9.52,
+   "end": 9.733
+  },
+  {
+   "word": "the",
+   "start": 9.751,
+   "end": 9.929
+  },
+  {
+   "word": "outer",
+   "start": 9.944,
+   "end": 10.192
+  },
+  {
+   "word": "walls",
+   "start": 10.214,
+   "end": 10.462
+  },
+  {
+   "word": "and",
+   "start": 10.484,
+   "end": 10.661
+  },
+  {
+   "word": "tighten",
+   "start": 10.676,
+   "end": 10.996
+  },
+  {
+   "word": "your",
+   "start": 11.023,
+   "end": 11.236
+  },
+  {
+   "word": "belts.",
+   "start": 11.255,
+   "end": 11.538
+  },
+  {
+   "word": "When",
+   "start": 12.193,
+   "end": 12.407
+  },
+  {
+   "word": "the",
+   "start": 12.426,
+   "end": 12.605
+  },
+  {
+   "word": "bottom",
+   "start": 12.62,
+   "end": 12.906
+  },
+  {
+   "word": "edge",
+   "start": 12.931,
+   "end": 13.145
+  },
+  {
+   "word": "bulges",
+   "start": 13.164,
+   "end": 13.449
+  },
+  {
+   "word": "out,",
+   "start": 13.474,
+   "end": 13.689
+  },
+  {
+   "word": "that's",
+   "start": 13.707,
+   "end": 13.993
+  },
+  {
+   "word": "elephant",
+   "start": 14.018,
+   "end": 14.375
+  },
+  {
+   "word": "foot.",
+   "start": 14.406,
+   "end": 14.656
+  },
+  {
+   "word": "Raise",
+   "start": 14.858,
+   "end": 15.119
+  },
+  {
+   "word": "your",
+   "start": 15.142,
+   "end": 15.366
+  },
+  {
+   "word": "Z",
+   "start": 15.386,
+   "end": 15.498
+  },
+  {
+   "word": "offset",
+   "start": 15.507,
+   "end": 15.806
+  },
+  {
+   "word": "a",
+   "start": 15.832,
+   "end": 15.944
+  },
+  {
+   "word": "tiny",
+   "start": 15.954,
+   "end": 16.178
+  },
+  {
+   "word": "bit",
+   "start": 16.197,
+   "end": 16.384
+  },
+  {
+   "word": "for",
+   "start": 16.4,
+   "end": 16.587
+  },
+  {
+   "word": "the",
+   "start": 16.603,
+   "end": 16.79
+  },
+  {
+   "word": "first",
+   "start": 16.806,
+   "end": 17.068
+  },
+  {
+   "word": "layer.",
+   "start": 17.09,
+   "end": 17.389
+  },
+  {
+   "word": "Thin",
+   "start": 18.045,
+   "end": 18.26
+  },
+  {
+   "word": "hairs",
+   "start": 18.279,
+   "end": 18.53
+  },
+  {
+   "word": "between",
+   "start": 18.552,
+   "end": 18.875
+  },
+  {
+   "word": "parts",
+   "start": 18.903,
+   "end": 19.155
+  },
+  {
+   "word": "are",
+   "start": 19.177,
+   "end": 19.356
+  },
+  {
+   "word": "stringing.",
+   "start": 19.372,
+   "end": 19.803
+  },
+  {
+   "word": "Lower",
+   "start": 20.02,
+   "end": 20.27
+  },
+  {
+   "word": "the",
+   "start": 20.292,
+   "end": 20.47
+  },
+  {
+   "word": "nozzle",
+   "start": 20.486,
+   "end": 20.771
+  },
+  {
+   "word": "temperature",
+   "start": 20.796,
+   "end": 21.26
+  },
+  {
+   "word": "a",
+   "start": 21.301,
+   "end": 21.408
+  },
+  {
+   "word": "little,",
+   "start": 21.417,
+   "end": 21.738
+  },
+  {
+   "word": "and",
+   "start": 21.766,
+   "end": 21.945
+  },
+  {
+   "word": "dry",
+   "start": 21.96,
+   "end": 22.139
+  },
+  {
+   "word": "your",
+   "start": 22.154,
+   "end": 22.368
+  },
+  {
+   "word": "filament",
+   "start": 22.387,
+   "end": 22.744
+  },
+  {
+   "word": "if",
+   "start": 22.775,
+   "end": 22.918
+  },
+  {
+   "word": "it's",
+   "start": 22.93,
+   "end": 23.145
+  },
+  {
+   "word": "wet.",
+   "start": 23.163,
+   "end": 23.377
+  },
+  {
+   "word": "Thin,",
+   "start": 24.026,
+   "end": 24.306
+  },
+  {
+   "word": "gappy",
+   "start": 24.33,
+   "end": 24.61
+  },
+  {
+   "word": "walls",
+   "start": 24.634,
+   "end": 24.914
+  },
+  {
+   "word": "mean",
+   "start": 24.938,
+   "end": 25.178
+  },
+  {
+   "word": "under-extrusion.",
+   "start": 25.199,
+   "end": 25.918
+  },
+  {
+   "word": "Check",
+   "start": 26.161,
+   "end": 26.417
+  },
+  {
+   "word": "for",
+   "start": 26.439,
+   "end": 26.622
+  },
+  {
+   "word": "a",
+   "start": 26.638,
+   "end": 26.747
+  },
+  {
+   "word": "tangled",
+   "start": 26.757,
+   "end": 27.086
+  },
+  {
+   "word": "spool",
+   "start": 27.115,
+   "end": 27.371
+  },
+  {
+   "word": "or",
+   "start": 27.393,
+   "end": 27.539
+  },
+  {
+   "word": "a",
+   "start": 27.552,
+   "end": 27.661
+  },
+  {
+   "word": "partly",
+   "start": 27.671,
+   "end": 27.963
+  },
+  {
+   "word": "clogged",
+   "start": 27.989,
+   "end": 28.318
+  },
+  {
+   "word": "nozzle.",
+   "start": 28.346,
+   "end": 28.675
+  },
+  {
+   "word": "If",
+   "start": 29.334,
+   "end": 29.487
+  },
+  {
+   "word": "the",
+   "start": 29.5,
+   "end": 29.69
+  },
+  {
+   "word": "print",
+   "start": 29.707,
+   "end": 29.974
+  },
+  {
+   "word": "suddenly",
+   "start": 29.997,
+   "end": 30.378
+  },
+  {
+   "word": "steps",
+   "start": 30.412,
+   "end": 30.679
+  },
+  {
+   "word": "sideways,",
+   "start": 30.702,
+   "end": 31.121
+  },
+  {
+   "word": "that's",
+   "start": 31.158,
+   "end": 31.463
+  },
+  {
+   "word": "layer",
+   "start": 31.489,
+   "end": 31.756
+  },
+  {
+   "word": "shift.",
+   "start": 31.779,
+   "end": 32.084
+  },
+  {
+   "word": "A",
+   "start": 32.291,
+   "end": 32.401
+  },
+  {
+   "word": "motor",
+   "start": 32.411,
+   "end": 32.668
+  },
+  {
+   "word": "skipped,",
+   "start": 32.69,
+   "end": 33.058
+  },
+  {
+   "word": "so",
+   "start": 33.09,
+   "end": 33.237
+  },
+  {
+   "word": "check",
+   "start": 33.249,
+   "end": 33.507
+  },
+  {
+   "word": "your",
+   "start": 33.529,
+   "end": 33.749
+  },
+  {
+   "word": "belts",
+   "start": 33.769,
+   "end": 34.026
+  },
+  {
+   "word": "and",
+   "start": 34.048,
+   "end": 34.232
+  },
+  {
+   "word": "slow",
+   "start": 34.248,
+   "end": 34.468
+  },
+  {
+   "word": "down.",
+   "start": 34.487,
+   "end": 34.745
+  },
+  {
+   "word": "Corners",
+   "start": 35.397,
+   "end": 35.731
+  },
+  {
+   "word": "peeling",
+   "start": 35.76,
+   "end": 36.094
+  },
+  {
+   "word": "off",
+   "start": 36.123,
+   "end": 36.309
+  },
+  {
+   "word": "the",
+   "start": 36.325,
+   "end": 36.51
+  },
+  {
+   "word": "bed",
+   "start": 36.527,
+   "end": 36.712
+  },
+  {
+   "word": "is",
+   "start": 36.728,
+   "end": 36.877
+  },
+  {
+   "word": "warping.",
+   "start": 36.89,
+   "end": 37.261
+  },
+  {
+   "word": "Wash",
+   "start": 37.473,
+   "end": 37.681
+  },
+  {
+   "word": "the",
+   "start": 37.699,
+   "end": 37.872
+  },
+  {
+   "word": "bed",
+   "start": 37.887,
+   "end": 38.06
+  },
+  {
+   "word": "with",
+   "start": 38.075,
+   "end": 38.282
+  },
+  {
+   "word": "dish",
+   "start": 38.3,
+   "end": 38.508
+  },
+  {
+   "word": "soap",
+   "start": 38.526,
+   "end": 38.734
+  },
+  {
+   "word": "and",
+   "start": 38.752,
+   "end": 38.925
+  },
+  {
+   "word": "add",
+   "start": 38.94,
+   "end": 39.113
+  },
+  {
+   "word": "a",
+   "start": 39.128,
+   "end": 39.232
+  },
+  {
+   "word": "brim.",
+   "start": 39.241,
+   "end": 39.483
+  },
+  {
+   "word": "And",
+   "start": 40.134,
+   "end": 40.317
+  },
+  {
+   "word": "the",
+   "start": 40.333,
+   "end": 40.517
+  },
+  {
+   "word": "big",
+   "start": 40.533,
+   "end": 40.716
+  },
+  {
+   "word": "bird's",
+   "start": 40.732,
+   "end": 41.026
+  },
+  {
+   "word": "nest",
+   "start": 41.051,
+   "end": 41.272
+  },
+  {
+   "word": "is",
+   "start": 41.291,
+   "end": 41.438
+  },
+  {
+   "word": "spaghetti.",
+   "start": 41.45,
+   "end": 41.891
+  },
+  {
+   "word": "The",
+   "start": 42.109,
+   "end": 42.292
+  },
+  {
+   "word": "part",
+   "start": 42.308,
+   "end": 42.528
+  },
+  {
+   "word": "came",
+   "start": 42.547,
+   "end": 42.767
+  },
+  {
+   "word": "loose,",
+   "start": 42.786,
+   "end": 43.08
+  },
+  {
+   "word": "so",
+   "start": 43.105,
+   "end": 43.252
+  },
+  {
+   "word": "always",
+   "start": 43.264,
+   "end": 43.558
+  },
+  {
+   "word": "watch",
+   "start": 43.583,
+   "end": 43.84
+  },
+  {
+   "word": "the",
+   "start": 43.862,
+   "end": 44.045
+  },
+  {
+   "word": "first",
+   "start": 44.061,
+   "end": 44.318
+  },
+  {
+   "word": "layer.",
+   "start": 44.34,
+   "end": 44.634
+  },
+  {
+   "word": "Most",
+   "start": 45.289,
+   "end": 45.502
+  },
+  {
+   "word": "of",
+   "start": 45.52,
+   "end": 45.662
+  },
+  {
+   "word": "these",
+   "start": 45.675,
+   "end": 45.923
+  },
+  {
+   "word": "come",
+   "start": 45.944,
+   "end": 46.157
+  },
+  {
+   "word": "back",
+   "start": 46.176,
+   "end": 46.388
+  },
+  {
+   "word": "to",
+   "start": 46.407,
+   "end": 46.549
+  },
+  {
+   "word": "a",
+   "start": 46.561,
+   "end": 46.668
+  },
+  {
+   "word": "clean",
+   "start": 46.677,
+   "end": 46.925
+  },
+  {
+   "word": "bed",
+   "start": 46.947,
+   "end": 47.124
+  },
+  {
+   "word": "and",
+   "start": 47.139,
+   "end": 47.317
+  },
+  {
+   "word": "dry",
+   "start": 47.332,
+   "end": 47.51
+  },
+  {
+   "word": "filament.",
+   "start": 47.525,
+   "end": 47.915
+  },
+  {
+   "word": "The",
+   "start": 48.129,
+   "end": 48.304
+  },
+  {
+   "word": "full",
+   "start": 48.319,
+   "end": 48.529
+  },
+  {
+   "word": "breakdown",
+   "start": 48.547,
+   "end": 48.932
+  },
+  {
+   "word": "is",
+   "start": 48.965,
+   "end": 49.105
+  },
+  {
+   "word": "on",
+   "start": 49.117,
+   "end": 49.257
+  },
+  {
+   "word": "my",
+   "start": 49.269,
+   "end": 49.409
+  },
+  {
+   "word": "channel.",
+   "start": 49.421,
+   "end": 49.771
+  }
+ ]
+}

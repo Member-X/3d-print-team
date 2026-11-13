@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "H:\ClaudeStuff\3d-print-team\outputs\rice_strainer\build_rice_strainer_fusion_v2.py", line 51, in run
+    main()
+    ~~~~^^
+  File "H:\ClaudeStuff\3d-print-team\outputs\rice_strainer\build_rice_strainer_fusion_v2.py", line 154, in main
+    sk = root.sketches.add(root.xYConstructionPlane)
+  File "C:\Users/steve/AppData/Local/Autodesk/webdeploy/production/c657666a51cec7a9bbd042e10872bcd9532508a8/Api/Python/packages\adsk\fusion.py", line 71370, in add
+    return _fusion.Sketches_add(self, *args)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : Cannot modify the design from a read-only context

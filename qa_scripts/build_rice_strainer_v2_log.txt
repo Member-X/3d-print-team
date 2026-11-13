@@ -1,0 +1,29 @@
+[plate] bodies=1 vol=32856.0 mm3 faces=4 edges=6
+[pocket] bodies=1 vol=27659.9 mm3 faces=7 edges=12
+[tabs] bodies=1 vol=31050.1 mm3 faces=17 edges=42
+tab-root concave 5mm: 2 edges, r=5.00 OK
+[tabfillet] bodies=1 vol=31066.6 mm3 faces=19 edges=48
+tab-root inside corner 1.5: 2 edges, r=1.50 OK
+[tabcorner] bodies=1 vol=31069.5 mm3 faces=21 edges=54
+[skirt] bodies=1 vol=33402.1 mm3 faces=25 edges=66
+dam try +: y 0.00..2.00
+dam z -10.00..0.30
+[dam] bodies=1 vol=36502.4 mm3 faces=29 edges=78
+dam/plate junction: 1 edges, r=1.00 OK
+dam lower edges: 6 edges, r=0.80 OK
+skirt foot outer: 1 edges, r=1.00 OK
+top outline: 14 edges, r=1.00 OK
+[fillets] bodies=1 vol=36326.3 mm3 faces=51 edges=126
+[dimples] bodies=1 vol=36286.4 mm3 faces=55 edges=132
+[hanghole] bodies=1 vol=36227.5 mm3 faces=56 edges=134
+hex tool: faces 20 vol 12.9904 mm3 bodies 2
+hex hole centres: 447
+hole batch 0..120 cut; bodies=2
+hole batch 120..240 cut; bodies=2
+hole batch 240..360 cut; bodies=2
+hole batch 360..447 cut; bodies=2
+[holes] bodies=1 vol=32065.2 mm3 faces=5420 edges=13544
+FINAL bodies (all, incl. hidden) = 1
+use-pose exported (f3d, stl, step)
+print-pose moved; Y shift 39.750
+print-pose exported (stl, 3mf, step)

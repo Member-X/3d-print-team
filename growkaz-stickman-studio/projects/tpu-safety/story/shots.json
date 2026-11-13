@@ -1,0 +1,2450 @@
+{
+ "title": "How to Print and Release Flexible TPU Without Ruining Your Plate",
+ "duration": 553.423,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 2.471,
+   "line": "You just printed a perfect TPU phone case.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 2.471,
+   "end": 5.397,
+   "line": "It's soft, it bends, it fits like a glove.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 5.397,
+   "end": 9.23,
+   "line": "Then you try to pull it off the plate, and it doesn't pop free like P-L-A would.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 9.23,
+   "end": 15.922,
+   "line": "It stretches, it holds on, and when it finally lets go, there's a shiny scar in your build plate where a piece of the coating used to be.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 15.922,
+   "end": 18.807,
+   "line": "TPU is one of the most fun filaments you can print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 18.807,
+   "end": 21.581,
+   "line": "It's also one of the easiest ways to wreck a plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a07",
+   "start": 21.581,
+   "end": 32.759,
+   "line": "In this video we'll go through why TPU behaves so differently, how the number on the spool changes everything, which plates TPU is safe on and which ones it can ruin, and the simple release layer that protects your plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a08",
+   "start": 32.759,
+   "end": 40.576,
+   "line": "Then we'll cover the bed and printer settings that keep it from jamming, including a few notes for Snapmaker owners, and the right way to get a finished print off without tearing anything.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a09",
+   "start": 40.576,
+   "end": 44.692,
+   "line": "And if something's already stuck, you'll see what to do before you make it worse.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a10",
+   "start": 44.692,
+   "end": 53.409,
+   "line": "Keep one question in mind. The things that make TPU so useful are exactly what make it dangerous for your plate. Why is that? We'll come back to it at the end.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 53.409,
+   "end": 55.608,
+   "line": "TPU is a flexible filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 55.608,
+   "end": 60.018,
+   "line": "It sticks to itself really well, so layers bond strongly and parts come out tough.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 60.018,
+   "end": 64.303,
+   "line": "It also barely warps, so it rarely lifts at the corners the way A-B-S can.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 64.303,
+   "end": 66.342,
+   "line": "But it grips your build plate hard too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 66.342,
+   "end": 71.818,
+   "line": "And here's where it gets tricky. With P-L-A, you flex a spring steel sheet and the stiff print pops free.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 71.818,
+   "end": 74.497,
+   "line": "TPU mostly just bends along with the sheet.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 74.497,
+   "end": 80.319,
+   "line": "There's often no snap, so the usual trick doesn't work, and people end up pulling harder and harder.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.4,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 80.319,
+   "end": 84.244,
+   "line": "Not all TPU is the same, and the number on the spool changes the rules.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 84.244,
+   "end": 89.168,
+   "line": "That number is the hardness on the Shore scale, and on the A scale, lower means softer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 89.168,
+   "end": 94.901,
+   "line": "Ninety-five A is the firm, easy one, about as firm as a phone case, and it's where most people start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 94.901,
+   "end": 99.81,
+   "line": "Ninety A and eighty-five A are softer and more rubbery, and they're much harder to feed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 99.81,
+   "end": 108.812,
+   "line": "In fact, Bambu lists its eighty-five A as not compatible with its A series printers, so on an A1, ninety A is as soft as Bambu's own TPU goes.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 108.812,
+   "end": 113.547,
+   "line": "Seventy-five A is softer still, closer to the rubbery feel of a running shoe sole.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 113.547,
+   "end": 119.405,
+   "line": "Bambu's TPU seventy-five A doesn't even come in the usual one point seven five millimeter size.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 119.405,
+   "end": 129.23,
+   "line": "It's a thicker two point eight five millimeter filament that only runs on Bambu's H-3-C with a dedicated hot end, so it isn't something you can load into an A1 or a P2S.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 6.8,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 129.23,
+   "end": 132.417,
+   "line": "At the other end, there's Bambu's TPU for A-M-S.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 132.417,
+   "end": 134.877,
+   "line": "It's rated sixty-eight on the Shore D scale.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 134.877,
+   "end": 143.478,
+   "line": "The D scale is a different ruler made for harder materials, and ninety-five A is only about forty-five D, so sixty-eight D is a lot stiffer than anything else here.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c12",
+   "start": 143.478,
+   "end": 150.221,
+   "line": "As a rule, the softer the TPU, the slower you print, and the shorter the path from the extruder to the nozzle needs to be.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 150.221,
+   "end": 154.319,
+   "line": "So let's go plate by plate. Smooth P-E-I is the risky one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 154.319,
+   "end": 162.998,
+   "line": "Prusa says soft TPU can stick to it so strongly that it damages the sheet when you pull it off, and it says to use a separating layer on smooth and satin sheets.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 162.998,
+   "end": 167.738,
+   "line": "Textured P-E-I is the usual pick, and it's the plate that comes with the P2S.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 167.738,
+   "end": 172.52,
+   "line": "Those little bumps mean less surface for the TPU to grab, so it usually releases more easily.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 172.52,
+   "end": 174.898,
+   "line": "It's safer, though, not bulletproof.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 174.898,
+   "end": 179.913,
+   "line": "Hackaday covered tests where TPU welded itself to a textured plate when the glue was skipped.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 179.913,
+   "end": 182.733,
+   "line": "Bambu's Cool Plate SuperTack is a hard no.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 182.733,
+   "end": 189.826,
+   "line": "The plate's own page says printing TPU on it will damage it, so even if you see SuperTack listed somewhere else, trust the plate's own warning.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 189.826,
+   "end": 192.784,
+   "line": "And if you're on glass, never print TPU on it bare.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 192.784,
+   "end": 198.007,
+   "line": "It can grab so hard it pulls little chips out of the glass, so always put glue down first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.4,
+     "name": "glitch",
+     "gain": -24
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 198.007,
+   "end": 202.153,
+   "line": "Whatever plate you have, check its maker's chart before your first TPU print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 202.153,
+   "end": 204.476,
+   "line": "The simplest plate protector is a glue stick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 204.476,
+   "end": 208.607,
+   "line": "A thin, even layer gives the TPU something to stick to that isn't your plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 208.607,
+   "end": 213.794,
+   "line": "When it's time to remove the print, the part lets go at the glue layer instead of tearing the coating underneath.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 213.794,
+   "end": 222.309,
+   "line": "Prusa recommends exactly this on smooth and satin sheets, and Bambu lists glue on the spec sheets for its own TPUs, even the firmer ninety-five A.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 222.309,
+   "end": 229.572,
+   "line": "On textured plates, plenty of people skip it, but since TPU can still weld itself to textured, a thin swipe of glue is cheap insurance.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 229.572,
+   "end": 233.344,
+   "line": "Keep it thin. Big wet streaks leave lumps on the bottom of your part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 233.344,
+   "end": 239.184,
+   "line": "And because glue stick is water-washable, cleanup afterward is just warm water and a little dish soap.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 239.184,
+   "end": 243.867,
+   "line": "Now, the glue protects the plate. The next part is getting TPU to print at all.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 243.867,
+   "end": 245.796,
+   "line": "TPU doesn't want a hot bed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 245.796,
+   "end": 256.701,
+   "line": "Bambu's TPU spool sheets, including the ninety-five A H-F, the ninety A and the eighty-five A, list about eighty-six to ninety-five Fahrenheit, that's thirty to thirty-five Celsius, with glue.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 256.701,
+   "end": 263.116,
+   "line": "Bambu's plate chart goes a little warmer for TPU, up to about a hundred and thirteen Fahrenheit, that's forty-five Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 263.116,
+   "end": 266.933,
+   "line": "A hotter bed makes the bond even stronger and can make the bottom layers squishy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 266.933,
+   "end": 272.86,
+   "line": "And don't mash the first layer down hard like you would with P-L-A, because extra squish just means extra grip.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 272.86,
+   "end": 277.393,
+   "line": "Always start from your filament maker's numbers, since different TPUs vary a lot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 277.393,
+   "end": 289.633,
+   "line": "If your bed ever runs above that hundred and thirteen Fahrenheit on an enclosed printer like the P2S, Bambu says to open the door or lift the top glass, especially in a warm room, because trapped heat can soften TPU before it reaches the nozzle.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 289.633,
+   "end": 293.372,
+   "line": "And because TPU doesn't warp much, you usually don't need a brim.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 293.372,
+   "end": 298.753,
+   "line": "Coming up, the mistake that jams more TPU prints than anything else. It isn't the plate at all.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 298.753,
+   "end": 301.162,
+   "line": "Soft filament behaves like a wet noodle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 301.162,
+   "end": 304.258,
+   "line": "Push it too hard and it buckles before it ever reaches the nozzle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "glitch",
+     "gain": -24
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 304.258,
+   "end": 313.845,
+   "line": "That's why softer TPU likes slow print speeds, and why printers with the extruder right above the hot end, called direct drive, handle it much better than ones that push filament down a long tube.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 313.845,
+   "end": 318.844,
+   "line": "The high-flow grades, the ones marked H-F, are built to print faster, but still start slow.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 318.844,
+   "end": 324.617,
+   "line": "On a Bambu, feed TPU from the external spool holder unless the spool says it's made for the A-M-S.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 324.617,
+   "end": 329.569,
+   "line": "Bambu says even its ninety-five A is too soft for the A-M-S and the A-M-S lite.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 329.569,
+   "end": 336.072,
+   "line": "The newer A-M-S H-T can take its eighty-five A and ninety A, but only if you follow Bambu's feeding steps exactly.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 336.072,
+   "end": 341.312,
+   "line": "Skip the point two nozzle too. Bambu's own chart says the clog risk is extremely high.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 341.312,
+   "end": 346.708,
+   "line": "Keep retractions short or off, since pulling soft filament back and forth is another way to jam it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 346.708,
+   "end": 348.93,
+   "line": "And dry your TPU before printing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 348.93,
+   "end": 353.6,
+   "line": "Bambu says seventy Celsius, that's a hundred and fifty-eight Fahrenheit, for eight hours.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 353.6,
+   "end": 356.108,
+   "line": "Wet TPU strings and bubbles.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 356.108,
+   "end": 360.121,
+   "line": "If you're on a Snapmaker U1, the same rules apply, with a few specifics.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 360.121,
+   "end": 369.941,
+   "line": "For the U1, Snapmaker offers two TPUs of its own, a ninety-five A H-F and a ninety A, and Snapmaker Orca has profiles tuned for both, so start with those.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 369.941,
+   "end": 373.572,
+   "line": "Anything softer than ninety A is outside what Snapmaker tests.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 373.572,
+   "end": 379.302,
+   "line": "Snapmaker is blunt about loading. Load TPU by hand, and don't use the automatic feeder.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 379.302,
+   "end": 385.71,
+   "line": "It also says to skip the point two nozzle for both of its TPUs, and to keep the spool dry and sealed for the whole print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 385.71,
+   "end": 393.485,
+   "line": "Its own drying guidance is about six hours at roughly a hundred and fifty to a hundred and sixty Fahrenheit, that's about sixty-five to seventy Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 393.485,
+   "end": 402.578,
+   "line": "The U1 prints on flexible steel plates with a P-E-I surface, and Snapmaker lists both of its TPUs as fine on them, so everything about plates in this video applies there too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 402.578,
+   "end": 409.705,
+   "line": "And when a TPU part is hard to remove, Snapmaker suggests spraying a little alcohol right where the part meets the plate while you peel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 409.705,
+   "end": 412.08,
+   "line": "Now for the moment that ruins most plates.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 412.08,
+   "end": 417.857,
+   "line": "First, wait. Let the plate and the part cool all the way down to room temperature before you try anything.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 417.857,
+   "end": 422.439,
+   "line": "On a textured sheet, Prusa says TPU usually lets go by itself once it's cool.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 422.439,
+   "end": 426.793,
+   "line": "Just don't throw the sheet in the freezer to speed things up, because Prusa says never to do that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 426.793,
+   "end": 429.519,
+   "line": "Then take the plate off the printer and set it on the bench.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 429.519,
+   "end": 436.581,
+   "line": "Instead of yanking straight up, find a corner and peel slowly, low and close to the plate, rolling the print back on itself like a sticker.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 436.581,
+   "end": 440.719,
+   "line": "That spreads the force out, instead of putting it all on one tiny spot of coating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i08",
+   "start": 440.719,
+   "end": 446.637,
+   "line": "If a corner won't start, slide a plastic scraper just under the edge, gently, and never dig in with a metal blade.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i09",
+   "start": 446.637,
+   "end": 450.223,
+   "line": "And if you feel the coating start to lift with the print, stop right there.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i10",
+   "start": 450.223,
+   "end": 453.671,
+   "line": "Pulling harder is how a small problem turns into a torn plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j01",
+   "start": 453.671,
+   "end": 456.644,
+   "line": "So what if it's already welded on? Don't keep pulling.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j02",
+   "start": 456.644,
+   "end": 464.73,
+   "line": "Prusa's trick is to heat the bed back up to printing temperature for a few minutes, then let it cool all the way down again, and a stubborn part often lets go on its own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j03",
+   "start": 464.73,
+   "end": 468.817,
+   "line": "A little isopropyl alcohol wicked in under a lifted edge helps too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j04",
+   "start": 468.817,
+   "end": 478.132,
+   "line": "If you printed on glue, glue stick washes off with warm water, so a little time under the warm tap with a drop of dish soap can soften the glue layer, and the part should peel more easily.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "j05",
+   "start": 478.132,
+   "end": 481.819,
+   "line": "Just don't leave the plate sitting in water, since some sheets aren't waterproof.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "j06",
+   "start": 481.819,
+   "end": 484.362,
+   "line": "Afterward, check the plate under a bright light.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j07",
+   "start": 484.362,
+   "end": 488.314,
+   "line": "If a patch of coating came off, prints may not stick well over that spot anymore.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j08",
+   "start": 488.314,
+   "end": 490.992,
+   "line": "On a double-sided plate, you can flip to the other side.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j09",
+   "start": 490.992,
+   "end": 494.069,
+   "line": "If not, a new plate may be the only real fix.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k01",
+   "start": 494.069,
+   "end": 501.439,
+   "line": "Here's the short version. Know your hardness, and on a Bambu, feed TPU from outside the A-M-S unless the spool says it's made for it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 501.439,
+   "end": 508.543,
+   "line": "Print on textured P-E-I with a thin swipe of glue, or always glue on smooth, satin and glass, and never on SuperTack.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 508.543,
+   "end": 510.861,
+   "line": "Keep the bed cool and the first layer gentle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 510.861,
+   "end": 514.145,
+   "line": "Print slow, skip the point two nozzle, and dry the spool.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 514.145,
+   "end": 517.928,
+   "line": "When it's done, wait for the plate to cool, then peel low and slow.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m01",
+   "start": 517.928,
+   "end": 523.26,
+   "line": "So, back to the question from the start. Why are the best things about TPU so dangerous for your plate?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m02",
+   "start": 523.26,
+   "end": 525.456,
+   "line": "Because TPU grips and stretches.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m03",
+   "start": 525.456,
+   "end": 529.368,
+   "line": "That grip is what makes layers bond so well and parts so tough.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m04",
+   "start": 529.368,
+   "end": 532.371,
+   "line": "And the stretch is why it doesn't pop off when you flex the sheet.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m05",
+   "start": 532.371,
+   "end": 536.974,
+   "line": "It holds on and pulls, and the weakest thing in that tug-of-war is your plate's coating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m06",
+   "start": 536.974,
+   "end": 542.28,
+   "line": "Give it the right surface and a little glue, and you get all of the good parts and a lot fewer scars.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 542.28,
+   "end": 546.339,
+   "line": "Next time you print something squishy, think about the plate before you hit print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 546.339,
+   "end": 548.755,
+   "line": "What's the coolest thing you've made with TPU?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 548.755,
+   "end": 553.423,
+   "line": "Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 53.409,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 53.409,
+   "end": 80.319,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 80.319,
+   "end": 150.221,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 150.221,
+   "end": 202.153,
+   "mood": "tension",
+   "intensity": 0.38
+  },
+  {
+   "start": 202.153,
+   "end": 243.867,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 243.867,
+   "end": 298.753,
+   "mood": "calm",
+   "intensity": 0.38
+  },
+  {
+   "start": 298.753,
+   "end": 356.108,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 356.108,
+   "end": 409.705,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 409.705,
+   "end": 453.671,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 453.671,
+   "end": 494.069,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 494.069,
+   "end": 517.928,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 517.928,
+   "end": 553.423,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

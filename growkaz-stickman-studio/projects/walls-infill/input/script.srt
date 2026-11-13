@@ -1,0 +1,535 @@
+1
+00:00:00,000 --> 00:00:02,615
+When a print breaks, most people turn up the infill.
+
+2
+00:00:02,775 --> 00:00:07,108
+Twenty percent becomes forty, forty becomes eighty, and the print takes a lot longer.
+
+3
+00:00:07,268 --> 00:00:10,336
+But the part of a print that holds the load is usually the outside.
+
+4
+00:00:10,496 --> 00:00:16,143
+A couple of extra walls can do more than a pile of extra infill, and on a lot of parts they use less filament too.
+
+5
+00:00:16,483 --> 00:00:17,859
+So let's look inside a print.
+
+6
+00:00:18,019 --> 00:00:22,951
+We'll cover what walls do, what infill does, and why the outer shell takes most of the stress.
+
+7
+00:00:23,111 --> 00:00:25,876
+Then we'll go through which infill patterns are worth using.
+
+8
+00:00:26,036 --> 00:00:29,825
+There's also a quick test you can run at home with two little bars and a bucket of water.
+
+9
+00:00:29,985 --> 00:00:31,744
+And at the end, we'll answer the big one.
+
+10
+00:00:32,194 --> 00:00:34,266
+When is high infill actually worth it?
+
+11
+00:00:34,606 --> 00:00:36,867
+A print is built from three kinds of lines.
+
+12
+00:00:37,027 --> 00:00:39,915
+The walls are the loops that trace the outline on every layer.
+
+13
+00:00:40,075 --> 00:00:43,741
+Depending on the slicer, they're called walls, perimeters or wall loops.
+
+14
+00:00:43,901 --> 00:00:49,289
+The top and bottom layers are solid sheets that close the part off, like the lid and base of a box.
+
+15
+00:00:49,449 --> 00:00:50,757
+Everything else is infill.
+
+16
+00:00:50,917 --> 00:00:55,706
+That's the pattern inside, and the percentage is roughly how much of that inside space gets filled.
+
+17
+00:00:55,866 --> 00:00:58,215
+So at fifteen percent, most of it is air.
+
+18
+00:00:58,375 --> 00:01:01,935
+Most slicers start you at two walls and fifteen to twenty percent infill.
+
+19
+00:01:02,095 --> 00:01:05,749
+That's a sensible default for looks and speed, but it isn't tuned for strength.
+
+20
+00:01:05,909 --> 00:01:10,900
+The test print in my nozzle video used those same two default walls, and it was fine for that job.
+
+21
+00:01:11,060 --> 00:01:13,445
+A bracket holding up a shelf is a different story.
+
+22
+00:01:13,785 --> 00:01:15,363
+Grab a ruler and bend it.
+
+23
+00:01:15,523 --> 00:01:19,910
+The top face stretches, the bottom face squeezes, and the middle barely does anything at all.
+
+24
+00:01:20,070 --> 00:01:21,697
+That's how bending works in anything.
+
+25
+00:01:21,857 --> 00:01:25,289
+The farther the material sits from the center, the harder it fights the bend.
+
+26
+00:01:25,449 --> 00:01:28,442
+That's why steel beams are shaped like a capital I.
+
+27
+00:01:28,602 --> 00:01:32,080
+Most of the metal sits at the top and bottom, with a thin strip joining them.
+
+28
+00:01:32,240 --> 00:01:36,895
+Putting the metal where the stress is lets the beam stay just as stiff with far less steel.
+
+29
+00:01:37,055 --> 00:01:38,591
+A print works the same way.
+
+30
+00:01:38,751 --> 00:01:43,991
+Its outer shell, the walls plus the top and bottom layers, sits right where bending puts the most stress.
+
+31
+00:01:44,151 --> 00:01:46,987
+Infill is like the thin middle strip of that I-beam.
+
+32
+00:01:47,147 --> 00:01:50,812
+It holds the outer skins together, but it doesn't need to be thick to do that job.
+
+33
+00:01:50,972 --> 00:01:52,743
+There's one more reason walls win.
+
+34
+00:01:52,903 --> 00:01:58,664
+Each wall is one unbroken line that runs the whole way around the part, so it pulls in the same direction as the load.
+
+35
+00:01:58,824 --> 00:02:02,671
+Infill lines zigzag at angles and keep crossing, so they can't do that.
+
+36
+00:02:02,831 --> 00:02:04,391
+Twisting follows the same rule.
+
+37
+00:02:04,551 --> 00:02:10,195
+A thick-walled tube resists twisting nearly as well as a solid rod with the same outside size, and it's a lot lighter.
+
+38
+00:02:10,355 --> 00:02:13,925
+Take a rod and bore a hole down the middle that's half as wide as the rod.
+
+39
+00:02:14,085 --> 00:02:19,025
+It keeps about ninety-four percent of its stiffness against twisting, and it loses a quarter of its weight.
+
+40
+00:02:19,185 --> 00:02:20,898
+The middle just wasn't doing much.
+
+41
+00:02:21,058 --> 00:02:23,632
+Prusa's own guide says the same thing about prints.
+
+42
+00:02:23,792 --> 00:02:27,165
+Strength comes mostly from the number of perimeters, not from the infill.
+
+43
+00:02:27,505 --> 00:02:29,225
+That doesn't make infill useless.
+
+44
+00:02:29,385 --> 00:02:30,690
+It has its own jobs.
+
+45
+00:02:30,850 --> 00:02:32,730
+First, it holds up the top layers.
+
+46
+00:02:32,890 --> 00:02:38,873
+With too little infill, or too few top layers, the top surface sags between the lines and ends up lumpy.
+
+47
+00:02:39,033 --> 00:02:40,285
+People call that pillowing.
+
+48
+00:02:40,445 --> 00:02:47,111
+Second, it stops the walls from caving in when the part gets squeezed, like a foot you'll stand on or a part that gets clamped in a vise.
+
+49
+00:02:47,271 --> 00:02:49,798
+And third, it backs up the walls around a screw hole.
+
+50
+00:02:49,958 --> 00:02:52,952
+Take infill all the way to zero and you'll see why it's there.
+
+51
+00:02:53,112 --> 00:02:58,461
+The top layers have nothing to sit on, so they droop into the hollow, and the walls can flex in when you squeeze them.
+
+52
+00:02:58,621 --> 00:03:00,223
+A little infill fixes both.
+
+53
+00:03:00,383 --> 00:03:02,578
+A lot of infill mostly adds weight.
+
+54
+00:03:02,738 --> 00:03:07,844
+So think of infill as the scaffolding inside the part, while the outer shell carries most of the load.
+
+55
+00:03:08,184 --> 00:03:10,623
+Your slicer offers a dozen infill patterns.
+
+56
+00:03:10,783 --> 00:03:14,505
+Four of them cover most prints, plus whatever your slicer picks by default.
+
+57
+00:03:14,665 --> 00:03:17,729
+Grid is two sets of straight lines crossing on every layer.
+
+58
+00:03:17,889 --> 00:03:18,954
+It's quick and decent.
+
+59
+00:03:19,114 --> 00:03:23,965
+But where the lines cross, filament builds up into little bumps, and the nozzle can knock into them.
+
+60
+00:03:24,125 --> 00:03:25,654
+Gyroid is the wavy one.
+
+61
+00:03:25,814 --> 00:03:30,016
+It's about as strong in every direction, and the nozzle never crosses itself on a layer.
+
+62
+00:03:30,176 --> 00:03:34,737
+It's a great all-rounder for parts that need to work, though the curves can print a little slower.
+
+63
+00:03:34,897 --> 00:03:39,161
+Cubic stacks tilted cubes through the part, so it holds up from all three directions too.
+
+64
+00:03:39,321 --> 00:03:43,165
+Like grid, its lines cross, so gyroid is the smoother choice.
+
+65
+00:03:43,325 --> 00:03:44,410
+Then there's lightning.
+
+66
+00:03:44,570 --> 00:03:47,504
+It only grows branches where the top surface needs holding up.
+
+67
+00:03:47,664 --> 00:03:52,203
+It prints really fast and uses almost no filament, but it adds almost no strength.
+
+68
+00:03:52,363 --> 00:03:55,793
+It's great for a figure on a shelf, but it's the wrong choice for a hook.
+
+69
+00:03:55,953 --> 00:03:57,156
+The pattern does matter.
+
+70
+00:03:57,316 --> 00:04:02,983
+It usually matters less than how many walls you have, though, and the test coming up is the easiest way to see that for yourself.
+
+71
+00:04:03,143 --> 00:04:04,905
+The result surprises a lot of people.
+
+72
+00:04:05,245 --> 00:04:08,901
+Make a simple bar, about four inches long and half an inch square.
+
+73
+00:04:09,061 --> 00:04:11,859
+In metric, that's about a hundred millimeters by twelve.
+
+74
+00:04:12,019 --> 00:04:17,578
+Print it twice, in the same filament, both lying flat on the plate, with the same number of top and bottom layers.
+
+75
+00:04:17,738 --> 00:04:19,129
+That last part matters.
+
+76
+00:04:19,289 --> 00:04:26,721
+In this test, the top and bottom skins take a big share of the load, so if they're the same on both bars, the only thing you're comparing is walls against infill.
+
+77
+00:04:26,881 --> 00:04:29,582
+Give Bar One two walls and fifty percent infill.
+
+78
+00:04:29,742 --> 00:04:32,805
+Give Bar Two four walls and fifteen percent infill.
+
+79
+00:04:32,965 --> 00:04:36,986
+Before you print, check what the slicer says about each bar's filament and time.
+
+80
+00:04:37,146 --> 00:04:40,708
+On a bar this size, Bar Two should use about a fifth less filament.
+
+81
+00:04:40,868 --> 00:04:41,757
+Now test them.
+
+82
+00:04:41,917 --> 00:04:45,361
+Clamp one end to a sturdy table so the bar sticks out over the edge.
+
+83
+00:04:45,521 --> 00:04:51,871
+Hang a five-gallon bucket from the free end, just a few inches above the floor, and pour water in a little at a time until the bar snaps.
+
+84
+00:04:52,031 --> 00:04:56,466
+A bar this thick can hold more than you'd think, so a small bucket might run out first.
+
+85
+00:04:56,626 --> 00:05:00,706
+Keep your feet out from under it, and do this away from your printer and any power cords.
+
+86
+00:05:00,866 --> 00:05:05,470
+And wear safety glasses, because P-L-A can break with a sharp crack and throw bits around.
+
+87
+00:05:05,630 --> 00:05:11,612
+P-E-T-G is more likely to bend than snap, so with that one, compare how much water it took to bend.
+
+88
+00:05:11,772 --> 00:05:17,198
+In published break tests, the bar with more walls usually takes more load, even though it has less filament.
+
+89
+00:05:17,358 --> 00:05:21,065
+Try it with your own filament and printer, because your numbers are the ones that count.
+
+90
+00:05:21,405 --> 00:05:26,072
+There's one weakness wall and infill settings can't fix, and that's the bond between layers.
+
+91
+00:05:26,232 --> 00:05:28,259
+A print is strongest along its layers.
+
+92
+00:05:28,419 --> 00:05:31,345
+It's weakest when the force tries to pull one layer off the next.
+
+93
+00:05:31,505 --> 00:05:38,251
+In CNC Kitchen's tests, test pieces printed standing up held only about half as much as the same pieces printed flat.
+
+94
+00:05:38,411 --> 00:05:41,932
+That's a bigger difference than most wall or infill changes will ever make.
+
+95
+00:05:42,092 --> 00:05:46,620
+Picture an L-shaped shelf bracket printed with one leg flat on the plate and the other pointing up.
+
+96
+00:05:46,780 --> 00:05:50,285
+Put weight on the shelf and it can split right at the bend, along a layer line.
+
+97
+00:05:50,445 --> 00:05:55,337
+Print the same bracket on its side, so every layer is a complete L, and it can take far more.
+
+98
+00:05:55,497 --> 00:05:59,890
+Just go easy tightening screws in that one, because now the screw holes run along the layers.
+
+99
+00:06:00,050 --> 00:06:04,092
+Printing a little hotter, with less cooling fan, also helps the layers fuse better.
+
+100
+00:06:04,252 --> 00:06:05,606
+So does dry filament.
+
+101
+00:06:05,766 --> 00:06:09,998
+Wet filament bubbles as it melts, and those bubbles leave weak spots between the layers.
+
+102
+00:06:10,158 --> 00:06:13,552
+But before you change any setting, look at how the part sits on the plate.
+
+103
+00:06:13,712 --> 00:06:16,660
+Turn it so the load runs along the layers, not across them.
+
+104
+00:06:16,820 --> 00:06:20,112
+Orientation comes first, then walls, then infill.
+
+105
+00:06:20,452 --> 00:06:22,984
+Here's a good starting point for parts that have to hold up.
+
+106
+00:06:23,144 --> 00:06:24,792
+Use three or four walls.
+
+107
+00:06:24,952 --> 00:06:28,352
+In Bambu Studio and Orca, that's Wall loops, under Strength.
+
+108
+00:06:28,512 --> 00:06:32,544
+PrusaSlicer calls it Perimeters, and Cura calls it Wall Line Count.
+
+109
+00:06:32,704 --> 00:06:35,184
+What really counts is how thick the walls end up.
+
+110
+00:06:35,344 --> 00:06:42,961
+That's the number of walls times the width of each line, so most slicers also let you print the wall lines a little wider than the nozzle, and that helps too.
+
+111
+00:06:43,121 --> 00:06:47,152
+Set infill to fifteen to twenty-five percent, in gyroid or cubic.
+
+112
+00:06:47,312 --> 00:06:50,780
+Add a top and bottom layer or two beyond the default, so the skin is thicker.
+
+113
+00:06:50,940 --> 00:06:57,367
+Around screw holes or heat-set inserts, extra walls help the most, because that's where screws and inserts grip.
+
+114
+00:06:57,527 --> 00:06:59,270
+Extra walls do add print time.
+
+115
+00:06:59,430 --> 00:07:05,129
+On bigger, chunkier parts, going from two walls to four usually costs less time than doubling the infill.
+
+116
+00:07:05,289 --> 00:07:08,663
+On thin parts it can cost a bit more, but it still buys you more strength.
+
+117
+00:07:08,823 --> 00:07:13,841
+And your results will change with the filament, so a P-L-A test won't match P-E-T-G.
+
+118
+00:07:14,181 --> 00:07:16,292
+So when does high infill make sense?
+
+119
+00:07:16,742 --> 00:07:18,907
+When the part gets crushed rather than bent.
+
+120
+00:07:19,067 --> 00:07:22,221
+Think the feet under a heavy shelf, or a block you'll hit with a hammer.
+
+121
+00:07:22,381 --> 00:07:28,922
+It also makes sense when you want the weight, like a counterweight or a paperweight, or for a part you'll drill or sand after printing.
+
+122
+00:07:29,082 --> 00:07:33,388
+And on tiny parts it barely matters, because a small part is almost all walls anyway.
+
+123
+00:07:33,548 --> 00:07:38,349
+Four walls on each side of a thin clip can leave almost no room inside for infill at all.
+
+124
+00:07:38,509 --> 00:07:39,712
+You can check that yourself.
+
+125
+00:07:39,872 --> 00:07:43,177
+Most slicers have a preview that colors each kind of line differently.
+
+126
+00:07:43,337 --> 00:07:47,505
+Slice a small part, scrub through the layers, and see how little infill there really is.
+
+127
+00:07:47,665 --> 00:07:52,824
+For everything else, think about orientation first, then walls, and only then infill.
+
+128
+00:07:52,984 --> 00:08:00,244
+Cranking infill to eighty percent mostly buys you a longer print and an emptier spool, for a lot less strength than the same filament spent on walls.
+
+129
+00:08:00,584 --> 00:08:03,028
+Next time a part cracks, look at where it broke.
+
+130
+00:08:03,188 --> 00:08:05,722
+If it split along a layer line, turn the part.
+
+131
+00:08:05,882 --> 00:08:09,214
+If not, add a couple of walls before you touch the infill slider.
+
+132
+00:08:09,374 --> 00:08:11,805
+What's your go-to wall count for functional prints?
+
+133
+00:08:11,965 --> 00:08:12,995
+Tell me in the comments.
+
+134
+00:08:13,155 --> 00:08:16,463
+And subscribe for more of the simple science behind the stuff we print.

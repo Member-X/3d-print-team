@@ -1,0 +1,363 @@
+{
+ "title": "Can You 3D Print Food?",
+ "duration": 57.755,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.693,
+   "line": "This salmon fillet came out of a 3D printer.",
+   "scene": "printed salmon fillet reveal",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 2.693,
+   "end": 7.778,
+   "line": "In 2023, a supermarket in Vienna, Austria, started selling it.",
+   "scene": "Vienna supermarket 2023",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 7.778,
+   "end": 12.77,
+   "line": "It's plant-based, and the printer weaves fat into strands of protein so it flakes like real fish.",
+   "scene": "fat woven into protein strands",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 12.77,
+   "end": 16.845,
+   "line": "Most food printers work a lot like the 3D printer you might have on your desk.",
+   "scene": "like the printer on your desk",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 16.845,
+   "end": 22.045,
+   "line": "Instead of melting filament, they squeeze a paste out of a syringe, one layer at a time.",
+   "scene": "syringe squeezes paste, layer by layer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 22.045,
+   "end": 24.516,
+   "line": "Chocolate and mashed potato both work.",
+   "scene": "chocolate + mashed potato",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 24.516,
+   "end": 26.581,
+   "line": "Printed steak works the same way.",
+   "scene": "printed steak",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 26.581,
+   "end": 32.5,
+   "line": "Redefine Meat prints one plant paste that acts like muscle and a second one that acts like fat, so you get marbling.",
+   "scene": "muscle + fat pastes = marbling",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 32.5,
+   "end": 35.419,
+   "line": "It's been served in restaurants in Europe and Israel.",
+   "scene": "served in restaurants",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 35.419,
+   "end": 37.419,
+   "line": "One warning, though.",
+   "scene": "one warning",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 37.419,
+   "end": 40.628,
+   "line": "Don't try running food through your filament printer's hot end.",
+   "scene": "not through your filament hot end",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 40.628,
+   "end": 46.099,
+   "line": "It isn't built to come apart and be washed like kitchen gear, and a standard brass nozzle has a little lead in it.",
+   "scene": "hot end not washable, brass has lead",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 46.099,
+   "end": 48.945,
+   "line": "So why isn't there a food printer in your kitchen yet?",
+   "scene": "why not in your kitchen?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 48.945,
+   "end": 53.103,
+   "line": "The full video has the answer, plus the pizza printer NASA paid for.",
+   "scene": "full video: the answer + NASA pizza",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s15",
+   "start": 53.103,
+   "end": 57.755,
+   "line": "It's on my channel. Like, share and subscribe for more.",
+   "scene": "on my channel, like share subscribe",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 24.516,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 24.516,
+   "end": 35.419,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 35.419,
+   "end": 46.099,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 46.099,
+   "end": 57.755,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

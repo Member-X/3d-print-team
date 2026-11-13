@@ -1,0 +1,353 @@
+{
+ "title": "The Washer That Uses No Water",
+ "duration": 47.079,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.535,
+   "line": "This washing machine cleans clothes without any water.",
+   "scene": "Hook: steel CO2 washer tumbling clothes, NO WATER?!",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 2.535,
+   "end": 6.506,
+   "line": "It uses carbon dioxide, the same gas that makes soda fizz.",
+   "scene": "CO2 molecule + fizzing soda can",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 6.506,
+   "end": 11.538,
+   "line": "Squeeze that gas to about nine hundred and fifty pounds per square inch and it turns into a liquid.",
+   "scene": "Gauge climbs to 950 PSI; gas turns liquid",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3.5
+    },
+    {
+     "at": 4,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 11.538,
+   "end": 14.43,
+   "line": "That's about twenty-seven times the pressure in a car tire.",
+   "scene": "Tire 35 vs 950: ~27x",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 14.43,
+   "end": 16.155,
+   "line": "The liquid washes the clothes.",
+   "scene": "Porthole: liquid washes clothes",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 16.155,
+   "end": 20.462,
+   "line": "Then the pressure drops, it turns back into gas, and the clothes come out dry.",
+   "scene": "Pressure drops, gas, dry shirt",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 20.462,
+   "end": 22.874,
+   "line": "The U.S. Navy has tested it.",
+   "scene": "U.S. Navy tested",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 22.874,
+   "end": 28.477,
+   "line": "Smoky firefighter gear gets cleaned this way, and so do used outdoor jackets before they're resold.",
+   "scene": "Firefighter coat + resale jackets",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 28.477,
+   "end": 32.078,
+   "line": "Sanyo once sold a home washer that freshened clothes with ozone and air.",
+   "scene": "Sanyo Air Wash: ozone + air",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -20,
+     "dur": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 32.078,
+   "end": 36.569,
+   "line": "And a company called Xeros swapped most of the water for little plastic beads.",
+   "scene": "Xeros: beads instead of most water",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 36.569,
+   "end": 37.928,
+   "line": "So why don't you have one?",
+   "scene": "Big ? : why don't you have one",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 1.3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 37.928,
+   "end": 40.416,
+   "line": "That steel pressure drum is heavy and expensive.",
+   "scene": "Heavy + $$$ steel drum",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 40.416,
+   "end": 45.264,
+   "line": "For now, a regular washer at about fourteen gallons a load is still the practical pick.",
+   "scene": "Regular washer, 14 GAL, practical pick",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 45.264,
+   "end": 47.079,
+   "line": "The full story is on my channel.",
+   "scene": "FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 20.462,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 20.462,
+   "end": 36.569,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 36.569,
+   "end": 47.079,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

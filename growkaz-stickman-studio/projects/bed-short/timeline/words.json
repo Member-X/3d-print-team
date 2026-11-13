@@ -1,0 +1,545 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.0,
+   "end": 0.218
+  },
+  {
+   "word": "print",
+   "start": 0.237,
+   "end": 0.491
+  },
+  {
+   "word": "won't",
+   "start": 0.514,
+   "end": 0.768
+  },
+  {
+   "word": "stick,",
+   "start": 0.79,
+   "end": 1.081
+  },
+  {
+   "word": "or",
+   "start": 1.106,
+   "end": 1.252
+  },
+  {
+   "word": "it",
+   "start": 1.264,
+   "end": 1.41
+  },
+  {
+   "word": "won't",
+   "start": 1.422,
+   "end": 1.677
+  },
+  {
+   "word": "come",
+   "start": 1.699,
+   "end": 1.917
+  },
+  {
+   "word": "off.",
+   "start": 1.936,
+   "end": 2.154
+  },
+  {
+   "word": "Both",
+   "start": 2.333,
+   "end": 2.554
+  },
+  {
+   "word": "usually",
+   "start": 2.574,
+   "end": 2.906
+  },
+  {
+   "word": "start",
+   "start": 2.935,
+   "end": 3.193
+  },
+  {
+   "word": "with",
+   "start": 3.215,
+   "end": 3.437
+  },
+  {
+   "word": "your",
+   "start": 3.456,
+   "end": 3.677
+  },
+  {
+   "word": "build",
+   "start": 3.696,
+   "end": 3.955
+  },
+  {
+   "word": "plate.",
+   "start": 3.977,
+   "end": 4.272
+  },
+  {
+   "word": "Smooth",
+   "start": 4.638,
+   "end": 5.048
+  },
+  {
+   "word": "P-E-I",
+   "start": 5.084,
+   "end": 5.443
+  },
+  {
+   "word": "gives",
+   "start": 5.475,
+   "end": 5.834
+  },
+  {
+   "word": "a",
+   "start": 5.865,
+   "end": 6.019
+  },
+  {
+   "word": "shiny",
+   "start": 6.032,
+   "end": 6.391
+  },
+  {
+   "word": "bottom",
+   "start": 6.423,
+   "end": 6.833
+  },
+  {
+   "word": "and",
+   "start": 6.869,
+   "end": 7.125
+  },
+  {
+   "word": "grips",
+   "start": 7.148,
+   "end": 7.507
+  },
+  {
+   "word": "P-L-A",
+   "start": 7.538,
+   "end": 7.897
+  },
+  {
+   "word": "really",
+   "start": 7.928,
+   "end": 8.339
+  },
+  {
+   "word": "well.",
+   "start": 8.375,
+   "end": 8.734
+  },
+  {
+   "word": "But",
+   "start": 8.925,
+   "end": 9.148
+  },
+  {
+   "word": "PETG",
+   "start": 9.167,
+   "end": 9.434
+  },
+  {
+   "word": "and",
+   "start": 9.457,
+   "end": 9.68
+  },
+  {
+   "word": "TPU",
+   "start": 9.699,
+   "end": 9.922
+  },
+  {
+   "word": "can",
+   "start": 9.941,
+   "end": 10.164
+  },
+  {
+   "word": "bond",
+   "start": 10.183,
+   "end": 10.45
+  },
+  {
+   "word": "so",
+   "start": 10.473,
+   "end": 10.651
+  },
+  {
+   "word": "hard",
+   "start": 10.667,
+   "end": 10.934
+  },
+  {
+   "word": "they",
+   "start": 10.957,
+   "end": 11.224
+  },
+  {
+   "word": "tear",
+   "start": 11.248,
+   "end": 11.515
+  },
+  {
+   "word": "the",
+   "start": 11.538,
+   "end": 11.761
+  },
+  {
+   "word": "coating,",
+   "start": 11.78,
+   "end": 12.225
+  },
+  {
+   "word": "so",
+   "start": 12.264,
+   "end": 12.442
+  },
+  {
+   "word": "put",
+   "start": 12.457,
+   "end": 12.68
+  },
+  {
+   "word": "down",
+   "start": 12.699,
+   "end": 12.966
+  },
+  {
+   "word": "glue",
+   "start": 12.99,
+   "end": 13.257
+  },
+  {
+   "word": "stick",
+   "start": 13.28,
+   "end": 13.592
+  },
+  {
+   "word": "as",
+   "start": 13.619,
+   "end": 13.797
+  },
+  {
+   "word": "a",
+   "start": 13.812,
+   "end": 13.946
+  },
+  {
+   "word": "release",
+   "start": 13.957,
+   "end": 14.358
+  },
+  {
+   "word": "layer.",
+   "start": 14.393,
+   "end": 14.749
+  },
+  {
+   "word": "Textured",
+   "start": 15.12,
+   "end": 15.605
+  },
+  {
+   "word": "P-E-I,",
+   "start": 15.647,
+   "end": 16.035
+  },
+  {
+   "word": "the",
+   "start": 16.068,
+   "end": 16.311
+  },
+  {
+   "word": "kind",
+   "start": 16.332,
+   "end": 16.623
+  },
+  {
+   "word": "the",
+   "start": 16.648,
+   "end": 16.89
+  },
+  {
+   "word": "A1",
+   "start": 16.912,
+   "end": 17.105
+  },
+  {
+   "word": "and",
+   "start": 17.122,
+   "end": 17.365
+  },
+  {
+   "word": "P2S",
+   "start": 17.386,
+   "end": 17.628
+  },
+  {
+   "word": "ship",
+   "start": 17.649,
+   "end": 17.94
+  },
+  {
+   "word": "with,",
+   "start": 17.965,
+   "end": 18.305
+  },
+  {
+   "word": "gives",
+   "start": 18.334,
+   "end": 18.674
+  },
+  {
+   "word": "a",
+   "start": 18.703,
+   "end": 18.849
+  },
+  {
+   "word": "grainy",
+   "start": 18.861,
+   "end": 19.249
+  },
+  {
+   "word": "bottom",
+   "start": 19.283,
+   "end": 19.671
+  },
+  {
+   "word": "and",
+   "start": 19.704,
+   "end": 19.947
+  },
+  {
+   "word": "lets",
+   "start": 19.968,
+   "end": 20.259
+  },
+  {
+   "word": "go",
+   "start": 20.284,
+   "end": 20.478
+  },
+  {
+   "word": "more",
+   "start": 20.495,
+   "end": 20.785
+  },
+  {
+   "word": "easily.",
+   "start": 20.811,
+   "end": 21.247
+  },
+  {
+   "word": "Tiny",
+   "start": 21.445,
+   "end": 21.701
+  },
+  {
+   "word": "parts",
+   "start": 21.723,
+   "end": 22.021
+  },
+  {
+   "word": "might",
+   "start": 22.047,
+   "end": 22.345
+  },
+  {
+   "word": "need",
+   "start": 22.371,
+   "end": 22.627
+  },
+  {
+   "word": "a",
+   "start": 22.649,
+   "end": 22.777
+  },
+  {
+   "word": "brim.",
+   "start": 22.788,
+   "end": 23.086
+  },
+  {
+   "word": "And",
+   "start": 23.452,
+   "end": 23.685
+  },
+  {
+   "word": "the",
+   "start": 23.705,
+   "end": 23.938
+  },
+  {
+   "word": "easiest",
+   "start": 23.958,
+   "end": 24.377
+  },
+  {
+   "word": "fix",
+   "start": 24.413,
+   "end": 24.646
+  },
+  {
+   "word": "costs",
+   "start": 24.666,
+   "end": 24.992
+  },
+  {
+   "word": "nothing.",
+   "start": 25.02,
+   "end": 25.486
+  },
+  {
+   "word": "Wash",
+   "start": 25.686,
+   "end": 25.913
+  },
+  {
+   "word": "the",
+   "start": 25.933,
+   "end": 26.123
+  },
+  {
+   "word": "plate",
+   "start": 26.139,
+   "end": 26.404
+  },
+  {
+   "word": "with",
+   "start": 26.427,
+   "end": 26.655
+  },
+  {
+   "word": "dish",
+   "start": 26.674,
+   "end": 26.902
+  },
+  {
+   "word": "soap",
+   "start": 26.922,
+   "end": 27.149
+  },
+  {
+   "word": "and",
+   "start": 27.169,
+   "end": 27.358
+  },
+  {
+   "word": "warm",
+   "start": 27.375,
+   "end": 27.602
+  },
+  {
+   "word": "water,",
+   "start": 27.622,
+   "end": 27.925
+  },
+  {
+   "word": "and",
+   "start": 27.951,
+   "end": 28.141
+  },
+  {
+   "word": "hold",
+   "start": 28.157,
+   "end": 28.385
+  },
+  {
+   "word": "it",
+   "start": 28.404,
+   "end": 28.556
+  },
+  {
+   "word": "by",
+   "start": 28.569,
+   "end": 28.721
+  },
+  {
+   "word": "the",
+   "start": 28.734,
+   "end": 28.923
+  },
+  {
+   "word": "edges,",
+   "start": 28.94,
+   "end": 29.243
+  },
+  {
+   "word": "because",
+   "start": 29.269,
+   "end": 29.61
+  },
+  {
+   "word": "finger",
+   "start": 29.64,
+   "end": 29.943
+  },
+  {
+   "word": "oil",
+   "start": 29.969,
+   "end": 30.159
+  },
+  {
+   "word": "makes",
+   "start": 30.175,
+   "end": 30.441
+  },
+  {
+   "word": "prints",
+   "start": 30.464,
+   "end": 30.767
+  },
+  {
+   "word": "let",
+   "start": 30.793,
+   "end": 30.983
+  },
+  {
+   "word": "go.",
+   "start": 30.999,
+   "end": 31.189
+  },
+  {
+   "word": "The",
+   "start": 31.545,
+   "end": 31.72
+  },
+  {
+   "word": "full",
+   "start": 31.735,
+   "end": 31.945
+  },
+  {
+   "word": "breakdown",
+   "start": 31.963,
+   "end": 32.348
+  },
+  {
+   "word": "is",
+   "start": 32.382,
+   "end": 32.521
+  },
+  {
+   "word": "on",
+   "start": 32.534,
+   "end": 32.674
+  },
+  {
+   "word": "my",
+   "start": 32.686,
+   "end": 32.826
+  },
+  {
+   "word": "channel.",
+   "start": 32.838,
+   "end": 33.188
+  }
+ ]
+}

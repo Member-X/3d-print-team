@@ -1,0 +1,2697 @@
+{
+ "title": "0.2 vs 0.4 vs 0.6 vs 0.8: Which Nozzle Should You Use?",
+ "duration": 571.384,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 3.711,
+   "line": "Your printer came with one nozzle, and there's a good chance you've never changed it.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -24,
+     "dur": 2.2
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 3.711,
+   "end": 8.197,
+   "line": "It's a little metal tip with a hole about as wide as four sheets of paper stacked together.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 8.197,
+   "end": 12.301,
+   "line": "Swap it for one that's just a little wider, and a big print can finish hours sooner.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 12.301,
+   "end": 17.106,
+   "line": "Swap it for a narrower one, and you can print text so small you'd need to squint to read it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 17.106,
+   "end": 20.644,
+   "line": "Almost every printer ships with a zero point four millimeter nozzle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 20.644,
+   "end": 23.997,
+   "line": "Most people print with it forever, and for a lot of things that's fine.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a07",
+   "start": 23.997,
+   "end": 26.982,
+   "line": "But the nozzle is one of the cheapest parts on the whole machine.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a08",
+   "start": 26.982,
+   "end": 33.595,
+   "line": "On some printers, like Bambu Lab's, you swap the whole hot end instead of just the tip, and it's still one of the cheaper upgrades you can make.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a09",
+   "start": 33.595,
+   "end": 36.777,
+   "line": "And it changes speed, strength and detail all at the same time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a10",
+   "start": 36.777,
+   "end": 42.876,
+   "line": "In this video we'll look at what nozzle size actually controls and the simple math behind why bigger prints faster.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a11",
+   "start": 42.876,
+   "end": 47.963,
+   "line": "Then we'll see where big nozzles fall apart, and when the tiny point two is worth the wait.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a12",
+   "start": 47.963,
+   "end": 50.635,
+   "line": "Keep one question in the back of your mind while we go.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a13",
+   "start": 50.635,
+   "end": 56.25,
+   "line": "If bigger nozzles are faster and often stronger, why does nearly every printer still ship with a point four?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a14",
+   "start": 56.25,
+   "end": 58.17,
+   "line": "We'll answer that at the end.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 58.17,
+   "end": 60.391,
+   "line": "Think about a fat marker and a sharp pencil.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 60.391,
+   "end": 64.887,
+   "line": "The marker fills a poster in a few strokes, but it can't write your name on a grain of rice.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 64.887,
+   "end": 68.193,
+   "line": "The pencil can, but filling that poster would take all afternoon.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 68.193,
+   "end": 69.884,
+   "line": "A nozzle works the same way.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 69.884,
+   "end": 73.047,
+   "line": "The size of its hole sets how wide each line of filament can be.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 73.047,
+   "end": 80.76,
+   "line": "Most slicers draw a line a little wider than the hole, so a point four nozzle usually lays lines somewhere around point four to point four five wide.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 80.76,
+   "end": 84.075,
+   "line": "There's a second setting people mix up with it, and that's layer height.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 84.075,
+   "end": 87.16,
+   "line": "Layer height is how tall each line is, and it's a separate dial.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 87.16,
+   "end": 93.922,
+   "line": "A common rule of thumb is to keep your layers under about three quarters of the nozzle width, so a point four tops out around point three.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b10",
+   "start": 93.922,
+   "end": 96.878,
+   "line": "So the nozzle sets the width, and the layer height sets the height.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b11",
+   "start": 96.878,
+   "end": 99.738,
+   "line": "Width decides how fine the detail is from side to side.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b12",
+   "start": 99.738,
+   "end": 102.773,
+   "line": "Layer height decides how smooth things look as the print climbs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b13",
+   "start": 102.773,
+   "end": 106.003,
+   "line": "Hang on to that, because the next part is all about width.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 106.003,
+   "end": 107.354,
+   "line": "Picture one line of filament",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 107.354,
+   "end": 109.243,
+   "line": "cut in half, like slicing a noodle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 109.243,
+   "end": 114.755,
+   "line": "With a point four nozzle and a point two layer, that slice is roughly point four five wide and point two tall.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 114.755,
+   "end": 117.611,
+   "line": "Now switch to a point six nozzle with a point three layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 117.611,
+   "end": 120.631,
+   "line": "The line is about point six five wide and point three tall.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 120.631,
+   "end": 124.925,
+   "line": "Multiply those out, and the bigger line carries a little over twice as much filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 124.925,
+   "end": 129.94,
+   "line": "Twice the filament in every pass means the printer needs far fewer passes to build the same part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 129.94,
+   "end": 133.637,
+   "line": "There's a catch, though. The hot end can only melt filament so fast.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "riser",
+     "gain": -18,
+     "dur": 1.8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 133.637,
+   "end": 141.84,
+   "line": "If your printer already runs close to that melting limit, a bigger nozzle can't just double your speed, because it would need to melt filament twice as fast to keep up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.4,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 141.84,
+   "end": 145.193,
+   "line": "On older or slower printers the savings can come close to half.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.5,
+     "name": "clock",
+     "gain": -20,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 145.193,
+   "end": 151.424,
+   "line": "On fast printers they're smaller, but big chunky parts like bins, brackets and planters still finish noticeably sooner.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c12",
+   "start": 151.424,
+   "end": 153.956,
+   "line": "You can check this yourself in about thirty seconds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c13",
+   "start": 153.956,
+   "end": 160.321,
+   "line": "Slice the same file once with a point four profile and once with a point six profile, and compare the time estimates.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 160.321,
+   "end": 162.516,
+   "line": "This next one surprises a lot of people.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 162.516,
+   "end": 167.675,
+   "line": "You'd expect a bigger, faster nozzle to make sloppier, weaker parts, but it often goes the other way.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 167.675,
+   "end": 172.081,
+   "line": "Most of a part's strength lives in its walls, the lines that run around the outside edge.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 172.081,
+   "end": 176.644,
+   "line": "Slicers like Bambu Studio, Orca and PrusaSlicer set walls as a number of lines.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 176.644,
+   "end": 180.79,
+   "line": "So two walls with a point four nozzle add up to about point nine of a millimeter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 180.79,
+   "end": 183.491,
+   "line": "Two walls with a point six make about one point three.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 183.491,
+   "end": 188.636,
+   "line": "You changed nothing in the settings, and almost half again as much filament is holding your part together.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 188.636,
+   "end": 193.199,
+   "line": "When CNC Kitchen tested this, the big-nozzle parts took a lot more force to break.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 193.199,
+   "end": 195.601,
+   "line": "The layers didn't stick together any better, though.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 195.601,
+   "end": 197.736,
+   "line": "There was simply more filament in the walls.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 197.736,
+   "end": 201.732,
+   "line": "Match the wall thickness in millimeters, and the difference pretty much disappears.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d12",
+   "start": 201.732,
+   "end": 206.832,
+   "line": "A point four with an extra wall is just as strong, and the big nozzle just gets there a lot faster.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d13",
+   "start": 206.832,
+   "end": 213.366,
+   "line": "You can even fake some of this on a point four by turning up the line width in your slicer, and in those same tests it held up just as well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d14",
+   "start": 213.366,
+   "end": 219.752,
+   "line": "Still, for a shelf bracket, a tool holder, or anything that has to carry weight, a point six is a good friend to have.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 219.752,
+   "end": 292.542,
+   "line": "That extra strength isn't free, though. A bigger nozzle uses more filament. Here's a real print I sliced on my own printer, model and supports together. With a point four at point two layers, it came to about a hundred and twenty grams, and the slicer said seven hours and thirty-one minutes. With a point six at point three layers, it came to about a hundred and seventy-seven grams, and six hours and two minutes. So I got about an hour and a half back, and paid for it with about fifty-seven grams more filament. That's about forty-seven percent more. Most of the extra goes into thicker walls and thicker top and bottom layers, the same extra filament that makes the part stronger. And notice the time only dropped by about a fifth, because my printer is already a fast one. So is it worth it? If your spool costs around twenty dollars a kilo, those fifty-seven grams cost a little over a dollar. For a bracket or a tool holder, an hour and a half back plus a tougher part is a pretty good deal. For a decoration that just sits on a shelf, probably not. And if you want the speed without all that extra weight, leave your walls at two. One wall on its own is weak, because any little gap in it goes straight through. For parts that don't need to be strong, try a little less infill instead, and check the weight in your slicer before you print. Also make sure switching to the point six profile didn't quietly raise your wall count or infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 292.542,
+   "end": 293.988,
+   "line": "Of course there's a trade.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 293.988,
+   "end": 295.275,
+   "line": "Remember the marker.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 295.275,
+   "end": 299.675,
+   "line": "A wide line can't draw a really sharp corner, so corners come out a little rounder.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 299.675,
+   "end": 301.533,
+   "line": "Small text turns into blobs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 301.533,
+   "end": 303.85,
+   "line": "Tiny holes shrink, or close up completely.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 303.85,
+   "end": 305.962,
+   "line": "Really thin walls can be a problem too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 305.962,
+   "end": 313.272,
+   "line": "Newer slicers can squeeze in a skinnier line to save a wall that's a little too thin, but if it's way thinner than one line, the slicer just leaves it out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 313.272,
+   "end": 314.774,
+   "line": "And supports get tougher.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 314.774,
+   "end": 319.797,
+   "line": "Thicker lines grab on harder, so supports from a big nozzle can be a real pain to pull off.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "f10",
+   "start": 319.797,
+   "end": 323.807,
+   "line": "Layer lines show more too, because a point six usually runs taller layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f11",
+   "start": 323.807,
+   "end": 331.227,
+   "line": "You can print thin layers with a big nozzle, but you give back a lot of the speed, and in CNC Kitchen's tests those prints often looked worse too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f12",
+   "start": 331.227,
+   "end": 336.331,
+   "line": "So a big nozzle is great for a storage bin and not so great for a figurine's face.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f13",
+   "start": 336.331,
+   "end": 344.332,
+   "line": "And stick around after the next chapter, because the filaments that wear nozzles out have a rule of their own, and it's the one people get wrong most often.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 344.332,
+   "end": 345.774,
+   "line": "Now picture printing a tabletop",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 345.774,
+   "end": 348.175,
+   "line": "miniature, the kind that fits on your thumbnail.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 348.175,
+   "end": 351.368,
+   "line": "With a point four, the eyes and fingers melt into little bumps.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 351.368,
+   "end": 357.201,
+   "line": "With a point two, each line is about half as wide, so you can see buckles, fingers, even tiny letters on a shield.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 357.201,
+   "end": 358.494,
+   "line": "The price is time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -18,
+     "dur": 1.2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 358.494,
+   "end": 367.507,
+   "line": "At the thin layers people usually pair with it, each line from a point two carries roughly a quarter of the filament of a point four line, so the same print can take several times longer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 367.507,
+   "end": 372.74,
+   "line": "That's why most people save it for small things like miniatures, jewelry, fine text and little gears.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 372.74,
+   "end": 373.992,
+   "line": "It's pickier too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 373.992,
+   "end": 377.533,
+   "line": "A speck of dust or a burnt bit of filament can block a hole that small.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 377.533,
+   "end": 380.6,
+   "line": "Filaments with fibers or glitter mixed in can jam it fast.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 380.6,
+   "end": 387.853,
+   "line": "Bambu Lab says never to run carbon or glass fiber through a point two, and it lists flexible TPU as not recommended in one too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 387.853,
+   "end": 390.891,
+   "line": "So treat it like a special tool for special prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 390.891,
+   "end": 393.154,
+   "line": "A lot of printers come with a brass nozzle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 393.154,
+   "end": 395.43,
+   "line": "Brass is great at moving heat, but it's soft.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 395.43,
+   "end": 400.99,
+   "line": "Some filaments are mixed with carbon fiber, glass fiber, or the glowing powder in glow-in-the-dark filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 400.99,
+   "end": 406.713,
+   "line": "Those bits act like sandpaper running through the hole, and over time they wear a brass nozzle wider and wider.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "glitch",
+     "gain": -24
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 406.713,
+   "end": 412.366,
+   "line": "The signs are lines that look uneven, parts that come out a bit off size, or a tip that's worn rounded and shiny.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 412.366,
+   "end": 414.507,
+   "line": "For those filaments you want hardened steel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 414.507,
+   "end": 420.471,
+   "line": "Bambu Lab, for example, says you need a hardened steel nozzle for its carbon fiber, glass fiber and glow filaments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 420.471,
+   "end": 425.754,
+   "line": "If you've got an A1, the stock nozzle is stainless steel, so swap in the hardened steel hot end first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 425.754,
+   "end": 431.632,
+   "line": "And even then, Bambu only lists its own PLA and PETG carbon fiber as good picks on the A1.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 431.632,
+   "end": 434.04,
+   "line": "The P2S already comes with hardened steel.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h12",
+   "start": 434.04,
+   "end": 437.566,
+   "line": "A lot of makers also pair fiber-filled filaments with a point six.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h13",
+   "start": 437.566,
+   "end": 441.958,
+   "line": "The fibers are short and stiff, and a wider hole gives them room to pass without jamming.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h14",
+   "start": 441.958,
+   "end": 449.842,
+   "line": "Steel doesn't move heat quite as well as brass, so some people bump the temperature up a little, about ten to twenty Fahrenheit, that's five to ten Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h15",
+   "start": 449.842,
+   "end": 456.786,
+   "line": "And if you saw our food safe video, you'll remember brass often contains a little lead, so for food prints people use a stainless steel nozzle.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h16",
+   "start": 456.786,
+   "end": 458.939,
+   "line": "Not hardened steel, stainless.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 458.939,
+   "end": 464.332,
+   "line": "Swapping a nozzle used to mean heating the hot end, wrestling with a wrench, and hoping you didn't strip a thread.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 464.332,
+   "end": 466.561,
+   "line": "On a lot of newer printers it's much easier.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 466.561,
+   "end": 471.184,
+   "line": "The Bambu Lab A1, for example, has a hot end you can swap by hand, without tools.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 471.184,
+   "end": 474.293,
+   "line": "Whatever printer you have, two things matter after the swap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 474.293,
+   "end": 477.14,
+   "line": "First, tell your slicer and your printer which nozzle is in.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 477.14,
+   "end": 484.122,
+   "line": "If they think it's a point four and you've put in a point six, the printer pushes out the wrong amount of filament for that hole, and the print looks messy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 484.122,
+   "end": 486.922,
+   "line": "Bambu printers will even warn you when they don't match.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i08",
+   "start": 486.922,
+   "end": 489.188,
+   "line": "Second, pick a profile made for that nozzle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i09",
+   "start": 489.188,
+   "end": 495.029,
+   "line": "Most slicers come with ready-made profiles for each size, so you don't have to work out speeds and retraction yourself.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i10",
+   "start": 495.029,
+   "end": 496.994,
+   "line": "And keep your spares in a labeled bag.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i11",
+   "start": 496.994,
+   "end": 501.794,
+   "line": "Once they're off the printer, a point four and a point six look almost exactly alike.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j01",
+   "start": 501.794,
+   "end": 503.231,
+   "line": "A simple way to choose.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j02",
+   "start": 503.231,
+   "end": 508.564,
+   "line": "Use a point two for miniatures, jewelry, tiny text and little gears, when detail matters more than time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j03",
+   "start": 508.564,
+   "end": 512.989,
+   "line": "The point four is your everyday nozzle, for toys, gadgets and most of what you'll download.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j04",
+   "start": 512.989,
+   "end": 519.786,
+   "line": "Grab a point six for big functional parts like brackets, bins, organizers and tool holders, and for fiber-filled filaments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j05",
+   "start": 519.786,
+   "end": 524.301,
+   "line": "The point eight is for big and simple prints, like planters, storage boxes and vases.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j06",
+   "start": 524.301,
+   "end": 530.204,
+   "line": "In vase mode, a point eight lays a single wall about twice as thick as a point four, so the vase comes out a lot sturdier.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j07",
+   "start": 530.204,
+   "end": 532.809,
+   "line": "If you only buy one extra, make it a point six.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j08",
+   "start": 532.809,
+   "end": 535.559,
+   "line": "It covers the most prints you're likely to make.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k01",
+   "start": 535.559,
+   "end": 537.482,
+   "line": "So, back to the question from the start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 537.482,
+   "end": 542.7,
+   "line": "If bigger nozzles are faster and often stronger, why does almost every printer ship with a point four?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 542.7,
+   "end": 544.342,
+   "line": "Because it sits right in the middle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 544.342,
+   "end": 550.71,
+   "line": "It's fine enough for most detail, fast enough for most parts, and it handles nearly every common filament without any fuss.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 550.71,
+   "end": 554.262,
+   "line": "It's rarely the best choice for a print, but it's almost never the wrong one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k06",
+   "start": 554.262,
+   "end": 559.207,
+   "line": "That makes it a great place to start, and it's also why owning one or two others is worth it.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 559.207,
+   "end": 564.684,
+   "line": "Next time your slicer says a print will take fourteen hours, take a second look at the nozzle before you hit start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 564.684,
+   "end": 566.574,
+   "line": "What would you print first with a point eight?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 566.574,
+   "end": 571.384,
+   "line": "Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 58.17,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 58.17,
+   "end": 106.003,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 106.003,
+   "end": 160.321,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 160.321,
+   "end": 219.752,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 219.752,
+   "end": 292.542,
+   "mood": "calm",
+   "intensity": 0.36
+  },
+  {
+   "start": 292.542,
+   "end": 344.332,
+   "mood": "tension",
+   "intensity": 0.38
+  },
+  {
+   "start": 344.332,
+   "end": 390.891,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 390.891,
+   "end": 458.939,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 458.939,
+   "end": 501.794,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 501.794,
+   "end": 535.559,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 535.559,
+   "end": 571.384,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,2810 @@
+{
+ "title": "Tree vs Normal Supports: How to Get Clean Undersides",
+ "duration": 607.557,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 4.764,
+   "line": "You pull the supports off a print you're proud of, and the underside looks like it went through a cheese grater.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 4.764,
+   "end": 7.93,
+   "line": "Torn strings, rough patches, little stubs you can't get off.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 7.93,
+   "end": 10.197,
+   "line": "But the same model can come off almost clean.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 10.197,
+   "end": 14.496,
+   "line": "The difference is usually a couple of settings and which kind of support you picked.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 14.496,
+   "end": 21.317,
+   "line": "In this video we'll cover why overhangs need help at all, how normal and tree supports are built, and when each one is the better pick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 21.317,
+   "end": 25.653,
+   "line": "Then we'll get into the gap and interface settings that decide how clean the underside comes out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a07",
+   "start": 25.653,
+   "end": 30.648,
+   "line": "There's also a quick test print you can run, and some tricks to need fewer supports in the first place.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a08",
+   "start": 30.648,
+   "end": 33.1,
+   "line": "And keep one question in mind.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a09",
+   "start": 33.1,
+   "end": 39.314,
+   "line": "Why do some supports peel off like a sticker, while others weld themselves to the part? We'll answer it at the end.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 39.314,
+   "end": 41.259,
+   "line": "Every layer has to sit on something.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 41.259,
+   "end": 48.594,
+   "line": "When part of a layer sticks out past the one below it, that's an overhang, and the filament there is being laid down partly on thin air.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 48.594,
+   "end": 49.953,
+   "line": "A little lean is fine.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 49.953,
+   "end": 56.171,
+   "line": "The usual rule of thumb is that most printers handle overhangs up to about forty-five degrees from straight up without help.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 56.171,
+   "end": 60.053,
+   "line": "At that angle, each new line still rests about halfway on the line underneath it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 60.053,
+   "end": 64.229,
+   "line": "Past that, the lines start to droop and curl, and the underside gets ugly fast.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 64.229,
+   "end": 69.389,
+   "line": "Your slicer may use a slightly different angle, but forty-five is the classic starting point.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 69.389,
+   "end": 79.455,
+   "line": "Bridges are the exception. A short, flat span between two posts can often print in mid-air, because the filament is anchored at both ends, and the fan cools it fast enough to stay in a straight line.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 79.455,
+   "end": 85.924,
+   "line": "A long bridge, or an overhang with nothing on the other side, needs something underneath it. That's what supports are for.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 85.924,
+   "end": 87.945,
+   "line": "Normal supports are the classic kind.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 87.945,
+   "end": 94.468,
+   "line": "The slicer looks at every overhang and fills the space straight down, usually to the plate, with a pattern of thin walls or lines.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 94.468,
+   "end": 98.469,
+   "line": "It's simple and very even, like a block of scaffolding under a balcony.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 98.469,
+   "end": 100.202,
+   "line": "Tree supports work differently.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 100.202,
+   "end": 108.466,
+   "line": "They start from a few spots on the plate and grow upward like branches holding up a canopy, splitting and leaning so the tips only touch the part where it really needs holding up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 108.466,
+   "end": 112.961,
+   "line": "Less of the part touches support, and the whole thing usually uses less filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 112.961,
+   "end": 115.308,
+   "line": "Different slicers name these a little differently.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 115.308,
+   "end": 121.871,
+   "line": "In Bambu Studio and Orca Slicer, you'll find normal and tree under the Support settings, each with an auto or manual option.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 121.871,
+   "end": 126.71,
+   "line": "Prusa Slicer calls its tree version organic supports, and its normal ones snug or grid.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 126.71,
+   "end": 130.327,
+   "line": "Cura calls it tree support. They're all doing roughly the same job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 130.327,
+   "end": 139.029,
+   "line": "And if you use Creality Print, Elegoo Slicer or Anycubic Slicer Next, those are built on Orca Slicer, so the setting names in this video will usually match.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 139.029,
+   "end": 144.956,
+   "line": "You'll hear people say tree supports are always better. That's not quite true. Each one has a job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 144.956,
+   "end": 147.43,
+   "line": "Tree supports shine on rounded, organic shapes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 147.43,
+   "end": 150.337,
+   "line": "Figures, animals, arms sticking out, chins and noses.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 150.337,
+   "end": 154.737,
+   "line": "They reach in from the side, touch only small spots, and they usually leave fewer marks.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 154.737,
+   "end": 158.659,
+   "line": "They also tend to come off in one big piece, which is a nice feeling.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 158.659,
+   "end": 161.358,
+   "line": "Normal supports are better for big, flat overhangs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 161.358,
+   "end": 165.093,
+   "line": "Think the underside of a shelf, a lid, or a wide flat roof on a box.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 165.093,
+   "end": 171.023,
+   "line": "A flat surface wants even support across the whole area, and that's exactly what a block of normal support gives it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 171.023,
+   "end": 175.997,
+   "line": "Tree tips spread across a big flat area can leave it a little wavy between the touch points.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 175.997,
+   "end": 179.119,
+   "line": "Trees can take longer to slice, though they often print faster.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 179.119,
+   "end": 184.205,
+   "line": "So a decent rule of thumb is trees for shapes, normal for flats. It's a rule of thumb, not a law.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d12",
+   "start": 184.205,
+   "end": 195.151,
+   "line": "Bambu Studio and Orca Slicer also offer tree styles called slim, strong, hybrid and organic, and hybrid mixes the two, with branches for small spots and a solid block under big flat areas.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d13",
+   "start": 195.151,
+   "end": 199.639,
+   "line": "And for a clean underside, the next setting often matters even more than the style.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 199.639,
+   "end": 204.39,
+   "line": "Between the top of the support and the bottom of your part, the slicer leaves a tiny gap on purpose.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 204.39,
+   "end": 207.753,
+   "line": "In Bambu Studio and Orca Slicer it's called Top Zee distance.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 207.753,
+   "end": 213.027,
+   "line": "Prusa Slicer calls it Top contact Zee distance, and in Cura it's Support Top Distance.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 213.027,
+   "end": 218.453,
+   "line": "That gap is a tradeoff. If it's too small, the part sits right on the support and the two fuse together.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 218.453,
+   "end": 224.001,
+   "line": "You'll get a nice flat underside, but you'll have to fight to get the support off, and it can tear the surface when it goes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 224.001,
+   "end": 230.483,
+   "line": "If it's too big, the support comes off easily, but the bottom of the part sags into the gap and comes out rough and droopy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 230.483,
+   "end": 234.303,
+   "line": "A good starting point is somewhere between half a layer and one full layer height.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 234.303,
+   "end": 238.613,
+   "line": "Most slicer profiles already land in that range, so start with what yours uses.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 238.613,
+   "end": 241.279,
+   "line": "If the supports are welded on, open the gap a little.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 241.279,
+   "end": 245.458,
+   "line": "If the underside is saggy, close it a little. Change it in small steps.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e11",
+   "start": 245.458,
+   "end": 249.166,
+   "line": "There's a side gap too, usually called something like the X Y distance.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e12",
+   "start": 249.166,
+   "end": 253.907,
+   "line": "It keeps the support from touching the walls of the part, so you don't get scars up the sides.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e13",
+   "start": 253.907,
+   "end": 260.355,
+   "line": "Two more dials are worth knowing. The threshold angle decides how steep an overhang has to be before support appears at all.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e14",
+   "start": 260.355,
+   "end": 263.107,
+   "line": "And density decides how tightly packed the support is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e15",
+   "start": 263.107,
+   "end": 266.506,
+   "line": "Denser support holds better, but it's harder to pull off.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 266.506,
+   "end": 269.091,
+   "line": "The top of the support matters as much as the gap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 269.091,
+   "end": 275.659,
+   "line": "The main body of a support is a sparse pattern of lines, so a part sitting right on it would rest on a few ridges with gaps in between.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 275.659,
+   "end": 283.503,
+   "line": "Interface layers fix that. They're a few denser layers printed right at the top of the support, so your part sits on something closer to a flat sheet.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 283.503,
+   "end": 285.958,
+   "line": "Most profiles already print a couple of these.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 285.958,
+   "end": 291.017,
+   "line": "In Bambu Studio, Orca Slicer and Prusa Slicer, the setting is called top interface layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 291.017,
+   "end": 293.474,
+   "line": "In Cura, it's Enable Support Interface.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 293.474,
+   "end": 295.929,
+   "line": "If yours is set to zero, turn it up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 295.929,
+   "end": 303.919,
+   "line": "If your printer can print two filaments, with a filament changer like an A-M-S or an M-M-U, or with a second nozzle or tool head, there's a bigger upgrade.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 303.919,
+   "end": 306.993,
+   "line": "P-L-A and P-E-T-G don't stick to each other very well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f10",
+   "start": 306.993,
+   "end": 313.159,
+   "line": "So you can print a P-L-A part with just the interface layers in P-E-T-G, and the support pops off much more cleanly.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f11",
+   "start": 313.159,
+   "end": 316.637,
+   "line": "It works the other way round too, P-L-A under a P-E-T-G part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f12",
+   "start": 316.637,
+   "end": 322.512,
+   "line": "And when you do this, you can close the top gap all the way to zero, because the two filaments already don't want to stick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f13",
+   "start": 322.512,
+   "end": 324.654,
+   "line": "That gives you the flattest underside of all.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f14",
+   "start": 324.654,
+   "end": 327.403,
+   "line": "Just keep regular filament for the rest of the support.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f15",
+   "start": 327.403,
+   "end": 335.029,
+   "line": "On a single-nozzle filament changer, every swap also purges a little filament and adds time, so expect a slower print and some extra waste.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f16",
+   "start": 335.029,
+   "end": 339.133,
+   "line": "Printers with a second nozzle or tool head swap with much less waste.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f17",
+   "start": 339.133,
+   "end": 346.515,
+   "line": "Bambu actually sells a whole family of filaments made for exactly this, and they're meant to go only in the interface layers, not the whole support.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f18",
+   "start": 346.515,
+   "end": 349.284,
+   "line": "Support for P-L-A is made for P-L-A parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f19",
+   "start": 349.284,
+   "end": 352.937,
+   "line": "Support for P-L-A slash P-E-T-G works under either of those two.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f20",
+   "start": 352.937,
+   "end": 355.383,
+   "line": "Support for A-B-S is for A-B-S parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f21",
+   "start": 355.383,
+   "end": 360.192,
+   "line": "And Support for P-A slash P-E-T is for the tougher engineering filaments, like nylon.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f22",
+   "start": 360.192,
+   "end": 364.98,
+   "line": "They're all designed to sit right against the part with that zero gap, and then snap away cleanly.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f23",
+   "start": 364.98,
+   "end": 370.786,
+   "line": "Other brands make them too, like Snapmaker's Breakaway Support for P-L-A and Polymaker's PolySupport.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f24",
+   "start": 370.786,
+   "end": 375.798,
+   "line": "And for A-B-S, a classic option is HIPS, which dissolves in limonene instead of water.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f25",
+   "start": 375.798,
+   "end": 379.599,
+   "line": "The top option is dissolvable support. P-V-A dissolves in water.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f26",
+   "start": 379.599,
+   "end": 387.8,
+   "line": "Soak the part in warm water, not hot, around a hundred and twenty-two Fahrenheit, that's fifty Celsius, at most for a P-L-A part, and give it a few hours.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f27",
+   "start": 387.8,
+   "end": 394.22,
+   "line": "You need a printer that can switch filaments, and P-V-A soaks up moisture fast, so keep it sealed and dry it before you use it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f28",
+   "start": 394.22,
+   "end": 399.404,
+   "line": "B-V-O-H is a similar dissolvable option that many people find easier to work with.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 399.404,
+   "end": 401.871,
+   "line": "Here's an easy way to find your own best settings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 401.871,
+   "end": 408.408,
+   "line": "Make a small test shape, like a short post with a flat shelf sticking out to one side, so the shelf needs support underneath.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 408.408,
+   "end": 413.096,
+   "line": "Print it twice. Leave everything else the same, and change only one thing, the top gap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 413.096,
+   "end": 417.863,
+   "line": "Use your profile's normal gap on one copy, and a slightly bigger gap on the other.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 417.863,
+   "end": 419.984,
+   "line": "When they're done, let them cool all the way.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 419.984,
+   "end": 424.158,
+   "line": "Then pull the supports and look at two things. How hard was it to get the support off?",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 424.158,
+   "end": 427.125,
+   "line": "And how does the underside of the shelf look and feel?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 427.125,
+   "end": 431.026,
+   "line": "Whichever one hits the sweet spot is your new starting point for that filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 431.026,
+   "end": 437.343,
+   "line": "Write it down, because a different filament, or even a different brand of the same filament, can want a slightly different gap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 437.343,
+   "end": 440.464,
+   "line": "For reference, here's what I use most often in Bambu Studio.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 440.464,
+   "end": 443.122,
+   "line": "Top Zee distance at zero point three millimeters.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 443.122,
+   "end": 450.737,
+   "line": "On a standard zero point two millimeter layer, that's a bit more than one layer, so the supports come off easily, and the underside still comes out decent.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g13",
+   "start": 450.737,
+   "end": 453.238,
+   "line": "Bottom Zee distance at zero point one six.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g14",
+   "start": 453.238,
+   "end": 456.852,
+   "line": "That's the gap where a support lands on top of the model instead of the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g15",
+   "start": 456.852,
+   "end": 458.556,
+   "line": "Three top interface layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g16",
+   "start": 458.556,
+   "end": 465.203,
+   "line": "And the interface pattern set to rectilinear, which is just straight, parallel lines, so the part sits on a nice even surface.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g17",
+   "start": 465.203,
+   "end": 469.416,
+   "line": "Use that as a starting point, and let your own test prints tune it from there.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 469.416,
+   "end": 472.304,
+   "line": "The cleanest underside is one that never needed support.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 472.304,
+   "end": 477.649,
+   "line": "Before you slice, turn the part on the plate and see if a different side down gets rid of most of the overhangs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 477.649,
+   "end": 482.286,
+   "line": "Sometimes splitting a model into two pieces and gluing them is cleaner than supporting it whole.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 482.286,
+   "end": 487.012,
+   "line": "Just remember from the walls video that turning a part also changes how strong it is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 487.012,
+   "end": 488.965,
+   "line": "Next, look at where the supports start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 488.965,
+   "end": 495.01,
+   "line": "Supports can grow off the plate or off the model itself, and supports that sit on top of the part leave marks there too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 495.01,
+   "end": 501.499,
+   "line": "If you only want them coming from the plate, Bambu Studio, Orca Slicer and Prusa Slicer have a box called on build plate only.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 501.499,
+   "end": 504.843,
+   "line": "In Cura, set support placement to touching build plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 504.843,
+   "end": 508.492,
+   "line": "You can also tell the slicer exactly where you do and don't want support.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 508.492,
+   "end": 515.905,
+   "line": "Bambu Studio, Orca Slicer and Prusa Slicer let you paint support on or off right on the model, and Cura lets you drop in support blockers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 515.905,
+   "end": 520.697,
+   "line": "That's handy when the slicer wants to support a small detail that would print fine on its own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h12",
+   "start": 520.697,
+   "end": 525.214,
+   "line": "Cooling helps too. Overhangs come out better with the part cooling fan running strong.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h13",
+   "start": 525.214,
+   "end": 532.533,
+   "line": "P-L-A loves lots of fan, while P-E-T-G, A-B-S and A-S-A need less, so their overhangs and supports take a bit more care.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h14",
+   "start": 532.533,
+   "end": 536.043,
+   "line": "P-E-T-G is the tricky one, because it loves to stick to itself.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h15",
+   "start": 536.043,
+   "end": 539.723,
+   "line": "Give it a slightly bigger gap, or use P-L-A for the interface.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 539.723,
+   "end": 541.729,
+   "line": "When it's time to remove them, be patient.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 541.729,
+   "end": 547.803,
+   "line": "Let the print cool to room temperature first, because warm filament is softer and tends to tear instead of snap.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 547.803,
+   "end": 553.671,
+   "line": "Start at an edge and work in. Use flush cutters to snip the big pieces and needle-nose pliers to grip and twist.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 553.671,
+   "end": 557.84,
+   "line": "With tree supports, you can often wiggle the trunk and pull the whole tree off at once.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 557.84,
+   "end": 562.244,
+   "line": "Pull the support away from the surface, not along it, so you don't drag a scrape across the part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 562.244,
+   "end": 567.038,
+   "line": "Cut away from your fingers, and wear safety glasses, because little pieces can flick off.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 567.038,
+   "end": 573.692,
+   "line": "Whatever's left can usually be cleaned up with a sharp deburring tool or a little sanding. Push the blade away from your hand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 573.692,
+   "end": 577.231,
+   "line": "So why do some supports peel off like a sticker while others weld on?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 577.231,
+   "end": 581.579,
+   "line": "It mostly comes down to what's happening in that tiny space between the support and the part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 581.579,
+   "end": 587.602,
+   "line": "Get the gap right, give the part a smooth interface to sit on, and if you can, use a filament there that doesn't want to stick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l04",
+   "start": 587.602,
+   "end": 593.3,
+   "line": "Then pick tree or normal to match the shape, and turn the part so it needs less support in the first place.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l05",
+   "start": 593.3,
+   "end": 597.78,
+   "line": "Next time a print comes off rough underneath, start with the gap before you blame the printer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l06",
+   "start": 597.78,
+   "end": 600.888,
+   "line": "Are you team tree or team normal? Tell me in the comments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l07",
+   "start": 600.888,
+   "end": 603.938,
+   "line": "If this helped, give it a like and share it with a friend who prints.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l08",
+   "start": 603.938,
+   "end": 607.557,
+   "line": "And subscribe for more of the simple science behind the stuff we print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 39.314,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 39.314,
+   "end": 85.924,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 85.924,
+   "end": 139.029,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 139.029,
+   "end": 199.639,
+   "mood": "calm",
+   "intensity": 0.38
+  },
+  {
+   "start": 199.639,
+   "end": 266.506,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 266.506,
+   "end": 399.404,
+   "mood": "wonder",
+   "intensity": 0.42
+  },
+  {
+   "start": 399.404,
+   "end": 469.416,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 469.416,
+   "end": 539.723,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 539.723,
+   "end": 573.692,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 573.692,
+   "end": 607.557,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

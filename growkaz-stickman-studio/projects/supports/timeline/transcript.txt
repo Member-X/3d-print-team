@@ -1,0 +1,150 @@
+[00:00.00 -> 00:04.70] You pull the supports off a print you're proud of, and the underside looks like it went through a cheese grater.
+[00:04.88 -> 00:07.87] Torn strings, rough patches, little stubs you can't get off.
+[00:08.05 -> 00:10.14] But the same model can come off almost clean.
+[00:10.32 -> 00:13.99] The difference is usually a couple of settings and which kind of support you picked.
+[00:14.62 -> 00:21.26] In this video we'll cover why overhangs need help at all, how normal and tree supports are built, and when each one is the better pick.
+[00:21.44 -> 00:25.59] Then we'll get into the gap and interface settings that decide how clean the underside comes out.
+[00:25.77 -> 00:30.59] There's also a quick test print you can run, and some tricks to need fewer supports in the first place.
+[00:30.77 -> 00:32.34] And keep one question in mind.
+[00:33.22 -> 00:37.39] Why do some supports peel off like a sticker, while others weld themselves to the part?
+[00:37.57 -> 00:38.80] We'll answer it at the end.
+[00:39.43 -> 00:41.20] Every layer has to sit on something.
+[00:41.38 -> 00:48.08] When part of a layer sticks out past the one below it, that's an overhang, and the filament there is being laid down partly on thin air.
+[00:48.71 -> 00:49.89] A little lean is fine.
+[00:50.07 -> 00:56.11] The usual rule of thumb is that most printers handle overhangs up to about forty-five degrees from straight up without help.
+[00:56.29 -> 00:59.99] At that angle, each new line still rests about halfway on the line underneath it.
+[01:00.17 -> 01:04.17] Past that, the lines start to droop and curl, and the underside gets ugly fast.
+[01:04.35 -> 01:08.88] Your slicer may use a slightly different angle, but forty-five is the classic starting point.
+[01:09.51 -> 01:10.76] Bridges are the exception.
+[01:10.94 -> 01:19.39] A short, flat span between two posts can often print in mid-air, because the filament is anchored at both ends, and the fan cools it fast enough to stay in a straight line.
+[01:19.58 -> 01:23.82] A long bridge, or an overhang with nothing on the other side, needs something underneath it.
+[01:24.00 -> 01:25.41] That's what supports are for.
+[01:26.04 -> 01:27.89] Normal supports are the classic kind.
+[01:28.06 -> 01:34.41] The slicer looks at every overhang and fills the space straight down, usually to the plate, with a pattern of thin walls or lines.
+[01:34.59 -> 01:37.96] It's simple and very even, like a block of scaffolding under a balcony.
+[01:38.59 -> 01:40.14] Tree supports work differently.
+[01:40.32 -> 01:48.41] They start from a few spots on the plate and grow upward like branches holding up a canopy, splitting and leaning so the tips only touch the part where it really needs holding up.
+[01:48.59 -> 01:52.45] Less of the part touches support, and the whole thing usually uses less filament.
+[01:53.08 -> 01:55.25] Different slicers name these a little differently.
+[01:55.43 -> 02:01.81] In Bambu Studio and Orca Slicer, you'll find normal and tree under the Support settings, each with an auto or manual option.
+[02:01.99 -> 02:06.65] Prusa Slicer calls its tree version organic supports, and its normal ones snug or grid.
+[02:06.83 -> 02:08.35] Cura calls it tree support.
+[02:08.53 -> 02:10.27] They're all doing roughly the same job.
+[02:10.45 -> 02:18.52] And if you use Creality Print, Elegoo Slicer or Anycubic Slicer Next, those are built on Orca Slicer, so the setting names in this video will usually match.
+[02:19.15 -> 02:21.76] You'll hear people say tree supports are always better.
+[02:21.94 -> 02:23.15] That's not quite true.
+[02:23.33 -> 02:24.45] Each one has a job.
+[02:25.08 -> 02:27.37] Tree supports shine on rounded, organic shapes.
+[02:27.55 -> 02:30.28] Figures, animals, arms sticking out, chins and noses.
+[02:30.46 -> 02:34.68] They reach in from the side, touch only small spots, and they usually leave fewer marks.
+[02:34.86 -> 02:38.15] They also tend to come off in one big piece, which is a nice feeling.
+[02:38.78 -> 02:41.30] Normal supports are better for big, flat overhangs.
+[02:41.48 -> 02:45.03] Think the underside of a shelf, a lid, or a wide flat roof on a box.
+[02:45.21 -> 02:50.96] A flat surface wants even support across the whole area, and that's exactly what a block of normal support gives it.
+[02:51.14 -> 02:55.49] Tree tips spread across a big flat area can leave it a little wavy between the touch points.
+[02:56.12 -> 02:59.06] Trees can take longer to slice, though they often print faster.
+[02:59.24 -> 03:02.50] So a decent rule of thumb is trees for shapes, normal for flats.
+[03:02.68 -> 03:04.15] It's a rule of thumb, not a law.
+[03:04.32 -> 03:14.64] Bambu Studio and Orca Slicer also offer tree styles called slim, strong, hybrid and organic, and hybrid mixes the two, with branches for small spots and a solid block under big flat areas.
+[03:15.27 -> 03:19.13] And for a clean underside, the next setting often matters even more than the style.
+[03:19.76 -> 03:24.33] Between the top of the support and the bottom of your part, the slicer leaves a tiny gap on purpose.
+[03:24.51 -> 03:27.69] In Bambu Studio and Orca Slicer it's called Top Zee distance.
+[03:27.87 -> 03:32.52] Prusa Slicer calls it Top contact Zee distance, and in Cura it's Support Top Distance.
+[03:33.15 -> 03:34.46] That gap is a tradeoff.
+[03:34.63 -> 03:38.39] If it's too small, the part sits right on the support and the two fuse together.
+[03:38.57 -> 03:43.94] You'll get a nice flat underside, but you'll have to fight to get the support off, and it can tear the surface when it goes.
+[03:44.12 -> 03:49.97] If it's too big, the support comes off easily, but the bottom of the part sags into the gap and comes out rough and droopy.
+[03:50.60 -> 03:54.24] A good starting point is somewhere between half a layer and one full layer height.
+[03:54.42 -> 03:58.55] Most slicer profiles already land in that range, so start with what yours uses.
+[03:58.73 -> 04:01.22] If the supports are welded on, open the gap a little.
+[04:01.40 -> 04:03.43] If the underside is saggy, close it a little.
+[04:03.61 -> 04:04.95] Change it in small steps.
+[04:05.58 -> 04:09.11] There's a side gap too, usually called something like the X Y distance.
+[04:09.29 -> 04:13.40] It keeps the support from touching the walls of the part, so you don't get scars up the sides.
+[04:14.03 -> 04:15.53] Two more dials are worth knowing.
+[04:15.71 -> 04:20.30] The threshold angle decides how steep an overhang has to be before support appears at all.
+[04:20.48 -> 04:23.05] And density decides how tightly packed the support is.
+[04:23.23 -> 04:26.00] Denser support holds better, but it's harder to pull off.
+[04:26.63 -> 04:29.03] The top of the support matters as much as the gap.
+[04:29.21 -> 04:35.60] The main body of a support is a sparse pattern of lines, so a part sitting right on it would rest on a few ridges with gaps in between.
+[04:35.78 -> 04:37.20] Interface layers fix that.
+[04:37.38 -> 04:42.99] They're a few denser layers printed right at the top of the support, so your part sits on something closer to a flat sheet.
+[04:43.62 -> 04:45.90] Most profiles already print a couple of these.
+[04:46.08 -> 04:50.96] In Bambu Studio, Orca Slicer and Prusa Slicer, the setting is called top interface layers.
+[04:51.14 -> 04:53.41] In Cura, it's Enable Support Interface.
+[04:53.59 -> 04:55.42] If yours is set to zero, turn it up.
+[04:56.05 -> 05:03.86] If your printer can print two filaments, with a filament changer like an A-M-S or an M-M-U, or with a second nozzle or tool head, there's a bigger upgrade.
+[05:04.04 -> 05:06.93] P-L-A and P-E-T-G don't stick to each other very well.
+[05:07.11 -> 05:13.10] So you can print a P-L-A part with just the interface layers in P-E-T-G, and the support pops off much more cleanly.
+[05:13.28 -> 05:16.58] It works the other way round too, P-L-A under a P-E-T-G part.
+[05:16.76 -> 05:22.45] And when you do this, you can close the top gap all the way to zero, because the two filaments already don't want to stick.
+[05:22.63 -> 05:24.59] That gives you the flattest underside of all.
+[05:24.77 -> 05:27.34] Just keep regular filament for the rest of the support.
+[05:27.52 -> 05:34.97] On a single-nozzle filament changer, every swap also purges a little filament and adds time, so expect a slower print and some extra waste.
+[05:35.15 -> 05:38.62] Printers with a second nozzle or tool head swap with much less waste.
+[05:39.25 -> 05:46.45] Bambu actually sells a whole family of filaments made for exactly this, and they're meant to go only in the interface layers, not the whole support.
+[05:46.63 -> 05:49.22] Support for P-L-A is made for P-L-A parts.
+[05:49.40 -> 05:52.88] Support for P-L-A slash P-E-T-G works under either of those two.
+[05:53.06 -> 05:55.32] Support for A-B-S is for A-B-S parts.
+[05:55.50 -> 06:00.13] And Support for P-A slash P-E-T is for the tougher engineering filaments, like nylon.
+[06:00.31 -> 06:04.92] They're all designed to sit right against the part with that zero gap, and then snap away cleanly.
+[06:05.10 -> 06:10.73] Other brands make them too, like Snapmaker's Breakaway Support for P-L-A and Polymaker's PolySupport.
+[06:10.91 -> 06:15.29] And for A-B-S, a classic option is HIPS, which dissolves in limonene instead of water.
+[06:15.92 -> 06:17.86] The top option is dissolvable support.
+[06:18.04 -> 06:19.54] P-V-A dissolves in water.
+[06:19.72 -> 06:27.74] Soak the part in warm water, not hot, around a hundred and twenty-two Fahrenheit, that's fifty Celsius, at most for a P-L-A part, and give it a few hours.
+[06:27.92 -> 06:34.16] You need a printer that can switch filaments, and P-V-A soaks up moisture fast, so keep it sealed and dry it before you use it.
+[06:34.34 -> 06:38.89] B-V-O-H is a similar dissolvable option that many people find easier to work with.
+[06:39.52 -> 06:41.81] Here's an easy way to find your own best settings.
+[06:41.99 -> 06:47.90] Make a small test shape, like a short post with a flat shelf sticking out to one side, so the shelf needs support underneath.
+[06:48.53 -> 06:49.51] Print it twice.
+[06:49.69 -> 06:53.04] Leave everything else the same, and change only one thing, the top gap.
+[06:53.22 -> 06:57.35] Use your profile's normal gap on one copy, and a slightly bigger gap on the other.
+[06:57.98 -> 06:59.92] When they're done, let them cool all the way.
+[07:00.10 -> 07:02.13] Then pull the supports and look at two things.
+[07:02.31 -> 07:04.10] How hard was it to get the support off?
+[07:04.28 -> 07:06.62] And how does the underside of the shelf look and feel?
+[07:07.25 -> 07:10.97] Whichever one hits the sweet spot is your new starting point for that filament.
+[07:11.15 -> 07:16.83] Write it down, because a different filament, or even a different brand of the same filament, can want a slightly different gap.
+[07:17.46 -> 07:20.40] For reference, here's what I use most often in Bambu Studio.
+[07:20.58 -> 07:23.06] Top Zee distance at zero point three millimeters.
+[07:23.24 -> 07:30.68] On a standard zero point two millimeter layer, that's a bit more than one layer, so the supports come off easily, and the underside still comes out decent.
+[07:30.86 -> 07:33.18] Bottom Zee distance at zero point one six.
+[07:33.36 -> 07:36.79] That's the gap where a support lands on top of the model instead of the plate.
+[07:36.97 -> 07:38.50] Three top interface layers.
+[07:38.68 -> 07:45.14] And the interface pattern set to rectilinear, which is just straight, parallel lines, so the part sits on a nice even surface.
+[07:45.32 -> 07:48.91] Use that as a starting point, and let your own test prints tune it from there.
+[07:49.54 -> 07:52.24] The cleanest underside is one that never needed support.
+[07:52.42 -> 07:57.59] Before you slice, turn the part on the plate and see if a different side down gets rid of most of the overhangs.
+[07:57.77 -> 08:02.23] Sometimes splitting a model into two pieces and gluing them is cleaner than supporting it whole.
+[08:02.41 -> 08:06.50] Just remember from the walls video that turning a part also changes how strong it is.
+[08:07.13 -> 08:08.90] Next, look at where the supports start.
+[08:09.08 -> 08:14.95] Supports can grow off the plate or off the model itself, and supports that sit on top of the part leave marks there too.
+[08:15.13 -> 08:21.44] If you only want them coming from the plate, Bambu Studio, Orca Slicer and Prusa Slicer have a box called on build plate only.
+[08:21.62 -> 08:24.33] In Cura, set support placement to touching build plate.
+[08:24.96 -> 08:28.43] You can also tell the slicer exactly where you do and don't want support.
+[08:28.61 -> 08:35.85] Bambu Studio, Orca Slicer and Prusa Slicer let you paint support on or off right on the model, and Cura lets you drop in support blockers.
+[08:36.02 -> 08:40.19] That's handy when the slicer wants to support a small detail that would print fine on its own.
+[08:40.82 -> 08:41.90] Cooling helps too.
+[08:42.08 -> 08:45.15] Overhangs come out better with the part cooling fan running strong.
+[08:45.33 -> 08:52.47] P-L-A loves lots of fan, while P-E-T-G, A-B-S and A-S-A need less, so their overhangs and supports take a bit more care.
+[08:52.65 -> 08:55.98] P-E-T-G is the tricky one, because it loves to stick to itself.
+[08:56.16 -> 08:59.21] Give it a slightly bigger gap, or use P-L-A for the interface.
+[08:59.84 -> 09:01.67] When it's time to remove them, be patient.
+[09:01.85 -> 09:07.29] Let the print cool to room temperature first, because warm filament is softer and tends to tear instead of snap.
+[09:07.92 -> 09:09.29] Start at an edge and work in.
+[09:09.48 -> 09:13.61] Use flush cutters to snip the big pieces and needle-nose pliers to grip and twist.
+[09:13.79 -> 09:17.78] With tree supports, you can often wiggle the trunk and pull the whole tree off at once.
+[09:17.96 -> 09:22.18] Pull the support away from the surface, not along it, so you don't drag a scrape across the part.
+[09:22.36 -> 09:26.53] Cut away from your fingers, and wear safety glasses, because little pieces can flick off.
+[09:27.16 -> 09:31.43] Whatever's left can usually be cleaned up with a sharp deburring tool or a little sanding.
+[09:31.62 -> 09:33.18] Push the blade away from your hand.
+[09:33.81 -> 09:37.17] So why do some supports peel off like a sticker while others weld on?
+[09:37.35 -> 09:41.52] It mostly comes down to what's happening in that tiny space between the support and the part.
+[09:41.70 -> 09:47.54] Get the gap right, give the part a smooth interface to sit on, and if you can, use a filament there that doesn't want to stick.
+[09:47.72 -> 09:52.79] Then pick tree or normal to match the shape, and turn the part so it needs less support in the first place.
+[09:53.42 -> 09:57.72] Next time a print comes off rough underneath, start with the gap before you blame the printer.
+[09:57.90 -> 09:59.48] Are you team tree or team normal?
+[09:59.66 -> 10:00.83] Tell me in the comments.
+[10:01.01 -> 10:03.88] If this helped, give it a like and share it with a friend who prints.
+[10:04.06 -> 10:07.38] And subscribe for more of the simple science behind the stuff we print.

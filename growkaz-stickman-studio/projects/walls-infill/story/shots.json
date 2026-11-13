@@ -1,0 +1,2616 @@
+{
+ "title": "Walls vs Infill: Where Strength Really Comes From",
+ "duration": 496.803,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 2.655,
+   "line": "When a print breaks, most people turn up the infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 2.655,
+   "end": 7.148,
+   "line": "Twenty percent becomes forty, forty becomes eighty, and the print takes a lot longer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 7.148,
+   "end": 10.376,
+   "line": "But the part of a print that holds the load is usually the outside.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 10.376,
+   "end": 16.363,
+   "line": "A couple of extra walls can do more than a pile of extra infill, and on a lot of parts they use less filament too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 16.363,
+   "end": 22.991,
+   "line": "So let's look inside a print. We'll cover what walls do, what infill does, and why the outer shell takes most of the stress.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 22.991,
+   "end": 25.916,
+   "line": "Then we'll go through which infill patterns are worth using.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a07",
+   "start": 25.916,
+   "end": 29.865,
+   "line": "There's also a quick test you can run at home with two little bars and a bucket of water.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a08",
+   "start": 29.865,
+   "end": 32.074,
+   "line": "And at the end, we'll answer the big one.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a09",
+   "start": 32.074,
+   "end": 34.486,
+   "line": "When is high infill actually worth it?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 34.486,
+   "end": 36.907,
+   "line": "A print is built from three kinds of lines.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 36.907,
+   "end": 39.955,
+   "line": "The walls are the loops that trace the outline on every layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 39.955,
+   "end": 43.781,
+   "line": "Depending on the slicer, they're called walls, perimeters or wall loops.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 43.781,
+   "end": 49.329,
+   "line": "The top and bottom layers are solid sheets that close the part off, like the lid and base of a box.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 49.329,
+   "end": 55.746,
+   "line": "Everything else is infill. That's the pattern inside, and the percentage is roughly how much of that inside space gets filled.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 55.746,
+   "end": 58.255,
+   "line": "So at fifteen percent, most of it is air.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 58.255,
+   "end": 61.975,
+   "line": "Most slicers start you at two walls and fifteen to twenty percent infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 61.975,
+   "end": 65.789,
+   "line": "That's a sensible default for looks and speed, but it isn't tuned for strength.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 65.789,
+   "end": 70.94,
+   "line": "The test print in my nozzle video used those same two default walls, and it was fine for that job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b10",
+   "start": 70.94,
+   "end": 73.665,
+   "line": "A bracket holding up a shelf is a different story.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 73.665,
+   "end": 75.403,
+   "line": "Grab a ruler and bend it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 75.403,
+   "end": 79.95,
+   "line": "The top face stretches, the bottom face squeezes, and the middle barely does anything at all.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 79.95,
+   "end": 81.737,
+   "line": "That's how bending works in anything.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 81.737,
+   "end": 85.329,
+   "line": "The farther the material sits from the center, the harder it fights the bend.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 85.329,
+   "end": 88.482,
+   "line": "That's why steel beams are shaped like a capital I.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 88.482,
+   "end": 92.12,
+   "line": "Most of the metal sits at the top and bottom, with a thin strip joining them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 92.12,
+   "end": 96.935,
+   "line": "Putting the metal where the stress is lets the beam stay just as stiff with far less steel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 96.935,
+   "end": 98.631,
+   "line": "A print works the same way.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 98.631,
+   "end": 104.031,
+   "line": "Its outer shell, the walls plus the top and bottom layers, sits right where bending puts the most stress.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 104.031,
+   "end": 107.027,
+   "line": "Infill is like the thin middle strip of that I-beam.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 107.027,
+   "end": 110.852,
+   "line": "It holds the outer skins together, but it doesn't need to be thick to do that job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c12",
+   "start": 110.852,
+   "end": 112.783,
+   "line": "There's one more reason walls win.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c13",
+   "start": 112.783,
+   "end": 118.704,
+   "line": "Each wall is one unbroken line that runs the whole way around the part, so it pulls in the same direction as the load.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c14",
+   "start": 118.704,
+   "end": 122.711,
+   "line": "Infill lines zigzag at angles and keep crossing, so they can't do that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c15",
+   "start": 122.711,
+   "end": 124.431,
+   "line": "Twisting follows the same rule.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c16",
+   "start": 124.431,
+   "end": 130.235,
+   "line": "A thick-walled tube resists twisting nearly as well as a solid rod with the same outside size, and it's a lot lighter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c17",
+   "start": 130.235,
+   "end": 133.965,
+   "line": "Take a rod and bore a hole down the middle that's half as wide as the rod.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c18",
+   "start": 133.965,
+   "end": 139.065,
+   "line": "It keeps about ninety-four percent of its stiffness against twisting, and it loses a quarter of its weight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c19",
+   "start": 139.065,
+   "end": 140.938,
+   "line": "The middle just wasn't doing much.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c20",
+   "start": 140.938,
+   "end": 143.672,
+   "line": "Prusa's own guide says the same thing about prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c21",
+   "start": 143.672,
+   "end": 147.385,
+   "line": "Strength comes mostly from the number of perimeters, not from the infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 147.385,
+   "end": 150.73,
+   "line": "That doesn't make infill useless. It has its own jobs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 150.73,
+   "end": 152.77,
+   "line": "First, it holds up the top layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 152.77,
+   "end": 160.325,
+   "line": "With too little infill, or too few top layers, the top surface sags between the lines and ends up lumpy. People call that pillowing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 160.325,
+   "end": 167.151,
+   "line": "Second, it stops the walls from caving in when the part gets squeezed, like a foot you'll stand on or a part that gets clamped in a vise.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 167.151,
+   "end": 169.838,
+   "line": "And third, it backs up the walls around a screw hole.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 169.838,
+   "end": 172.992,
+   "line": "Take infill all the way to zero and you'll see why it's there.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 172.992,
+   "end": 178.501,
+   "line": "The top layers have nothing to sit on, so they droop into the hollow, and the walls can flex in when you squeeze them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 178.501,
+   "end": 180.263,
+   "line": "A little infill fixes both.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 180.263,
+   "end": 182.618,
+   "line": "A lot of infill mostly adds weight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 182.618,
+   "end": 188.064,
+   "line": "So think of infill as the scaffolding inside the part, while the outer shell carries most of the load.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 188.064,
+   "end": 190.663,
+   "line": "Your slicer offers a dozen infill patterns.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 190.663,
+   "end": 194.545,
+   "line": "Four of them cover most prints, plus whatever your slicer picks by default.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 194.545,
+   "end": 198.994,
+   "line": "Grid is two sets of straight lines crossing on every layer. It's quick and decent.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 198.994,
+   "end": 204.005,
+   "line": "But where the lines cross, filament builds up into little bumps, and the nozzle can knock into them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 204.005,
+   "end": 205.694,
+   "line": "Gyroid is the wavy one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 205.694,
+   "end": 210.056,
+   "line": "It's about as strong in every direction, and the nozzle never crosses itself on a layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 210.056,
+   "end": 214.777,
+   "line": "It's a great all-rounder for parts that need to work, though the curves can print a little slower.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 214.777,
+   "end": 219.201,
+   "line": "Cubic stacks tilted cubes through the part, so it holds up from all three directions too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 219.201,
+   "end": 223.205,
+   "line": "Like grid, its lines cross, so gyroid is the smoother choice.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 223.205,
+   "end": 227.544,
+   "line": "Then there's lightning. It only grows branches where the top surface needs holding up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e11",
+   "start": 227.544,
+   "end": 232.243,
+   "line": "It prints really fast and uses almost no filament, but it adds almost no strength.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e12",
+   "start": 232.243,
+   "end": 235.833,
+   "line": "It's great for a figure on a shelf, but it's the wrong choice for a hook.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e13",
+   "start": 235.833,
+   "end": 243.023,
+   "line": "The pattern does matter. It usually matters less than how many walls you have, though, and the test coming up is the easiest way to see that for yourself.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e14",
+   "start": 243.023,
+   "end": 245.125,
+   "line": "The result surprises a lot of people.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 245.125,
+   "end": 248.941,
+   "line": "Make a simple bar, about four inches long and half an inch square.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 248.941,
+   "end": 251.899,
+   "line": "In metric, that's about a hundred millimeters by twelve.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 251.899,
+   "end": 257.618,
+   "line": "Print it twice, in the same filament, both lying flat on the plate, with the same number of top and bottom layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 257.618,
+   "end": 266.761,
+   "line": "That last part matters. In this test, the top and bottom skins take a big share of the load, so if they're the same on both bars, the only thing you're comparing is walls against infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 266.761,
+   "end": 269.622,
+   "line": "Give Bar One two walls and fifty percent infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 269.622,
+   "end": 272.845,
+   "line": "Give Bar Two four walls and fifteen percent infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 272.845,
+   "end": 277.026,
+   "line": "Before you print, check what the slicer says about each bar's filament and time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 277.026,
+   "end": 280.748,
+   "line": "On a bar this size, Bar Two should use about a fifth less filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 280.748,
+   "end": 285.401,
+   "line": "Now test them. Clamp one end to a sturdy table so the bar sticks out over the edge.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f10",
+   "start": 285.401,
+   "end": 291.911,
+   "line": "Hang a five-gallon bucket from the free end, just a few inches above the floor, and pour water in a little at a time until the bar snaps.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "ding",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f11",
+   "start": 291.911,
+   "end": 296.506,
+   "line": "A bar this thick can hold more than you'd think, so a small bucket might run out first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f12",
+   "start": 296.506,
+   "end": 300.746,
+   "line": "Keep your feet out from under it, and do this away from your printer and any power cords.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f13",
+   "start": 300.746,
+   "end": 305.51,
+   "line": "And wear safety glasses, because P-L-A can break with a sharp crack and throw bits around.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f14",
+   "start": 305.51,
+   "end": 311.652,
+   "line": "P-E-T-G is more likely to bend than snap, so with that one, compare how much water it took to bend.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f15",
+   "start": 311.652,
+   "end": 317.238,
+   "line": "In published break tests, the bar with more walls usually takes more load, even though it has less filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f16",
+   "start": 317.238,
+   "end": 321.285,
+   "line": "Try it with your own filament and printer, because your numbers are the ones that count.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 321.285,
+   "end": 326.112,
+   "line": "There's one weakness wall and infill settings can't fix, and that's the bond between layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 326.112,
+   "end": 328.299,
+   "line": "A print is strongest along its layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 328.299,
+   "end": 331.385,
+   "line": "It's weakest when the force tries to pull one layer off the next.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 331.385,
+   "end": 338.291,
+   "line": "In CNC Kitchen's tests, test pieces printed standing up held only about half as much as the same pieces printed flat.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 338.291,
+   "end": 341.972,
+   "line": "That's a bigger difference than most wall or infill changes will ever make.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 341.972,
+   "end": 346.66,
+   "line": "Picture an L-shaped shelf bracket printed with one leg flat on the plate and the other pointing up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 346.66,
+   "end": 350.325,
+   "line": "Put weight on the shelf and it can split right at the bend, along a layer line.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 350.325,
+   "end": 355.377,
+   "line": "Print the same bracket on its side, so every layer is a complete L, and it can take far more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 355.377,
+   "end": 359.93,
+   "line": "Just go easy tightening screws in that one, because now the screw holes run along the layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 359.93,
+   "end": 364.132,
+   "line": "Printing a little hotter, with less cooling fan, also helps the layers fuse better.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 364.132,
+   "end": 370.038,
+   "line": "So does dry filament. Wet filament bubbles as it melts, and those bubbles leave weak spots between the layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 370.038,
+   "end": 373.592,
+   "line": "But before you change any setting, look at how the part sits on the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g13",
+   "start": 373.592,
+   "end": 376.7,
+   "line": "Turn it so the load runs along the layers, not across them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g14",
+   "start": 376.7,
+   "end": 380.332,
+   "line": "Orientation comes first, then walls, then infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 380.332,
+   "end": 383.024,
+   "line": "Here's a good starting point for parts that have to hold up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 383.024,
+   "end": 384.832,
+   "line": "Use three or four walls.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 384.832,
+   "end": 388.392,
+   "line": "In Bambu Studio and Orca, that's Wall loops, under Strength.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 388.392,
+   "end": 392.584,
+   "line": "PrusaSlicer calls it Perimeters, and Cura calls it Wall Line Count.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 392.584,
+   "end": 395.224,
+   "line": "What really counts is how thick the walls end up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 395.224,
+   "end": 403.001,
+   "line": "That's the number of walls times the width of each line, so most slicers also let you print the wall lines a little wider than the nozzle, and that helps too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 403.001,
+   "end": 407.192,
+   "line": "Set infill to fifteen to twenty-five percent, in gyroid or cubic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 407.192,
+   "end": 410.82,
+   "line": "Add a top and bottom layer or two beyond the default, so the skin is thicker.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 410.82,
+   "end": 417.407,
+   "line": "Around screw holes or heat-set inserts, extra walls help the most, because that's where screws and inserts grip.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 417.407,
+   "end": 419.31,
+   "line": "Extra walls do add print time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 419.31,
+   "end": 425.169,
+   "line": "On bigger, chunkier parts, going from two walls to four usually costs less time than doubling the infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h12",
+   "start": 425.169,
+   "end": 428.703,
+   "line": "On thin parts it can cost a bit more, but it still buys you more strength.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h13",
+   "start": 428.703,
+   "end": 434.061,
+   "line": "And your results will change with the filament, so a P-L-A test won't match P-E-T-G.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 434.061,
+   "end": 436.622,
+   "line": "So when does high infill make sense?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 436.622,
+   "end": 438.947,
+   "line": "When the part gets crushed rather than bent.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 438.947,
+   "end": 442.261,
+   "line": "Think the feet under a heavy shelf, or a block you'll hit with a hammer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 442.261,
+   "end": 448.962,
+   "line": "It also makes sense when you want the weight, like a counterweight or a paperweight, or for a part you'll drill or sand after printing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 448.962,
+   "end": 453.428,
+   "line": "And on tiny parts it barely matters, because a small part is almost all walls anyway.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 453.428,
+   "end": 458.389,
+   "line": "Four walls on each side of a thin clip can leave almost no room inside for infill at all.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 458.389,
+   "end": 463.217,
+   "line": "You can check that yourself. Most slicers have a preview that colors each kind of line differently.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i08",
+   "start": 463.217,
+   "end": 467.545,
+   "line": "Slice a small part, scrub through the layers, and see how little infill there really is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i09",
+   "start": 467.545,
+   "end": 472.864,
+   "line": "For everything else, think about orientation first, then walls, and only then infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i10",
+   "start": 472.864,
+   "end": 480.464,
+   "line": "Cranking infill to eighty percent mostly buys you a longer print and an emptier spool, for a lot less strength than the same filament spent on walls.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 480.464,
+   "end": 483.068,
+   "line": "Next time a part cracks, look at where it broke.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 483.068,
+   "end": 485.762,
+   "line": "If it split along a layer line, turn the part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 485.762,
+   "end": 489.254,
+   "line": "If not, add a couple of walls before you touch the infill slider.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l04",
+   "start": 489.254,
+   "end": 493.035,
+   "line": "What's your go-to wall count for functional prints? Tell me in the comments.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l05",
+   "start": 493.035,
+   "end": 496.803,
+   "line": "And subscribe for more of the simple science behind the stuff we print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 34.486,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 34.486,
+   "end": 73.665,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 73.665,
+   "end": 147.385,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 147.385,
+   "end": 188.064,
+   "mood": "calm",
+   "intensity": 0.38
+  },
+  {
+   "start": 188.064,
+   "end": 245.125,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 245.125,
+   "end": 321.285,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 321.285,
+   "end": 380.332,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 380.332,
+   "end": 434.061,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 434.061,
+   "end": 480.464,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 480.464,
+   "end": 496.803,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

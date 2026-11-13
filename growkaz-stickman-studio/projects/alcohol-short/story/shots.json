@@ -1,0 +1,215 @@
+{
+ "title": "Alcohol vs Soap on Your Build Plate",
+ "duration": 30.102,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.797,
+   "line": "Your build plate looks clean, but prints keep letting go.",
+   "scene": "LOOKS CLEAN? part lifting",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "kick",
+     "gain": -14
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 2.797,
+   "end": 6.255,
+   "line": "On a textured plate, skin oil hides down in the bumps.",
+   "scene": "Oil hides in the bumps",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 6.255,
+   "end": 11.858,
+   "line": "A quick alcohol wipe is fine between prints, but it can spread that oil around instead of lifting it all out.",
+   "scene": "Alcohol wipe spreads oil",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 11.858,
+   "end": 15.58,
+   "line": "Bambu's default for textured plates is warm water and dish soap.",
+   "scene": "Bambu's default: soap",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 15.58,
+   "end": 20.813,
+   "line": "So take it to the sink. Warm water, not hot, plain dish soap, and a soft sponge.",
+   "scene": "To the sink: warm water, soap, sponge",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 20.813,
+   "end": 23.043,
+   "line": "Rinse it well and dry it right away.",
+   "scene": "Rinse + dry",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 23.043,
+   "end": 27.971,
+   "line": "And keep acetone and steel wool off textured plates. They can ruin the surface for good.",
+   "scene": "No acetone/steel wool on textured",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 3.4,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 27.971,
+   "end": 30.102,
+   "line": "The full breakdown is on my channel.",
+   "scene": "FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 15.58,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 15.58,
+   "end": 23.043,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 23.043,
+   "end": 30.102,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.127,
+  "text": "Print broke, so you turned up the infill?"
+ },
+ {
+  "i": 1,
+  "start": 2.287,
+  "end": 3.754,
+  "text": "Try more walls first."
+ },
+ {
+  "i": 2,
+  "start": 4.094,
+  "end": 9.113,
+  "text": "When a part bends, the stress sits in the outer shell, like the top and bottom of a steel I-beam."
+ },
+ {
+  "i": 3,
+  "start": 9.273,
+  "end": 10.616,
+  "text": "That's where your walls are."
+ },
+ {
+  "i": 4,
+  "start": 10.776,
+  "end": 15.338,
+  "text": "Prusa's own guide says strength comes mostly from the number of perimeters, not the infill."
+ },
+ {
+  "i": 5,
+  "start": 15.678,
+  "end": 20.992,
+  "text": "For parts that have to hold up, try three or four walls with fifteen to twenty-five percent infill."
+ },
+ {
+  "i": 6,
+  "start": 21.332,
+  "end": 24.223,
+  "text": "And if it snapped along a layer line, turn the part instead."
+ },
+ {
+  "i": 7,
+  "start": 24.563,
+  "end": 27.267,
+  "text": "The full video has a two-bar test you can try at home."
+ }
+]

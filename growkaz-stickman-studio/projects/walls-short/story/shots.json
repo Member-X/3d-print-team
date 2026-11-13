@@ -1,0 +1,185 @@
+{
+ "title": "Stop Cranking Up Infill. Add Walls.",
+ "duration": 27.607,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.974,
+   "line": "Print broke, so you turned up the infill? Try more walls first.",
+   "scene": "Broken print, infill up? Try walls",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 3.974,
+   "end": 9.153,
+   "line": "When a part bends, the stress sits in the outer shell, like the top and bottom of a steel I-beam.",
+   "scene": "Bending stress in the outer shell, I-beam",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 9.153,
+   "end": 10.656,
+   "line": "That's where your walls are.",
+   "scene": "That is where the walls are",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 10.656,
+   "end": 15.558,
+   "line": "Prusa's own guide says strength comes mostly from the number of perimeters, not the infill.",
+   "scene": "Prusa quote: perimeters not infill",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 15.558,
+   "end": 21.212,
+   "line": "For parts that have to hold up, try three or four walls with fifteen to twenty-five percent infill.",
+   "scene": "Slicer: 3-4 walls, 15-25%",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 21.212,
+   "end": 24.443,
+   "line": "And if it snapped along a layer line, turn the part instead.",
+   "scene": "Split on a layer line: turn the part",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 24.443,
+   "end": 27.607,
+   "line": "The full video has a two-bar test you can try at home.",
+   "scene": "FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 10.656,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 10.656,
+   "end": 21.212,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 21.212,
+   "end": 27.607,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

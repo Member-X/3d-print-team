@@ -1,0 +1,23 @@
+{
+  "title": "Printed Food Short Cover",
+  "aspect": "9:16",
+  "resolution": "1080p",
+  "fps": 24,
+  "style": "sketch",
+  "voiceover": "input/voiceover.wav",
+  "script": "input/script.srt",
+  "duration": 1,
+  "captions": false,
+  "bars": 0,
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "music": {
+    "enabled": true,
+    "gainDb": -17
+  },
+  "sfx": {
+    "enabled": true,
+    "gainDb": -6
+  },
+  "loudness": -14
+}

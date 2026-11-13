@@ -1,0 +1,770 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.356,
+  "text": "There's a washing machine that cleans clothes without a single drop of water."
+ },
+ {
+  "i": 1,
+  "start": 3.536,
+  "end": 5.675,
+  "text": "It's real, it's running right now, and the U.S."
+ },
+ {
+  "i": 2,
+  "start": 5.855,
+  "end": 7.069,
+  "text": "Navy has tested it."
+ },
+ {
+  "i": 3,
+  "start": 7.249,
+  "end": 12.024,
+  "text": "It fills the drum with carbon dioxide, the same gas you breathe out and the fizz in a can of soda."
+ },
+ {
+  "i": 4,
+  "start": 12.204,
+  "end": 17.778,
+  "text": "It squeezes that gas so hard it turns into a liquid, washes the clothes in it, and then the clothes come out dry."
+ },
+ {
+  "i": 5,
+  "start": 18.408,
+  "end": 20.285,
+  "text": "Think about your own laundry for a second."
+ },
+ {
+  "i": 6,
+  "start": 20.465,
+  "end": 24.332,
+  "text": "A newer Energy Star washer uses about fourteen gallons of water a load."
+ },
+ {
+  "i": 7,
+  "start": 24.512,
+  "end": 29.713,
+  "text": "A standard one uses about twenty, and an old top-loader from a few decades back can go past forty."
+ },
+ {
+  "i": 8,
+  "start": 29.893,
+  "end": 34.934,
+  "text": "Do a load most days and that's thousands of gallons a year, pumped in, heated and sent down the drain."
+ },
+ {
+  "i": 9,
+  "start": 35.114,
+  "end": 38.222,
+  "text": "People have been trying to get that number down to zero for years."
+ },
+ {
+  "i": 10,
+  "start": 38.402,
+  "end": 43.526,
+  "text": "We'll look at three very different ways they've tried it: liquid gas, plain air, and tiny plastic beads."
+ },
+ {
+  "i": 11,
+  "start": 43.706,
+  "end": 46.68,
+  "text": "We'll see who uses them, what they're good at, and where they fall short."
+ },
+ {
+  "i": 12,
+  "start": 47.56,
+  "end": 49.798,
+  "text": "And at the end I'll answer the obvious question."
+ },
+ {
+  "i": 13,
+  "start": 49.978,
+  "end": 52.7,
+  "text": "If this works, why isn't one sitting in your laundry room?"
+ },
+ {
+  "i": 14,
+  "start": 53.33,
+  "end": 55.413,
+  "text": "First, a myth that trips a lot of people up."
+ },
+ {
+  "i": 15,
+  "start": 55.593,
+  "end": 58.019,
+  "text": "You'd think dry cleaning means cleaning without liquid."
+ },
+ {
+  "i": 16,
+  "start": 58.199,
+  "end": 59.024,
+  "text": "It doesn't."
+ },
+ {
+  "i": 17,
+  "start": 59.204,
+  "end": 61.754,
+  "text": "Your suit goes into a machine and gets soaked in liquid."
+ },
+ {
+  "i": 18,
+  "start": 61.934,
+  "end": 63.516,
+  "text": "That liquid just isn't water."
+ },
+ {
+  "i": 19,
+  "start": 63.696,
+  "end": 67.754,
+  "text": "Back in the 1800s, cleaners used things like gasoline, which could catch fire."
+ },
+ {
+  "i": 20,
+  "start": 67.934,
+  "end": 74.471,
+  "text": "By around the 1930s and '40s, the industry had mostly switched to a chemical called perchloroethylene, or perc for short."
+ },
+ {
+  "i": 21,
+  "start": 74.651,
+  "end": 78.264,
+  "text": "Perc is great on grease and it doesn't burn, which beats gasoline by a mile."
+ },
+ {
+  "i": 22,
+  "start": 78.444,
+  "end": 80.599,
+  "text": "The trouble is what it does to people and the air."
+ },
+ {
+  "i": 23,
+  "start": 80.779,
+  "end": 87.038,
+  "text": "California listed perc as a toxic chemical in 1991 and phased it out of dry cleaning by 2023."
+ },
+ {
+  "i": 24,
+  "start": 87.218,
+  "end": 89.993,
+  "text": "So in dry cleaning, \"dry\" has always just meant no water."
+ },
+ {
+  "i": 25,
+  "start": 90.173,
+  "end": 91.529,
+  "text": "That raises a good question."
+ },
+ {
+  "i": 26,
+  "start": 91.709,
+  "end": 95.656,
+  "text": "If clothes can be cleaned in a liquid that isn't water, what would the safest one be?"
+ },
+ {
+  "i": 27,
+  "start": 95.836,
+  "end": 100.162,
+  "text": "Ideally something cheap that floats away when you're done, and you're breathing a little of it out right now."
+ },
+ {
+  "i": 28,
+  "start": 100.792,
+  "end": 102.738,
+  "text": "Carbon dioxide is normally a gas."
+ },
+ {
+  "i": 29,
+  "start": 102.918,
+  "end": 103.952,
+  "text": "You can't pour it."
+ },
+ {
+  "i": 30,
+  "start": 104.132,
+  "end": 107.477,
+  "text": "If you've ever seen dry ice, that's carbon dioxide frozen solid."
+ },
+ {
+  "i": 31,
+  "start": 107.657,
+  "end": 112.168,
+  "text": "Leave it out on the counter and it turns straight into a gas without ever melting into a puddle."
+ },
+ {
+  "i": 32,
+  "start": 112.348,
+  "end": 115.801,
+  "text": "At normal air pressure, carbon dioxide simply can't be a liquid."
+ },
+ {
+  "i": 33,
+  "start": 115.981,
+  "end": 119.776,
+  "text": "But squeeze it hard enough and it turns into a liquid, even at room temperature."
+ },
+ {
+  "i": 34,
+  "start": 119.956,
+  "end": 123.274,
+  "text": "Machines from a company called Tersus Solutions do exactly that."
+ },
+ {
+  "i": 35,
+  "start": 123.454,
+  "end": 126.302,
+  "text": "You load the clothes into a thick steel drum and seal it shut."
+ },
+ {
+  "i": 36,
+  "start": 126.482,
+  "end": 132.196,
+  "text": "The machine pumps in carbon dioxide and builds the pressure up to around nine hundred and fifty pounds per square inch."
+ },
+ {
+  "i": 37,
+  "start": 132.376,
+  "end": 134.874,
+  "text": "A car tire sits at about thirty-five, so that's a lot."
+ },
+ {
+  "i": 38,
+  "start": 135.054,
+  "end": 140.928,
+  "text": "At that pressure the gas becomes a liquid, and the drum gently tumbles the clothes in it, a lot like a normal washer."
+ },
+ {
+  "i": 39,
+  "start": 141.108,
+  "end": 146.671,
+  "text": "Liquid CO2 is very thin, so it slips into the tiny pores of technical fabrics and carries the grime out."
+ },
+ {
+  "i": 40,
+  "start": 146.851,
+  "end": 149.995,
+  "text": "It all runs close to room temperature, so there's no water to heat."
+ },
+ {
+  "i": 41,
+  "start": 150.175,
+  "end": 152.711,
+  "text": "When the cycle ends, the machine lets the pressure drop."
+ },
+ {
+  "i": 42,
+  "start": 152.891,
+  "end": 158.206,
+  "text": "The liquid turns back into gas and leaves the fabric, and the clothes come out dry, with no dryer needed."
+ },
+ {
+  "i": 43,
+  "start": 158.386,
+  "end": 160.61,
+  "text": "A cycle takes about twenty to thirty minutes."
+ },
+ {
+  "i": 44,
+  "start": 160.79,
+  "end": 162.513,
+  "text": "The gas doesn't go out a vent, either."
+ },
+ {
+  "i": 45,
+  "start": 162.693,
+  "end": 164.279,
+  "text": "It's caught, cleaned and used again."
+ },
+ {
+  "i": 46,
+  "start": 164.459,
+  "end": 170.443,
+  "text": "One site in Europe says it reuses about ninety-eight percent of its CO2 each time, though that's the company's own number."
+ },
+ {
+  "i": 47,
+  "start": 170.623,
+  "end": 171.876,
+  "text": "So the science checks out."
+ },
+ {
+  "i": 48,
+  "start": 172.056,
+  "end": 174.706,
+  "text": "The real question is who's paying for a machine like this."
+ },
+ {
+  "i": 49,
+  "start": 175.336,
+  "end": 178.815,
+  "text": "Mostly people with gear that's hard to clean and expensive to replace."
+ },
+ {
+  "i": 50,
+  "start": 178.995,
+  "end": 179.833,
+  "text": "The U.S."
+ },
+ {
+  "i": 51,
+  "start": 180.013,
+  "end": 185.577,
+  "text": "Navy tested it at Port Hueneme in California, in a project funded by the California Energy Commission."
+ },
+ {
+  "i": 52,
+  "start": 185.757,
+  "end": 191.419,
+  "text": "They reported saving about a hundred and seventeen gallons of water for every hundred and fifty pounds of laundry."
+ },
+ {
+  "i": 53,
+  "start": 191.599,
+  "end": 193.302,
+  "text": "Firefighters are another good fit."
+ },
+ {
+  "i": 54,
+  "start": 193.482,
+  "end": 200.444,
+  "text": "Their turnout gear, the heavy coat and pants they wear into a fire, soaks up smoke and soot, and you don't want that stuff sitting against your skin."
+ },
+ {
+  "i": 55,
+  "start": 200.624,
+  "end": 204.475,
+  "text": "A gear company in California has put in a CO2 system just for cleaning it."
+ },
+ {
+  "i": 56,
+  "start": 204.655,
+  "end": 205.958,
+  "text": "Then there's outdoor clothing."
+ },
+ {
+  "i": 57,
+  "start": 206.138,
+  "end": 215.967,
+  "text": "Patagonia invested in the company back in 2014, and today Tersus cleans used jackets from brands like Patagonia, The North Face and Arc'teryx so they can be resold secondhand."
+ },
+ {
+  "i": 58,
+  "start": 216.147,
+  "end": 221.601,
+  "text": "Waterproof jackets don't love hot water and a tumble dryer, so the gentle CO2 wash makes sense for them."
+ },
+ {
+  "i": 59,
+  "start": 221.781,
+  "end": 224.061,
+  "text": "So waterless washing is real and it's working."
+ },
+ {
+  "i": 60,
+  "start": 224.241,
+  "end": 225.875,
+  "text": "It just isn't in anyone's house."
+ },
+ {
+  "i": 61,
+  "start": 226.755,
+  "end": 232.9,
+  "text": "Stick around, though, because the next machine was built for homes, and a big electronics company sold it in stores twenty years ago."
+ },
+ {
+  "i": 62,
+  "start": 233.53,
+  "end": 237.871,
+  "text": "In March 2006, Sanyo put a washer on sale in Japan called the Aqua."
+ },
+ {
+  "i": 63,
+  "start": 238.051,
+  "end": 241.896,
+  "text": "It looked like a normal front-loader, and for most loads it used water like one."
+ },
+ {
+  "i": 64,
+  "start": 242.076,
+  "end": 247.329,
+  "text": "But it had a second mode called Air Wash, and Sanyo said it was the first home drum washer to clean with air."
+ },
+ {
+  "i": 65,
+  "start": 247.509,
+  "end": 252.107,
+  "text": "The machine made ozone, which is a form of oxygen with three atoms instead of the usual two."
+ },
+ {
+  "i": 66,
+  "start": 252.287,
+  "end": 256.984,
+  "text": "You've probably smelled it, because that sharp, clean smell after a lightning storm is partly ozone."
+ },
+ {
+  "i": 67,
+  "start": 257.164,
+  "end": 260.891,
+  "text": "High up in the sky, a layer of it blocks a lot of the sun's ultraviolet light."
+ },
+ {
+  "i": 68,
+  "start": 261.071,
+  "end": 266.256,
+  "text": "Down at ground level, though, it irritates your lungs, so it's not something you want floating around your laundry room."
+ },
+ {
+  "i": 69,
+  "start": 266.436,
+  "end": 270.812,
+  "text": "Ozone reacts with a lot of things, including germs and the molecules that make clothes smell."
+ },
+ {
+  "i": 70,
+  "start": 270.992,
+  "end": 276.24,
+  "text": "The Aqua sprayed ozone-filled air onto the clothes in the drum, and in about half an hour they came out fresh."
+ },
+ {
+  "i": 71,
+  "start": 276.42,
+  "end": 277.443,
+  "text": "No water at all."
+ },
+ {
+  "i": 72,
+  "start": 277.623,
+  "end": 279.989,
+  "text": "It had a water-saving trick for regular washes too."
+ },
+ {
+  "i": 73,
+  "start": 280.169,
+  "end": 284.742,
+  "text": "It kept the final rinse water and cleaned it with tiny ozone bubbles so it could be used again."
+ },
+ {
+  "i": 74,
+  "start": 284.922,
+  "end": 288.305,
+  "text": "Air can freshen a shirt, but it doesn't wash dirt out the way water does."
+ },
+ {
+  "i": 75,
+  "start": 288.485,
+  "end": 294.507,
+  "text": "Sanyo pitched Air Wash for odors and germs, which makes sense for things you'd rather not soak, like a jacket or a pillow."
+ },
+ {
+  "i": 76,
+  "start": 294.687,
+  "end": 296.581,
+  "text": "Sanyo was later bought by Panasonic."
+ },
+ {
+  "i": 77,
+  "start": 296.761,
+  "end": 301.45,
+  "text": "Our last idea isn't completely waterless, but it gets surprisingly close, and it uses beads."
+ },
+ {
+  "i": 78,
+  "start": 302.08,
+  "end": 305.917,
+  "text": "A British company called Xeros grew out of research at the University of Leeds."
+ },
+ {
+  "i": 79,
+  "start": 306.097,
+  "end": 309.476,
+  "text": "Its idea was to replace most of the water with small plastic beads."
+ },
+ {
+  "i": 80,
+  "start": 309.656,
+  "end": 313.227,
+  "text": "The machine adds the beads to the drum with just a little water and detergent."
+ },
+ {
+  "i": 81,
+  "start": 313.407,
+  "end": 316.872,
+  "text": "As the drum turns, the beads tumble through the clothes and pull dirt off them."
+ },
+ {
+  "i": 82,
+  "start": 317.052,
+  "end": 321.824,
+  "text": "The water mostly acts as a lubricant so everything slides around, and the beads do the scrubbing."
+ },
+ {
+  "i": 83,
+  "start": 322.004,
+  "end": 326.864,
+  "text": "At the end, the beads drop out through holes in the drum into a holding tank so they can be used again."
+ },
+ {
+  "i": 84,
+  "start": 327.044,
+  "end": 332.174,
+  "text": "Xeros said this cut water use by about seventy percent, and some early reports claimed even more."
+ },
+ {
+  "i": 85,
+  "start": 332.354,
+  "end": 334.645,
+  "text": "The first machines went to businesses like hotels."
+ },
+ {
+  "i": 86,
+  "start": 334.825,
+  "end": 340.158,
+  "text": "In 2018, a Xeros home washer won a Best of CES award at the big tech show in Las Vegas."
+ },
+ {
+  "i": 87,
+  "start": 340.338,
+  "end": 344.048,
+  "text": "As far as I could find, though, it never became something you can pick up at a store."
+ },
+ {
+  "i": 88,
+  "start": 344.228,
+  "end": 345.695,
+  "text": "The company changed direction."
+ },
+ {
+  "i": 89,
+  "start": 345.875,
+  "end": 352.164,
+  "text": "These days it mostly licenses its ideas to other manufacturers, and its best-known product is a filter called XFiltra."
+ },
+ {
+  "i": 90,
+  "start": 352.344,
+  "end": 358.812,
+  "text": "It catches the tiny plastic fibers that shed from clothes in the wash, and the company says it traps more than ninety percent of them."
+ },
+ {
+  "i": 91,
+  "start": 358.992,
+  "end": 363.513,
+  "text": "That's a different problem, but a real one, since those fibers end up in rivers and oceans."
+ },
+ {
+  "i": 92,
+  "start": 363.693,
+  "end": 366.117,
+  "text": "So that's three ideas, and every one of them works."
+ },
+ {
+  "i": 93,
+  "start": 366.297,
+  "end": 368.233,
+  "text": "Which makes you wonder what's holding them back."
+ },
+ {
+  "i": 94,
+  "start": 368.863,
+  "end": 371.143,
+  "text": "For liquid CO2, the big hurdle is pressure."
+ },
+ {
+  "i": 95,
+  "start": 371.323,
+  "end": 379.074,
+  "text": "A drum that holds nine hundred fifty psi has to be built like a pressure tank, with thick steel, strong seals and safety systems in case something fails."
+ },
+ {
+  "i": 96,
+  "start": 379.254,
+  "end": 380.773,
+  "text": "That's heavy and it's expensive."
+ },
+ {
+  "i": 97,
+  "start": 380.953,
+  "end": 382.256,
+  "text": "NIOSH, the U.S."
+ },
+ {
+  "i": 98,
+  "start": 382.436,
+  "end": 385.166,
+  "text": "workplace safety agency, lists the downsides plainly."
+ },
+ {
+  "i": 99,
+  "start": 385.346,
+  "end": 392.455,
+  "text": "There are safety hazards, the machines cost a lot, dirt can settle back onto the clothes, and it has trouble with protein stains like blood and sweat."
+ },
+ {
+  "i": 100,
+  "start": 392.635,
+  "end": 398.232,
+  "text": "Carbon dioxide is also a greenhouse gas, but these machines recapture most of it, so very little gets out."
+ },
+ {
+  "i": 101,
+  "start": 398.412,
+  "end": 400.09,
+  "text": "Air washing has a simpler catch."
+ },
+ {
+  "i": 102,
+  "start": 400.27,
+  "end": 402.216,
+  "text": "It freshens clothes but doesn't scrub them."
+ },
+ {
+  "i": 103,
+  "start": 402.396,
+  "end": 409.53,
+  "text": "And the beads still need some water, plus a system to collect them, and some critics asked whether making all that plastic was worth the water saved."
+ },
+ {
+  "i": 104,
+  "start": 409.71,
+  "end": 412.06,
+  "text": "Meanwhile, regular washers kept getting better."
+ },
+ {
+  "i": 105,
+  "start": 412.24,
+  "end": 418.003,
+  "text": "A modern Energy Star washer uses about fourteen gallons a load, compared with about twenty for a standard one."
+ },
+ {
+  "i": 106,
+  "start": 418.183,
+  "end": 419.251,
+  "text": "That isn't zero."
+ },
+ {
+  "i": 107,
+  "start": 419.431,
+  "end": 425.358,
+  "text": "But it's cheap, it hooks up to plumbing you already have, and it handles grass stains and a muddy dog towel without any fuss."
+ },
+ {
+  "i": 108,
+  "start": 425.988,
+  "end": 428.033,
+  "text": "You can't buy a CO2 washer for your house."
+ },
+ {
+  "i": 109,
+  "start": 428.213,
+  "end": 429.691,
+  "text": "You can borrow the ideas, though."
+ },
+ {
+  "i": 110,
+  "start": 429.871,
+  "end": 434.824,
+  "text": "Pick cold water when you can, since most of the energy a washer uses goes into heating water."
+ },
+ {
+  "i": 111,
+  "start": 435.004,
+  "end": 439.197,
+  "text": "If something only smells a bit stale, hang it outside in fresh air for a few hours."
+ },
+ {
+  "i": 112,
+  "start": 439.377,
+  "end": 442.197,
+  "text": "That's basically a homemade air wash, minus the ozone."
+ },
+ {
+  "i": 113,
+  "start": 442.377,
+  "end": 449.782,
+  "text": "When it's time for a new washer, look for the Energy Star label and check its water rating, because some models get down to about seven gallons a load."
+ },
+ {
+  "i": 114,
+  "start": 449.962,
+  "end": 457.615,
+  "text": "And if you buy a used jacket from one of the big outdoor brands' resale programs, there's a chance it was already cleaned in liquid CO2 before it reached you."
+ },
+ {
+  "i": 115,
+  "start": 458.245,
+  "end": 459.988,
+  "text": "So, back to the question from the start."
+ },
+ {
+  "i": 116,
+  "start": 460.168,
+  "end": 462.526,
+  "text": "Why isn't a waterless washer in your laundry room?"
+ },
+ {
+  "i": 117,
+  "start": 462.706,
+  "end": 467.581,
+  "text": "The best one we have, liquid CO2, needs a steel drum rated for about nine hundred fifty psi."
+ },
+ {
+  "i": 118,
+  "start": 467.761,
+  "end": 470.32,
+  "text": "That's fine for the Navy or a big resale warehouse."
+ },
+ {
+  "i": 119,
+  "start": 470.5,
+  "end": 473.322,
+  "text": "For a house, it's too heavy and too costly, at least for now."
+ },
+ {
+  "i": 120,
+  "start": 473.502,
+  "end": 477.592,
+  "text": "Air can freshen clothes but can't really wash them, and beads still need a little water."
+ },
+ {
+  "i": 121,
+  "start": 477.772,
+  "end": 481.072,
+  "text": "So for everyday messes, water is still the best all-around cleaner."
+ },
+ {
+  "i": 122,
+  "start": 481.252,
+  "end": 488.022,
+  "text": "What's interesting is where waterless washing has found its place: on gear that's expensive, delicate or dangerous to clean the old way."
+ },
+ {
+  "i": 123,
+  "start": 488.202,
+  "end": 489.751,
+  "text": "New tech often starts like that."
+ },
+ {
+  "i": 124,
+  "start": 489.931,
+  "end": 493.571,
+  "text": "It shows up first where it's worth the price, and sometimes it gets cheaper later."
+ },
+ {
+  "i": 125,
+  "start": 494.201,
+  "end": 498.564,
+  "text": "Would you put a pressurized CO2 washer in your house if it cost the same as a regular one?"
+ },
+ {
+  "i": 126,
+  "start": 498.744,
+  "end": 499.916,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 127,
+  "start": 500.096,
+  "end": 505.085,
+  "text": "And if you like finding out how everyday stuff really works, subscribe, because there's plenty more coming."
+ }
+]

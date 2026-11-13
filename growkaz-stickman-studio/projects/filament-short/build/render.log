@@ -1,0 +1,33 @@
+Rendering frames 0-1277 (53.2 s) with 6 worker(s)…
+  48/1277 frames  5.13 fps  elapsed 0m09s  eta 3m60s
+  96/1277 frames  6.64 fps  elapsed 0m14s  eta 2m58s
+  144/1277 frames  7.10 fps  elapsed 0m20s  eta 2m40s
+  192/1277 frames  6.56 fps  elapsed 0m29s  eta 2m45s
+  240/1277 frames  6.67 fps  elapsed 0m36s  eta 2m35s
+  288/1277 frames  7.04 fps  elapsed 0m41s  eta 2m21s
+  336/1277 frames  7.13 fps  elapsed 0m47s  eta 2m12s
+  384/1277 frames  7.26 fps  elapsed 0m53s  eta 2m03s
+  432/1277 frames  7.37 fps  elapsed 0m59s  eta 1m55s
+  480/1277 frames  7.44 fps  elapsed 1m05s  eta 1m47s
+  528/1277 frames  7.43 fps  elapsed 1m11s  eta 1m41s
+  576/1277 frames  7.47 fps  elapsed 1m17s  eta 1m34s
+  624/1277 frames  7.45 fps  elapsed 1m24s  eta 1m28s
+  672/1277 frames  7.49 fps  elapsed 1m30s  eta 1m21s
+  720/1277 frames  7.49 fps  elapsed 1m36s  eta 1m14s
+  768/1277 frames  7.52 fps  elapsed 1m42s  eta 1m08s
+  816/1277 frames  7.54 fps  elapsed 1m48s  eta 1m01s
+  864/1277 frames  7.55 fps  elapsed 1m54s  eta 0m55s
+  912/1277 frames  7.62 fps  elapsed 1m60s  eta 0m48s
+  960/1277 frames  7.61 fps  elapsed 2m06s  eta 0m42s
+  1008/1277 frames  7.64 fps  elapsed 2m12s  eta 0m35s
+  1056/1277 frames  7.67 fps  elapsed 2m18s  eta 0m29s
+  1104/1277 frames  7.67 fps  elapsed 2m24s  eta 0m23s
+  1152/1277 frames  7.71 fps  elapsed 2m29s  eta 0m16s
+  1200/1277 frames  7.75 fps  elapsed 2m35s  eta 0m10s
+  1248/1277 frames  7.71 fps  elapsed 2m42s  eta 0m04s
+
+Done: H:\ClaudeStuff\3d-print-team\growkaz-stickman-studio\projects\filament-short\build\video_silent.mp4  (2m58s)
+generating music: 2 section(s) — playful@0.5, hopeful@0.55
+sfx: 34 cue(s), ambience on 0 shot(s)
+wrote projects/filament-short\build\mix.wav  (53.2s, target -14 LUFS)
+FINAL VIDEO: projects/filament-short\out\Which_Filament_Should_You_Use.mp4

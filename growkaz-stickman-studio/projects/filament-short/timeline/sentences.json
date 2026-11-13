@@ -1,0 +1,104 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.494,
+  "text": "Every 3D printing filament has a weak spot, and the wrong one can ruin a good print."
+ },
+ {
+  "i": 1,
+  "start": 4.674,
+  "end": 6.2,
+  "text": "Let's run through seven, fast."
+ },
+ {
+  "i": 2,
+  "start": 6.83,
+  "end": 8.169,
+  "text": "PLA is the easy one."
+ },
+ {
+  "i": 3,
+  "start": 8.349,
+  "end": 14.368,
+  "text": "It also starts going soft around a hundred and forty Fahrenheit, that's about sixty Celsius, so a hot car can wreck it."
+ },
+ {
+  "i": 4,
+  "start": 14.998,
+  "end": 17.496,
+  "text": "PETG is tougher and doesn't care about water."
+ },
+ {
+  "i": 5,
+  "start": 17.676,
+  "end": 19.409,
+  "text": "It does string like melted cheese, though."
+ },
+ {
+  "i": 6,
+  "start": 20.039,
+  "end": 21.518,
+  "text": "ABS handles real heat."
+ },
+ {
+  "i": 7,
+  "start": 21.698,
+  "end": 25.681,
+  "text": "As it cools, the corners curl up, and it gives off fumes, so you'll want an enclosure."
+ },
+ {
+  "i": 8,
+  "start": 26.311,
+  "end": 28.358,
+  "text": "ASA is basically outdoor ABS."
+ },
+ {
+  "i": 9,
+  "start": 28.538,
+  "end": 30.884,
+  "text": "Sunlight won't fade it, but it warps just as much."
+ },
+ {
+  "i": 10,
+  "start": 31.514,
+  "end": 33.228,
+  "text": "TPU is rubber you can print."
+ },
+ {
+  "i": 11,
+  "start": 33.408,
+  "end": 36.614,
+  "text": "Go slow, or the soft strand can buckle before it reaches the nozzle."
+ },
+ {
+  "i": 12,
+  "start": 37.244,
+  "end": 40.444,
+  "text": "Nylon is crazy tough, and it pulls water right out of the air."
+ },
+ {
+  "i": 13,
+  "start": 40.624,
+  "end": 41.841,
+  "text": "Dry it before you print."
+ },
+ {
+  "i": 14,
+  "start": 42.471,
+  "end": 47.663,
+  "text": "Carbon fiber blends are stiff and light, but those fibers chew up a brass nozzle, so use a hardened one."
+ },
+ {
+  "i": 15,
+  "start": 48.293,
+  "end": 50.7,
+  "text": "Pick the one whose weak spot won't matter for your part."
+ },
+ {
+  "i": 16,
+  "start": 50.88,
+  "end": 52.55,
+  "text": "The full breakdown is on my channel."
+ }
+]

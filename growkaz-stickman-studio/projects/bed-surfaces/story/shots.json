@@ -1,0 +1,2474 @@
+{
+ "title": "Smooth vs Textured PEI: Which Build Plate Should You Use?",
+ "duration": 515.086,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 2.154,
+   "line": "Your print looked perfect for three hours.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 2.154,
+   "end": 6.697,
+   "line": "Then one corner lifted, the nozzle caught it, and the whole thing went skidding across the bed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.4,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 6.697,
+   "end": 8.15,
+   "line": "Or the opposite happens.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 8.15,
+   "end": 13.78,
+   "line": "The print finishes fine, and now it won't come off, and when it finally does, it takes a chunk of your build plate with it.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 13.78,
+   "end": 17.839,
+   "line": "Both problems start in the same place, the thin sheet your printer prints on.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 17.839,
+   "end": 21.129,
+   "line": "Most people never think about the build plate until something goes wrong.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a07",
+   "start": 21.129,
+   "end": 27.943,
+   "line": "But the surface you print on decides how well your first layer grips, how the bottom of your part looks, and whether it lets go at the end.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a08",
+   "start": 27.943,
+   "end": 36.374,
+   "line": "In this video we'll look at what a plate actually has to do, then go through smooth and textured P-E-I, glue stick, glass, and a couple of special plates.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a09",
+   "start": 36.374,
+   "end": 41.018,
+   "line": "After that comes the one cleaning habit that fixes a surprising number of failed prints.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a10",
+   "start": 41.018,
+   "end": 43.069,
+   "line": "Keep one question in mind as we go.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a11",
+   "start": 43.069,
+   "end": 47.663,
+   "line": "Why does the same print stick perfectly one day and pop loose the next, with nothing changed?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a12",
+   "start": 47.663,
+   "end": 49.328,
+   "line": "We'll get to that at the end.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 49.328,
+   "end": 52.341,
+   "line": "A build plate has two jobs, and they fight each other.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 52.341,
+   "end": 55.027,
+   "line": "While the print is running, it has to hold on tight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 55.027,
+   "end": 57.262,
+   "line": "When the print is done, it has to let go.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 57.262,
+   "end": 61.307,
+   "line": "The first job is harder than it sounds, because filament shrinks as it cools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 61.307,
+   "end": 64.315,
+   "line": "Each new layer cools and tugs on the layers below it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 64.315,
+   "end": 71.944,
+   "line": "On a wide part, all that tugging adds up at the corners, and if the grip on the plate is weaker than the pull, a corner peels up. That's warping.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "riser",
+     "gain": -20,
+     "dur": 2.2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 71.944,
+   "end": 79.719,
+   "line": "A cold draft across the printer makes it worse, because the part cools unevenly, which is one reason enclosures help so much with filaments that warp easily.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 79.719,
+   "end": 85.022,
+   "line": "A heated bed helps by keeping the bottom layers warm and less shrunk while the rest of the part builds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 85.022,
+   "end": 89.356,
+   "line": "Then, when the print ends and the bed cools, a lot of parts loosen up on their own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b10",
+   "start": 89.356,
+   "end": 94.582,
+   "line": "So give it a few minutes. Yanking a part off a hot plate is how parts snap and plates get scratched.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b11",
+   "start": 94.582,
+   "end": 96.956,
+   "line": "One quick note before we blame any plate, though.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b12",
+   "start": 96.956,
+   "end": 103.196,
+   "line": "If your nozzle starts too high, the first layer just sits on top instead of getting pressed in, and no plate will save that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b13",
+   "start": 103.196,
+   "end": 109.548,
+   "line": "Most newer printers set this for you automatically, but if prints won't stick on a clean plate, first-layer height is the next thing to check.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b14",
+   "start": 109.548,
+   "end": 114.781,
+   "line": "Keep that tug-of-war in mind, because every plate in this video is just a different way of winning it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 114.781,
+   "end": 122.183,
+   "line": "P-E-I is short for polyetherimide, a tough, heat-proof material that filament grips when it's hot and lets go of when it cools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 122.183,
+   "end": 129.101,
+   "line": "Most build plates are covered with it, either as a thin smooth film or a bumpy powder coat, and it usually sits on a thin sheet of spring steel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 129.101,
+   "end": 133.224,
+   "line": "The smooth kind gives the bottom of your print a shiny, almost glassy finish.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 133.224,
+   "end": 140.225,
+   "line": "Fresh and clean, it grips P-L-A really well, and when the bed cools, most parts let go with a little bend of the steel sheet.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 140.225,
+   "end": 141.916,
+   "line": "That bend is the nice part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 141.916,
+   "end": 145.197,
+   "line": "You pull the sheet off its magnet, flex it, and the print pops free.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 145.197,
+   "end": 150.863,
+   "line": "If you ever do have to pry something off, use a plastic scraper, because metal ones can scratch the coating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 150.863,
+   "end": 154.315,
+   "line": "Smooth P-E-I does have a habit you need to know about, though.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 154.315,
+   "end": 157.782,
+   "line": "Some filaments grab it a little too well, and we'll get to those in a minute.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 157.782,
+   "end": 162.071,
+   "line": "It also shows every flaw in your first layer, since there's no texture to hide it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 162.071,
+   "end": 167.606,
+   "line": "Where it really shines is anything with a flat face you'll see, like a sign, a coaster or a nameplate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 167.606,
+   "end": 171.011,
+   "line": "Textured P-E-I is the bumpy, sandpaper-looking version.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 171.011,
+   "end": 177.011,
+   "line": "It's what a lot of printers ship with now, including both of mine, the Bambu Lab A1 and the P2S.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 177.011,
+   "end": 183.703,
+   "line": "The texture gives the bottom of your print a matte, slightly grainy finish, and it hides small first-layer mistakes really well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 183.703,
+   "end": 189.111,
+   "line": "That pattern prints right into the part, which looks nice on things like boxes, trays and phone stands.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 189.111,
+   "end": 191.705,
+   "line": "It's also more forgiving when it comes time to let go.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 191.705,
+   "end": 196.337,
+   "line": "P-L-A and PETG usually come off without any fuss once the bed cools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 196.337,
+   "end": 200.343,
+   "line": "The catch is that the bumps mean there's less flat surface touching the print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 200.343,
+   "end": 205.696,
+   "line": "For big parts that doesn't matter, but tiny parts with a small footprint can have a harder time staying down.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 205.696,
+   "end": 209.419,
+   "line": "A brim, which is a few extra loops around the base, usually fixes that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 209.419,
+   "end": 218.394,
+   "line": "Some slicers can also add little round discs just at the corners, sometimes called mouse ears or brim ears, which hold the corners down and snap off easily afterward.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 218.394,
+   "end": 220.842,
+   "line": "Now, about filaments that grab too well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 220.842,
+   "end": 222.693,
+   "line": "This one surprises new owners.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 222.693,
+   "end": 229.283,
+   "line": "PETG and flexible TPU can bond to smooth P-E-I so strongly that pulling the print off rips out a piece of the coating.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 229.283,
+   "end": 232.52,
+   "line": "Once that happens, that spot on the plate is damaged for good.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 232.52,
+   "end": 237.662,
+   "line": "The fix is a release layer, something that sits between the print and the plate so they never touch directly.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 237.662,
+   "end": 240.21,
+   "line": "The most common release layer is plain glue stick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 240.21,
+   "end": 245.307,
+   "line": "You swipe a thin layer on, print on top of it, and the part comes off the glue instead of the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 245.307,
+   "end": 250.54,
+   "line": "That's why you'll see the advice \"use glue for PETG on smooth sheets\" all over the place.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 250.54,
+   "end": 256.439,
+   "line": "The good news is a lot of plates are double-sided, so if you do tear one side, you can flip it over and keep printing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 256.439,
+   "end": 261.434,
+   "line": "Some even have smooth on one side and textured on the other, so you can pick the finish for each print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 261.434,
+   "end": 268.039,
+   "line": "And here's a twist I'll come back to: the same glue stick that stops things sticking too much also helps things that don't stick enough.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 268.039,
+   "end": 275.875,
+   "line": "Most printing glue sticks are a water-washable glue, usually P-V-A or something close to it, the same kind of washable glue kids use at school.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 275.875,
+   "end": 278.552,
+   "line": "That's why one stick does two opposite jobs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 278.552,
+   "end": 282.514,
+   "line": "When a filament won't grab the plate, the glue gives it something tacky to bite into.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 282.514,
+   "end": 288.784,
+   "line": "When a filament grabs too hard, the glue layer is the weak link, so the part lets go there instead of tearing the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 288.784,
+   "end": 291.291,
+   "line": "And because it's water-washable, cleanup is easy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 291.291,
+   "end": 294.849,
+   "line": "Run the plate under warm water, wipe it off, and it's back to bare.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 294.849,
+   "end": 297.308,
+   "line": "A thin, even layer is all you want.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 297.308,
+   "end": 300.192,
+   "line": "Big wet streaks can leave lumps on the bottom of your print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 300.192,
+   "end": 305.726,
+   "line": "Some special plates are actually designed to be used with glue, so it's worth checking what your plate's maker says.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 305.726,
+   "end": 309.726,
+   "line": "Before spring steel sheets got popular, lots of people printed on glass.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 309.726,
+   "end": 314.87,
+   "line": "Glass is very flat and gives a super smooth bottom, but plain glass doesn't grip much on its own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 314.87,
+   "end": 317.697,
+   "line": "People usually add glue stick or hairspray to help.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 317.697,
+   "end": 319.42,
+   "line": "The upside is a neat trick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 319.42,
+   "end": 326,
+   "line": "Glass and the print shrink by different amounts as they cool, so when the bed cools down, a lot of prints just pop loose by themselves.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 326,
+   "end": 331.832,
+   "line": "The downsides are that glass is heavy, it takes longer to heat, and you can't flex it to free a part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 331.832,
+   "end": 333.967,
+   "line": "There are also special-purpose plates.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 333.967,
+   "end": 340.524,
+   "line": "Bambu Lab, for example, sells a Cool Plate and an Engineering Plate, each meant for certain filaments and certain bed temperatures.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 340.524,
+   "end": 343.572,
+   "line": "The original Cool Plate needed glue for P-L-A.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 343.572,
+   "end": 349.405,
+   "line": "Its newer version, the Cool Plate SuperTack, is made to grip P-L-A and PETG without glue.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 349.405,
+   "end": 354.225,
+   "line": "But Bambu warns never to print TPU on it, because TPU can damage that coating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 354.225,
+   "end": 357.549,
+   "line": "With any special plate, check the maker's chart before you print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g13",
+   "start": 357.549,
+   "end": 361.274,
+   "line": "A plate used outside its range can fail to stick or get damaged.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 361.274,
+   "end": 362.742,
+   "line": "Here's the habit I promised.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 362.742,
+   "end": 366.483,
+   "line": "The oils from your fingers are one of the most common reasons prints stop sticking.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 366.483,
+   "end": 371.889,
+   "line": "Every time you grab the plate in the middle, you leave a little smear of skin oil, and filament doesn't like to grip it.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 371.889,
+   "end": 375.938,
+   "line": "Over weeks that builds up, and you start blaming your filament or your settings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 375.938,
+   "end": 378.086,
+   "line": "The fix is boring and it works.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 378.086,
+   "end": 384.536,
+   "line": "Every so often, wash the plate with warm water and a little dish soap, rinse it well, and let it dry without touching the printing area.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 384.536,
+   "end": 388.188,
+   "line": "Between washes, a quick wipe with isopropyl alcohol helps too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 388.188,
+   "end": 395.333,
+   "line": "On textured plates, though, Bambu says soap and water does a better job, because alcohol can leave some of the grease behind in all those little bumps.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 395.333,
+   "end": 400.198,
+   "line": "Just skip acetone. It can damage textured P-E-I and some special plates for good.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 400.198,
+   "end": 402.709,
+   "line": "And when you handle the plate, hold it by the edges.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 402.709,
+   "end": 407.209,
+   "line": "It sounds too simple, but a clean plate fixes a lot of prints that seem cursed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 407.209,
+   "end": 408.995,
+   "line": "So here's a simple way to choose.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 408.995,
+   "end": 419.31,
+   "line": "For P-L-A, textured or smooth P-E-I both work great, usually with the bed somewhere around a hundred and thirty to a hundred and fifty Fahrenheit, that's about fifty-five to sixty-five Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 419.31,
+   "end": 423.139,
+   "line": "For PETG, textured P-E-I is the easy choice.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 423.139,
+   "end": 425.692,
+   "line": "If you use smooth, add glue as a release layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 425.692,
+   "end": 432.739,
+   "line": "PETG usually likes a warmer bed, around a hundred and sixty to a hundred and seventy-five Fahrenheit, about seventy to eighty Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 432.739,
+   "end": 440.207,
+   "line": "It also soaks up moisture from the air, and wet PETG strings a lot and sticks badly, so if it starts acting up, dry the spool first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 440.207,
+   "end": 450.249,
+   "line": "Flexible TPU likes textured, or glue on smooth, but it wants a much cooler bed, around ninety-five to a hundred and fifteen Fahrenheit, that's about thirty-five to forty-five Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i08",
+   "start": 450.249,
+   "end": 458.807,
+   "line": "ABS and ASA need a hot bed, often near two hundred Fahrenheit, around ninety to a hundred Celsius, and they warp more, so a brim and an enclosure help a lot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i09",
+   "start": 458.807,
+   "end": 465.529,
+   "line": "On an enclosed printer, crack the door or take off the top lid for P-L-A, because too much trapped heat causes its own problems.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i10",
+   "start": 465.529,
+   "end": 470.653,
+   "line": "And whatever your plate, your filament maker's suggested bed temperature is the best place to start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k01",
+   "start": 470.653,
+   "end": 472.569,
+   "line": "So, back to the question from the start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 472.569,
+   "end": 476.442,
+   "line": "Why does the same print stick perfectly one day and pop loose the next?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 476.442,
+   "end": 479.6,
+   "line": "A lot of the time, the plate changed, even if nothing else did.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 479.6,
+   "end": 485.616,
+   "line": "A few fingerprints, a little leftover glue, or a slightly dirty patch is enough to tip that tug-of-war the wrong way.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 485.616,
+   "end": 491.085,
+   "line": "And if a clean plate doesn't fix it, check your first layer height and whether your filament has soaked up moisture.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k06",
+   "start": 491.085,
+   "end": 497.222,
+   "line": "Pick the plate that matches your filament, keep it clean, hold it by the edges, and that first layer gets a lot more predictable.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k07",
+   "start": 497.222,
+   "end": 500.84,
+   "line": "Often, the fix costs nothing more than a sink and a drop of dish soap.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 500.84,
+   "end": 505.22,
+   "line": "Next time a print lets go halfway through, check the plate before you touch a single setting.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 505.22,
+   "end": 510.478,
+   "line": "Which plate do you print on most: smooth, textured, or something else, like glass or a SuperTack?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 510.478,
+   "end": 515.086,
+   "line": "Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 49.328,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 49.328,
+   "end": 114.781,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 114.781,
+   "end": 167.606,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 167.606,
+   "end": 220.842,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 220.842,
+   "end": 268.039,
+   "mood": "tension",
+   "intensity": 0.38
+  },
+  {
+   "start": 268.039,
+   "end": 305.726,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 305.726,
+   "end": 361.274,
+   "mood": "calm",
+   "intensity": 0.38
+  },
+  {
+   "start": 361.274,
+   "end": 407.209,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 407.209,
+   "end": 470.653,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 470.653,
+   "end": 515.086,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

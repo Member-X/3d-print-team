@@ -1,0 +1,824 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.718,
+  "text": "Print a dome, a helmet or a figure's head, and look closely at the top."
+ },
+ {
+  "i": 1,
+  "start": 3.898,
+  "end": 8.744,
+  "text": "The sides come out smooth, but the top looks like a contour map, with rings stacked on rings."
+ },
+ {
+  "i": 2,
+  "start": 9.624,
+  "end": 14.48,
+  "text": "That's stair-stepping, and there's a slicer setting that shrinks those steps without doubling your print time."
+ },
+ {
+  "i": 3,
+  "start": 14.66,
+  "end": 24.867,
+  "text": "In this video we'll look at why curves step in the first place, what adaptive layer height actually changes, and how to turn it on in PrusaSlicer, Bambu Studio, OrcaSlicer and Cura."
+ },
+ {
+  "i": 4,
+  "start": 25.047,
+  "end": 28.358,
+  "text": "You'll also see where it's worth using and where it does nothing at all."
+ },
+ {
+  "i": 5,
+  "start": 28.538,
+  "end": 30.39,
+  "text": "And I'm keeping one question for the end."
+ },
+ {
+  "i": 6,
+  "start": 30.57,
+  "end": 34.233,
+  "text": "If thin layers look better, why not just print everything with thin layers?"
+ },
+ {
+  "i": 7,
+  "start": 34.413,
+  "end": 36.898,
+  "text": "Your printer builds everything out of flat slices."
+ },
+ {
+  "i": 8,
+  "start": 37.078,
+  "end": 43.005,
+  "text": "Each layer is a flat sheet, so a curved surface turns into a stack of flat sheets, each one a little smaller than the one below."
+ },
+ {
+  "i": 9,
+  "start": 43.185,
+  "end": 45.383,
+  "text": "On a straight vertical wall, that doesn't matter."
+ },
+ {
+  "i": 10,
+  "start": 45.563,
+  "end": 49.943,
+  "text": "Every layer sits right on top of the last one, so the edge lines up and the wall looks flat."
+ },
+ {
+  "i": 11,
+  "start": 50.123,
+  "end": 53.518,
+  "text": "On a gentle slope, though, each layer has to step inward a little."
+ },
+ {
+  "i": 12,
+  "start": 53.698,
+  "end": 58.05,
+  "text": "The shallower the slope, the wider each step gets, until you can see every single one."
+ },
+ {
+  "i": 13,
+  "start": 58.23,
+  "end": 59.675,
+  "text": "You can put a rough number on it."
+ },
+ {
+  "i": 14,
+  "start": 59.855,
+  "end": 68.365,
+  "text": "On a slope of forty-five degrees, each step sticks out about as far as the layer is tall, so a zero point two millimeter layer leaves a ledge about point two wide."
+ },
+ {
+  "i": 15,
+  "start": 68.545,
+  "end": 74.301,
+  "text": "Lay that slope down until it's only ten degrees off flat, and the same layer leaves a ledge over a millimeter wide."
+ },
+ {
+  "i": 16,
+  "start": 74.481,
+  "end": 77.78,
+  "text": "That's more than five times the step, from the exact same layer."
+ },
+ {
+  "i": 17,
+  "start": 77.96,
+  "end": 80.94,
+  "text": "That's why the top of a dome looks worse than its sides."
+ },
+ {
+  "i": 18,
+  "start": 81.12,
+  "end": 87.237,
+  "text": "Near the top, the surface is almost flat, so a point two layer leaves a wide, flat ledge every time the shape narrows."
+ },
+ {
+  "i": 19,
+  "start": 87.417,
+  "end": 88.9,
+  "text": "The steps are always there."
+ },
+ {
+  "i": 20,
+  "start": 89.08,
+  "end": 91.608,
+  "text": "On steep surfaces they're just too small to notice."
+ },
+ {
+  "i": 21,
+  "start": 91.788,
+  "end": 93.715,
+  "text": "The obvious fix is thinner layers."
+ },
+ {
+  "i": 22,
+  "start": 93.895,
+  "end": 99.917,
+  "text": "Drop from point two millimeters to point zero eight, and each step gets much smaller, so the curve looks far smoother."
+ },
+ {
+  "i": 23,
+  "start": 100.097,
+  "end": 101.252,
+  "text": "The problem is time."
+ },
+ {
+  "i": 24,
+  "start": 101.432,
+  "end": 109.225,
+  "text": "A point zero eight layer is two and a half times thinner than a point two, so the printer needs about two and a half times as many layers to reach the same height."
+ },
+ {
+  "i": 25,
+  "start": 109.405,
+  "end": 115.694,
+  "text": "Each layer takes about as long as a thick one, so a print at point zero eight can take two to two and a half times as long."
+ },
+ {
+  "i": 26,
+  "start": 115.874,
+  "end": 121.68,
+  "text": "And most of those extra layers go into parts of the model that didn't need them, like straight walls that already looked fine."
+ },
+ {
+  "i": 27,
+  "start": 121.86,
+  "end": 123.072,
+  "text": "So you're stuck choosing."
+ },
+ {
+  "i": 28,
+  "start": 123.252,
+  "end": 125.964,
+  "text": "Fast with steps, or smooth and slow."
+ },
+ {
+  "i": 29,
+  "start": 126.144,
+  "end": 128.296,
+  "text": "Adaptive layer height gives you a middle option."
+ },
+ {
+  "i": 30,
+  "start": 128.476,
+  "end": 132.777,
+  "text": "Some slicers call this adaptive layer height and some call it variable layer height."
+ },
+ {
+  "i": 31,
+  "start": 132.957,
+  "end": 134.165,
+  "text": "It's the same idea."
+ },
+ {
+  "i": 32,
+  "start": 134.345,
+  "end": 137.133,
+  "text": "The slicer stops using one layer height for the whole print."
+ },
+ {
+  "i": 33,
+  "start": 137.313,
+  "end": 140.965,
+  "text": "It looks at the shape of your model at every height and asks a simple question."
+ },
+ {
+  "i": 34,
+  "start": 141.145,
+  "end": 142.758,
+  "text": "How steep is the surface here?"
+ },
+ {
+  "i": 35,
+  "start": 142.938,
+  "end": 147.706,
+  "text": "Where the walls are vertical or steep, it uses thick layers, because steps there are tiny anyway."
+ },
+ {
+  "i": 36,
+  "start": 147.886,
+  "end": 152.546,
+  "text": "Where the surface curves over and gets shallow, it switches to thin layers to keep the steps small."
+ },
+ {
+  "i": 37,
+  "start": 152.726,
+  "end": 156.508,
+  "text": "You get fine layers where your eye would notice them, and fast layers everywhere else."
+ },
+ {
+  "i": 38,
+  "start": 156.688,
+  "end": 161.858,
+  "text": "It's the same idea as a painter who uses a big brush for the background and a tiny brush for the eyes."
+ },
+ {
+  "i": 39,
+  "start": 162.038,
+  "end": 166.014,
+  "text": "Most of the model gets printed quickly, and only the tricky parts get the slow treatment."
+ },
+ {
+  "i": 40,
+  "start": 166.194,
+  "end": 168.531,
+  "text": "How much time you save depends on the shape."
+ },
+ {
+  "i": 41,
+  "start": 168.711,
+  "end": 172.498,
+  "text": "A tall vase with a rounded top can save a lot, because most of it is straight."
+ },
+ {
+  "i": 42,
+  "start": 172.678,
+  "end": 177.569,
+  "text": "A ball saves less, because it curves almost everywhere, so most of it needs thin layers anyway."
+ },
+ {
+  "i": 43,
+  "start": 177.749,
+  "end": 182.374,
+  "text": "In PrusaSlicer, select your model and click the variable layer height tool in the top toolbar."
+ },
+ {
+  "i": 44,
+  "start": 182.554,
+  "end": 186.717,
+  "text": "A panel opens with an Adaptive button, a quality and speed slider, and a Smooth button."
+ },
+ {
+  "i": 45,
+  "start": 186.897,
+  "end": 189.553,
+  "text": "Press Adaptive and the slicer picks layer heights for you."
+ },
+ {
+  "i": 46,
+  "start": 189.733,
+  "end": 194.697,
+  "text": "You can also click along the layer height bar beside the model to make layers thinner or thicker by hand."
+ },
+ {
+  "i": 47,
+  "start": 194.877,
+  "end": 199.632,
+  "text": "Bambu Studio and OrcaSlicer have the same tool, because they're built on PrusaSlicer's code."
+ },
+ {
+  "i": 48,
+  "start": 199.812,
+  "end": 205.376,
+  "text": "Look for the variable layer height tool in the top toolbar, and you'll find the same Adaptive and Smooth controls."
+ },
+ {
+  "i": 49,
+  "start": 205.556,
+  "end": 207.091,
+  "text": "Cura does it a little differently."
+ },
+ {
+  "i": 50,
+  "start": 207.271,
+  "end": 212.421,
+  "text": "Search the settings for Use Adaptive Layers, tick the box, and Cura handles it during slicing."
+ },
+ {
+  "i": 51,
+  "start": 212.601,
+  "end": 219.3,
+  "text": "It gives you a maximum variation, which is how far the layers can move from your base layer height, and a step size for how quickly they can change."
+ },
+ {
+  "i": 52,
+  "start": 219.48,
+  "end": 226.223,
+  "text": "So with a base of point two millimeters and a maximum variation of point one, Cura can go anywhere from point one up to point three."
+ },
+ {
+  "i": 53,
+  "start": 226.403,
+  "end": 230.615,
+  "text": "There's also a setting called Topography Size that decides how sensitive it is to slopes."
+ },
+ {
+  "i": 54,
+  "start": 230.795,
+  "end": 233.313,
+  "text": "If nothing seems to change, that's the one to look at."
+ },
+ {
+  "i": 55,
+  "start": 233.493,
+  "end": 238.069,
+  "text": "Whichever slicer you use, open the preview afterward and switch the color view to layer height."
+ },
+ {
+  "i": 56,
+  "start": 238.249,
+  "end": 241.011,
+  "text": "You'll see the thin bands sitting right where the curves are."
+ },
+ {
+  "i": 57,
+  "start": 241.191,
+  "end": 243.075,
+  "text": "If you don't, the setting didn't take."
+ },
+ {
+  "i": 58,
+  "start": 243.255,
+  "end": 248.022,
+  "text": "And if you rescale the model later, run Adaptive again, because the old profile won't fit anymore."
+ },
+ {
+  "i": 59,
+  "start": 248.202,
+  "end": 249.37,
+  "text": "Turning it on is easy."
+ },
+ {
+  "i": 60,
+  "start": 249.55,
+  "end": 252.993,
+  "text": "There are three settings behind it that are worth checking, and we'll go through them next."
+ },
+ {
+  "i": 61,
+  "start": 253.173,
+  "end": 255.38,
+  "text": "First, the quality and speed slider."
+ },
+ {
+  "i": 62,
+  "start": 255.56,
+  "end": 261.44,
+  "text": "In PrusaSlicer and the slicers built on it, sliding toward quality makes the slicer more eager to use thin layers."
+ },
+ {
+  "i": 63,
+  "start": 261.62,
+  "end": 268.133,
+  "text": "Sliding toward speed makes it fussier, so it only uses thin layers where the surface is flattest, like the very top of a dome."
+ },
+ {
+  "i": 64,
+  "start": 268.313,
+  "end": 270.289,
+  "text": "The middle setting is a good place to start."
+ },
+ {
+  "i": 65,
+  "start": 270.469,
+  "end": 271.859,
+  "text": "Second, the limits."
+ },
+ {
+  "i": 66,
+  "start": 272.039,
+  "end": 275.326,
+  "text": "The slicer won't go thinner or thicker than your printer profile allows."
+ },
+ {
+  "i": 67,
+  "start": 275.506,
+  "end": 279.424,
+  "text": "A common rule of thumb is about a quarter to three quarters of your nozzle size."
+ },
+ {
+  "i": 68,
+  "start": 279.604,
+  "end": 285.599,
+  "text": "For a point four nozzle, that's roughly point one to point three millimeters, and most printer profiles land close to that."
+ },
+ {
+  "i": 69,
+  "start": 285.779,
+  "end": 290.219,
+  "text": "Your profile usually sets these for you, so check them before you go hunting for other settings."
+ },
+ {
+  "i": 70,
+  "start": 290.399,
+  "end": 291.703,
+  "text": "Third, smoothing."
+ },
+ {
+  "i": 71,
+  "start": 291.883,
+  "end": 294.631,
+  "text": "Adaptive can jump from a thick layer straight to a thin one."
+ },
+ {
+  "i": 72,
+  "start": 294.811,
+  "end": 298.42,
+  "text": "Those sudden jumps can leave a faint line on the wall where the layer height changes."
+ },
+ {
+  "i": 73,
+  "start": 298.6,
+  "end": 303.942,
+  "text": "The Smooth button spreads each change across several layers, so the switch is gradual and harder to spot."
+ },
+ {
+  "i": 74,
+  "start": 304.122,
+  "end": 308.244,
+  "text": "Sometimes you know exactly which part needs the detail, and you don't want the slicer guessing."
+ },
+ {
+  "i": 75,
+  "start": 308.424,
+  "end": 311.36,
+  "text": "Say you're printing a tall planter with a rounded rim at the top."
+ },
+ {
+  "i": 76,
+  "start": 311.54,
+  "end": 317.524,
+  "text": "The straight body can print at point two or even point two eight, and only the last couple of centimeters need fine layers."
+ },
+ {
+  "i": 77,
+  "start": 317.704,
+  "end": 323.058,
+  "text": "PrusaSlicer, Bambu Studio and OrcaSlicer all let you add a height range modifier for that."
+ },
+ {
+  "i": 78,
+  "start": 323.238,
+  "end": 326.857,
+  "text": "You pick a start and an end height, and give that section its own layer height."
+ },
+ {
+  "i": 79,
+  "start": 327.037,
+  "end": 328.933,
+  "text": "Everything below keeps your normal setting."
+ },
+ {
+  "i": 80,
+  "start": 329.113,
+  "end": 331.787,
+  "text": "It's more work than one click, but you're in full control."
+ },
+ {
+  "i": 81,
+  "start": 331.967,
+  "end": 338.222,
+  "text": "In PrusaSlicer, you can then open the variable layer height tool and press Smooth, so the change between the two sections is gradual."
+ },
+ {
+  "i": 82,
+  "start": 338.402,
+  "end": 341.444,
+  "text": "A fair question is whether mixing layer heights makes a part weaker."
+ },
+ {
+  "i": 83,
+  "start": 341.624,
+  "end": 344.112,
+  "text": "For most prints, not in any way you'd notice."
+ },
+ {
+  "i": 84,
+  "start": 344.292,
+  "end": 346.862,
+  "text": "Thin layers mean more layer lines in that section."
+ },
+ {
+  "i": 85,
+  "start": 347.042,
+  "end": 353.086,
+  "text": "But how well layers stick depends mostly on temperature, cooling and filament, and much less on the layer height itself."
+ },
+ {
+  "i": 86,
+  "start": 353.266,
+  "end": 356.931,
+  "text": "If a part has to be strong, how you turn it on the plate matters most."
+ },
+ {
+  "i": 87,
+  "start": 357.111,
+  "end": 360.301,
+  "text": "After that come the walls and infill we covered in an earlier video."
+ },
+ {
+  "i": 88,
+  "start": 360.481,
+  "end": 362.415,
+  "text": "Both matter far more than this setting."
+ },
+ {
+  "i": 89,
+  "start": 362.595,
+  "end": 367.041,
+  "text": "Adaptive layer height is best on models that are mostly steep with a few gentle curves."
+ },
+ {
+  "i": 90,
+  "start": 367.221,
+  "end": 372.891,
+  "text": "Figurines, helmets, busts, domes, and bottles or vases with rounded shoulders get the biggest win."
+ },
+ {
+  "i": 91,
+  "start": 373.071,
+  "end": 376.409,
+  "text": "The slicer saves time on the straight parts and spends it on the curves."
+ },
+ {
+  "i": 92,
+  "start": 376.589,
+  "end": 378.122,
+  "text": "One catch with vases."
+ },
+ {
+  "i": 93,
+  "start": 378.302,
+  "end": 383.651,
+  "text": "If you print them in vase mode, the height climbs in one smooth spiral, so this tool usually won't apply."
+ },
+ {
+  "i": 94,
+  "start": 383.831,
+  "end": 385.172,
+  "text": "Check the preview to be sure."
+ },
+ {
+  "i": 95,
+  "start": 385.352,
+  "end": 390.104,
+  "text": "On a box, a bracket or anything with straight walls and flat tops, it barely does anything."
+ },
+ {
+  "i": 96,
+  "start": 390.284,
+  "end": 394.072,
+  "text": "There are no gentle curves to fix, so you'll get about the same print as before."
+ },
+ {
+  "i": 97,
+  "start": 394.252,
+  "end": 396.195,
+  "text": "It won't hurt, but there's no reason to bother."
+ },
+ {
+  "i": 98,
+  "start": 396.375,
+  "end": 399.085,
+  "text": "It also can't fix a surface that's completely flat."
+ },
+ {
+  "i": 99,
+  "start": 399.265,
+  "end": 402.234,
+  "text": "A flat top sits at one height, so there's no slope to step."
+ },
+ {
+  "i": 100,
+  "start": 402.414,
+  "end": 407.04,
+  "text": "If a flat top looks rough, that's a job for ironing or better top layer settings."
+ },
+ {
+  "i": 101,
+  "start": 407.22,
+  "end": 409.022,
+  "text": "And it won't rescue a steep overhang."
+ },
+ {
+  "i": 102,
+  "start": 409.202,
+  "end": 414.816,
+  "text": "Thin layers can help a borderline one a little, but anything past about forty-five degrees still needs supports."
+ },
+ {
+  "i": 103,
+  "start": 414.996,
+  "end": 417.062,
+  "text": "One heads-up if you use tree supports."
+ },
+ {
+  "i": 104,
+  "start": 417.242,
+  "end": 422.186,
+  "text": "The organic style doesn't work with variable layers in PrusaSlicer, Bambu Studio or Orca."
+ },
+ {
+  "i": 105,
+  "start": 422.366,
+  "end": 427.698,
+  "text": "Pick another tree style, or let the slicer swap it for you, and don't be surprised if your supports look a little different."
+ },
+ {
+  "i": 106,
+  "start": 427.878,
+  "end": 429.383,
+  "text": "A few things can catch you out."
+ },
+ {
+  "i": 107,
+  "start": 429.563,
+  "end": 434.173,
+  "text": "Thin layers and thick layers can look slightly different, because the light catches them in different ways."
+ },
+ {
+  "i": 108,
+  "start": 434.353,
+  "end": 438.419,
+  "text": "On a shiny or silk filament, you might see a band where the layer height changes."
+ },
+ {
+  "i": 109,
+  "start": 438.599,
+  "end": 441.229,
+  "text": "Smoothing helps, and a matte filament hides it better."
+ },
+ {
+  "i": 110,
+  "start": 441.409,
+  "end": 447.02,
+  "text": "Thin layers also print quickly when the model is small, so the printer can come back around to the same spot very fast."
+ },
+ {
+  "i": 111,
+  "start": 447.2,
+  "end": 451.18,
+  "text": "If your cooling is weak, the top of a small dome can sag or look blobby."
+ },
+ {
+  "i": 112,
+  "start": 451.36,
+  "end": 456.613,
+  "text": "Most slicers have a minimum layer time setting that slows things down when that happens, so make sure it's on."
+ },
+ {
+  "i": 113,
+  "start": 456.793,
+  "end": 459.773,
+  "text": "Another easy trick is printing two or three copies at once."
+ },
+ {
+  "i": 114,
+  "start": 459.953,
+  "end": 464.158,
+  "text": "The nozzle has to travel between them, and that gives each one a little more time to cool."
+ },
+ {
+  "i": 115,
+  "start": 464.338,
+  "end": 469.682,
+  "text": "And if you're printing in several colors with a prime tower, every object on the plate needs the same layer heights."
+ },
+ {
+  "i": 116,
+  "start": 469.862,
+  "end": 473.437,
+  "text": "So for multicolor prints, adaptive works best on one model at a time."
+ },
+ {
+  "i": 117,
+  "start": 473.617,
+  "end": 476.094,
+  "text": "None of this is a reason to avoid adaptive layers."
+ },
+ {
+  "i": 118,
+  "start": 476.274,
+  "end": 479.983,
+  "text": "It's just worth checking your first print up close before you print a whole batch."
+ },
+ {
+  "i": 119,
+  "start": 480.163,
+  "end": 481.866,
+  "text": "Here's a quick way to see it for yourself."
+ },
+ {
+  "i": 120,
+  "start": 482.046,
+  "end": 485.988,
+  "text": "Grab a simple dome or half sphere, about four or five centimeters across."
+ },
+ {
+  "i": 121,
+  "start": 486.168,
+  "end": 490.658,
+  "text": "Slice it once at a fixed point two millimeter layer height, and once with adaptive turned on."
+ },
+ {
+  "i": 122,
+  "start": 490.838,
+  "end": 495.545,
+  "text": "Write down the print time for each, and keep it to one color so the prime tower doesn't get in the way."
+ },
+ {
+  "i": 123,
+  "start": 495.725,
+  "end": 500.352,
+  "text": "Print both, then hold them side by side under a lamp, so the light comes in from the side."
+ },
+ {
+  "i": 124,
+  "start": 500.532,
+  "end": 503.065,
+  "text": "The fixed layer one will show its rings near the top."
+ },
+ {
+  "i": 125,
+  "start": 503.245,
+  "end": 505.683,
+  "text": "The adaptive one should look noticeably smoother there."
+ },
+ {
+  "i": 126,
+  "start": 505.863,
+  "end": 511.025,
+  "text": "It'll take a bit longer than the point two print, but far less than printing the whole thing at point zero eight."
+ },
+ {
+  "i": 127,
+  "start": 511.205,
+  "end": 513.104,
+  "text": "So, back to the question from the start."
+ },
+ {
+  "i": 128,
+  "start": 513.284,
+  "end": 515.585,
+  "text": "Why not just print everything with thin layers?"
+ },
+ {
+  "i": 129,
+  "start": 515.765,
+  "end": 517.618,
+  "text": "Because most of your model doesn't need them."
+ },
+ {
+  "i": 130,
+  "start": 517.798,
+  "end": 521.775,
+  "text": "Straight walls already look smooth, and thin layers there just add hours."
+ },
+ {
+  "i": 131,
+  "start": 521.955,
+  "end": 526.217,
+  "text": "Adaptive layer height spends the extra time only where it changes how the print looks."
+ },
+ {
+  "i": 132,
+  "start": 526.397,
+  "end": 532.367,
+  "text": "There are still times when fine layers everywhere make sense, like a small miniature with detail on every surface."
+ },
+ {
+  "i": 133,
+  "start": 532.547,
+  "end": 537.572,
+  "text": "But for the usual model with a few curves, adaptive gets you most of the smooth look in much less time."
+ },
+ {
+  "i": 134,
+  "start": 537.752,
+  "end": 540.462,
+  "text": "Have you tried adaptive layers yet, and did you see a difference?"
+ },
+ {
+  "i": 135,
+  "start": 540.642,
+  "end": 541.712,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 136,
+  "start": 541.892,
+  "end": 549.025,
+  "text": "If this helped, give it a like, share it with someone whose domes look like contour maps, and subscribe for more of the simple science behind the stuff we print."
+ }
+]

@@ -1,0 +1,3100 @@
+{
+ "title": "The Washing Machine That Uses No Water",
+ "duration": 505.3,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 3.416,
+   "line": "There's a washing machine that cleans clothes without a single drop of water.",
+   "scene": "Washer tumbling clothes with no water; NO WATER badge",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -24,
+     "dur": 3
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 3.416,
+   "end": 5.735,
+   "line": "It's real, it's running right now, and the U.S.",
+   "scene": "Industrial steel CO2 cleaner running: REAL",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 2.2
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 5.735,
+   "end": 7.129,
+   "line": "Navy has tested it.",
+   "scene": "Navy anchor badge: U.S. NAVY TESTED",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 7.129,
+   "end": 12.084,
+   "line": "It fills the drum with carbon dioxide, the same gas you breathe out and the fizz in a can of soda.",
+   "scene": "CO2 molecule; you breathe out a cloud; soda can fizzes",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 3.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 12.084,
+   "end": 18.288,
+   "line": "It squeezes that gas so hard it turns into a liquid, washes the clothes in it, and then the clothes come out dry.",
+   "scene": "Three panels: SQUEEZE (piston) → LIQUID → DRY shirt",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 18.288,
+   "end": 20.345,
+   "line": "Think about your own laundry for a second.",
+   "scene": "You carries a laundry basket to the washer",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 20.345,
+   "end": 24.392,
+   "line": "A newer Energy Star washer uses about fourteen gallons of water a load.",
+   "scene": "One jug: 14 GAL, star water label",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 24.392,
+   "end": 29.773,
+   "line": "A standard one uses about twenty, and an old top-loader from a few decades back can go past forty.",
+   "scene": "Jugs 20 and 40 join the 14",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 29.773,
+   "end": 34.994,
+   "line": "Do a load most days and that's thousands of gallons a year, pumped in, heated and sent down the drain.",
+   "scene": "Jugs pile up: THOUSANDS OF GALLONS A YEAR; pump, heat, drain icons",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.55,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.05,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.55,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.6,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 34.994,
+   "end": 38.282,
+   "line": "People have been trying to get that number down to zero for years.",
+   "scene": "Gallon counter rolls toward GOAL: 0",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -18,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 38.282,
+   "end": 43.586,
+   "line": "We'll look at three very different ways they've tried it: liquid gas, plain air, and tiny plastic beads.",
+   "scene": "Three doors open: GAS, AIR, BEADS",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 43.586,
+   "end": 47.44,
+   "line": "We'll see who uses them, what they're good at, and where they fall short.",
+   "scene": "Three tags: WHO USES IT / GOOD AT / FALLS SHORT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4000000000000001,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.5,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 47.44,
+   "end": 49.858,
+   "line": "And at the end I'll answer the obvious question.",
+   "scene": "You thinks, big question mark",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 49.858,
+   "end": 53.21,
+   "line": "If this works, why isn't one sitting in your laundry room?",
+   "scene": "Empty dashed spot in the laundry room: ?",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 53.21,
+   "end": 55.473,
+   "line": "First, a myth that trips a lot of people up.",
+   "scene": "Chapter 1: DRY CLEANING ISN'T DRY",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 55.473,
+   "end": 59.084,
+   "line": "You'd think dry cleaning means cleaning without liquid. It doesn't.",
+   "scene": "Suit on a hanger: DRY = NO LIQUID? then NOPE stamp",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 59.084,
+   "end": 61.814,
+   "line": "Your suit goes into a machine and gets soaked in liquid.",
+   "scene": "Suit dunked into a tank of liquid",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 61.814,
+   "end": 63.576,
+   "line": "That liquid just isn't water.",
+   "scene": "Tank label NOT WATER with crossed-out drop",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 63.576,
+   "end": 67.814,
+   "line": "Back in the 1800s, cleaners used things like gasoline, which could catch fire.",
+   "scene": "1800s: gas can catches fire",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 67.814,
+   "end": 74.531,
+   "line": "By around the 1930s and '40s, the industry had mostly switched to a chemical called perchloroethylene, or perc for short.",
+   "scene": "PERC barrel, timeline 1930s-40s",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 74.531,
+   "end": 78.324,
+   "line": "Perc is great on grease and it doesn't burn, which beats gasoline by a mile.",
+   "scene": "Perc wipes grease; flame crossed out",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 78.324,
+   "end": 80.659,
+   "line": "The trouble is what it does to people and the air.",
+   "scene": "Warning sign, worried you, smog cloud",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 0.6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 80.659,
+   "end": 87.098,
+   "line": "California listed perc as a toxic chemical in 1991 and phased it out of dry cleaning by 2023.",
+   "scene": "Timeline: CALIFORNIA 1991 TOXIC → 2023 PHASED OUT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 4.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 87.098,
+   "end": 90.053,
+   "line": "So in dry cleaning, \"dry\" has always just meant no water.",
+   "scene": "Dictionary card: DRY = NO WATER",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 90.053,
+   "end": 95.716,
+   "line": "That raises a good question. If clothes can be cleaned in a liquid that isn't water, what would the safest one be?",
+   "scene": "Beakers with ?: which liquid is safest?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.7999999999999998,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c12",
+   "start": 95.716,
+   "end": 100.672,
+   "line": "Ideally something cheap that floats away when you're done, and you're breathing a little of it out right now.",
+   "scene": "Checklist CHEAP / FLOATS AWAY; you breathes out CO2",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 3.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 100.672,
+   "end": 102.798,
+   "line": "Carbon dioxide is normally a gas.",
+   "scene": "Chapter 2: TURNING GAS INTO A LIQUID",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 102.798,
+   "end": 104.012,
+   "line": "You can't pour it.",
+   "scene": "You tips a bottle; gas floats up, nothing pours",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 104.012,
+   "end": 107.537,
+   "line": "If you've ever seen dry ice, that's carbon dioxide frozen solid.",
+   "scene": "Dry ice block, fog: FROZEN CO2",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -24,
+     "dur": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 107.537,
+   "end": 112.228,
+   "line": "Leave it out on the counter and it turns straight into a gas without ever melting into a puddle.",
+   "scene": "Dry ice shrinks to gas; NO PUDDLE",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -24,
+     "dur": 4
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 112.228,
+   "end": 115.861,
+   "line": "At normal air pressure, carbon dioxide simply can't be a liquid.",
+   "scene": "SOLID jumps over LIQUID (X) to GAS at normal air pressure",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "hit",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 115.861,
+   "end": 119.836,
+   "line": "But squeeze it hard enough and it turns into a liquid, even at room temperature.",
+   "scene": "Piston squeezes CO2 gas into liquid: ROOM TEMP",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -16,
+     "dur": 2.5
+    },
+    {
+     "at": 2.8,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 119.836,
+   "end": 123.334,
+   "line": "Machines from a company called Tersus Solutions do exactly that.",
+   "scene": "Big steel cleaner: TERSUS SOLUTIONS",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 3
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 123.334,
+   "end": 126.362,
+   "line": "You load the clothes into a thick steel drum and seal it shut.",
+   "scene": "You loads clothes; door seals",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "kick",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 126.362,
+   "end": 132.256,
+   "line": "The machine pumps in carbon dioxide and builds the pressure up to around nine hundred and fifty pounds per square inch.",
+   "scene": "Gauge climbs to 950 PSI",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3.5
+    },
+    {
+     "at": 4.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 132.256,
+   "end": 134.934,
+   "line": "A car tire sits at about thirty-five, so that's a lot.",
+   "scene": "Tire gauge 35 vs big gauge 950",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 134.934,
+   "end": 140.988,
+   "line": "At that pressure the gas becomes a liquid, and the drum gently tumbles the clothes in it, a lot like a normal washer.",
+   "scene": "Porthole close-up: liquid fills, clothes tumble gently",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "d12",
+   "start": 140.988,
+   "end": 146.731,
+   "line": "Liquid CO2 is very thin, so it slips into the tiny pores of technical fabrics and carries the grime out.",
+   "scene": "Magnified fabric pores; liquid flushes grime out",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d13",
+   "start": 146.731,
+   "end": 150.055,
+   "line": "It all runs close to room temperature, so there's no water to heat.",
+   "scene": "Heater crossed out: NO WATER TO HEAT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d14",
+   "start": 150.055,
+   "end": 152.771,
+   "line": "When the cycle ends, the machine lets the pressure drop.",
+   "scene": "Gauge needle drops to zero",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d15",
+   "start": 152.771,
+   "end": 158.266,
+   "line": "The liquid turns back into gas and leaves the fabric, and the clothes come out dry, with no dryer needed.",
+   "scene": "Liquid flashes to gas; shirt lifted out DRY",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 3.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "d16",
+   "start": 158.266,
+   "end": 160.67,
+   "line": "A cycle takes about twenty to thirty minutes.",
+   "scene": "Stopwatch: 20-30 MIN",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -20,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d17",
+   "start": 160.67,
+   "end": 162.573,
+   "line": "The gas doesn't go out a vent, either.",
+   "scene": "Roof vent crossed out",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "d18",
+   "start": 162.573,
+   "end": 164.339,
+   "line": "It's caught, cleaned and used again.",
+   "scene": "Loop: CAUGHT → CLEANED → USED AGAIN around a tank",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d19",
+   "start": 164.339,
+   "end": 170.503,
+   "line": "One site in Europe says it reuses about ninety-eight percent of its CO2 each time, though that's the company's own number.",
+   "scene": "98% bar fills; COMPANY'S NUMBER note",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "counter",
+     "gain": -18,
+     "dur": 2
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d20",
+   "start": 170.503,
+   "end": 175.216,
+   "line": "So the science checks out. The real question is who's paying for a machine like this.",
+   "scene": "SCIENCE ✓, then WHO PAYS? with coins",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 175.216,
+   "end": 178.875,
+   "line": "Mostly people with gear that's hard to clean and expensive to replace.",
+   "scene": "Chapter 3: WHO'S USING IT; HARD TO CLEAN, $$$",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 178.875,
+   "end": 185.637,
+   "line": "The U.S. Navy tested it at Port Hueneme in California, in a project funded by the California Energy Commission.",
+   "scene": "Navy anchor + map pin PORT HUENEME, CA + CEC pill",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 185.637,
+   "end": 191.479,
+   "line": "They reported saving about a hundred and seventeen gallons of water for every hundred and fifty pounds of laundry.",
+   "scene": "150 LB laundry on a scale; 117 GALLONS SAVED jugs",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.7,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.5999999999999996,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 191.479,
+   "end": 193.362,
+   "line": "Firefighters are another good fit.",
+   "scene": "Firefighter coat + helmet",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 193.362,
+   "end": 200.504,
+   "line": "Their turnout gear, the heavy coat and pants they wear into a fire, soaks up smoke and soot, and you don't want that stuff sitting against your skin.",
+   "scene": "Smoke and soot soak the coat; you recoils",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "wind",
+     "gain": -22,
+     "dur": 3
+    },
+    {
+     "at": 5,
+     "name": "hit",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 200.504,
+   "end": 204.535,
+   "line": "A gear company in California has put in a CO2 system just for cleaning it.",
+   "scene": "Coat goes into the CO2 cleaner: CALIFORNIA GEAR COMPANY",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 204.535,
+   "end": 206.018,
+   "line": "Then there's outdoor clothing.",
+   "scene": "Hiking jacket on a mountain: OUTDOOR CLOTHING",
+   "set": "sky",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -22,
+     "dur": 1.5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 206.018,
+   "end": 216.027,
+   "line": "Patagonia invested in the company back in 2014, and today Tersus cleans used jackets from brands like Patagonia, The North Face and Arc'teryx so they can be resold secondhand.",
+   "scene": "Used jackets roll through CO2 cleaner onto a RESALE rack; 2014",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 8,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 216.027,
+   "end": 221.661,
+   "line": "Waterproof jackets don't love hot water and a tumble dryer, so the gentle CO2 wash makes sense for them.",
+   "scene": "Jacket avoids hot water + dryer, smiles at CO2",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 0.5
+    },
+    {
+     "at": 4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 221.661,
+   "end": 224.121,
+   "line": "So waterless washing is real and it's working.",
+   "scene": "REAL ✓ WORKING ✓",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e11",
+   "start": 224.121,
+   "end": 226.635,
+   "line": "It just isn't in anyone's house.",
+   "scene": "Your laundry room: NOT HERE",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e12",
+   "start": 226.635,
+   "end": 233.41,
+   "line": "Stick around, though, because the next machine was built for homes, and a big electronics company sold it in stores twenty years ago.",
+   "scene": "Re-hook: box labeled 2006 with ?, BUILT FOR HOMES",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3
+    },
+    {
+     "at": 5,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 233.41,
+   "end": 237.931,
+   "line": "In March 2006, Sanyo put a washer on sale in Japan called the Aqua.",
+   "scene": "Chapter 4: WASHING WITH AIR; MARCH 2006 · JAPAN · SANYO AQUA",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 237.931,
+   "end": 241.956,
+   "line": "It looked like a normal front-loader, and for most loads it used water like one.",
+   "scene": "Front-loader washing with water",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 241.956,
+   "end": 247.389,
+   "line": "But it had a second mode called Air Wash, and Sanyo said it was the first home drum washer to clean with air.",
+   "scene": "Panel zoom: AIR WASH button; FIRST",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 247.389,
+   "end": 252.167,
+   "line": "The machine made ozone, which is a form of oxygen with three atoms instead of the usual two.",
+   "scene": "O2 + one more O = O3 OZONE",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 252.167,
+   "end": 257.044,
+   "line": "You've probably smelled it, because that sharp, clean smell after a lightning storm is partly ozone.",
+   "scene": "Lightning storm; you sniffs the clean smell",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "thunder",
+     "gain": -16,
+     "dur": 3
+    },
+    {
+     "at": 2.8,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 257.044,
+   "end": 260.951,
+   "line": "High up in the sky, a layer of it blocks a lot of the sun's ultraviolet light.",
+   "scene": "Ozone layer high up blocks UV rays from the sun",
+   "set": "sky",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 260.951,
+   "end": 266.316,
+   "line": "Down at ground level, though, it irritates your lungs, so it's not something you want floating around your laundry room.",
+   "scene": "Ground level: you coughs; IRRITATES LUNGS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 0.6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 266.316,
+   "end": 270.872,
+   "line": "Ozone reacts with a lot of things, including germs and the molecules that make clothes smell.",
+   "scene": "Ozone hits germs and smell molecules, they pop",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 270.872,
+   "end": 276.3,
+   "line": "The Aqua sprayed ozone-filled air onto the clothes in the drum, and in about half an hour they came out fresh.",
+   "scene": "Ozone air swirls into the drum; 30 MIN; FRESH",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "wind",
+     "gain": -20,
+     "dur": 4
+    },
+    {
+     "at": 4.4,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "f10",
+   "start": 276.3,
+   "end": 277.503,
+   "line": "No water at all.",
+   "scene": "Big crossed-out drop: NO WATER AT ALL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f11",
+   "start": 277.503,
+   "end": 284.802,
+   "line": "It had a water-saving trick for regular washes too. It kept the final rinse water and cleaned it with tiny ozone bubbles so it could be used again.",
+   "scene": "Rinse water saved in a tank, ozone bubbles, arrow back: REUSED",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "blip",
+     "gain": -16
+    },
+    {
+     "at": 6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f12",
+   "start": 284.802,
+   "end": 288.365,
+   "line": "Air can freshen a shirt, but it doesn't wash dirt out the way water does.",
+   "scene": "Muddy shirt: AIR ✗ stain stays, WATER ✓ clean",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 0.5
+    },
+    {
+     "at": 2.8,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f13",
+   "start": 288.365,
+   "end": 294.567,
+   "line": "Sanyo pitched Air Wash for odors and germs, which makes sense for things you'd rather not soak, like a jacket or a pillow.",
+   "scene": "ODORS ✓ GERMS ✓; jacket and pillow",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.7999999999999998,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f14",
+   "start": 294.567,
+   "end": 296.641,
+   "line": "Sanyo was later bought by Panasonic.",
+   "scene": "SANYO → PANASONIC",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f15",
+   "start": 296.641,
+   "end": 301.96,
+   "line": "Our last idea isn't completely waterless, but it gets surprisingly close, and it uses beads.",
+   "scene": "Tease: beads pour out of a cup",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 301.96,
+   "end": 305.977,
+   "line": "A British company called Xeros grew out of research at the University of Leeds.",
+   "scene": "Chapter 5: A LITTLE WATER AND A LOT OF BEADS; XEROS · UNIVERSITY OF LEEDS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 305.977,
+   "end": 309.536,
+   "line": "Its idea was to replace most of the water with small plastic beads.",
+   "scene": "Scale: water jugs swapped for a bag of beads",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 309.536,
+   "end": 313.287,
+   "line": "The machine adds the beads to the drum with just a little water and detergent.",
+   "scene": "Drum: beads, a little water, detergent drops in",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 313.287,
+   "end": 316.932,
+   "line": "As the drum turns, the beads tumble through the clothes and pull dirt off them.",
+   "scene": "Close: beads tumble through a shirt, dirt flies off",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 316.932,
+   "end": 321.884,
+   "line": "The water mostly acts as a lubricant so everything slides around, and the beads do the scrubbing.",
+   "scene": "Cutaway: water = SLIDE, beads = SCRUB",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 321.884,
+   "end": 326.924,
+   "line": "At the end, the beads drop out through holes in the drum into a holding tank so they can be used again.",
+   "scene": "Beads drop through drum holes into a holding tank",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 326.924,
+   "end": 332.234,
+   "line": "Xeros said this cut water use by about seventy percent, and some early reports claimed even more.",
+   "scene": "Bars: normal water 100 vs Xeros ~30: ABOUT 70% LESS",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "counter",
+     "gain": -18,
+     "dur": 2
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 332.234,
+   "end": 334.705,
+   "line": "The first machines went to businesses like hotels.",
+   "scene": "Hotel with machines",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 334.705,
+   "end": 340.218,
+   "line": "In 2018, a Xeros home washer won a Best of CES award at the big tech show in Las Vegas.",
+   "scene": "Trophy: BEST OF CES 2018 · LAS VEGAS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 340.218,
+   "end": 344.108,
+   "line": "As far as I could find, though, it never became something you can pick up at a store.",
+   "scene": "Store shelf with an empty spot ?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 344.108,
+   "end": 345.755,
+   "line": "The company changed direction.",
+   "scene": "Road sign turns: NEW DIRECTION",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 345.755,
+   "end": 352.224,
+   "line": "These days it mostly licenses its ideas to other manufacturers, and its best-known product is a filter called XFiltra.",
+   "scene": "License doc → manufacturers; XFILTRA filter",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g13",
+   "start": 352.224,
+   "end": 358.872,
+   "line": "It catches the tiny plastic fibers that shed from clothes in the wash, and the company says it traps more than ninety percent of them.",
+   "scene": "Filter catches plastic fibers: 90%+",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "counter",
+     "gain": -18,
+     "dur": 2
+    },
+    {
+     "at": 4.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g14",
+   "start": 358.872,
+   "end": 363.573,
+   "line": "That's a different problem, but a real one, since those fibers end up in rivers and oceans.",
+   "scene": "Fibers float into a river with fish",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g15",
+   "start": 363.573,
+   "end": 368.743,
+   "line": "So that's three ideas, and every one of them works. Which makes you wonder what's holding them back.",
+   "scene": "GAS / AIR / BEADS cards with checks; then what holds them back?",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "riser",
+     "gain": -16,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 368.743,
+   "end": 371.203,
+   "line": "For liquid CO2, the big hurdle is pressure.",
+   "scene": "Chapter 6: THE CATCH; gauge in the red",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 371.203,
+   "end": 379.134,
+   "line": "A drum that holds nine hundred fifty psi has to be built like a pressure tank, with thick steel, strong seals and safety systems in case something fails.",
+   "scene": "Steel cleaner: THICK STEEL, SEALS, SAFETY VALVE tags",
+   "set": "plant",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 5.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 379.134,
+   "end": 380.833,
+   "line": "That's heavy and it's expensive.",
+   "scene": "Machine on a scale, price tag $$$",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 380.833,
+   "end": 385.226,
+   "line": "NIOSH, the U.S. workplace safety agency, lists the downsides plainly.",
+   "scene": "Clipboard: NIOSH · U.S. WORKPLACE SAFETY AGENCY",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 385.226,
+   "end": 392.515,
+   "line": "There are safety hazards, the machines cost a lot, dirt can settle back onto the clothes, and it has trouble with protein stains like blood and sweat.",
+   "scene": "Checklist ticks: SAFETY HAZARDS, COSTS A LOT, DIRT SETTLES BACK, PROTEIN STAINS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 2.8,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 4.6,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 392.515,
+   "end": 398.292,
+   "line": "Carbon dioxide is also a greenhouse gas, but these machines recapture most of it, so very little gets out.",
+   "scene": "CO2 is a greenhouse gas; machine catches it back into a tank",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 4.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 398.292,
+   "end": 402.276,
+   "line": "Air washing has a simpler catch. It freshens clothes but doesn't scrub them.",
+   "scene": "Air over a shirt: FRESH ✓ SCRUB ✗",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -22,
+     "dur": 2
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 3.2,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 0.5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 402.276,
+   "end": 409.59,
+   "line": "And the beads still need some water, plus a system to collect them, and some critics asked whether making all that plastic was worth the water saved.",
+   "scene": "Beads + water + collector; critic asks WORTH IT? about plastic",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 409.59,
+   "end": 412.12,
+   "line": "Meanwhile, regular washers kept getting better.",
+   "scene": "Regular washer gets an upgrade sparkle",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 412.12,
+   "end": 418.063,
+   "line": "A modern Energy Star washer uses about fourteen gallons a load, compared with about twenty for a standard one.",
+   "scene": "Jugs: STANDARD 20 vs ENERGY STAR 14",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 418.063,
+   "end": 419.311,
+   "line": "That isn't zero.",
+   "scene": "14 ≠ 0",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h12",
+   "start": 419.311,
+   "end": 425.868,
+   "line": "But it's cheap, it hooks up to plumbing you already have, and it handles grass stains and a muddy dog towel without any fuss.",
+   "scene": "Washer thumbs up: CHEAP, YOUR PLUMBING, grass + muddy dog towel come out clean",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 5,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 425.868,
+   "end": 428.093,
+   "line": "You can't buy a CO2 washer for your house.",
+   "scene": "Chapter 7: TRY THIS AT HOME; house with CO2 cleaner crossed",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 428.093,
+   "end": 429.751,
+   "line": "You can borrow the ideas, though.",
+   "scene": "You grabs a lightbulb idea",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 429.751,
+   "end": 434.884,
+   "line": "Pick cold water when you can, since most of the energy a washer uses goes into heating water.",
+   "scene": "Dial turned to COLD; heating flame crossed",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 434.884,
+   "end": 439.257,
+   "line": "If something only smells a bit stale, hang it outside in fresh air for a few hours.",
+   "scene": "Jacket on a clothesline in the breeze",
+   "set": "garden",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -22,
+     "dur": 4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 439.257,
+   "end": 442.257,
+   "line": "That's basically a homemade air wash, minus the ozone.",
+   "scene": "HOMEMADE AIR WASH, minus ozone",
+   "set": "garden",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 442.257,
+   "end": 449.842,
+   "line": "When it's time for a new washer, look for the Energy Star label and check its water rating, because some models get down to about seven gallons a load.",
+   "scene": "Washer water label: 7 GAL, magnifier",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 5,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 449.842,
+   "end": 458.125,
+   "line": "And if you buy a used jacket from one of the big outdoor brands' resale programs, there's a chance it was already cleaned in liquid CO2 before it reached you.",
+   "scene": "Secondhand jacket with tiny tag: CO2 CLEANED",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j01",
+   "start": 458.125,
+   "end": 460.048,
+   "line": "So, back to the question from the start.",
+   "scene": "Back to the question: ? with a rewind arrow",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j02",
+   "start": 460.048,
+   "end": 462.586,
+   "line": "Why isn't a waterless washer in your laundry room?",
+   "scene": "Empty dashed spot again",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "j03",
+   "start": 462.586,
+   "end": 467.641,
+   "line": "The best one we have, liquid CO2, needs a steel drum rated for about nine hundred fifty psi.",
+   "scene": "Steel cleaner with 950 PSI gauge",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j04",
+   "start": 467.641,
+   "end": 470.38,
+   "line": "That's fine for the Navy or a big resale warehouse.",
+   "scene": "NAVY ✓ RESALE WAREHOUSE ✓",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j05",
+   "start": 470.38,
+   "end": 473.382,
+   "line": "For a house, it's too heavy and too costly, at least for now.",
+   "scene": "Cleaner too big for the laundry room door; price tag",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "j06",
+   "start": 473.382,
+   "end": 477.652,
+   "line": "Air can freshen clothes but can't really wash them, and beads still need a little water.",
+   "scene": "AIR: freshen ✓ wash ✗; BEADS: still a little water",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.7999999999999998,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.1999999999999997,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j07",
+   "start": 477.652,
+   "end": 481.132,
+   "line": "So for everyday messes, water is still the best all-around cleaner.",
+   "scene": "Water drop gets a crown on the washer: BEST ALL-AROUND",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "j08",
+   "start": 481.132,
+   "end": 488.082,
+   "line": "What's interesting is where waterless washing has found its place: on gear that's expensive, delicate or dangerous to clean the old way.",
+   "scene": "Gear cards: EXPENSIVE, DELICATE, DANGEROUS",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j09",
+   "start": 488.082,
+   "end": 494.081,
+   "line": "New tech often starts like that. It shows up first where it's worth the price, and sometimes it gets cheaper later.",
+   "scene": "Price line falls over time: FIRST WHERE IT'S WORTH IT → CHEAPER LATER?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 5.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k01",
+   "start": 494.081,
+   "end": 498.624,
+   "line": "Would you put a pressurized CO2 washer in your house if it cost the same as a regular one?",
+   "scene": "You leans on a CO2 cleaner in a laundry room, shrugs: WOULD YOU?",
+   "set": "laundry",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 498.624,
+   "end": 499.976,
+   "line": "Tell me in the comments.",
+   "scene": "Comment bubble",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 499.976,
+   "end": 505.3,
+   "line": "And if you like finding out how everyday stuff really works, subscribe, because there's plenty more coming.",
+   "scene": "Subscribe button + bell + little washer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 18.288,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 18.288,
+   "end": 53.21,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 53.21,
+   "end": 100.672,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 100.672,
+   "end": 175.216,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 175.216,
+   "end": 233.41,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 233.41,
+   "end": 301.96,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 301.96,
+   "end": 368.743,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 368.743,
+   "end": 425.868,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 425.868,
+   "end": 458.125,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 458.125,
+   "end": 494.081,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 494.081,
+   "end": 505.3,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

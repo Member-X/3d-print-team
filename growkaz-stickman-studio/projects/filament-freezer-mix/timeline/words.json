@@ -1,0 +1,935 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.106
+  },
+  {
+   "word": "part",
+   "start": 0.115,
+   "end": 0.328
+  },
+  {
+   "word": "that's",
+   "start": 0.346,
+   "end": 0.629
+  },
+  {
+   "word": "fine",
+   "start": 0.654,
+   "end": 0.866
+  },
+  {
+   "word": "in",
+   "start": 0.884,
+   "end": 1.026
+  },
+  {
+   "word": "July",
+   "start": 1.038,
+   "end": 1.251
+  },
+  {
+   "word": "can",
+   "start": 1.269,
+   "end": 1.446
+  },
+  {
+   "word": "crack",
+   "start": 1.461,
+   "end": 1.709
+  },
+  {
+   "word": "on",
+   "start": 1.731,
+   "end": 1.872
+  },
+  {
+   "word": "a",
+   "start": 1.884,
+   "end": 1.99
+  },
+  {
+   "word": "cold",
+   "start": 2.0,
+   "end": 2.212
+  },
+  {
+   "word": "morning.",
+   "start": 2.23,
+   "end": 2.584
+  },
+  {
+   "word": "Here's",
+   "start": 2.795,
+   "end": 3.061
+  },
+  {
+   "word": "a",
+   "start": 3.084,
+   "end": 3.184
+  },
+  {
+   "word": "quick",
+   "start": 3.193,
+   "end": 3.426
+  },
+  {
+   "word": "screening",
+   "start": 3.446,
+   "end": 3.812
+  },
+  {
+   "word": "check.",
+   "start": 3.844,
+   "end": 4.11
+  },
+  {
+   "word": "Cold",
+   "start": 4.313,
+   "end": 4.548
+  },
+  {
+   "word": "can",
+   "start": 4.568,
+   "end": 4.764
+  },
+  {
+   "word": "make",
+   "start": 4.781,
+   "end": 5.016
+  },
+  {
+   "word": "printed",
+   "start": 5.036,
+   "end": 5.389
+  },
+  {
+   "word": "plastics",
+   "start": 5.419,
+   "end": 5.811
+  },
+  {
+   "word": "more",
+   "start": 5.845,
+   "end": 6.08
+  },
+  {
+   "word": "brittle.",
+   "start": 6.1,
+   "end": 6.492
+  },
+  {
+   "word": "Standard",
+   "start": 6.706,
+   "end": 7.075
+  },
+  {
+   "word": "PLA",
+   "start": 7.107,
+   "end": 7.291
+  },
+  {
+   "word": "has",
+   "start": 7.307,
+   "end": 7.491
+  },
+  {
+   "word": "little",
+   "start": 7.507,
+   "end": 7.802
+  },
+  {
+   "word": "give,",
+   "start": 7.828,
+   "end": 8.086
+  },
+  {
+   "word": "so",
+   "start": 8.108,
+   "end": 8.256
+  },
+  {
+   "word": "I'd",
+   "start": 8.269,
+   "end": 8.453
+  },
+  {
+   "word": "watch",
+   "start": 8.469,
+   "end": 8.727
+  },
+  {
+   "word": "it",
+   "start": 8.749,
+   "end": 8.897
+  },
+  {
+   "word": "when",
+   "start": 8.91,
+   "end": 9.131
+  },
+  {
+   "word": "the",
+   "start": 9.15,
+   "end": 9.334
+  },
+  {
+   "word": "part",
+   "start": 9.35,
+   "end": 9.572
+  },
+  {
+   "word": "takes",
+   "start": 9.591,
+   "end": 9.849
+  },
+  {
+   "word": "a",
+   "start": 9.871,
+   "end": 9.982
+  },
+  {
+   "word": "knock.",
+   "start": 9.991,
+   "end": 10.286
+  },
+  {
+   "word": "Water",
+   "start": 10.492,
+   "end": 10.799
+  },
+  {
+   "word": "can",
+   "start": 10.825,
+   "end": 11.045
+  },
+  {
+   "word": "also",
+   "start": 11.064,
+   "end": 11.327
+  },
+  {
+   "word": "seep",
+   "start": 11.349,
+   "end": 11.612
+  },
+  {
+   "word": "into",
+   "start": 11.635,
+   "end": 11.898
+  },
+  {
+   "word": "gaps",
+   "start": 11.921,
+   "end": 12.184
+  },
+  {
+   "word": "and",
+   "start": 12.207,
+   "end": 12.426
+  },
+  {
+   "word": "hollow",
+   "start": 12.445,
+   "end": 12.795
+  },
+  {
+   "word": "parts.",
+   "start": 12.826,
+   "end": 13.177
+  },
+  {
+   "word": "If",
+   "start": 13.387,
+   "end": 13.539
+  },
+  {
+   "word": "it's",
+   "start": 13.552,
+   "end": 13.779
+  },
+  {
+   "word": "trapped",
+   "start": 13.799,
+   "end": 14.14
+  },
+  {
+   "word": "and",
+   "start": 14.169,
+   "end": 14.359
+  },
+  {
+   "word": "freezes,",
+   "start": 14.375,
+   "end": 14.754
+  },
+  {
+   "word": "it",
+   "start": 14.787,
+   "end": 14.939
+  },
+  {
+   "word": "expands",
+   "start": 14.952,
+   "end": 15.293
+  },
+  {
+   "word": "and",
+   "start": 15.323,
+   "end": 15.512
+  },
+  {
+   "word": "may",
+   "start": 15.528,
+   "end": 15.718
+  },
+  {
+   "word": "crack",
+   "start": 15.734,
+   "end": 16.0
+  },
+  {
+   "word": "the",
+   "start": 16.023,
+   "end": 16.212
+  },
+  {
+   "word": "print.",
+   "start": 16.229,
+   "end": 16.532
+  },
+  {
+   "word": "Give",
+   "start": 16.738,
+   "end": 17.012
+  },
+  {
+   "word": "planters",
+   "start": 17.036,
+   "end": 17.493
+  },
+  {
+   "word": "clear",
+   "start": 17.533,
+   "end": 17.853
+  },
+  {
+   "word": "drain",
+   "start": 17.881,
+   "end": 18.201
+  },
+  {
+   "word": "holes.",
+   "start": 18.229,
+   "end": 18.594
+  },
+  {
+   "word": "Thicker",
+   "start": 18.806,
+   "end": 19.139
+  },
+  {
+   "word": "walls",
+   "start": 19.168,
+   "end": 19.427
+  },
+  {
+   "word": "or",
+   "start": 19.45,
+   "end": 19.598
+  },
+  {
+   "word": "sealant",
+   "start": 19.611,
+   "end": 19.944
+  },
+  {
+   "word": "can",
+   "start": 19.973,
+   "end": 20.158
+  },
+  {
+   "word": "reduce",
+   "start": 20.174,
+   "end": 20.47
+  },
+  {
+   "word": "leaks,",
+   "start": 20.496,
+   "end": 20.792
+  },
+  {
+   "word": "but",
+   "start": 20.818,
+   "end": 21.003
+  },
+  {
+   "word": "they",
+   "start": 21.019,
+   "end": 21.241
+  },
+  {
+   "word": "don't",
+   "start": 21.261,
+   "end": 21.52
+  },
+  {
+   "word": "guarantee",
+   "start": 21.542,
+   "end": 21.95
+  },
+  {
+   "word": "protection",
+   "start": 21.985,
+   "end": 22.429
+  },
+  {
+   "word": "from",
+   "start": 22.468,
+   "end": 22.69
+  },
+  {
+   "word": "freezing.",
+   "start": 22.709,
+   "end": 23.117
+  },
+  {
+   "word": "Check",
+   "start": 23.332,
+   "end": 23.591
+  },
+  {
+   "word": "your",
+   "start": 23.614,
+   "end": 23.836
+  },
+  {
+   "word": "spool's",
+   "start": 23.855,
+   "end": 24.188
+  },
+  {
+   "word": "cold-test",
+   "start": 24.217,
+   "end": 24.624
+  },
+  {
+   "word": "data",
+   "start": 24.659,
+   "end": 24.881
+  },
+  {
+   "word": "if",
+   "start": 24.901,
+   "end": 25.049
+  },
+  {
+   "word": "the",
+   "start": 25.062,
+   "end": 25.247
+  },
+  {
+   "word": "maker",
+   "start": 25.263,
+   "end": 25.522
+  },
+  {
+   "word": "publishes",
+   "start": 25.544,
+   "end": 25.951
+  },
+  {
+   "word": "any.",
+   "start": 25.987,
+   "end": 26.209
+  },
+  {
+   "word": "Then",
+   "start": 26.408,
+   "end": 26.676
+  },
+  {
+   "word": "print",
+   "start": 26.699,
+   "end": 27.011
+  },
+  {
+   "word": "matching",
+   "start": 27.038,
+   "end": 27.484
+  },
+  {
+   "word": "samples.",
+   "start": 27.523,
+   "end": 27.969
+  },
+  {
+   "word": "Keep",
+   "start": 28.188,
+   "end": 28.43
+  },
+  {
+   "word": "one",
+   "start": 28.451,
+   "end": 28.653
+  },
+  {
+   "word": "at",
+   "start": 28.671,
+   "end": 28.832
+  },
+  {
+   "word": "room",
+   "start": 28.846,
+   "end": 29.088
+  },
+  {
+   "word": "temperature,",
+   "start": 29.109,
+   "end": 29.674
+  },
+  {
+   "word": "and",
+   "start": 29.724,
+   "end": 29.925
+  },
+  {
+   "word": "freeze",
+   "start": 29.943,
+   "end": 30.266
+  },
+  {
+   "word": "the",
+   "start": 30.294,
+   "end": 30.496
+  },
+  {
+   "word": "other",
+   "start": 30.513,
+   "end": 30.796
+  },
+  {
+   "word": "overnight,",
+   "start": 30.82,
+   "end": 31.305
+  },
+  {
+   "word": "near",
+   "start": 31.347,
+   "end": 31.589
+  },
+  {
+   "word": "zero",
+   "start": 31.61,
+   "end": 31.852
+  },
+  {
+   "word": "degrees",
+   "start": 31.873,
+   "end": 32.237
+  },
+  {
+   "word": "Fahrenheit,",
+   "start": 32.268,
+   "end": 32.793
+  },
+  {
+   "word": "minus",
+   "start": 32.838,
+   "end": 33.121
+  },
+  {
+   "word": "eighteen",
+   "start": 33.146,
+   "end": 33.549
+  },
+  {
+   "word": "Celsius.",
+   "start": 33.584,
+   "end": 33.988
+  },
+  {
+   "word": "Wearing",
+   "start": 34.203,
+   "end": 34.577
+  },
+  {
+   "word": "safety",
+   "start": 34.609,
+   "end": 34.941
+  },
+  {
+   "word": "glasses,",
+   "start": 34.97,
+   "end": 35.385
+  },
+  {
+   "word": "give",
+   "start": 35.421,
+   "end": 35.67
+  },
+  {
+   "word": "both",
+   "start": 35.692,
+   "end": 35.941
+  },
+  {
+   "word": "a",
+   "start": 35.963,
+   "end": 36.087
+  },
+  {
+   "word": "similar",
+   "start": 36.098,
+   "end": 36.471
+  },
+  {
+   "word": "light",
+   "start": 36.504,
+   "end": 36.794
+  },
+  {
+   "word": "knock",
+   "start": 36.82,
+   "end": 37.11
+  },
+  {
+   "word": "while",
+   "start": 37.136,
+   "end": 37.426
+  },
+  {
+   "word": "the",
+   "start": 37.451,
+   "end": 37.659
+  },
+  {
+   "word": "cold",
+   "start": 37.677,
+   "end": 37.926
+  },
+  {
+   "word": "one's",
+   "start": 37.948,
+   "end": 38.238
+  },
+  {
+   "word": "still",
+   "start": 38.263,
+   "end": 38.554
+  },
+  {
+   "word": "cold.",
+   "start": 38.579,
+   "end": 38.87
+  },
+  {
+   "word": "This",
+   "start": 39.075,
+   "end": 39.303
+  },
+  {
+   "word": "can",
+   "start": 39.323,
+   "end": 39.514
+  },
+  {
+   "word": "reveal",
+   "start": 39.53,
+   "end": 39.835
+  },
+  {
+   "word": "problems,",
+   "start": 39.861,
+   "end": 40.28
+  },
+  {
+   "word": "but",
+   "start": 40.317,
+   "end": 40.507
+  },
+  {
+   "word": "it",
+   "start": 40.524,
+   "end": 40.676
+  },
+  {
+   "word": "won't",
+   "start": 40.689,
+   "end": 40.956
+  },
+  {
+   "word": "prove",
+   "start": 40.979,
+   "end": 41.246
+  },
+  {
+   "word": "winter",
+   "start": 41.269,
+   "end": 41.573
+  },
+  {
+   "word": "durability.",
+   "start": 41.6,
+   "end": 42.095
+  },
+  {
+   "word": "Better",
+   "start": 42.318,
+   "end": 42.642
+  },
+  {
+   "word": "yet,",
+   "start": 42.671,
+   "end": 42.914
+  },
+  {
+   "word": "leave",
+   "start": 42.935,
+   "end": 43.219
+  },
+  {
+   "word": "one",
+   "start": 43.244,
+   "end": 43.446
+  },
+  {
+   "word": "outside",
+   "start": 43.464,
+   "end": 43.829
+  },
+  {
+   "word": "for",
+   "start": 43.861,
+   "end": 44.063
+  },
+  {
+   "word": "a",
+   "start": 44.081,
+   "end": 44.203
+  },
+  {
+   "word": "winter.",
+   "start": 44.213,
+   "end": 44.578
+  },
+  {
+   "word": "PETG",
+   "start": 44.79,
+   "end": 45.106
+  },
+  {
+   "word": "and",
+   "start": 45.133,
+   "end": 45.396
+  },
+  {
+   "word": "ASA",
+   "start": 45.419,
+   "end": 45.682
+  },
+  {
+   "word": "are",
+   "start": 45.705,
+   "end": 45.968
+  },
+  {
+   "word": "worth",
+   "start": 45.991,
+   "end": 46.359
+  },
+  {
+   "word": "testing",
+   "start": 46.391,
+   "end": 46.864
+  },
+  {
+   "word": "for",
+   "start": 46.905,
+   "end": 47.168
+  },
+  {
+   "word": "outdoor",
+   "start": 47.191,
+   "end": 47.664
+  },
+  {
+   "word": "parts.",
+   "start": 47.706,
+   "end": 48.126
+  },
+  {
+   "word": "Blends",
+   "start": 48.343,
+   "end": 48.733
+  },
+  {
+   "word": "differ,",
+   "start": 48.767,
+   "end": 49.206
+  },
+  {
+   "word": "and",
+   "start": 49.244,
+   "end": 49.488
+  },
+  {
+   "word": "TPU",
+   "start": 49.509,
+   "end": 49.753
+  },
+  {
+   "word": "can",
+   "start": 49.774,
+   "end": 50.018
+  },
+  {
+   "word": "stiffen",
+   "start": 50.04,
+   "end": 50.479
+  },
+  {
+   "word": "in",
+   "start": 50.517,
+   "end": 50.712
+  },
+  {
+   "word": "deep",
+   "start": 50.729,
+   "end": 51.021
+  },
+  {
+   "word": "cold.",
+   "start": 51.047,
+   "end": 51.388
+  },
+  {
+   "word": "The",
+   "start": 51.598,
+   "end": 51.809
+  },
+  {
+   "word": "full",
+   "start": 51.827,
+   "end": 52.08
+  },
+  {
+   "word": "video",
+   "start": 52.103,
+   "end": 52.398
+  },
+  {
+   "word": "also",
+   "start": 52.424,
+   "end": 52.677
+  },
+  {
+   "word": "covers",
+   "start": 52.699,
+   "end": 53.036
+  },
+  {
+   "word": "how",
+   "start": 53.066,
+   "end": 53.277
+  },
+  {
+   "word": "cold",
+   "start": 53.295,
+   "end": 53.548
+  },
+  {
+   "word": "shrinks",
+   "start": 53.57,
+   "end": 53.95
+  },
+  {
+   "word": "parts",
+   "start": 53.983,
+   "end": 54.278
+  },
+  {
+   "word": "and",
+   "start": 54.304,
+   "end": 54.515
+  },
+  {
+   "word": "loosens",
+   "start": 54.533,
+   "end": 54.913
+  },
+  {
+   "word": "screws,",
+   "start": 54.946,
+   "end": 55.326
+  },
+  {
+   "word": "plus",
+   "start": 55.359,
+   "end": 55.612
+  },
+  {
+   "word": "a",
+   "start": 55.634,
+   "end": 55.761
+  },
+  {
+   "word": "cheat",
+   "start": 55.772,
+   "end": 56.067
+  },
+  {
+   "word": "sheet",
+   "start": 56.093,
+   "end": 56.388
+  },
+  {
+   "word": "for",
+   "start": 56.414,
+   "end": 56.625
+  },
+  {
+   "word": "common",
+   "start": 56.643,
+   "end": 56.981
+  },
+  {
+   "word": "jobs.",
+   "start": 57.01,
+   "end": 57.305
+  },
+  {
+   "word": "Like,",
+   "start": 57.511,
+   "end": 57.83
+  },
+  {
+   "word": "share",
+   "start": 57.858,
+   "end": 58.178
+  },
+  {
+   "word": "and",
+   "start": 58.205,
+   "end": 58.433
+  },
+  {
+   "word": "subscribe",
+   "start": 58.453,
+   "end": 58.955
+  },
+  {
+   "word": "for",
+   "start": 58.999,
+   "end": 59.227
+  },
+  {
+   "word": "more.",
+   "start": 59.247,
+   "end": 59.566
+  }
+ ]
+}

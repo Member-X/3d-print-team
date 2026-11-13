@@ -1,0 +1,2270 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Right",
+   "start": 0.0,
+   "end": 0.33
+  },
+  {
+   "word": "now,",
+   "start": 0.358,
+   "end": 0.641
+  },
+  {
+   "word": "while",
+   "start": 0.665,
+   "end": 0.995
+  },
+  {
+   "word": "you",
+   "start": 1.024,
+   "end": 1.259
+  },
+  {
+   "word": "watch",
+   "start": 1.28,
+   "end": 1.609
+  },
+  {
+   "word": "this,",
+   "start": 1.638,
+   "end": 1.967
+  },
+  {
+   "word": "a",
+   "start": 1.996,
+   "end": 2.137
+  },
+  {
+   "word": "robot",
+   "start": 2.15,
+   "end": 2.479
+  },
+  {
+   "word": "somewhere",
+   "start": 2.508,
+   "end": 3.026
+  },
+  {
+   "word": "is",
+   "start": 3.071,
+   "end": 3.259
+  },
+  {
+   "word": "picking",
+   "start": 3.276,
+   "end": 3.699
+  },
+  {
+   "word": "your",
+   "start": 3.736,
+   "end": 4.019
+  },
+  {
+   "word": "next",
+   "start": 4.043,
+   "end": 4.326
+  },
+  {
+   "word": "package",
+   "start": 4.35,
+   "end": 4.774
+  },
+  {
+   "word": "off",
+   "start": 4.811,
+   "end": 5.047
+  },
+  {
+   "word": "a",
+   "start": 5.067,
+   "end": 5.208
+  },
+  {
+   "word": "shelf.",
+   "start": 5.221,
+   "end": 5.597
+  },
+  {
+   "word": "Another",
+   "start": 6.51,
+   "end": 7.043
+  },
+  {
+   "word": "is",
+   "start": 7.089,
+   "end": 7.326
+  },
+  {
+   "word": "pulling",
+   "start": 7.347,
+   "end": 7.88
+  },
+  {
+   "word": "weeds",
+   "start": 7.926,
+   "end": 8.341
+  },
+  {
+   "word": "with",
+   "start": 8.377,
+   "end": 8.732
+  },
+  {
+   "word": "a",
+   "start": 8.763,
+   "end": 8.941
+  },
+  {
+   "word": "laser.",
+   "start": 8.956,
+   "end": 9.43
+  },
+  {
+   "word": "And",
+   "start": 9.651,
+   "end": 9.965
+  },
+  {
+   "word": "another",
+   "start": 9.992,
+   "end": 10.558
+  },
+  {
+   "word": "is",
+   "start": 10.607,
+   "end": 10.858
+  },
+  {
+   "word": "reading",
+   "start": 10.88,
+   "end": 11.446
+  },
+  {
+   "word": "a",
+   "start": 11.495,
+   "end": 11.683
+  },
+  {
+   "word": "mammogram.",
+   "start": 11.7,
+   "end": 12.453
+  },
+  {
+   "word": "This",
+   "start": 13.399,
+   "end": 13.809
+  },
+  {
+   "word": "isn't",
+   "start": 13.845,
+   "end": 14.323
+  },
+  {
+   "word": "the",
+   "start": 14.364,
+   "end": 14.706
+  },
+  {
+   "word": "future.",
+   "start": 14.736,
+   "end": 15.351
+  },
+  {
+   "word": "It's",
+   "start": 15.584,
+   "end": 15.962
+  },
+  {
+   "word": "already",
+   "start": 15.995,
+   "end": 16.562
+  },
+  {
+   "word": "happening.",
+   "start": 16.611,
+   "end": 17.367
+  },
+  {
+   "word": "We",
+   "start": 18.063,
+   "end": 18.275
+  },
+  {
+   "word": "picture",
+   "start": 18.294,
+   "end": 18.771
+  },
+  {
+   "word": "robots",
+   "start": 18.813,
+   "end": 19.237
+  },
+  {
+   "word": "as",
+   "start": 19.274,
+   "end": 19.486
+  },
+  {
+   "word": "clunky",
+   "start": 19.505,
+   "end": 19.929
+  },
+  {
+   "word": "metal",
+   "start": 19.966,
+   "end": 20.337
+  },
+  {
+   "word": "people,",
+   "start": 20.37,
+   "end": 20.847
+  },
+  {
+   "word": "but",
+   "start": 20.889,
+   "end": 21.154
+  },
+  {
+   "word": "the",
+   "start": 21.177,
+   "end": 21.442
+  },
+  {
+   "word": "real",
+   "start": 21.465,
+   "end": 21.784
+  },
+  {
+   "word": "ones",
+   "start": 21.811,
+   "end": 22.13
+  },
+  {
+   "word": "look",
+   "start": 22.157,
+   "end": 22.476
+  },
+  {
+   "word": "nothing",
+   "start": 22.503,
+   "end": 22.981
+  },
+  {
+   "word": "like",
+   "start": 23.022,
+   "end": 23.341
+  },
+  {
+   "word": "that.",
+   "start": 23.368,
+   "end": 23.74
+  },
+  {
+   "word": "They're",
+   "start": 23.952,
+   "end": 24.406
+  },
+  {
+   "word": "quiet",
+   "start": 24.445,
+   "end": 24.798
+  },
+  {
+   "word": "and",
+   "start": 24.829,
+   "end": 25.081
+  },
+  {
+   "word": "specialized,",
+   "start": 25.103,
+   "end": 25.808
+  },
+  {
+   "word": "and",
+   "start": 25.87,
+   "end": 26.122
+  },
+  {
+   "word": "they're",
+   "start": 26.144,
+   "end": 26.597
+  },
+  {
+   "word": "spreading",
+   "start": 26.637,
+   "end": 27.191
+  },
+  {
+   "word": "fast.",
+   "start": 27.239,
+   "end": 27.592
+  },
+  {
+   "word": "So",
+   "start": 28.503,
+   "end": 28.727
+  },
+  {
+   "word": "let's",
+   "start": 28.746,
+   "end": 29.138
+  },
+  {
+   "word": "count",
+   "start": 29.172,
+   "end": 29.564
+  },
+  {
+   "word": "down",
+   "start": 29.598,
+   "end": 29.933
+  },
+  {
+   "word": "seven",
+   "start": 29.963,
+   "end": 30.354
+  },
+  {
+   "word": "jobs",
+   "start": 30.388,
+   "end": 30.724
+  },
+  {
+   "word": "machines",
+   "start": 30.753,
+   "end": 31.313
+  },
+  {
+   "word": "already",
+   "start": 31.361,
+   "end": 31.865
+  },
+  {
+   "word": "do",
+   "start": 31.909,
+   "end": 32.132
+  },
+  {
+   "word": "every",
+   "start": 32.152,
+   "end": 32.544
+  },
+  {
+   "word": "single",
+   "start": 32.578,
+   "end": 33.025
+  },
+  {
+   "word": "day.",
+   "start": 33.064,
+   "end": 33.4
+  },
+  {
+   "word": "Then",
+   "start": 33.609,
+   "end": 33.902
+  },
+  {
+   "word": "the",
+   "start": 33.928,
+   "end": 34.172
+  },
+  {
+   "word": "strangest",
+   "start": 34.194,
+   "end": 34.731
+  },
+  {
+   "word": "thing",
+   "start": 34.778,
+   "end": 35.12
+  },
+  {
+   "word": "of",
+   "start": 35.15,
+   "end": 35.346
+  },
+  {
+   "word": "all:",
+   "start": 35.363,
+   "end": 35.656
+  },
+  {
+   "word": "the",
+   "start": 35.682,
+   "end": 35.926
+  },
+  {
+   "word": "\"easy\"",
+   "start": 35.947,
+   "end": 36.339
+  },
+  {
+   "word": "job",
+   "start": 36.373,
+   "end": 36.617
+  },
+  {
+   "word": "they",
+   "start": 36.638,
+   "end": 36.932
+  },
+  {
+   "word": "still",
+   "start": 36.957,
+   "end": 37.299
+  },
+  {
+   "word": "can't",
+   "start": 37.329,
+   "end": 37.672
+  },
+  {
+   "word": "do.",
+   "start": 37.701,
+   "end": 37.946
+  },
+  {
+   "word": "Number",
+   "start": 38.597,
+   "end": 39.192
+  },
+  {
+   "word": "seven:",
+   "start": 39.244,
+   "end": 39.838
+  },
+  {
+   "word": "delivery.",
+   "start": 39.89,
+   "end": 40.708
+  },
+  {
+   "word": "On",
+   "start": 40.959,
+   "end": 41.185
+  },
+  {
+   "word": "some",
+   "start": 41.204,
+   "end": 41.543
+  },
+  {
+   "word": "college",
+   "start": 41.572,
+   "end": 42.08
+  },
+  {
+   "word": "campuses,",
+   "start": 42.124,
+   "end": 42.745
+  },
+  {
+   "word": "little",
+   "start": 42.799,
+   "end": 43.251
+  },
+  {
+   "word": "six-wheeled",
+   "start": 43.29,
+   "end": 44.024
+  },
+  {
+   "word": "robots",
+   "start": 44.087,
+   "end": 44.539
+  },
+  {
+   "word": "roll",
+   "start": 44.578,
+   "end": 44.917
+  },
+  {
+   "word": "down",
+   "start": 44.946,
+   "end": 45.285
+  },
+  {
+   "word": "sidewalks",
+   "start": 45.314,
+   "end": 45.935
+  },
+  {
+   "word": "carrying",
+   "start": 45.989,
+   "end": 46.553
+  },
+  {
+   "word": "lunch.",
+   "start": 46.602,
+   "end": 47.054
+  },
+  {
+   "word": "One",
+   "start": 47.273,
+   "end": 47.555
+  },
+  {
+   "word": "company,",
+   "start": 47.579,
+   "end": 48.142
+  },
+  {
+   "word": "Starship,",
+   "start": 48.191,
+   "end": 48.811
+  },
+  {
+   "word": "has",
+   "start": 48.865,
+   "end": 49.147
+  },
+  {
+   "word": "made",
+   "start": 49.171,
+   "end": 49.509
+  },
+  {
+   "word": "millions",
+   "start": 49.538,
+   "end": 50.102
+  },
+  {
+   "word": "of",
+   "start": 50.151,
+   "end": 50.376
+  },
+  {
+   "word": "these",
+   "start": 50.396,
+   "end": 50.79
+  },
+  {
+   "word": "trips.",
+   "start": 50.824,
+   "end": 51.275
+  },
+  {
+   "word": "No",
+   "start": 51.494,
+   "end": 51.81
+  },
+  {
+   "word": "driver,",
+   "start": 51.837,
+   "end": 52.547
+  },
+  {
+   "word": "no",
+   "start": 52.609,
+   "end": 52.924
+  },
+  {
+   "word": "tip",
+   "start": 52.952,
+   "end": 53.346
+  },
+  {
+   "word": "jar.",
+   "start": 53.381,
+   "end": 53.854
+  },
+  {
+   "word": "Just",
+   "start": 54.075,
+   "end": 54.384
+  },
+  {
+   "word": "a",
+   "start": 54.411,
+   "end": 54.565
+  },
+  {
+   "word": "cooler",
+   "start": 54.579,
+   "end": 54.991
+  },
+  {
+   "word": "on",
+   "start": 55.027,
+   "end": 55.233
+  },
+  {
+   "word": "wheels",
+   "start": 55.251,
+   "end": 55.663
+  },
+  {
+   "word": "that",
+   "start": 55.699,
+   "end": 56.008
+  },
+  {
+   "word": "waits",
+   "start": 56.035,
+   "end": 56.395
+  },
+  {
+   "word": "at",
+   "start": 56.427,
+   "end": 56.633
+  },
+  {
+   "word": "the",
+   "start": 56.65,
+   "end": 56.908
+  },
+  {
+   "word": "crosswalk",
+   "start": 56.93,
+   "end": 57.497
+  },
+  {
+   "word": "like",
+   "start": 57.546,
+   "end": 57.855
+  },
+  {
+   "word": "everyone",
+   "start": 57.882,
+   "end": 58.397
+  },
+  {
+   "word": "else.",
+   "start": 58.442,
+   "end": 58.803
+  },
+  {
+   "word": "Number",
+   "start": 59.464,
+   "end": 60.106
+  },
+  {
+   "word": "six:",
+   "start": 60.162,
+   "end": 60.643
+  },
+  {
+   "word": "frying.",
+   "start": 60.685,
+   "end": 61.407
+  },
+  {
+   "word": "In",
+   "start": 61.65,
+   "end": 61.869
+  },
+  {
+   "word": "some",
+   "start": 61.888,
+   "end": 62.217
+  },
+  {
+   "word": "fast-food",
+   "start": 62.245,
+   "end": 62.847
+  },
+  {
+   "word": "kitchens,",
+   "start": 62.9,
+   "end": 63.502
+  },
+  {
+   "word": "a",
+   "start": 63.555,
+   "end": 63.719
+  },
+  {
+   "word": "robot",
+   "start": 63.733,
+   "end": 64.116
+  },
+  {
+   "word": "arm",
+   "start": 64.15,
+   "end": 64.424
+  },
+  {
+   "word": "called",
+   "start": 64.447,
+   "end": 64.885
+  },
+  {
+   "word": "Flippy",
+   "start": 64.923,
+   "end": 65.361
+  },
+  {
+   "word": "drops",
+   "start": 65.4,
+   "end": 65.783
+  },
+  {
+   "word": "the",
+   "start": 65.816,
+   "end": 66.09
+  },
+  {
+   "word": "fries",
+   "start": 66.114,
+   "end": 66.497
+  },
+  {
+   "word": "and",
+   "start": 66.53,
+   "end": 66.804
+  },
+  {
+   "word": "pulls",
+   "start": 66.828,
+   "end": 67.211
+  },
+  {
+   "word": "them",
+   "start": 67.245,
+   "end": 67.573
+  },
+  {
+   "word": "out",
+   "start": 67.602,
+   "end": 67.876
+  },
+  {
+   "word": "on",
+   "start": 67.899,
+   "end": 68.118
+  },
+  {
+   "word": "time.",
+   "start": 68.137,
+   "end": 68.521
+  },
+  {
+   "word": "It",
+   "start": 69.434,
+   "end": 69.636
+  },
+  {
+   "word": "doesn't",
+   "start": 69.654,
+   "end": 70.109
+  },
+  {
+   "word": "get",
+   "start": 70.148,
+   "end": 70.401
+  },
+  {
+   "word": "burned,",
+   "start": 70.423,
+   "end": 70.878
+  },
+  {
+   "word": "and",
+   "start": 70.918,
+   "end": 71.17
+  },
+  {
+   "word": "it",
+   "start": 71.192,
+   "end": 71.395
+  },
+  {
+   "word": "never",
+   "start": 71.412,
+   "end": 71.766
+  },
+  {
+   "word": "gets",
+   "start": 71.797,
+   "end": 72.1
+  },
+  {
+   "word": "bored.",
+   "start": 72.126,
+   "end": 72.531
+  },
+  {
+   "word": "Number",
+   "start": 73.196,
+   "end": 73.701
+  },
+  {
+   "word": "five:",
+   "start": 73.745,
+   "end": 74.187
+  },
+  {
+   "word": "sorting",
+   "start": 74.226,
+   "end": 74.794
+  },
+  {
+   "word": "your",
+   "start": 74.843,
+   "end": 75.222
+  },
+  {
+   "word": "recycling.",
+   "start": 75.255,
+   "end": 76.013
+  },
+  {
+   "word": "On",
+   "start": 76.259,
+   "end": 76.499
+  },
+  {
+   "word": "fast",
+   "start": 76.52,
+   "end": 76.879
+  },
+  {
+   "word": "conveyor",
+   "start": 76.91,
+   "end": 77.51
+  },
+  {
+   "word": "belts,",
+   "start": 77.562,
+   "end": 78.041
+  },
+  {
+   "word": "camera-guided",
+   "start": 78.083,
+   "end": 78.982
+  },
+  {
+   "word": "arms",
+   "start": 79.06,
+   "end": 79.419
+  },
+  {
+   "word": "spot",
+   "start": 79.451,
+   "end": 79.81
+  },
+  {
+   "word": "bottles,",
+   "start": 79.841,
+   "end": 80.441
+  },
+  {
+   "word": "cans",
+   "start": 80.493,
+   "end": 80.852
+  },
+  {
+   "word": "and",
+   "start": 80.884,
+   "end": 81.183
+  },
+  {
+   "word": "cardboard.",
+   "start": 81.209,
+   "end": 81.928
+  },
+  {
+   "word": "They",
+   "start": 82.171,
+   "end": 82.503
+  },
+  {
+   "word": "grab",
+   "start": 82.531,
+   "end": 82.863
+  },
+  {
+   "word": "dozens",
+   "start": 82.892,
+   "end": 83.334
+  },
+  {
+   "word": "of",
+   "start": 83.373,
+   "end": 83.594
+  },
+  {
+   "word": "items",
+   "start": 83.613,
+   "end": 84.0
+  },
+  {
+   "word": "a",
+   "start": 84.033,
+   "end": 84.199
+  },
+  {
+   "word": "minute,",
+   "start": 84.214,
+   "end": 84.711
+  },
+  {
+   "word": "for",
+   "start": 84.754,
+   "end": 85.031
+  },
+  {
+   "word": "hours,",
+   "start": 85.055,
+   "end": 85.497
+  },
+  {
+   "word": "without",
+   "start": 85.535,
+   "end": 86.033
+  },
+  {
+   "word": "a",
+   "start": 86.076,
+   "end": 86.242
+  },
+  {
+   "word": "break.",
+   "start": 86.256,
+   "end": 86.699
+  },
+  {
+   "word": "Number",
+   "start": 87.367,
+   "end": 87.96
+  },
+  {
+   "word": "four:",
+   "start": 88.011,
+   "end": 88.53
+  },
+  {
+   "word": "farming.",
+   "start": 88.575,
+   "end": 89.317
+  },
+  {
+   "word": "Some",
+   "start": 89.561,
+   "end": 89.883
+  },
+  {
+   "word": "tractors",
+   "start": 89.911,
+   "end": 90.449
+  },
+  {
+   "word": "now",
+   "start": 90.495,
+   "end": 90.764
+  },
+  {
+   "word": "use",
+   "start": 90.787,
+   "end": 91.056
+  },
+  {
+   "word": "cameras",
+   "start": 91.079,
+   "end": 91.563
+  },
+  {
+   "word": "to",
+   "start": 91.605,
+   "end": 91.82
+  },
+  {
+   "word": "spot",
+   "start": 91.838,
+   "end": 92.161
+  },
+  {
+   "word": "each",
+   "start": 92.189,
+   "end": 92.511
+  },
+  {
+   "word": "weed",
+   "start": 92.539,
+   "end": 92.861
+  },
+  {
+   "word": "and",
+   "start": 92.889,
+   "end": 93.158
+  },
+  {
+   "word": "spray",
+   "start": 93.181,
+   "end": 93.557
+  },
+  {
+   "word": "only",
+   "start": 93.59,
+   "end": 93.912
+  },
+  {
+   "word": "the",
+   "start": 93.94,
+   "end": 94.209
+  },
+  {
+   "word": "weed,",
+   "start": 94.232,
+   "end": 94.608
+  },
+  {
+   "word": "not",
+   "start": 94.641,
+   "end": 94.91
+  },
+  {
+   "word": "the",
+   "start": 94.933,
+   "end": 95.202
+  },
+  {
+   "word": "whole",
+   "start": 95.225,
+   "end": 95.601
+  },
+  {
+   "word": "field.",
+   "start": 95.634,
+   "end": 96.064
+  },
+  {
+   "word": "Other",
+   "start": 96.281,
+   "end": 96.684
+  },
+  {
+   "word": "machines",
+   "start": 96.719,
+   "end": 97.295
+  },
+  {
+   "word": "skip",
+   "start": 97.345,
+   "end": 97.691
+  },
+  {
+   "word": "the",
+   "start": 97.721,
+   "end": 98.009
+  },
+  {
+   "word": "chemicals",
+   "start": 98.034,
+   "end": 98.668
+  },
+  {
+   "word": "and",
+   "start": 98.723,
+   "end": 99.011
+  },
+  {
+   "word": "zap",
+   "start": 99.036,
+   "end": 99.324
+  },
+  {
+   "word": "weeds",
+   "start": 99.349,
+   "end": 99.752
+  },
+  {
+   "word": "with",
+   "start": 99.787,
+   "end": 100.132
+  },
+  {
+   "word": "lasers.",
+   "start": 100.163,
+   "end": 100.681
+  },
+  {
+   "word": "Less",
+   "start": 101.606,
+   "end": 101.998
+  },
+  {
+   "word": "spray,",
+   "start": 102.032,
+   "end": 102.554
+  },
+  {
+   "word": "less",
+   "start": 102.6,
+   "end": 102.991
+  },
+  {
+   "word": "waste.",
+   "start": 103.025,
+   "end": 103.548
+  },
+  {
+   "word": "Number",
+   "start": 104.223,
+   "end": 104.809
+  },
+  {
+   "word": "three:",
+   "start": 104.86,
+   "end": 105.446
+  },
+  {
+   "word": "warehouses.",
+   "start": 105.497,
+   "end": 106.449
+  },
+  {
+   "word": "Amazon",
+   "start": 106.712,
+   "end": 107.187
+  },
+  {
+   "word": "says",
+   "start": 107.228,
+   "end": 107.584
+  },
+  {
+   "word": "it",
+   "start": 107.615,
+   "end": 107.852
+  },
+  {
+   "word": "now",
+   "start": 107.873,
+   "end": 108.17
+  },
+  {
+   "word": "runs",
+   "start": 108.196,
+   "end": 108.552
+  },
+  {
+   "word": "more",
+   "start": 108.583,
+   "end": 108.939
+  },
+  {
+   "word": "than",
+   "start": 108.97,
+   "end": 109.326
+  },
+  {
+   "word": "a",
+   "start": 109.357,
+   "end": 109.535
+  },
+  {
+   "word": "million",
+   "start": 109.55,
+   "end": 110.084
+  },
+  {
+   "word": "robots.",
+   "start": 110.131,
+   "end": 110.665
+  },
+  {
+   "word": "They",
+   "start": 110.891,
+   "end": 111.209
+  },
+  {
+   "word": "lift",
+   "start": 111.236,
+   "end": 111.554
+  },
+  {
+   "word": "whole",
+   "start": 111.582,
+   "end": 111.953
+  },
+  {
+   "word": "shelves",
+   "start": 111.985,
+   "end": 112.462
+  },
+  {
+   "word": "and",
+   "start": 112.503,
+   "end": 112.768
+  },
+  {
+   "word": "carry",
+   "start": 112.791,
+   "end": 113.162
+  },
+  {
+   "word": "them",
+   "start": 113.194,
+   "end": 113.512
+  },
+  {
+   "word": "to",
+   "start": 113.54,
+   "end": 113.751
+  },
+  {
+   "word": "human",
+   "start": 113.77,
+   "end": 114.141
+  },
+  {
+   "word": "workers,",
+   "start": 114.173,
+   "end": 114.703
+  },
+  {
+   "word": "so",
+   "start": 114.749,
+   "end": 114.961
+  },
+  {
+   "word": "people",
+   "start": 114.979,
+   "end": 115.403
+  },
+  {
+   "word": "walk",
+   "start": 115.44,
+   "end": 115.757
+  },
+  {
+   "word": "less",
+   "start": 115.785,
+   "end": 116.103
+  },
+  {
+   "word": "and",
+   "start": 116.131,
+   "end": 116.395
+  },
+  {
+   "word": "pack",
+   "start": 116.418,
+   "end": 116.736
+  },
+  {
+   "word": "more.",
+   "start": 116.764,
+   "end": 117.135
+  },
+  {
+   "word": "Number",
+   "start": 117.797,
+   "end": 118.415
+  },
+  {
+   "word": "two:",
+   "start": 118.469,
+   "end": 118.932
+  },
+  {
+   "word": "surgery.",
+   "start": 118.972,
+   "end": 119.745
+  },
+  {
+   "word": "In",
+   "start": 119.992,
+   "end": 120.237
+  },
+  {
+   "word": "2022,",
+   "start": 120.259,
+   "end": 120.688
+  },
+  {
+   "word": "a",
+   "start": 120.726,
+   "end": 120.91
+  },
+  {
+   "word": "robot",
+   "start": 120.926,
+   "end": 121.355
+  },
+  {
+   "word": "called",
+   "start": 121.392,
+   "end": 121.883
+  },
+  {
+   "word": "STAR",
+   "start": 121.926,
+   "end": 122.294
+  },
+  {
+   "word": "stitched",
+   "start": 122.326,
+   "end": 122.94
+  },
+  {
+   "word": "together",
+   "start": 122.993,
+   "end": 123.607
+  },
+  {
+   "word": "a",
+   "start": 123.66,
+   "end": 123.844
+  },
+  {
+   "word": "pig's",
+   "start": 123.86,
+   "end": 124.289
+  },
+  {
+   "word": "intestine.",
+   "start": 124.327,
+   "end": 125.063
+  },
+  {
+   "word": "It",
+   "start": 125.307,
+   "end": 125.512
+  },
+  {
+   "word": "used",
+   "start": 125.53,
+   "end": 125.838
+  },
+  {
+   "word": "a",
+   "start": 125.865,
+   "end": 126.019
+  },
+  {
+   "word": "camera",
+   "start": 126.033,
+   "end": 126.443
+  },
+  {
+   "word": "to",
+   "start": 126.479,
+   "end": 126.684
+  },
+  {
+   "word": "plan",
+   "start": 126.702,
+   "end": 127.01
+  },
+  {
+   "word": "its",
+   "start": 127.037,
+   "end": 127.294
+  },
+  {
+   "word": "own",
+   "start": 127.316,
+   "end": 127.573
+  },
+  {
+   "word": "moves,",
+   "start": 127.595,
+   "end": 128.006
+  },
+  {
+   "word": "the",
+   "start": 128.042,
+   "end": 128.298
+  },
+  {
+   "word": "first",
+   "start": 128.321,
+   "end": 128.68
+  },
+  {
+   "word": "robot",
+   "start": 128.711,
+   "end": 129.071
+  },
+  {
+   "word": "to",
+   "start": 129.102,
+   "end": 129.307
+  },
+  {
+   "word": "do",
+   "start": 129.325,
+   "end": 129.531
+  },
+  {
+   "word": "this",
+   "start": 129.548,
+   "end": 129.856
+  },
+  {
+   "word": "kind",
+   "start": 129.883,
+   "end": 130.191
+  },
+  {
+   "word": "of",
+   "start": 130.218,
+   "end": 130.423
+  },
+  {
+   "word": "keyhole",
+   "start": 130.441,
+   "end": 130.903
+  },
+  {
+   "word": "surgery",
+   "start": 130.944,
+   "end": 131.406
+  },
+  {
+   "word": "on",
+   "start": 131.446,
+   "end": 131.651
+  },
+  {
+   "word": "its",
+   "start": 131.669,
+   "end": 131.926
+  },
+  {
+   "word": "own.",
+   "start": 131.948,
+   "end": 132.256
+  },
+  {
+   "word": "It",
+   "start": 133.163,
+   "end": 133.387
+  },
+  {
+   "word": "was",
+   "start": 133.407,
+   "end": 133.687
+  },
+  {
+   "word": "an",
+   "start": 133.711,
+   "end": 133.936
+  },
+  {
+   "word": "experiment,",
+   "start": 133.955,
+   "end": 134.684
+  },
+  {
+   "word": "not",
+   "start": 134.747,
+   "end": 135.027
+  },
+  {
+   "word": "a",
+   "start": 135.052,
+   "end": 135.22
+  },
+  {
+   "word": "hospital",
+   "start": 135.234,
+   "end": 135.795
+  },
+  {
+   "word": "routine.",
+   "start": 135.844,
+   "end": 136.404
+  },
+  {
+   "word": "But",
+   "start": 136.633,
+   "end": 136.898
+  },
+  {
+   "word": "the",
+   "start": 136.921,
+   "end": 137.186
+  },
+  {
+   "word": "stitches",
+   "start": 137.209,
+   "end": 137.739
+  },
+  {
+   "word": "came",
+   "start": 137.785,
+   "end": 138.102
+  },
+  {
+   "word": "out",
+   "start": 138.13,
+   "end": 138.395
+  },
+  {
+   "word": "more",
+   "start": 138.418,
+   "end": 138.736
+  },
+  {
+   "word": "even",
+   "start": 138.763,
+   "end": 139.081
+  },
+  {
+   "word": "than",
+   "start": 139.109,
+   "end": 139.427
+  },
+  {
+   "word": "many",
+   "start": 139.454,
+   "end": 139.772
+  },
+  {
+   "word": "human",
+   "start": 139.8,
+   "end": 140.171
+  },
+  {
+   "word": "surgeons",
+   "start": 140.203,
+   "end": 140.733
+  },
+  {
+   "word": "manage.",
+   "start": 140.779,
+   "end": 141.256
+  },
+  {
+   "word": "And",
+   "start": 141.927,
+   "end": 142.254
+  },
+  {
+   "word": "number",
+   "start": 142.283,
+   "end": 142.806
+  },
+  {
+   "word": "one:",
+   "start": 142.852,
+   "end": 143.244
+  },
+  {
+   "word": "reading",
+   "start": 143.279,
+   "end": 143.868
+  },
+  {
+   "word": "scans.",
+   "start": 143.919,
+   "end": 144.442
+  },
+  {
+   "word": "In",
+   "start": 144.668,
+   "end": 144.887
+  },
+  {
+   "word": "a",
+   "start": 144.906,
+   "end": 145.069
+  },
+  {
+   "word": "large",
+   "start": 145.084,
+   "end": 145.466
+  },
+  {
+   "word": "trial",
+   "start": 145.499,
+   "end": 145.882
+  },
+  {
+   "word": "in",
+   "start": 145.915,
+   "end": 146.134
+  },
+  {
+   "word": "Sweden,",
+   "start": 146.153,
+   "end": 146.645
+  },
+  {
+   "word": "AI",
+   "start": 146.687,
+   "end": 146.906
+  },
+  {
+   "word": "helped",
+   "start": 146.925,
+   "end": 147.362
+  },
+  {
+   "word": "check",
+   "start": 147.4,
+   "end": 147.782
+  },
+  {
+   "word": "breast",
+   "start": 147.816,
+   "end": 148.253
+  },
+  {
+   "word": "cancer",
+   "start": 148.291,
+   "end": 148.728
+  },
+  {
+   "word": "screenings.",
+   "start": 148.766,
+   "end": 149.476
+  },
+  {
+   "word": "Doctors",
+   "start": 149.718,
+   "end": 150.185
+  },
+  {
+   "word": "working",
+   "start": 150.226,
+   "end": 150.693
+  },
+  {
+   "word": "with",
+   "start": 150.734,
+   "end": 151.046
+  },
+  {
+   "word": "it",
+   "start": 151.073,
+   "end": 151.281
+  },
+  {
+   "word": "found",
+   "start": 151.299,
+   "end": 151.662
+  },
+  {
+   "word": "about",
+   "start": 151.694,
+   "end": 152.057
+  },
+  {
+   "word": "20",
+   "start": 152.089,
+   "end": 152.297
+  },
+  {
+   "word": "percent",
+   "start": 152.315,
+   "end": 152.782
+  },
+  {
+   "word": "more",
+   "start": 152.823,
+   "end": 153.134
+  },
+  {
+   "word": "cancers,",
+   "start": 153.161,
+   "end": 153.681
+  },
+  {
+   "word": "and",
+   "start": 153.726,
+   "end": 153.986
+  },
+  {
+   "word": "they",
+   "start": 154.008,
+   "end": 154.32
+  },
+  {
+   "word": "had",
+   "start": 154.347,
+   "end": 154.607
+  },
+  {
+   "word": "nearly",
+   "start": 154.629,
+   "end": 155.045
+  },
+  {
+   "word": "half",
+   "start": 155.081,
+   "end": 155.392
+  },
+  {
+   "word": "as",
+   "start": 155.419,
+   "end": 155.627
+  },
+  {
+   "word": "much",
+   "start": 155.645,
+   "end": 155.957
+  },
+  {
+   "word": "reading",
+   "start": 155.984,
+   "end": 156.451
+  },
+  {
+   "word": "to",
+   "start": 156.492,
+   "end": 156.7
+  },
+  {
+   "word": "do.",
+   "start": 156.718,
+   "end": 156.977
+  },
+  {
+   "word": "The",
+   "start": 157.88,
+   "end": 158.191
+  },
+  {
+   "word": "AI",
+   "start": 158.218,
+   "end": 158.467
+  },
+  {
+   "word": "didn't",
+   "start": 158.488,
+   "end": 158.986
+  },
+  {
+   "word": "replace",
+   "start": 159.029,
+   "end": 159.589
+  },
+  {
+   "word": "the",
+   "start": 159.637,
+   "end": 159.948
+  },
+  {
+   "word": "doctors.",
+   "start": 159.975,
+   "end": 160.597
+  },
+  {
+   "word": "It",
+   "start": 160.831,
+   "end": 161.069
+  },
+  {
+   "word": "worked",
+   "start": 161.089,
+   "end": 161.564
+  },
+  {
+   "word": "with",
+   "start": 161.606,
+   "end": 161.962
+  },
+  {
+   "word": "them.",
+   "start": 161.993,
+   "end": 162.409
+  },
+  {
+   "word": "So",
+   "start": 163.075,
+   "end": 163.354
+  },
+  {
+   "word": "here's",
+   "start": 163.378,
+   "end": 163.935
+  },
+  {
+   "word": "the",
+   "start": 163.984,
+   "end": 164.332
+  },
+  {
+   "word": "twist.",
+   "start": 164.362,
+   "end": 164.92
+  },
+  {
+   "word": "The",
+   "start": 165.848,
+   "end": 166.094
+  },
+  {
+   "word": "things",
+   "start": 166.115,
+   "end": 166.509
+  },
+  {
+   "word": "we",
+   "start": 166.543,
+   "end": 166.74
+  },
+  {
+   "word": "think",
+   "start": 166.757,
+   "end": 167.102
+  },
+  {
+   "word": "are",
+   "start": 167.132,
+   "end": 167.378
+  },
+  {
+   "word": "hard,",
+   "start": 167.399,
+   "end": 167.744
+  },
+  {
+   "word": "like",
+   "start": 167.773,
+   "end": 168.069
+  },
+  {
+   "word": "math,",
+   "start": 168.094,
+   "end": 168.439
+  },
+  {
+   "word": "chess",
+   "start": 168.469,
+   "end": 168.813
+  },
+  {
+   "word": "and",
+   "start": 168.843,
+   "end": 169.089
+  },
+  {
+   "word": "spotting",
+   "start": 169.111,
+   "end": 169.603
+  },
+  {
+   "word": "patterns",
+   "start": 169.645,
+   "end": 170.138
+  },
+  {
+   "word": "in",
+   "start": 170.18,
+   "end": 170.377
+  },
+  {
+   "word": "scans,",
+   "start": 170.394,
+   "end": 170.788
+  },
+  {
+   "word": "turned",
+   "start": 170.822,
+   "end": 171.216
+  },
+  {
+   "word": "out",
+   "start": 171.25,
+   "end": 171.496
+  },
+  {
+   "word": "to",
+   "start": 171.517,
+   "end": 171.714
+  },
+  {
+   "word": "be",
+   "start": 171.731,
+   "end": 171.928
+  },
+  {
+   "word": "easy",
+   "start": 171.945,
+   "end": 172.241
+  },
+  {
+   "word": "for",
+   "start": 172.266,
+   "end": 172.512
+  },
+  {
+   "word": "machines.",
+   "start": 172.534,
+   "end": 173.075
+  },
+  {
+   "word": "The",
+   "start": 173.302,
+   "end": 173.561
+  },
+  {
+   "word": "things",
+   "start": 173.583,
+   "end": 173.997
+  },
+  {
+   "word": "a",
+   "start": 174.033,
+   "end": 174.188
+  },
+  {
+   "word": "toddler",
+   "start": 174.202,
+   "end": 174.667
+  },
+  {
+   "word": "can",
+   "start": 174.708,
+   "end": 174.966
+  },
+  {
+   "word": "do,",
+   "start": 174.989,
+   "end": 175.248
+  },
+  {
+   "word": "like",
+   "start": 175.27,
+   "end": 175.581
+  },
+  {
+   "word": "folding",
+   "start": 175.608,
+   "end": 176.073
+  },
+  {
+   "word": "a",
+   "start": 176.114,
+   "end": 176.269
+  },
+  {
+   "word": "towel",
+   "start": 176.282,
+   "end": 176.644
+  },
+  {
+   "word": "or",
+   "start": 176.676,
+   "end": 176.883
+  },
+  {
+   "word": "walking",
+   "start": 176.901,
+   "end": 177.366
+  },
+  {
+   "word": "across",
+   "start": 177.407,
+   "end": 177.821
+  },
+  {
+   "word": "a",
+   "start": 177.857,
+   "end": 178.012
+  },
+  {
+   "word": "messy",
+   "start": 178.026,
+   "end": 178.388
+  },
+  {
+   "word": "room,",
+   "start": 178.419,
+   "end": 178.781
+  },
+  {
+   "word": "are",
+   "start": 178.813,
+   "end": 179.071
+  },
+  {
+   "word": "still",
+   "start": 179.094,
+   "end": 179.456
+  },
+  {
+   "word": "incredibly",
+   "start": 179.488,
+   "end": 180.108
+  },
+  {
+   "word": "hard.",
+   "start": 180.162,
+   "end": 180.525
+  },
+  {
+   "word": "Scientists",
+   "start": 181.436,
+   "end": 182.121
+  },
+  {
+   "word": "even",
+   "start": 182.181,
+   "end": 182.523
+  },
+  {
+   "word": "have",
+   "start": 182.553,
+   "end": 182.896
+  },
+  {
+   "word": "a",
+   "start": 182.925,
+   "end": 183.097
+  },
+  {
+   "word": "name",
+   "start": 183.112,
+   "end": 183.454
+  },
+  {
+   "word": "for",
+   "start": 183.484,
+   "end": 183.77
+  },
+  {
+   "word": "it:",
+   "start": 183.794,
+   "end": 184.08
+  },
+  {
+   "word": "Moravec's",
+   "start": 184.105,
+   "end": 184.733
+  },
+  {
+   "word": "paradox.",
+   "start": 184.787,
+   "end": 185.358
+  },
+  {
+   "word": "Robots",
+   "start": 186.038,
+   "end": 186.49
+  },
+  {
+   "word": "aren't",
+   "start": 186.529,
+   "end": 186.982
+  },
+  {
+   "word": "taking",
+   "start": 187.021,
+   "end": 187.473
+  },
+  {
+   "word": "over",
+   "start": 187.512,
+   "end": 187.852
+  },
+  {
+   "word": "whole",
+   "start": 187.881,
+   "end": 188.277
+  },
+  {
+   "word": "jobs",
+   "start": 188.311,
+   "end": 188.65
+  },
+  {
+   "word": "overnight.",
+   "start": 188.68,
+   "end": 189.358
+  },
+  {
+   "word": "They're",
+   "start": 189.597,
+   "end": 190.115
+  },
+  {
+   "word": "taking",
+   "start": 190.16,
+   "end": 190.621
+  },
+  {
+   "word": "over",
+   "start": 190.661,
+   "end": 191.006
+  },
+  {
+   "word": "tasks,",
+   "start": 191.036,
+   "end": 191.497
+  },
+  {
+   "word": "one",
+   "start": 191.537,
+   "end": 191.825
+  },
+  {
+   "word": "at",
+   "start": 191.85,
+   "end": 192.08
+  },
+  {
+   "word": "a",
+   "start": 192.1,
+   "end": 192.273
+  },
+  {
+   "word": "time.",
+   "start": 192.288,
+   "end": 192.691
+  },
+  {
+   "word": "The",
+   "start": 193.606,
+   "end": 193.885
+  },
+  {
+   "word": "question",
+   "start": 193.909,
+   "end": 194.466
+  },
+  {
+   "word": "is",
+   "start": 194.515,
+   "end": 194.738
+  },
+  {
+   "word": "which",
+   "start": 194.757,
+   "end": 195.147
+  },
+  {
+   "word": "part",
+   "start": 195.181,
+   "end": 195.516
+  },
+  {
+   "word": "of",
+   "start": 195.545,
+   "end": 195.768
+  },
+  {
+   "word": "your",
+   "start": 195.787,
+   "end": 196.122
+  },
+  {
+   "word": "job",
+   "start": 196.151,
+   "end": 196.429
+  },
+  {
+   "word": "is",
+   "start": 196.454,
+   "end": 196.677
+  },
+  {
+   "word": "next.",
+   "start": 196.696,
+   "end": 197.086
+  },
+  {
+   "word": "Tell",
+   "start": 198.0,
+   "end": 198.285
+  },
+  {
+   "word": "me",
+   "start": 198.31,
+   "end": 198.501
+  },
+  {
+   "word": "in",
+   "start": 198.517,
+   "end": 198.707
+  },
+  {
+   "word": "the",
+   "start": 198.724,
+   "end": 198.962
+  },
+  {
+   "word": "comments",
+   "start": 198.983,
+   "end": 199.458
+  },
+  {
+   "word": "what",
+   "start": 199.5,
+   "end": 199.785
+  },
+  {
+   "word": "you'd",
+   "start": 199.81,
+   "end": 200.143
+  },
+  {
+   "word": "hand",
+   "start": 200.172,
+   "end": 200.457
+  },
+  {
+   "word": "to",
+   "start": 200.482,
+   "end": 200.672
+  },
+  {
+   "word": "a",
+   "start": 200.689,
+   "end": 200.832
+  },
+  {
+   "word": "robot",
+   "start": 200.844,
+   "end": 201.177
+  },
+  {
+   "word": "tomorrow.",
+   "start": 201.206,
+   "end": 201.729
+  },
+  {
+   "word": "And",
+   "start": 201.955,
+   "end": 202.213
+  },
+  {
+   "word": "subscribe,",
+   "start": 202.235,
+   "end": 202.853
+  },
+  {
+   "word": "because",
+   "start": 202.907,
+   "end": 203.37
+  },
+  {
+   "word": "the",
+   "start": 203.411,
+   "end": 203.668
+  },
+  {
+   "word": "machines",
+   "start": 203.691,
+   "end": 204.206
+  },
+  {
+   "word": "are",
+   "start": 204.25,
+   "end": 204.508
+  },
+  {
+   "word": "just",
+   "start": 204.53,
+   "end": 204.839
+  },
+  {
+   "word": "getting",
+   "start": 204.866,
+   "end": 205.33
+  },
+  {
+   "word": "started.",
+   "start": 205.37,
+   "end": 205.885
+  }
+ ]
+}

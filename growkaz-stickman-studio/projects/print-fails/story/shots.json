@@ -1,0 +1,2619 @@
+{
+ "title": "7 Print Fails and What Each One Is Telling You",
+ "duration": 481,
+ "shots": [
+  {
+   "id": "h01",
+   "start": 0,
+   "end": 1.535,
+   "line": "You start a print before bed.",
+   "scene": "Night workshop: YOU presses start on the printer, moon in the window",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 1.535,
+   "end": 3.131,
+   "line": "In the morning, there's no part.",
+   "scene": "Morning: YOU walks in with a mug of coffee",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 3.131,
+   "end": 7.636,
+   "line": "There's a big tangle of plastic on the bed, and the nozzle is still drawing loops in the air.",
+   "scene": "Printer close: a nest of spaghetti, nozzle still drawing loops; mug drops",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 4
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 7.636,
+   "end": 11.299,
+   "line": "Almost everyone who owns a printer has woken up to this at least once.",
+   "scene": "Big face YOU, flat groan, AGAIN? pill",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 11.299,
+   "end": 13.643,
+   "line": "The good news is that a failed print isn't random.",
+   "scene": "A failed part under a magnifier, NOT RANDOM pill",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 13.643,
+   "end": 18.077,
+   "line": "Every one leaves clues, and once you can read them, you'll know exactly what to change.",
+   "scene": "Magnifier finds clue tags on the part; arrow to a wrench: FIX",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 18.077,
+   "end": 20.933,
+   "line": "We're counting down seven of the most common print fails.",
+   "scene": "Countdown shelf: seven failed parts with question tags",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.45,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.95,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.45,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.7,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 20.933,
+   "end": 25.435,
+   "line": "For each one, you'll see what it looks like, what's going on inside the printer, and how to fix it.",
+   "scene": "Three panels pop: WHAT IT LOOKS LIKE / WHAT'S GOING ON / HOW TO FIX",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6999999999999997,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 25.435,
+   "end": 29.108,
+   "line": "Some fixes are one setting in the slicer. Some are a two-minute clean.",
+   "scene": "Slicer panel with one slider: ONE SETTING; then a sponge: 2-MINUTE CLEAN",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 29.108,
+   "end": 31.479,
+   "line": "Seven fails sounds like a lot to remember.",
+   "scene": "YOU juggles seven sticky notes, sweating",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 31.479,
+   "end": 37.531,
+   "line": "By the end, though, you'll see that most of them come back to just two causes, and two simple habits that prevent them.",
+   "scene": "Seven icons funnel into two boxes marked ? and ?",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 2.5
+    },
+    {
+     "at": 4.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 37.531,
+   "end": 40.281,
+   "line": "Number seven is ghosting, sometimes called ringing.",
+   "scene": "Chapter 7: GHOSTING (aka ringing)",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 40.281,
+   "end": 46.678,
+   "line": "Look closely at a flat wall right after a sharp corner or a raised letter, and you'll see faint ripples, like an echo of the shape.",
+   "scene": "Wall close-up: letter A and corner, faint echo ripples appear",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 46.678,
+   "end": 50.607,
+   "line": "A lot of people blame the filament for this. It's really the printer shaking.",
+   "scene": "MYTH: FILAMENT spool, crossed out; printer shakes",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "buzz",
+     "gain": -18,
+     "dur": 0.6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 50.607,
+   "end": 57.232,
+   "line": "Every time the print head changes direction fast, the frame wobbles for a moment, and the nozzle draws that wobble right into the wall.",
+   "scene": "Head zips and stops, frame wobbles, wobble lands in the wall",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 57.232,
+   "end": 59.067,
+   "line": "So the fixes are all about the machine.",
+   "scene": "Printer with a wrench badge: ALL ABOUT THE MACHINE",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 59.067,
+   "end": 65.051,
+   "line": "Slow down the outer walls, or lower the acceleration in your slicer, which is how hard the head speeds up and stops.",
+   "scene": "Slicer panel: OUTER WALL SPEED and ACCELERATION sliders slide down",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 2.8,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 65.051,
+   "end": 66.742,
+   "line": "Tighten loose belts and screws.",
+   "scene": "Screwdriver tightens belt and screws",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 0.9,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 66.742,
+   "end": 69.996,
+   "line": "Put the printer on a heavy, solid table instead of a wobbly one.",
+   "scene": "Wobbly table shakes, printer moves onto a solid bench",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 69.996,
+   "end": 79.103,
+   "line": "Many newer printers also have a vibration check built in. They shake themselves on purpose, measure how the frame responds, and then adjust their moves to cancel most of the ripple.",
+   "scene": "Printer shakes itself, wave graph, cancel wave makes a flat line",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 1.6
+    },
+    {
+     "at": 5,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 79.103,
+   "end": 81.936,
+   "line": "If yours has it, run it again after you move the printer.",
+   "scene": "YOU slides the printer across, RE-RUN THE CHECK button glows",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 81.936,
+   "end": 86.983,
+   "line": "Ghosting is mostly a looks problem. The next one can stop your parts from fitting together.",
+   "scene": "Ripply part with an eye: LOOKS ONLY; then a box and lid with a ?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.9,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 86.983,
+   "end": 88.714,
+   "line": "Number six is elephant foot.",
+   "scene": "Chapter 6: ELEPHANT FOOT",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 88.714,
+   "end": 94.403,
+   "line": "The bottom few layers bulge out wider than the rest of the part, like it's standing in a little puddle of plastic.",
+   "scene": "Box with a flared base standing in a puddle; elephant foot stomps",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 94.403,
+   "end": 97.613,
+   "line": "Say you print a box and a lid that are supposed to snap together.",
+   "scene": "A box and a lid side by side, SNAP FIT arrows",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 97.613,
+   "end": 103.355,
+   "line": "Everything measures right, except the bottom edge is a fraction of a millimeter too wide, and the lid won't go on.",
+   "scene": "Caliper checks pass, bottom edge zooms, lid jams: red X",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 4,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 103.355,
+   "end": 104.941,
+   "line": "Two things usually cause it.",
+   "scene": "TWO CAUSES pills",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8999999999999999,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 104.941,
+   "end": 109.779,
+   "line": "Either the nozzle sits too close to the bed on the first layer, so that layer gets squished and spreads out,",
+   "scene": "Cross-section: nozzle too close, first layer squished flat and spreading",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 109.779,
+   "end": 114.723,
+   "line": "or the bed is hot enough to keep the bottom layers soft while the rest of the print presses down on them.",
+   "scene": "Hot bed glows, soft bottom layers squash under the stack",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 114.723,
+   "end": 119.948,
+   "line": "To fix it, raise the nozzle a tiny bit for the first layer. That setting is usually called Z offset.",
+   "scene": "Nozzle lifts a hair: Z OFFSET up arrow",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 119.948,
+   "end": 122.53,
+   "line": "You can also drop the bed temperature a few degrees.",
+   "scene": "Bed thermometer drops a few degrees",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 122.53,
+   "end": 128.403,
+   "line": "Most slicers have an elephant foot setting too, which shrinks the very bottom layer slightly to make up for the bulge.",
+   "scene": "Slicer toggle ELEPHANT FOOT COMPENSATION trims the bottom layer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e11",
+   "start": 128.403,
+   "end": 133.088,
+   "line": "And if you design your own parts, a small bevel on the bottom edge hides it completely.",
+   "scene": "Design: a small bevel on the bottom edge hides the bulge",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s01",
+   "start": 133.088,
+   "end": 134.535,
+   "line": "Number five is stringing.",
+   "scene": "Chapter 5: STRINGING",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 134.535,
+   "end": 139.027,
+   "line": "Thin hairs stretch between the separate parts of your print, like a spider moved in overnight.",
+   "scene": "Two towers joined by cobweb strings, a spider drops in",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 139.027,
+   "end": 143.554,
+   "line": "It happens during travel moves, when the nozzle hops across an open gap without printing.",
+   "scene": "Nozzle hops across the gap on a dotted travel path",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 143.554,
+   "end": 148.084,
+   "line": "Melted plastic keeps oozing out of the tip, and the nozzle drags it along into a string.",
+   "scene": "Ooze drips from the tip and drags into a string",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 148.084,
+   "end": 149.881,
+   "line": "PETG is famous for this.",
+   "scene": "Blue PETG spool: FAMOUS FOR IT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 149.881,
+   "end": 153.611,
+   "line": "Start with temperature. Hotter plastic is runnier, so it oozes more.",
+   "scene": "Thermometer: hot plastic drips like honey",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 153.611,
+   "end": 157.971,
+   "line": "Try lowering the nozzle about ten degrees Fahrenheit, that's around five Celsius.",
+   "scene": "Thermometer steps down: −10°F / −5°C",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 157.971,
+   "end": 165.961,
+   "line": "Better yet, print a temperature tower. It's a small test tower that steps the temperature down every few layers, so you can see which level comes out cleanest.",
+   "scene": "Temperature tower: strings thin out level by level, best level checked",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.4000000000000004,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.8000000000000003,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 6.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 165.961,
+   "end": 172.354,
+   "line": "Then look at retraction. That's when the printer pulls the filament back a little before a travel move, so less plastic leaks out.",
+   "scene": "Retraction diagram: filament pulls back up before the hop",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 172.354,
+   "end": 174.514,
+   "line": "A bit more distance or speed often helps.",
+   "scene": "RETRACTION slider nudges up",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 174.514,
+   "end": 180.605,
+   "line": "If stringing suddenly got worse on a spool that used to print fine, the filament has probably soaked up water from the air.",
+   "scene": "Spool soaks up drops from the air",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 180.605,
+   "end": 184.105,
+   "line": "You might even hear little pops at the nozzle. That's the water boiling.",
+   "scene": "Nozzle pops and steams: POP! POP!",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 184.105,
+   "end": 192.028,
+   "line": "Drying the spool usually fixes it. For PLA, that's around a hundred and twenty Fahrenheit, about fifty Celsius, for a few hours in a filament dryer.",
+   "scene": "Spool into a dryer: 120°F / 50°C, timer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 192.028,
+   "end": 196.824,
+   "line": "For strings that are already there, a quick pass with a heat gun shrinks most of them away.",
+   "scene": "Heat gun sweeps across, strings shrink away",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "wind",
+     "gain": -20,
+     "dur": 2.5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u01",
+   "start": 196.824,
+   "end": 198.547,
+   "line": "Number four is under-extrusion.",
+   "scene": "Chapter 4: UNDER-EXTRUSION",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u02",
+   "start": 198.547,
+   "end": 206.724,
+   "line": "Picture a print that starts out great. Then, about halfway up, the walls start looking thin and see-through, there are gaps between the lines, and the top layer has holes in it.",
+   "scene": "Tower prints solid, then goes gappy and see-through halfway up",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 3
+    },
+    {
+     "at": 3,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u03",
+   "start": 206.724,
+   "end": 211.133,
+   "line": "The printer thinks it's pushing out the right amount of plastic, and less is actually coming out.",
+   "scene": "Printer thought bubble: a fat stream; reality: a thin trickle",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u04",
+   "start": 211.133,
+   "end": 213.993,
+   "line": "Start with the simple stuff. Go look at the spool.",
+   "scene": "YOU walks over to the spool",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 0.8,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "u05",
+   "start": 213.993,
+   "end": 220.863,
+   "line": "If the filament is tangled or snagging on its way in, the extruder can't pull it through. That alone explains a lot of halfway-up failures.",
+   "scene": "Tangled spool, the strand snags tight, the extruder strains",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u06",
+   "start": 220.863,
+   "end": 228.291,
+   "line": "Next, listen. A clicking sound from the extruder means its gear is slipping on the filament, usually because something further down is blocked.",
+   "scene": "Ear icon, CLICK CLICK, extruder gear slips on the filament",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 2,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 2.8,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u07",
+   "start": 228.291,
+   "end": 230.015,
+   "line": "That points to a partial clog.",
+   "scene": "Cut-away nozzle with a clog: PARTIAL CLOG",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u08",
+   "start": 230.015,
+   "end": 237.539,
+   "line": "A cold pull clears most of them. You heat the nozzle, push filament in, let it cool partway, then pull it out, and the gunk comes out stuck to the tip.",
+   "scene": "Cold pull steps: HEAT, PUSH, COOL, PULL; gunky tip comes out",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.9,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4.7,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 6,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u09",
+   "start": 237.539,
+   "end": 240.817,
+   "line": "If that doesn't work, nozzles are cheap, so just swap in a new one.",
+   "scene": "Old nozzle out, new nozzle in: CHEAP",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u10",
+   "start": 240.817,
+   "end": 245.086,
+   "line": "And watch your speed. The hot end can only melt so much plastic per second.",
+   "scene": "Speedometer; hot end melts at a fixed rate",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u11",
+   "start": 245.086,
+   "end": 248.707,
+   "line": "Print faster than that and it falls behind, even with a perfect nozzle.",
+   "scene": "Needle in the red, output thins out: FALLS BEHIND",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "u12",
+   "start": 248.707,
+   "end": 254.126,
+   "line": "Wet filament can cause under-extrusion too. Keep that in mind, because it comes back at the end.",
+   "scene": "Wet spool with drops, a sticky note: REMEMBER THIS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "r01",
+   "start": 254.126,
+   "end": 261.408,
+   "line": "That's four down. The last three are the ones that can wreck a whole print, and number one is the one almost everybody has run into.",
+   "scene": "Countdown board flips to 3; the spaghetti nest peeks in",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 261.408,
+   "end": 263.08,
+   "line": "Number three is layer shift.",
+   "scene": "Chapter 3: LAYER SHIFT",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 263.08,
+   "end": 267.551,
+   "line": "Partway up, the whole print suddenly steps sideways, like a stack of books somebody bumped.",
+   "scene": "Tower steps sideways mid-print; a stack of books gets bumped",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 3.4,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 267.551,
+   "end": 272.804,
+   "line": "Everything below the shift looks fine, and everything above it looks fine. It's just in the wrong place.",
+   "scene": "Checks above and below the step, WRONG PLACE arrow",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "buzz",
+     "gain": -18,
+     "dur": 0.6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l04",
+   "start": 272.804,
+   "end": 274.245,
+   "line": "One of the motors skipped.",
+   "scene": "Motor icon jolts: SKIP!",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "glitch",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l05",
+   "start": 274.245,
+   "end": 279.597,
+   "line": "Most printers know where the nozzle is by counting motor steps, and they can't tell when a step gets lost.",
+   "scene": "Step counter ticks up, one step falls out unnoticed",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "counter",
+     "gain": -18,
+     "dur": 3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l06",
+   "start": 279.597,
+   "end": 282.859,
+   "line": "So the printer keeps going, totally confident, in the wrong spot.",
+   "scene": "Printer whistles happily while printing next to a ghost of where the part should be",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whistle",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l07",
+   "start": 282.859,
+   "end": 286.322,
+   "line": "There are a few usual reasons. A belt has gotten loose and slips.",
+   "scene": "USUAL REASONS list: belt slips on its pulley",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l08",
+   "start": 286.322,
+   "end": 288.841,
+   "line": "A tiny screw on a motor pulley has worked loose.",
+   "scene": "Pulley close-up, a tiny screw backs out",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l09",
+   "start": 288.841,
+   "end": 291.297,
+   "line": "You're printing faster than the motors can handle.",
+   "scene": "Speedometer in the red, motors sweat",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l10",
+   "start": 291.297,
+   "end": 295.205,
+   "line": "Or the nozzle crashed into something, often a corner of the part that curled up.",
+   "scene": "Nozzle crashes into a curled-up corner: BONK",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l11",
+   "start": 295.205,
+   "end": 301.718,
+   "line": "To check, turn the printer off and slowly push the print head by hand in each direction. It should glide smoothly with no tight spots.",
+   "scene": "Power off; a hand slowly pushes the head along each rail",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -16
+    },
+    {
+     "at": 2,
+     "name": "swish",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l12",
+   "start": 301.718,
+   "end": 306.416,
+   "line": "Then pluck each belt like a guitar string. It should feel firm and give a little twang, not flop.",
+   "scene": "Finger plucks a belt: TWANG; a floppy belt: FLOP",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "ding",
+     "gain": -16
+    },
+    {
+     "at": 3.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l13",
+   "start": 306.416,
+   "end": 313.354,
+   "line": "Tighten what's loose, bring the speed down a notch, and keep an eye out for curled corners. Those curled corners are where number two starts.",
+   "scene": "Checklist: TIGHTEN / SLOW DOWN / WATCH CORNERS; zoom on a curled corner",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w01",
+   "start": 313.354,
+   "end": 314.774,
+   "line": "Number two is warping.",
+   "scene": "Chapter 2: WARPING",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w02",
+   "start": 314.774,
+   "end": 320.491,
+   "line": "The corners of your part lift off the bed while it's still printing, and the bottom ends up curved like a potato chip.",
+   "scene": "Flat plate corners lift into a potato chip",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w03",
+   "start": 320.491,
+   "end": 326.392,
+   "line": "Plastic shrinks as it cools. Each new layer cools and pulls inward, and that pull adds up across the whole part.",
+   "scene": "Layers cool and arrows pull inward, adding up",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -22,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w04",
+   "start": 326.392,
+   "end": 331.234,
+   "line": "Big flat parts get it worst, and the corners give first because that's where the pull is strongest.",
+   "scene": "Big flat part, biggest arrows at the corners, corners give",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w05",
+   "start": 331.234,
+   "end": 337.156,
+   "line": "Material matters a lot. PLA shrinks fairly little, so it mostly warps on big parts or a dirty bed.",
+   "scene": "Side by side: PLA barely curls",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w06",
+   "start": 337.156,
+   "end": 342.477,
+   "line": "ABS and ASA shrink a lot more, and they're the classic warpers. Nylon is right up there with them.",
+   "scene": "ABS and ASA curl a lot, nylon joins them",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w07",
+   "start": 342.477,
+   "end": 350.859,
+   "line": "Start with a clean bed. The oil from your fingers is enough to make plastic let go, so wash the plate with dish soap and water now and then, and try not to touch it.",
+   "scene": "Fingerprint smudge on the bed, soap and sponge wash it off",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w08",
+   "start": 350.859,
+   "end": 358.46,
+   "line": "Make sure the bed is at the right temperature for your plastic. For PLA, that's usually around a hundred and forty Fahrenheit, about sixty Celsius.",
+   "scene": "Bed thermometer: 140°F / 60°C for PLA",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 3.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w09",
+   "start": 358.46,
+   "end": 366.204,
+   "line": "Then add a brim. It's a thin ring of plastic printed around the bottom of the part that gives the corners more to hold on to, and it peels off afterward.",
+   "scene": "A brim ring prints around the part, then peels off",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 5,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "w10",
+   "start": 366.204,
+   "end": 372.029,
+   "line": "Watch out for drafts, too. An air conditioner or a fan blowing across the printer can be enough to start a curl.",
+   "scene": "An AC unit blows across the printer, a corner lifts",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "wind",
+     "gain": -18,
+     "dur": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "w11",
+   "start": 372.029,
+   "end": 378.112,
+   "line": "For ABS and ASA, an enclosure keeps the air around the print warm, so it cools slowly and evenly.",
+   "scene": "An enclosure drops over the printer, warm air glows inside",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "p01",
+   "start": 378.112,
+   "end": 380.557,
+   "line": "And number one is the bird's nest from the start.",
+   "scene": "Chapter 1: SPAGHETTI",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p02",
+   "start": 380.557,
+   "end": 385.51,
+   "line": "Spaghetti happens when the part comes loose from the bed or tips over, and the printer has no idea.",
+   "scene": "Part comes loose and tips over; printer: ?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p03",
+   "start": 385.51,
+   "end": 390.894,
+   "line": "It just keeps going, laying plastic onto thin air, layer after layer, until it's a big tangled mess.",
+   "scene": "Nozzle keeps laying loops onto thin air, the nest grows",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p04",
+   "start": 390.894,
+   "end": 395.389,
+   "line": "Sometimes the mess even wraps around the hot end, and that's a much bigger cleanup job.",
+   "scene": "A blob wraps the hot end: BIG CLEANUP",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p05",
+   "start": 395.389,
+   "end": 402.129,
+   "line": "Most of the time it starts with grip. The first layer didn't stick well, the part warped a little, and the nozzle eventually knocked it loose.",
+   "scene": "Grip: weak first layer, slight warp, nozzle knocks the part loose",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 5.4,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p06",
+   "start": 402.129,
+   "end": 408.434,
+   "line": "Tall, skinny parts are at extra risk, because they have a small footprint and a lot of leverage. A brim helps those a lot.",
+   "scene": "Tall skinny part with a tiny footprint wobbles; a brim steadies it",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 5.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p07",
+   "start": 408.434,
+   "end": 418.601,
+   "line": "The other common cause is an overhang that needed supports. If part of your model sticks out over empty air at a steep angle, the printer has nothing to build on, and that section turns into noodles.",
+   "scene": "Overhang with nothing under it turns to noodles",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 4.4,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p08",
+   "start": 418.601,
+   "end": 423.34,
+   "line": "A good rule of thumb is that anything leaning out more than about forty-five degrees needs support.",
+   "scene": "45° guide on the overhang, supports grow underneath",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "p09",
+   "start": 423.34,
+   "end": 428.81,
+   "line": "Watch the first layer of every print. It only takes a minute, and it catches most spaghetti before it starts.",
+   "scene": "YOU watches the first layer with a 1-minute timer",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -20,
+     "dur": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "p10",
+   "start": 428.81,
+   "end": 437.098,
+   "line": "Some printers now have a camera that watches the print for you and pauses when it spots a mess. If yours has that, turn it on. It saves a lot of filament.",
+   "scene": "Camera icon spots the mess: PAUSED; spool saved",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 5,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "y01",
+   "start": 437.098,
+   "end": 440.972,
+   "line": "Back to the question from the start. Line all seven up and the pattern shows.",
+   "scene": "All seven fail icons line up in a row",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6000000000000001,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4000000000000001,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "riser",
+     "gain": -16,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "y02",
+   "start": 440.972,
+   "end": 444.98,
+   "line": "Spaghetti, warping and elephant foot all start at the bed and the first layer.",
+   "scene": "Spaghetti, warping, elephant foot slide into BED & FIRST LAYER",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.5,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "y03",
+   "start": 444.98,
+   "end": 449.645,
+   "line": "Layer shift often starts with a corner that curled up from warping, so that's the bed again.",
+   "scene": "Layer shift follows a curled corner into the bed box",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "y04",
+   "start": 449.645,
+   "end": 453.175,
+   "line": "Stringing and under-extrusion both get a lot worse with wet filament.",
+   "scene": "Stringing and under-extrusion drop into WET FILAMENT",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "y05",
+   "start": 453.175,
+   "end": 456.959,
+   "line": "That leaves ghosting as the odd one out, since that's just the printer shaking.",
+   "scene": "Ghosting sits off to the side, shaking",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "y06",
+   "start": 456.959,
+   "end": 462.558,
+   "line": "So the two habits that prevent most of these are kind of boring. Keep your bed clean and your first layer dialed in.",
+   "scene": "Two habits: clean bed + first layer check",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4.2,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "y07",
+   "start": 462.558,
+   "end": 467.32,
+   "line": "And keep your filament dry, in a sealed box with a bag of desiccant, or in a dryer.",
+   "scene": "Sealed box with desiccant, and a dryer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "o01",
+   "start": 467.32,
+   "end": 470.456,
+   "line": "Next time a print fails, don't throw it in the trash right away.",
+   "scene": "YOU about to toss a failed part in the trash, stops",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "o02",
+   "start": 470.456,
+   "end": 474.39,
+   "line": "Pick it up and look at it. It's probably telling you exactly what to change.",
+   "scene": "YOU studies the part with a magnifier, nods, lightbulb",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "o03",
+   "start": 474.39,
+   "end": 481,
+   "line": "Which of these seven gets you the most? Let me know in the comments, and subscribe if you want more fixes like these.",
+   "scene": "Seven icons, comment bubble ?, subscribe bell",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 7.636,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 7.636,
+   "end": 37.531,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 37.531,
+   "end": 254.126,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 254.126,
+   "end": 261.408,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 261.408,
+   "end": 378.112,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 378.112,
+   "end": 437.098,
+   "mood": "tension",
+   "intensity": 0.42
+  },
+  {
+   "start": 437.098,
+   "end": 467.32,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 467.32,
+   "end": 481,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

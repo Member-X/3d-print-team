@@ -1,0 +1,746 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.666,
+  "text": "In 2016, a pop-up restaurant in London served a full meal where every course came out of a 3D printer."
+ },
+ {
+  "i": 1,
+  "start": 5.846,
+  "end": 10.189,
+  "text": "The food was printed, and so were the plates, the cutlery and even the chairs."
+ },
+ {
+  "i": 2,
+  "start": 11.069,
+  "end": 12.889,
+  "text": "That was a one-off event."
+ },
+ {
+  "i": 3,
+  "start": 13.069,
+  "end": 18.432,
+  "text": "Food printing has kept going, though, in restaurants, care home research and space programs."
+ },
+ {
+  "i": 4,
+  "start": 18.612,
+  "end": 21.841,
+  "text": "And the machines work a lot like the printer you might have on your desk."
+ },
+ {
+  "i": 5,
+  "start": 22.021,
+  "end": 28.29,
+  "text": "Over the next few minutes, we'll look at what people actually print, from chocolate to plant-based steak, and how the machines manage it."
+ },
+ {
+  "i": 6,
+  "start": 28.47,
+  "end": 30.843,
+  "text": "I'm also saving one question for the end."
+ },
+ {
+  "i": 7,
+  "start": 31.023,
+  "end": 34.96,
+  "text": "If all of this works, why isn't there a food printer sitting next to your toaster?"
+ },
+ {
+  "i": 8,
+  "start": 35.14,
+  "end": 39.972,
+  "text": "A regular 3D printer melts filament in a hot end and lays it down one thin line at a time."
+ },
+ {
+  "i": 9,
+  "start": 40.152,
+  "end": 43.077,
+  "text": "Most food printers do the same thing with something soft."
+ },
+ {
+  "i": 10,
+  "start": 43.257,
+  "end": 46.996,
+  "text": "Instead of a spool, they hold a syringe or a capsule full of paste."
+ },
+ {
+  "i": 11,
+  "start": 47.176,
+  "end": 52.769,
+  "text": "A motor pushes the plunger, the paste squeezes out of a nozzle, and the head draws the shape layer by layer."
+ },
+ {
+  "i": 12,
+  "start": 52.949,
+  "end": 55.561,
+  "text": "That gives you the main rule for most food printers."
+ },
+ {
+  "i": 13,
+  "start": 55.741,
+  "end": 58.293,
+  "text": "If you can't squeeze it, you can't print it."
+ },
+ {
+  "i": 14,
+  "start": 58.473,
+  "end": 60.293,
+  "text": "Mashed potato works."
+ },
+ {
+  "i": 15,
+  "start": 60.473,
+  "end": 64.179,
+  "text": "So do dough, purees, frosting and melted chocolate."
+ },
+ {
+  "i": 16,
+  "start": 64.359,
+  "end": 66.179,
+  "text": "A whole carrot doesn't."
+ },
+ {
+  "i": 17,
+  "start": 66.359,
+  "end": 68.179,
+  "text": "You'd have to blend it first."
+ },
+ {
+  "i": 18,
+  "start": 68.359,
+  "end": 71.023,
+  "text": "The paste also has to be just the right thickness."
+ },
+ {
+  "i": 19,
+  "start": 71.203,
+  "end": 75.169,
+  "text": "Too runny, and the lines slump into a puddle before the next layer goes on."
+ },
+ {
+  "i": 20,
+  "start": 75.349,
+  "end": 78.016,
+  "text": "Too stiff, and the motor can't push it out."
+ },
+ {
+  "i": 21,
+  "start": 78.196,
+  "end": 83.297,
+  "text": "A lot of the work in food printing is really recipe work, tweaking the mix until it holds its shape."
+ },
+ {
+  "i": 22,
+  "start": 83.477,
+  "end": 90.516,
+  "text": "Some machines, like the Foodini from a company in Barcelona, hold several capsules, so one print can lay down dough and then a filling."
+ },
+ {
+  "i": 23,
+  "start": 90.696,
+  "end": 95.32,
+  "text": "The Foodini can warm the food, but like most food printers, it doesn't really cook it."
+ },
+ {
+  "i": 24,
+  "start": 95.5,
+  "end": 98.258,
+  "text": "Keep that in mind, because it comes back later."
+ },
+ {
+  "i": 25,
+  "start": 98.438,
+  "end": 102.698,
+  "text": "If you set out to design the ideal food for printing, you'd end up with chocolate."
+ },
+ {
+  "i": 26,
+  "start": 102.878,
+  "end": 107.147,
+  "text": "It flows when it's warm and sets quickly as it cools, a lot like filament does."
+ },
+ {
+  "i": 27,
+  "start": 107.327,
+  "end": 109.147,
+  "text": "The tricky part is temperature."
+ },
+ {
+  "i": 28,
+  "start": 109.327,
+  "end": 112.671,
+  "text": "Chocolate has to be tempered so it sets shiny and snaps cleanly."
+ },
+ {
+  "i": 29,
+  "start": 112.851,
+  "end": 117.964,
+  "text": "Dark chocolate is usually worked at about ninety degrees Fahrenheit, that's thirty-two Celsius."
+ },
+ {
+  "i": 30,
+  "start": 118.144,
+  "end": 121.112,
+  "text": "Go a few degrees too warm and it sets dull and soft."
+ },
+ {
+  "i": 31,
+  "start": 121.292,
+  "end": 124.0,
+  "text": "Go too cool and it thickens up and clogs the nozzle."
+ },
+ {
+  "i": 32,
+  "start": 124.18,
+  "end": 127.532,
+  "text": "If you've ever fought a clogged hot end, that should sound familiar."
+ },
+ {
+  "i": 33,
+  "start": 127.712,
+  "end": 131.774,
+  "text": "Because chocolate prints so well, it's one of the few foods you can print at home."
+ },
+ {
+  "i": 34,
+  "start": 131.954,
+  "end": 137.557,
+  "text": "A US company called Cocoa Press sells a chocolate printer as a kit, for around twelve hundred dollars and up."
+ },
+ {
+  "i": 35,
+  "start": 137.737,
+  "end": 144.14,
+  "text": "Pastry chefs also use printers for shapes that would be really hard to pull out of a mold, like hollow lattice spheres and tiny lettering."
+ },
+ {
+  "i": 36,
+  "start": 144.32,
+  "end": 146.986,
+  "text": "There are even sugar printers that work a different way."
+ },
+ {
+  "i": 37,
+  "start": 147.166,
+  "end": 152.518,
+  "text": "They spread a thin layer of fine sugar and harden it with tiny drops of water, a bit like a powder printer."
+ },
+ {
+  "i": 38,
+  "start": 152.698,
+  "end": 157.207,
+  "text": "Pasta is another good fit, because fresh pasta dough is basically a stiff paste."
+ },
+ {
+  "i": 39,
+  "start": 157.387,
+  "end": 162.156,
+  "text": "Normal pasta gets pushed through a metal die, which is why most shapes are tubes and ribbons."
+ },
+ {
+  "i": 40,
+  "start": 162.336,
+  "end": 168.093,
+  "text": "A printer isn't stuck with one die shape, so it can build pasta with holes and curls inside that a die can't make."
+ },
+ {
+  "i": 41,
+  "start": 168.273,
+  "end": 172.043,
+  "text": "Barilla, the big Italian pasta brand, spent years on this."
+ },
+ {
+  "i": 42,
+  "start": 172.223,
+  "end": 177.981,
+  "text": "Around 2019, its Blu Rhapsody brand started selling printed pasta to chefs, then online."
+ },
+ {
+  "i": 43,
+  "start": 178.161,
+  "end": 184.533,
+  "text": "A box of twelve pieces costs more than twenty euros, so it's a special-occasion food, not a weeknight box of spaghetti."
+ },
+ {
+  "i": 44,
+  "start": 184.713,
+  "end": 193.305,
+  "text": "In 2013, NASA gave a small business research grant, about a hundred and twenty-five thousand dollars, to a Texas company where Anjan Contractor was an engineer."
+ },
+ {
+  "i": 45,
+  "start": 193.485,
+  "end": 195.318,
+  "text": "His first target was pizza."
+ },
+ {
+  "i": 46,
+  "start": 195.498,
+  "end": 197.318,
+  "text": "The thinking was simple."
+ },
+ {
+  "i": 47,
+  "start": 197.498,
+  "end": 201.3,
+  "text": "On a long trip to Mars, astronauts need food that lasts for years."
+ },
+ {
+  "i": 48,
+  "start": 201.48,
+  "end": 205.561,
+  "text": "Today's packaged meals slowly lose flavor and some vitamins the longer they sit."
+ },
+ {
+  "i": 49,
+  "start": 205.741,
+  "end": 210.99,
+  "text": "Powders and oils keep much longer, so you could store the ingredients dry and print a meal when you want one."
+ },
+ {
+  "i": 50,
+  "start": 211.17,
+  "end": 216.627,
+  "text": "It would also give the crew some variety, which matters more than you'd think when you're eating the same menu for months."
+ },
+ {
+  "i": 51,
+  "start": 216.807,
+  "end": 223.649,
+  "text": "His team's prototype laid down a layer of dough on a heated plate, which baked it, then added tomato sauce and a cheese layer on top."
+ },
+ {
+  "i": 52,
+  "start": 223.829,
+  "end": 226.298,
+  "text": "That work led to a company called Bee Hex."
+ },
+ {
+  "i": 53,
+  "start": 226.478,
+  "end": 231.841,
+  "text": "It built pizza printers for events, and now it makes robots that print frosting on cakes in grocery stores."
+ },
+ {
+  "i": 54,
+  "start": 232.021,
+  "end": 234.842,
+  "text": "Has an astronaut eaten a printed pizza in space?"
+ },
+ {
+  "i": 55,
+  "start": 235.022,
+  "end": 236.842,
+  "text": "Not as far as I could find."
+ },
+ {
+  "i": 56,
+  "start": 237.022,
+  "end": 240.376,
+  "text": "But the project got a lot of people taking food printing seriously."
+ },
+ {
+  "i": 57,
+  "start": 240.556,
+  "end": 242.93,
+  "text": "The strangest-sounding one is printed steak."
+ },
+ {
+  "i": 58,
+  "start": 243.11,
+  "end": 247.547,
+  "text": "Companies like Redefine Meat in Israel and Nova Meat in Spain print plant-based meat."
+ },
+ {
+  "i": 59,
+  "start": 247.727,
+  "end": 252.882,
+  "text": "Plant protein gets mixed into one paste that acts like muscle, and a second paste acts like fat."
+ },
+ {
+  "i": 60,
+  "start": 253.062,
+  "end": 257.572,
+  "text": "The printer lays them down in a pattern, so you get the marbling and the chew of a real cut."
+ },
+ {
+  "i": 61,
+  "start": 257.752,
+  "end": 261.126,
+  "text": "That's hard to get from the kind of mix that goes into a plant burger."
+ },
+ {
+  "i": 62,
+  "start": 261.306,
+  "end": 265.147,
+  "text": "Redefine Meat's products have been served in restaurants in Europe and Israel."
+ },
+ {
+  "i": 63,
+  "start": 265.327,
+  "end": 272.409,
+  "text": "And in 2023, a supermarket in Vienna started selling a printed, plant-based salmon fillet from a company called Revo Foods."
+ },
+ {
+  "i": 64,
+  "start": 272.589,
+  "end": 275.943,
+  "text": "It's often called the first printed food sold in a supermarket."
+ },
+ {
+  "i": 65,
+  "start": 276.123,
+  "end": 281.37,
+  "text": "Then there's cultivated meat, which is grown from real animal cells instead of coming from a whole animal."
+ },
+ {
+  "i": 66,
+  "start": 281.55,
+  "end": 287.591,
+  "text": "In 2021, Aleph Farms and researchers at the Technion in Israel printed a ribeye using living cow cells."
+ },
+ {
+  "i": 67,
+  "start": 287.771,
+  "end": 290.978,
+  "text": "The printer built the shape, and the cells grew into tissue."
+ },
+ {
+  "i": 68,
+  "start": 291.158,
+  "end": 295.864,
+  "text": "That one's still mostly a lab project, so you won't find it at your butcher any time soon."
+ },
+ {
+  "i": 69,
+  "start": 296.044,
+  "end": 300.135,
+  "text": "There's still one food printer trick I haven't shown you, and it involves lasers."
+ },
+ {
+  "i": 70,
+  "start": 300.315,
+  "end": 303.148,
+  "text": "But first, the use that might matter most of all."
+ },
+ {
+  "i": 71,
+  "start": 303.328,
+  "end": 305.326,
+  "text": "This next use is a quiet one."
+ },
+ {
+  "i": 72,
+  "start": 305.506,
+  "end": 310.316,
+  "text": "A lot of older people, and people recovering from a stroke, have trouble chewing or swallowing."
+ },
+ {
+  "i": 73,
+  "start": 310.496,
+  "end": 315.296,
+  "text": "They're often served pureed food, which is safer to eat but looks like a scoop of mush on a plate."
+ },
+ {
+  "i": 74,
+  "start": 315.476,
+  "end": 321.358,
+  "text": "Studies show many people eat less when their meals look like that, and eating less is a real problem when you're already frail."
+ },
+ {
+  "i": 75,
+  "start": 321.538,
+  "end": 327.848,
+  "text": "So about ten years ago, a European research project tried printing those same purees back into the shape of the original food."
+ },
+ {
+  "i": 76,
+  "start": 328.028,
+  "end": 329.848,
+  "text": "Broccoli that looks like broccoli."
+ },
+ {
+  "i": 77,
+  "start": 330.028,
+  "end": 332.048,
+  "text": "A slice of meat that looks like meat."
+ },
+ {
+  "i": 78,
+  "start": 332.228,
+  "end": 335.78,
+  "text": "It's still soft enough to eat safely, but it looks like dinner again."
+ },
+ {
+  "i": 79,
+  "start": 335.96,
+  "end": 341.219,
+  "text": "Hundreds of care homes in Germany already serve shaped purees, though most of those are made in molds."
+ },
+ {
+  "i": 80,
+  "start": 341.399,
+  "end": 343.774,
+  "text": "The project showed a printer could make them too."
+ },
+ {
+  "i": 81,
+  "start": 343.954,
+  "end": 347.64,
+  "text": "A printer helps because every portion comes out the same size and texture."
+ },
+ {
+  "i": 82,
+  "start": 347.82,
+  "end": 351.039,
+  "text": "The kitchen can also make one resident's meal extra smooth."
+ },
+ {
+  "i": 83,
+  "start": 351.219,
+  "end": 353.519,
+  "text": "Remember how most food printers don't cook?"
+ },
+ {
+  "i": 84,
+  "start": 353.699,
+  "end": 357.198,
+  "text": "A lab at Columbia University in New York has been working on that."
+ },
+ {
+  "i": 85,
+  "start": 357.378,
+  "end": 361.73,
+  "text": "Their idea is to print the food and then cook it with lasers, right there on the printer."
+ },
+ {
+  "i": 86,
+  "start": 361.91,
+  "end": 366.824,
+  "text": "In one study, the team printed thin layers of chicken and tried cooking them with different lasers."
+ },
+ {
+  "i": 87,
+  "start": 367.004,
+  "end": 371.242,
+  "text": "A blue laser could cook into the meat, and an infrared laser browned the surface."
+ },
+ {
+  "i": 88,
+  "start": 371.422,
+  "end": 376.149,
+  "text": "The laser-cooked chicken shrank about half as much as oven-cooked samples and kept more of its moisture."
+ },
+ {
+  "i": 89,
+  "start": 376.329,
+  "end": 380.399,
+  "text": "In a blind taste test, both of the two tasters preferred the laser-cooked meat."
+ },
+ {
+  "i": 90,
+  "start": 380.579,
+  "end": 383.036,
+  "text": "That's a tiny test, but it's a start."
+ },
+ {
+  "i": 91,
+  "start": 383.216,
+  "end": 391.296,
+  "text": "Lasers can also cook just one part of a print and leave the rest alone, so in theory you could have a crispy edge and a soft middle in the same piece, all set by software."
+ },
+ {
+  "i": 92,
+  "start": 391.476,
+  "end": 395.661,
+  "text": "The bigger goal is one machine that prints and cooks a whole meal from a digital recipe."
+ },
+ {
+  "i": 93,
+  "start": 395.841,
+  "end": 399.246,
+  "text": "You'd send it a file, just like you do with your printer today."
+ },
+ {
+  "i": 94,
+  "start": 399.426,
+  "end": 401.697,
+  "text": "Food printing does have some big problems."
+ },
+ {
+  "i": 95,
+  "start": 401.877,
+  "end": 403.697,
+  "text": "The first is speed."
+ },
+ {
+  "i": 96,
+  "start": 403.877,
+  "end": 410.553,
+  "text": "The printer squeezes out one thin line at a time, so even a simple shape takes minutes, and a detailed piece can take much longer."
+ },
+ {
+  "i": 97,
+  "start": 410.733,
+  "end": 413.878,
+  "text": "You could make a sandwich by hand before it finishes a cracker."
+ },
+ {
+  "i": 98,
+  "start": 414.058,
+  "end": 415.878,
+  "text": "Then there's prep."
+ },
+ {
+  "i": 99,
+  "start": 416.058,
+  "end": 421.973,
+  "text": "Most kitchen food printers need everything as a paste, so you're blending and filling capsules before the print even starts."
+ },
+ {
+  "i": 100,
+  "start": 422.153,
+  "end": 424.849,
+  "text": "That eats up most of the time you were hoping to save."
+ },
+ {
+  "i": 101,
+  "start": 425.029,
+  "end": 426.849,
+  "text": "And cleaning is a real chore."
+ },
+ {
+  "i": 102,
+  "start": 427.029,
+  "end": 432.903,
+  "text": "Food is a great place for bacteria to grow, so every part the food touches has to come apart and get washed properly."
+ },
+ {
+  "i": 103,
+  "start": 433.083,
+  "end": 436.445,
+  "text": "If you've cleared a clogged nozzle, you know how fiddly that can be."
+ },
+ {
+  "i": 104,
+  "start": 436.625,
+  "end": 439.531,
+  "text": "Now picture the clog being yesterday's mashed potato."
+ },
+ {
+  "i": 105,
+  "start": 439.711,
+  "end": 443.688,
+  "text": "That's also why you shouldn't try running food through your filament printer's hot end."
+ },
+ {
+  "i": 106,
+  "start": 443.868,
+  "end": 449.158,
+  "text": "It isn't built to come apart and be washed like kitchen gear, and a standard brass nozzle has a little lead in it."
+ },
+ {
+  "i": 107,
+  "start": 449.338,
+  "end": 453.431,
+  "text": "Printing things that touch food, like cookie cutters, is a different question."
+ },
+ {
+  "i": 108,
+  "start": 453.611,
+  "end": 459.516,
+  "text": "I've got a whole video on that, with the filaments, the stainless nozzle and how to wash them, linked in the description."
+ },
+ {
+  "i": 109,
+  "start": 459.696,
+  "end": 466.016,
+  "text": "Add a price tag that's a lot higher than a blender's, and you can see why food printers mostly live in bakeries and restaurant kitchens."
+ },
+ {
+  "i": 110,
+  "start": 466.196,
+  "end": 469.3,
+  "text": "So, why isn't there a food printer next to your toaster?"
+ },
+ {
+  "i": 111,
+  "start": 469.48,
+  "end": 472.926,
+  "text": "For everyday cooking, it solves a problem you don't really have."
+ },
+ {
+  "i": 112,
+  "start": 473.106,
+  "end": 476.761,
+  "text": "Apart from treats like chocolate, a knife and a pan are faster."
+ },
+ {
+  "i": 113,
+  "start": 476.941,
+  "end": 479.274,
+  "text": "Where printing wins is shape and control."
+ },
+ {
+  "i": 114,
+  "start": 479.454,
+  "end": 483.963,
+  "text": "You get chocolate shapes a mold can't easily make, and steak-like texture from plants."
+ },
+ {
+  "i": 115,
+  "start": 484.143,
+  "end": 486.558,
+  "text": "Care-home meals can look like real food again."
+ },
+ {
+  "i": 116,
+  "start": 486.738,
+  "end": 491.279,
+  "text": "And maybe one day, astronauts will eat meals made from ingredients that keep for years."
+ },
+ {
+  "i": 117,
+  "start": 491.459,
+  "end": 498.175,
+  "text": "Some researchers want to go further and print meals tuned to one person's nutrition, with the exact amount of protein or vitamins they need."
+ },
+ {
+  "i": 118,
+  "start": 498.355,
+  "end": 500.175,
+  "text": "That's still early."
+ },
+ {
+  "i": 119,
+  "start": 500.355,
+  "end": 504.375,
+  "text": "But it's the same idea as the printer on your desk, one layer at a time."
+ },
+ {
+  "i": 120,
+  "start": 504.555,
+  "end": 508.344,
+  "text": "So, would you eat a printed steak, or would you stick with the chocolate?"
+ },
+ {
+  "i": 121,
+  "start": 508.524,
+  "end": 510.344,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 122,
+  "start": 510.524,
+  "end": 512.888,
+  "text": "If you learned something, give this a like."
+ },
+ {
+  "i": 123,
+  "start": 513.068,
+  "end": 517.88,
+  "text": "Share it with a friend who'd try anything once, and subscribe for more on how printing really works."
+ }
+]

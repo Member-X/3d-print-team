@@ -1,0 +1,138 @@
+[00:00.00 -> 00:03.65] Your printer came with one nozzle, and there's a good chance you've never changed it.
+[00:03.83 -> 00:08.14] It's a little metal tip with a hole about as wide as four sheets of paper stacked together.
+[00:08.32 -> 00:12.24] Swap it for one that's just a little wider, and a big print can finish hours sooner.
+[00:12.42 -> 00:16.60] Swap it for a narrower one, and you can print text so small you'd need to squint to read it.
+[00:17.23 -> 00:20.58] Almost every printer ships with a zero point four millimeter nozzle.
+[00:20.76 -> 00:23.94] Most people print with it forever, and for a lot of things that's fine.
+[00:24.12 -> 00:26.92] But the nozzle is one of the cheapest parts on the whole machine.
+[00:27.10 -> 00:33.53] On some printers, like Bambu Lab's, you swap the whole hot end instead of just the tip, and it's still one of the cheaper upgrades you can make.
+[00:33.72 -> 00:36.72] And it changes speed, strength and detail all at the same time.
+[00:36.90 -> 00:42.82] In this video we'll look at what nozzle size actually controls and the simple math behind why bigger prints faster.
+[00:43.00 -> 00:47.20] Then we'll see where big nozzles fall apart, and when the tiny point two is worth the wait.
+[00:48.08 -> 00:50.58] Keep one question in the back of your mind while we go.
+[00:50.76 -> 00:56.19] If bigger nozzles are faster and often stronger, why does nearly every printer still ship with a point four?
+[00:56.37 -> 00:57.66] We'll answer that at the end.
+[00:58.29 -> 01:00.33] Think about a fat marker and a sharp pencil.
+[01:00.51 -> 01:04.83] The marker fills a poster in a few strokes, but it can't write your name on a grain of rice.
+[01:05.01 -> 01:08.13] The pencil can, but filling that poster would take all afternoon.
+[01:08.31 -> 01:09.82] A nozzle works the same way.
+[01:10.00 -> 01:12.99] The size of its hole sets how wide each line of filament can be.
+[01:13.17 -> 01:20.70] Most slicers draw a line a little wider than the hole, so a point four nozzle usually lays lines somewhere around point four to point four five wide.
+[01:20.88 -> 01:24.02] There's a second setting people mix up with it, and that's layer height.
+[01:24.19 -> 01:27.10] Layer height is how tall each line is, and it's a separate dial.
+[01:27.28 -> 01:33.86] A common rule of thumb is to keep your layers under about three quarters of the nozzle width, so a point four tops out around point three.
+[01:34.04 -> 01:36.82] So the nozzle sets the width, and the layer height sets the height.
+[01:37.00 -> 01:39.68] Width decides how fine the detail is from side to side.
+[01:39.86 -> 01:42.71] Layer height decides how smooth things look as the print climbs.
+[01:42.89 -> 01:45.49] Hang on to that, because the next part is all about width.
+[01:46.12 -> 01:49.18] Picture one line of filament cut in half, like slicing a noodle.
+[01:49.36 -> 01:54.69] With a point four nozzle and a point two layer, that slice is roughly point four five wide and point two tall.
+[01:54.88 -> 01:57.55] Now switch to a point six nozzle with a point three layer.
+[01:57.73 -> 02:00.57] The line is about point six five wide and point three tall.
+[02:00.75 -> 02:04.86] Multiply those out, and the bigger line carries a little over twice as much filament.
+[02:05.05 -> 02:09.88] Twice the filament in every pass means the printer needs far fewer passes to build the same part.
+[02:10.06 -> 02:11.05] There's a catch, though.
+[02:11.23 -> 02:13.58] The hot end can only melt filament so fast.
+[02:13.76 -> 02:21.78] If your printer already runs close to that melting limit, a bigger nozzle can't just double your speed, because it would need to melt filament twice as fast to keep up.
+[02:21.96 -> 02:25.13] On older or slower printers the savings can come close to half.
+[02:25.31 -> 02:31.36] On fast printers they're smaller, but big chunky parts like bins, brackets and planters still finish noticeably sooner.
+[02:31.54 -> 02:33.90] You can check this yourself in about thirty seconds.
+[02:34.08 -> 02:39.81] Slice the same file once with a point four profile and once with a point six profile, and compare the time estimates.
+[02:40.44 -> 02:42.46] This next one surprises a lot of people.
+[02:42.64 -> 02:47.62] You'd expect a bigger, faster nozzle to make sloppier, weaker parts, but it often goes the other way.
+[02:47.79 -> 02:52.02] Most of a part's strength lives in its walls, the lines that run around the outside edge.
+[02:52.20 -> 02:56.58] Slicers like Bambu Studio, Orca and PrusaSlicer set walls as a number of lines.
+[02:56.76 -> 03:00.73] So two walls with a point four nozzle add up to about point nine of a millimeter.
+[03:00.91 -> 03:03.43] Two walls with a point six make about one point three.
+[03:03.61 -> 03:08.58] You changed nothing in the settings, and almost half again as much filament is holding your part together.
+[03:08.76 -> 03:13.14] When CNC Kitchen tested this, the big-nozzle parts took a lot more force to break.
+[03:13.32 -> 03:15.54] The layers didn't stick together any better, though.
+[03:15.72 -> 03:17.68] There was simply more filament in the walls.
+[03:17.86 -> 03:21.67] Match the wall thickness in millimeters, and the difference pretty much disappears.
+[03:21.85 -> 03:26.77] A point four with an extra wall is just as strong, and the big nozzle just gets there a lot faster.
+[03:26.95 -> 03:33.31] You can even fake some of this on a point four by turning up the line width in your slicer, and in those same tests it held up just as well.
+[03:33.49 -> 03:39.24] Still, for a shelf bracket, a tool holder, or anything that has to carry weight, a point six is a good friend to have.
+[03:39.87 -> 03:41.60] That extra strength isn't free, though.
+[03:41.78 -> 03:43.75] A bigger nozzle uses more filament.
+[03:43.93 -> 03:47.90] Here's a real print I sliced on my own printer, model and supports together.
+[03:48.08 -> 03:54.74] With a point four at point two layers, it came to about a hundred and twenty grams, and the slicer said seven hours and thirty-one minutes.
+[03:54.92 -> 04:01.03] With a point six at point three layers, it came to about a hundred and seventy-seven grams, and six hours and two minutes.
+[04:01.21 -> 04:05.97] So I got about an hour and a half back, and paid for it with about fifty-seven grams more filament.
+[04:06.15 -> 04:07.95] That's about forty-seven percent more.
+[04:08.13 -> 04:14.50] Most of the extra goes into thicker walls and thicker top and bottom layers, the same extra filament that makes the part stronger.
+[04:14.68 -> 04:19.25] And notice the time only dropped by about a fifth, because my printer is already a fast one.
+[04:19.43 -> 04:20.49] So is it worth it?
+[04:20.67 -> 04:25.88] If your spool costs around twenty dollars a kilo, those fifty-seven grams cost a little over a dollar.
+[04:26.06 -> 04:30.79] For a bracket or a tool holder, an hour and a half back plus a tougher part is a pretty good deal.
+[04:30.97 -> 04:33.71] For a decoration that just sits on a shelf, probably not.
+[04:33.89 -> 04:37.29] And if you want the speed without all that extra weight, leave your walls at two.
+[04:37.47 -> 04:41.07] One wall on its own is weak, because any little gap in it goes straight through.
+[04:41.25 -> 04:47.10] For parts that don't need to be strong, try a little less infill instead, and check the weight in your slicer before you print.
+[04:47.28 -> 04:52.03] Also make sure switching to the point six profile didn't quietly raise your wall count or infill.
+[04:52.66 -> 04:53.93] Of course there's a trade.
+[04:54.11 -> 04:55.21] Remember the marker.
+[04:55.39 -> 04:59.62] A wide line can't draw a really sharp corner, so corners come out a little rounder.
+[04:59.80 -> 05:01.47] Small text turns into blobs.
+[05:01.65 -> 05:03.79] Tiny holes shrink, or close up completely.
+[05:03.97 -> 05:05.90] Really thin walls can be a problem too.
+[05:06.08 -> 05:13.21] Newer slicers can squeeze in a skinnier line to save a wall that's a little too thin, but if it's way thinner than one line, the slicer just leaves it out.
+[05:13.39 -> 05:14.71] And supports get tougher.
+[05:14.89 -> 05:19.74] Thicker lines grab on harder, so supports from a big nozzle can be a real pain to pull off.
+[05:19.92 -> 05:23.75] Layer lines show more too, because a point six usually runs taller layers.
+[05:23.93 -> 05:31.17] You can print thin layers with a big nozzle, but you give back a lot of the speed, and in CNC Kitchen's tests those prints often looked worse too.
+[05:31.35 -> 05:35.57] So a big nozzle is great for a storage bin and not so great for a figurine's face.
+[05:36.45 -> 05:43.82] And stick around after the next chapter, because the filaments that wear nozzles out have a rule of their own, and it's the one people get wrong most often.
+[05:44.45 -> 05:48.12] Now picture printing a tabletop miniature, the kind that fits on your thumbnail.
+[05:48.30 -> 05:51.31] With a point four, the eyes and fingers melt into little bumps.
+[05:51.49 -> 05:57.14] With a point two, each line is about half as wide, so you can see buckles, fingers, even tiny letters on a shield.
+[05:57.32 -> 05:58.43] The price is time.
+[05:58.61 -> 06:07.45] At the thin layers people usually pair with it, each line from a point two carries roughly a quarter of the filament of a point four line, so the same print can take several times longer.
+[06:07.63 -> 06:12.68] That's why most people save it for small things like miniatures, jewelry, fine text and little gears.
+[06:12.86 -> 06:13.93] It's pickier too.
+[06:14.11 -> 06:17.47] A speck of dust or a burnt bit of filament can block a hole that small.
+[06:17.65 -> 06:20.54] Filaments with fibers or glitter mixed in can jam it fast.
+[06:20.72 -> 06:27.79] Bambu Lab says never to run carbon or glass fiber through a point two, and it lists flexible TPU as not recommended in one too.
+[06:27.97 -> 06:30.38] So treat it like a special tool for special prints.
+[06:31.01 -> 06:33.09] A lot of printers come with a brass nozzle.
+[06:33.27 -> 06:35.37] Brass is great at moving heat, but it's soft.
+[06:35.55 -> 06:40.93] Some filaments are mixed with carbon fiber, glass fiber, or the glowing powder in glow-in-the-dark filament.
+[06:41.11 -> 06:46.65] Those bits act like sandpaper running through the hole, and over time they wear a brass nozzle wider and wider.
+[06:46.83 -> 06:52.31] The signs are lines that look uneven, parts that come out a bit off size, or a tip that's worn rounded and shiny.
+[06:52.49 -> 06:54.45] For those filaments you want hardened steel.
+[06:54.63 -> 07:00.41] Bambu Lab, for example, says you need a hardened steel nozzle for its carbon fiber, glass fiber and glow filaments.
+[07:00.59 -> 07:05.69] If you've got an A1, the stock nozzle is stainless steel, so swap in the hardened steel hot end first.
+[07:05.87 -> 07:11.57] And even then, Bambu only lists its own PLA and PETG carbon fiber as good picks on the A1.
+[07:11.75 -> 07:13.98] The P2S already comes with hardened steel.
+[07:14.16 -> 07:17.51] A lot of makers also pair fiber-filled filaments with a point six.
+[07:17.69 -> 07:21.90] The fibers are short and stiff, and a wider hole gives them room to pass without jamming.
+[07:22.08 -> 07:29.78] Steel doesn't move heat quite as well as brass, so some people bump the temperature up a little, about ten to twenty Fahrenheit, that's five to ten Celsius.
+[07:29.96 -> 07:36.73] And if you saw our food safe video, you'll remember brass often contains a little lead, so for food prints people use a stainless steel nozzle.
+[07:36.91 -> 07:38.43] Not hardened steel, stainless.
+[07:39.06 -> 07:44.27] Swapping a nozzle used to mean heating the hot end, wrestling with a wrench, and hoping you didn't strip a thread.
+[07:44.45 -> 07:46.50] On a lot of newer printers it's much easier.
+[07:46.68 -> 07:51.12] The Bambu Lab A1, for example, has a hot end you can swap by hand, without tools.
+[07:51.30 -> 07:54.23] Whatever printer you have, two things matter after the swap.
+[07:54.41 -> 07:57.08] First, tell your slicer and your printer which nozzle is in.
+[07:57.26 -> 08:04.06] If they think it's a point four and you've put in a point six, the printer pushes out the wrong amount of filament for that hole, and the print looks messy.
+[08:04.24 -> 08:06.86] Bambu printers will even warn you when they don't match.
+[08:07.04 -> 08:09.13] Second, pick a profile made for that nozzle.
+[08:09.31 -> 08:14.97] Most slicers come with ready-made profiles for each size, so you don't have to work out speeds and retraction yourself.
+[08:15.15 -> 08:16.93] And keep your spares in a labeled bag.
+[08:17.11 -> 08:21.28] Once they're off the printer, a point four and a point six look almost exactly alike.
+[08:21.91 -> 08:23.17] A simple way to choose.
+[08:23.35 -> 08:28.50] Use a point two for miniatures, jewelry, tiny text and little gears, when detail matters more than time.
+[08:28.68 -> 08:32.93] The point four is your everyday nozzle, for toys, gadgets and most of what you'll download.
+[08:33.11 -> 08:39.73] Grab a point six for big functional parts like brackets, bins, organizers and tool holders, and for fiber-filled filaments.
+[08:39.91 -> 08:44.24] The point eight is for big and simple prints, like planters, storage boxes and vases.
+[08:44.42 -> 08:50.14] In vase mode, a point eight lays a single wall about twice as thick as a point four, so the vase comes out a lot sturdier.
+[08:50.32 -> 08:52.75] If you only buy one extra, make it a point six.
+[08:52.93 -> 08:55.05] It covers the most prints you're likely to make.
+[08:55.68 -> 08:57.42] So, back to the question from the start.
+[08:57.60 -> 09:02.64] If bigger nozzles are faster and often stronger, why does almost every printer ship with a point four?
+[09:02.82 -> 09:04.28] Because it sits right in the middle.
+[09:04.46 -> 09:10.65] It's fine enough for most detail, fast enough for most parts, and it handles nearly every common filament without any fuss.
+[09:10.83 -> 09:14.20] It's rarely the best choice for a print, but it's almost never the wrong one.
+[09:14.38 -> 09:18.70] That makes it a great place to start, and it's also why owning one or two others is worth it.
+[09:19.33 -> 09:24.62] Next time your slicer says a print will take fourteen hours, take a second look at the nozzle before you hit start.
+[09:24.80 -> 09:26.51] What would you print first with a point eight?
+[09:26.69 -> 09:31.20] Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.

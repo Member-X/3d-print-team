@@ -1,0 +1,746 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 1.355,
+  "text": "The plate looks spotless."
+ },
+ {
+  "i": 1,
+  "start": 1.515,
+  "end": 3.583,
+  "text": "You wiped it with alcohol five minutes ago."
+ },
+ {
+  "i": 2,
+  "start": 3.743,
+  "end": 8.582,
+  "text": "And still, twenty minutes into the print, one corner curls up and the whole thing starts to rock."
+ },
+ {
+  "i": 3,
+  "start": 8.742,
+  "end": 12.901,
+  "text": "A textured plate can look perfectly clean and still be coated in a thin film you can't see."
+ },
+ {
+  "i": 4,
+  "start": 13.061,
+  "end": 16.702,
+  "text": "The usual quick fix, a swipe of alcohol, doesn't always get it out."
+ },
+ {
+  "i": 5,
+  "start": 17.042,
+  "end": 18.697,
+  "text": "This video is a cleaning ladder."
+ },
+ {
+  "i": 6,
+  "start": 18.857,
+  "end": 24.83,
+  "text": "There are three levels, from the thirty-second wipe to the deep wash to the \"is this plate worth saving\" stage."
+ },
+ {
+  "i": 7,
+  "start": 24.99,
+  "end": 27.7,
+  "text": "For each one, you'll learn when to use it and when to stop."
+ },
+ {
+  "i": 8,
+  "start": 27.86,
+  "end": 33.714,
+  "text": "Then I'll show you a simple test you can print to check your plate yourself, plus a few habits that keep it clean much longer."
+ },
+ {
+  "i": 9,
+  "start": 34.165,
+  "end": 35.835,
+  "text": "And keep one question in mind."
+ },
+ {
+  "i": 10,
+  "start": 35.995,
+  "end": 38.891,
+  "text": "If the plate looks clean, where is that grip actually going?"
+ },
+ {
+  "i": 11,
+  "start": 39.051,
+  "end": 40.403,
+  "text": "We'll answer that at the end."
+ },
+ {
+  "i": 12,
+  "start": 40.743,
+  "end": 43.592,
+  "text": "A textured plate is covered in tiny bumps and valleys."
+ },
+ {
+  "i": 13,
+  "start": 43.752,
+  "end": 49.089,
+  "text": "That texture is what gives prints their grainy bottom, and it also gives grime lots of places to hide."
+ },
+ {
+  "i": 14,
+  "start": 49.249,
+  "end": 52.818,
+  "text": "Every time you touch the printing area, you leave a little skin oil behind."
+ },
+ {
+  "i": 15,
+  "start": 52.978,
+  "end": 58.417,
+  "text": "Add dust, bits of old glue, and tiny flecks of filament, and it slowly settles into those valleys."
+ },
+ {
+  "i": 16,
+  "start": 58.577,
+  "end": 64.881,
+  "text": "You can't see it, because the bumps still look the same color, and all that texture scatters the light, so even a greasy plate can look clean."
+ },
+ {
+  "i": 17,
+  "start": 65.041,
+  "end": 70.067,
+  "text": "But the first layer only grips what it actually touches, and now part of what it touches is a film of oil."
+ },
+ {
+  "i": 18,
+  "start": 70.227,
+  "end": 74.926,
+  "text": "That's why prints often fail in the same spot, usually where your hand lands when you lift the plate off."
+ },
+ {
+  "i": 19,
+  "start": 75.086,
+  "end": 78.118,
+  "text": "Bambu's advice is simple: hold the plate by its sides."
+ },
+ {
+  "i": 20,
+  "start": 78.278,
+  "end": 82.744,
+  "text": "And if one spot keeps failing even after a good wash, it might be worn, not dirty."
+ },
+ {
+  "i": 21,
+  "start": 82.904,
+  "end": 83.941,
+  "text": "We'll get to that later."
+ },
+ {
+  "i": 22,
+  "start": 84.281,
+  "end": 88.719,
+  "text": "The first rung is the quick wipe with isopropyl alcohol, ninety percent or stronger."
+ },
+ {
+  "i": 23,
+  "start": 88.879,
+  "end": 92.395,
+  "text": "It's fast and it dries in seconds, which makes it great between prints."
+ },
+ {
+  "i": 24,
+  "start": 92.555,
+  "end": 97.381,
+  "text": "Use plain alcohol and a clean, lint-free cloth or paper towel, nothing made for skin."
+ },
+ {
+  "i": 25,
+  "start": 97.541,
+  "end": 101.011,
+  "text": "That includes tissues with lotion in them, which put oil right back on."
+ },
+ {
+  "i": 26,
+  "start": 101.171,
+  "end": 103.011,
+  "text": "And do it once the plate has cooled down."
+ },
+ {
+  "i": 27,
+  "start": 103.171,
+  "end": 109.697,
+  "text": "On a hot plate, the alcohol dries before it has time to dissolve much, and you really don't want a flammable liquid on a hot surface anyway."
+ },
+ {
+  "i": 28,
+  "start": 110.147,
+  "end": 115.727,
+  "text": "The catch with textured plates is that alcohol can end up spreading skin oil around instead of lifting it all out."
+ },
+ {
+  "i": 29,
+  "start": 115.887,
+  "end": 123.489,
+  "text": "Bambu Lab actually says alcohol should work, but there's a higher chance some grease stays behind, so their default for textured plates is warm water and soap."
+ },
+ {
+  "i": 30,
+  "start": 123.649,
+  "end": 128.172,
+  "text": "Prusa still says alcohol is fine for everyday cleaning, with soap for when it stops working."
+ },
+ {
+  "i": 31,
+  "start": 128.332,
+  "end": 130.323,
+  "text": "So think of the wipe as a quick refresher."
+ },
+ {
+  "i": 32,
+  "start": 130.483,
+  "end": 134.097,
+  "text": "If prints keep letting go after a wipe, that's your sign to move up a rung."
+ },
+ {
+  "i": 33,
+  "start": 134.437,
+  "end": 136.866,
+  "text": "So why would plain dish soap beat a solvent?"
+ },
+ {
+  "i": 34,
+  "start": 137.026,
+  "end": 139.701,
+  "text": "It comes down to what happens after the oil comes loose."
+ },
+ {
+  "i": 35,
+  "start": 139.861,
+  "end": 143.576,
+  "text": "Alcohol does dissolve some skin oil, but it also evaporates fast."
+ },
+ {
+  "i": 36,
+  "start": 143.736,
+  "end": 148.526,
+  "text": "As it dries, whatever it dissolved has to go somewhere, and some of it just settles back onto the plate."
+ },
+ {
+  "i": 37,
+  "start": 148.686,
+  "end": 149.921,
+  "text": "Soap works differently."
+ },
+ {
+  "i": 38,
+  "start": 150.081,
+  "end": 154.417,
+  "text": "Each soap molecule has one end that grabs onto oil and another end that loves water."
+ },
+ {
+  "i": 39,
+  "start": 154.577,
+  "end": 159.01,
+  "text": "So the soap wraps around the oil, and when you rinse, the water carries it right down the drain."
+ },
+ {
+  "i": 40,
+  "start": 159.17,
+  "end": 163.609,
+  "text": "In other words, soap doesn't just loosen the grease, it gives it a ride off the plate."
+ },
+ {
+  "i": 41,
+  "start": 163.769,
+  "end": 166.102,
+  "text": "That's the whole reason the next rung works so well."
+ },
+ {
+  "i": 42,
+  "start": 166.442,
+  "end": 170.044,
+  "text": "Rung two is the one that fixes most stubborn plates, and it's just a sink."
+ },
+ {
+  "i": 43,
+  "start": 170.204,
+  "end": 172.322,
+  "text": "Take the plate off the printer and let it cool."
+ },
+ {
+  "i": 44,
+  "start": 172.482,
+  "end": 176.784,
+  "text": "Run it under warm water, not hot, and add a few drops of plain dish soap."
+ },
+ {
+  "i": 45,
+  "start": 176.944,
+  "end": 179.313,
+  "text": "Grab dish soap, not hand soap."
+ },
+ {
+  "i": 46,
+  "start": 179.473,
+  "end": 183.692,
+  "text": "Prusa warns that anything made for skin can leave oils behind that ruin adhesion."
+ },
+ {
+  "i": 47,
+  "start": 183.852,
+  "end": 190.007,
+  "text": "Scrub gently with a soft sponge or a non-scratch pad, working across the whole surface so the soap gets down into the texture."
+ },
+ {
+  "i": 48,
+  "start": 190.167,
+  "end": 194.411,
+  "text": "A clean, soft brush, even an old toothbrush, helps reach into the bumps too."
+ },
+ {
+  "i": 49,
+  "start": 194.571,
+  "end": 195.831,
+  "text": "Then rinse it really well."
+ },
+ {
+  "i": 50,
+  "start": 195.991,
+  "end": 201.61,
+  "text": "Dry it right away with a clean paper towel, edges too, since most plates are steel underneath and can rust."
+ },
+ {
+  "i": 51,
+  "start": 201.77,
+  "end": 205.849,
+  "text": "If any water's left in the texture, let it finish drying standing on its edge."
+ },
+ {
+  "i": 52,
+  "start": 206.009,
+  "end": 208.636,
+  "text": "And from this moment on, don't touch the printing area."
+ },
+ {
+  "i": 53,
+  "start": 209.086,
+  "end": 209.917,
+  "text": "One heads up."
+ },
+ {
+  "i": 54,
+  "start": 210.077,
+  "end": 215.728,
+  "text": "Prusa says its textured sheets aren't waterproof, so don't soak them, and save the wash for when the wipe stops working."
+ },
+ {
+  "i": 55,
+  "start": 215.888,
+  "end": 218.235,
+  "text": "Do this right, and it can feel like a new plate."
+ },
+ {
+  "i": 56,
+  "start": 218.395,
+  "end": 220.874,
+  "text": "A lot of people never need to go past this step."
+ },
+ {
+  "i": 57,
+  "start": 221.214,
+  "end": 224.755,
+  "text": "Now, this next rung is where people ruin plates, so let's slow down."
+ },
+ {
+  "i": 58,
+  "start": 224.915,
+  "end": 231.954,
+  "text": "When a plate still won't grip after a proper wash, it's tempting to grab something stronger, like acetone, steel wool, or a magic eraser."
+ },
+ {
+  "i": 59,
+  "start": 232.114,
+  "end": 235.697,
+  "text": "Some of those are fine on one kind of plate and a disaster on another."
+ },
+ {
+  "i": 60,
+  "start": 235.857,
+  "end": 239.111,
+  "text": "Before you try anything here, find out what your plate actually is."
+ },
+ {
+  "i": 61,
+  "start": 239.271,
+  "end": 245.34,
+  "text": "Is it textured P-E-I, smooth P-E-I, glass, or a specialty plate like Bambu's SuperTack?"
+ },
+ {
+  "i": 62,
+  "start": 245.5,
+  "end": 247.845,
+  "text": "The answer changes everything in the next chapter."
+ },
+ {
+  "i": 63,
+  "start": 248.185,
+  "end": 249.403,
+  "text": "Start with acetone."
+ },
+ {
+  "i": 64,
+  "start": 249.563,
+  "end": 256.718,
+  "text": "Bambu says to keep it off its P-E-I plates, Prusa says never on textured sheets, and it damages special coatings like the SuperTack."
+ },
+ {
+  "i": 65,
+  "start": 256.878,
+  "end": 259.55,
+  "text": "So on textured plates, acetone is off the table."
+ },
+ {
+  "i": 66,
+  "start": 259.71,
+  "end": 266.336,
+  "text": "Smooth P-E-I can sometimes take an occasional acetone wipe, and Prusa allows one or two a month when alcohol isn't enough."
+ },
+ {
+  "i": 67,
+  "start": 266.496,
+  "end": 272.071,
+  "text": "But some makers say no, and overdoing it can make the surface brittle, so check what your plate's maker says first."
+ },
+ {
+  "i": 68,
+  "start": 272.521,
+  "end": 273.949,
+  "text": "Next, abrasives."
+ },
+ {
+  "i": 69,
+  "start": 274.109,
+  "end": 277.811,
+  "text": "Steel wool, sandpaper and scouring pads physically wear the surface."
+ },
+ {
+  "i": 70,
+  "start": 277.971,
+  "end": 282.675,
+  "text": "On a textured plate, that means scraping off the very texture you paid for, so keep them away."
+ },
+ {
+  "i": 71,
+  "start": 282.835,
+  "end": 284.849,
+  "text": "Smooth P-E-I is different."
+ },
+ {
+  "i": 72,
+  "start": 285.009,
+  "end": 292.08,
+  "text": "Prusa actually suggests a light sanding with very fine sandpaper, around six hundred to a thousand grit, to freshen up a worn sheet."
+ },
+ {
+  "i": 73,
+  "start": 292.24,
+  "end": 297.305,
+  "text": "Go gently, wash off every bit of dust after, and only do it if your plate's maker says it's okay."
+ },
+ {
+  "i": 74,
+  "start": 297.465,
+  "end": 302.541,
+  "text": "Magic erasers are abrasive too, just finer, so keep them off textured plates and special coatings."
+ },
+ {
+  "i": 75,
+  "start": 302.991,
+  "end": 304.978,
+  "text": "If you're on glass, that's the tough one."
+ },
+ {
+  "i": 76,
+  "start": 305.138,
+  "end": 311.576,
+  "text": "Acetone and a razor scraper are usually fine there, which is exactly why you don't want to borrow glass habits for a P-E-I plate."
+ },
+ {
+  "i": 77,
+  "start": 312.026,
+  "end": 314.322,
+  "text": "For stuck-on glue, you don't need anything harsh."
+ },
+ {
+  "i": 78,
+  "start": 314.482,
+  "end": 320.465,
+  "text": "Glue stick washes off with warm water, so just give it a little extra time under the warm tap with a drop of dish soap."
+ },
+ {
+  "i": 79,
+  "start": 320.625,
+  "end": 327.977,
+  "text": "And if a print left a little smear of filament behind, wait for the plate to cool down, then a plastic scraper usually lifts it without hurting the coating."
+ },
+ {
+  "i": 80,
+  "start": 328.137,
+  "end": 331.582,
+  "text": "Skip metal blades on textured plates, because they can gouge the texture."
+ },
+ {
+  "i": 81,
+  "start": 331.742,
+  "end": 333.868,
+  "text": "And when in doubt, go back to soap and water."
+ },
+ {
+  "i": 82,
+  "start": 334.028,
+  "end": 337.691,
+  "text": "It's the one method both Bambu and Prusa list for their textured plates."
+ },
+ {
+  "i": 83,
+  "start": 338.031,
+  "end": 341.596,
+  "text": "Sometimes no amount of cleaning will help, because the problem isn't dirt."
+ },
+ {
+  "i": 84,
+  "start": 341.756,
+  "end": 343.63,
+  "text": "Look at the plate under a bright light."
+ },
+ {
+  "i": 85,
+  "start": 343.79,
+  "end": 350.902,
+  "text": "If you see shiny, smooth patches where the texture used to be, or spots where the coating has worn through or peeled, cleaning can't fix that."
+ },
+ {
+  "i": 86,
+  "start": 351.062,
+  "end": 353.413,
+  "text": "Prints will keep failing right over those spots."
+ },
+ {
+  "i": 87,
+  "start": 353.573,
+  "end": 354.768,
+  "text": "That's normal, by the way."
+ },
+ {
+  "i": 88,
+  "start": 354.928,
+  "end": 359.546,
+  "text": "Even the makers call build plates consumables, so wear after heavy use isn't your fault."
+ },
+ {
+  "i": 89,
+  "start": 359.706,
+  "end": 362.859,
+  "text": "If your plate is double-sided, flip it and use the other side."
+ },
+ {
+  "i": 90,
+  "start": 363.019,
+  "end": 368.047,
+  "text": "If not, it's time for a new plate, and for a lot of us that ends up cheaper than a stack of failed prints."
+ },
+ {
+  "i": 91,
+  "start": 368.387,
+  "end": 370.788,
+  "text": "Here's how to check your own plate instead of guessing."
+ },
+ {
+  "i": 92,
+  "start": 370.948,
+  "end": 377.058,
+  "text": "Print a simple first-layer test, a grid of flat squares spread across the whole bed, one layer or two thick."
+ },
+ {
+  "i": 93,
+  "start": 377.218,
+  "end": 381.796,
+  "text": "You can grab a free one from model sites like Printables, or make your own in the slicer in a minute."
+ },
+ {
+  "i": 94,
+  "start": 381.956,
+  "end": 386.399,
+  "text": "Use your normal filament and your normal temperatures, so the only thing you're testing is the plate."
+ },
+ {
+  "i": 95,
+  "start": 386.559,
+  "end": 388.126,
+  "text": "Watch the corners while it prints."
+ },
+ {
+  "i": 96,
+  "start": 388.286,
+  "end": 390.409,
+  "text": "Then, once it's cool, look at each square."
+ },
+ {
+  "i": 97,
+  "start": 390.569,
+  "end": 392.739,
+  "text": "On a healthy plate, they all stick evenly."
+ },
+ {
+  "i": 98,
+  "start": 392.899,
+  "end": 397.434,
+  "text": "If the squares in one area curl, smear or slide around, that's your problem spot."
+ },
+ {
+  "i": 99,
+  "start": 397.594,
+  "end": 406.133,
+  "text": "It's usually dirt or wear, but it can also mean the first layer is printing a little too high there, so if a good wash doesn't fix it, check your first-layer height and bed leveling."
+ },
+ {
+  "i": 100,
+  "start": 406.293,
+  "end": 409.324,
+  "text": "Wash the plate, print the same test again, and compare."
+ },
+ {
+  "i": 101,
+  "start": 409.484,
+  "end": 415.767,
+  "text": "If you want, put a little piece of tape on the back of the plate under any problem spot, so you can keep an eye on it over the next few weeks."
+ },
+ {
+  "i": 102,
+  "start": 415.927,
+  "end": 419.122,
+  "text": "It takes a few minutes, and it tells you exactly where the problem lives."
+ },
+ {
+  "i": 103,
+  "start": 419.462,
+  "end": 421.581,
+  "text": "A few habits keep you on the bottom rung."
+ },
+ {
+  "i": 104,
+  "start": 421.741,
+  "end": 423.803,
+  "text": "Hold the plate by its edges, every time."
+ },
+ {
+  "i": 105,
+  "start": 423.963,
+  "end": 428.018,
+  "text": "If you're handling plates a lot, a pair of nitrile gloves makes that even easier."
+ },
+ {
+  "i": 106,
+  "start": 428.178,
+  "end": 433.245,
+  "text": "Keep lotion and greasy snacks away from the printer, because whatever's on your hands ends up on the plate."
+ },
+ {
+  "i": 107,
+  "start": 433.405,
+  "end": 438.606,
+  "text": "Give it a quick alcohol wipe now and then, and a proper soap wash every so often, before problems show up."
+ },
+ {
+  "i": 108,
+  "start": 438.766,
+  "end": 444.392,
+  "text": "If you use glue stick, wash it off every so often too, because old layers build up into a lumpy film of their own."
+ },
+ {
+  "i": 109,
+  "start": 444.552,
+  "end": 447.724,
+  "text": "When you're not using a plate, store it somewhere it won't collect dust."
+ },
+ {
+  "i": 110,
+  "start": 447.884,
+  "end": 456.954,
+  "text": "And if a print is lifting while you track down the cause, raising the bed temperature a little can buy you some grip, maybe nine to eighteen degrees Fahrenheit, that's five to ten Celsius."
+ },
+ {
+  "i": 111,
+  "start": 457.114,
+  "end": 459.956,
+  "text": "Stay inside your filament's range, and don't overdo it."
+ },
+ {
+  "i": 112,
+  "start": 460.116,
+  "end": 465.287,
+  "text": "Too hot, and P-L-A can soften and squish out at the bottom, which is called elephant's foot."
+ },
+ {
+  "i": 113,
+  "start": 465.627,
+  "end": 467.55,
+  "text": "So, back to the question from the start."
+ },
+ {
+  "i": 114,
+  "start": 467.71,
+  "end": 470.156,
+  "text": "If the plate looks clean, where's the grip going?"
+ },
+ {
+  "i": 115,
+  "start": 470.316,
+  "end": 471.343,
+  "text": "Into the surface."
+ },
+ {
+  "i": 116,
+  "start": 471.503,
+  "end": 479.851,
+  "text": "A thin film of skin oil and grime sits in the texture, or just spreads across a smooth plate, where you can't see it, and the first layer ends up gripping that film instead of the plate."
+ },
+ {
+  "i": 117,
+  "start": 480.011,
+  "end": 481.865,
+  "text": "A quick wipe handles the light stuff."
+ },
+ {
+  "i": 118,
+  "start": 482.025,
+  "end": 484.94,
+  "text": "A real wash gets out what the wipe leaves behind."
+ },
+ {
+  "i": 119,
+  "start": 485.1,
+  "end": 488.492,
+  "text": "And if the surface itself is worn out, no cleaner will bring it back."
+ },
+ {
+  "i": 120,
+  "start": 488.652,
+  "end": 494.043,
+  "text": "So start at the bottom of the ladder, climb only as far as you need, and know which rungs your plate can't take."
+ },
+ {
+  "i": 121,
+  "start": 494.383,
+  "end": 499.318,
+  "text": "Next time a print lets go on a plate that looks clean, take it to the sink before you touch a single setting."
+ },
+ {
+  "i": 122,
+  "start": 499.478,
+  "end": 501.504,
+  "text": "What's the worst plate disaster you've had?"
+ },
+ {
+  "i": 123,
+  "start": 501.664,
+  "end": 505.784,
+  "text": "Tell me in the comments, and subscribe for more of the simple science behind the stuff we print."
+ }
+]

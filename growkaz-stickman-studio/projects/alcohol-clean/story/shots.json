@@ -1,0 +1,2521 @@
+{
+ "title": "Why Alcohol Alone Isn't Cleaning Your Build Plate",
+ "duration": 506.124,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 3.623,
+   "line": "The plate looks spotless. You wiped it with alcohol five minutes ago.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 3.623,
+   "end": 8.622,
+   "line": "And still, twenty minutes into the print, one corner curls up and the whole thing starts to rock.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "riser",
+     "gain": -20,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 8.622,
+   "end": 12.941,
+   "line": "A textured plate can look perfectly clean and still be coated in a thin film you can't see.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 12.941,
+   "end": 16.922,
+   "line": "The usual quick fix, a swipe of alcohol, doesn't always get it out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 16.922,
+   "end": 18.737,
+   "line": "This video is a cleaning ladder.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 18.737,
+   "end": 24.87,
+   "line": "There are three levels, from the thirty-second wipe to the deep wash to the \"is this plate worth saving\" stage.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a07",
+   "start": 24.87,
+   "end": 27.74,
+   "line": "For each one, you'll learn when to use it and when to stop.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a08",
+   "start": 27.74,
+   "end": 34.045,
+   "line": "Then I'll show you a simple test you can print to check your plate yourself, plus a few habits that keep it clean much longer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a09",
+   "start": 34.045,
+   "end": 35.875,
+   "line": "And keep one question in mind.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a10",
+   "start": 35.875,
+   "end": 40.623,
+   "line": "If the plate looks clean, where is that grip actually going? We'll answer that at the end.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 40.623,
+   "end": 43.632,
+   "line": "A textured plate is covered in tiny bumps and valleys.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 43.632,
+   "end": 49.129,
+   "line": "That texture is what gives prints their grainy bottom, and it also gives grime lots of places to hide.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 49.129,
+   "end": 52.858,
+   "line": "Every time you touch the printing area, you leave a little skin oil behind.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 52.858,
+   "end": 58.457,
+   "line": "Add dust, bits of old glue, and tiny flecks of filament, and it slowly settles into those valleys.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 58.457,
+   "end": 64.921,
+   "line": "You can't see it, because the bumps still look the same color, and all that texture scatters the light, so even a greasy plate can look clean.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 64.921,
+   "end": 70.107,
+   "line": "But the first layer only grips what it actually touches, and now part of what it touches is a film of oil.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 70.107,
+   "end": 74.966,
+   "line": "That's why prints often fail in the same spot, usually where your hand lands when you lift the plate off.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 74.966,
+   "end": 78.158,
+   "line": "Bambu's advice is simple: hold the plate by its sides.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 78.158,
+   "end": 84.161,
+   "line": "And if one spot keeps failing even after a good wash, it might be worn, not dirty. We'll get to that later.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 84.161,
+   "end": 88.759,
+   "line": "The first rung is the quick wipe with isopropyl alcohol, ninety percent or stronger.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 88.759,
+   "end": 92.435,
+   "line": "It's fast and it dries in seconds, which makes it great between prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 92.435,
+   "end": 97.421,
+   "line": "Use plain alcohol and a clean, lint-free cloth or paper towel, nothing made for skin.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 97.421,
+   "end": 101.051,
+   "line": "That includes tissues with lotion in them, which put oil right back on.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 101.051,
+   "end": 103.051,
+   "line": "And do it once the plate has cooled down.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 103.051,
+   "end": 110.027,
+   "line": "On a hot plate, the alcohol dries before it has time to dissolve much, and you really don't want a flammable liquid on a hot surface anyway.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4,
+     "name": "whoosh",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 110.027,
+   "end": 115.767,
+   "line": "The catch with textured plates is that alcohol can end up spreading skin oil around instead of lifting it all out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 115.767,
+   "end": 123.529,
+   "line": "Bambu Lab actually says alcohol should work, but there's a higher chance some grease stays behind, so their default for textured plates is warm water and soap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 123.529,
+   "end": 128.212,
+   "line": "Prusa still says alcohol is fine for everyday cleaning, with soap for when it stops working.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 128.212,
+   "end": 130.363,
+   "line": "So think of the wipe as a quick refresher.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 130.363,
+   "end": 134.317,
+   "line": "If prints keep letting go after a wipe, that's your sign to move up a rung.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 134.317,
+   "end": 136.906,
+   "line": "So why would plain dish soap beat a solvent?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 136.906,
+   "end": 139.741,
+   "line": "It comes down to what happens after the oil comes loose.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 139.741,
+   "end": 143.616,
+   "line": "Alcohol does dissolve some skin oil, but it also evaporates fast.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 143.616,
+   "end": 148.566,
+   "line": "As it dries, whatever it dissolved has to go somewhere, and some of it just settles back onto the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 148.566,
+   "end": 154.457,
+   "line": "Soap works differently. Each soap molecule has one end that grabs onto oil and another end that loves water.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 154.457,
+   "end": 159.05,
+   "line": "So the soap wraps around the oil, and when you rinse, the water carries it right down the drain.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 159.05,
+   "end": 163.649,
+   "line": "In other words, soap doesn't just loosen the grease, it gives it a ride off the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 163.649,
+   "end": 166.322,
+   "line": "That's the whole reason the next rung works so well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 166.322,
+   "end": 170.084,
+   "line": "Rung two is the one that fixes most stubborn plates, and it's just a sink.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 170.084,
+   "end": 172.362,
+   "line": "Take the plate off the printer and let it cool.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 172.362,
+   "end": 176.824,
+   "line": "Run it under warm water, not hot, and add a few drops of plain dish soap.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 176.824,
+   "end": 179.353,
+   "line": "Grab dish soap, not hand soap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 179.353,
+   "end": 183.732,
+   "line": "Prusa warns that anything made for skin can leave oils behind that ruin adhesion.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 183.732,
+   "end": 190.047,
+   "line": "Scrub gently with a soft sponge or a non-scratch pad, working across the whole surface so the soap gets down into the texture.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 190.047,
+   "end": 194.451,
+   "line": "A clean, soft brush, even an old toothbrush, helps reach into the bumps too.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 194.451,
+   "end": 201.65,
+   "line": "Then rinse it really well. Dry it right away with a clean paper towel, edges too, since most plates are steel underneath and can rust.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 201.65,
+   "end": 205.889,
+   "line": "If any water's left in the texture, let it finish drying standing on its edge.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 205.889,
+   "end": 208.966,
+   "line": "And from this moment on, don't touch the printing area.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e11",
+   "start": 208.966,
+   "end": 215.768,
+   "line": "One heads up. Prusa says its textured sheets aren't waterproof, so don't soak them, and save the wash for when the wipe stops working.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e12",
+   "start": 215.768,
+   "end": 218.275,
+   "line": "Do this right, and it can feel like a new plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e13",
+   "start": 218.275,
+   "end": 221.094,
+   "line": "A lot of people never need to go past this step.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 221.094,
+   "end": 224.795,
+   "line": "Now, this next rung is where people ruin plates, so let's slow down.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 224.795,
+   "end": 231.994,
+   "line": "When a plate still won't grip after a proper wash, it's tempting to grab something stronger, like acetone, steel wool, or a magic eraser.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 231.994,
+   "end": 235.737,
+   "line": "Some of those are fine on one kind of plate and a disaster on another.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 235.737,
+   "end": 239.151,
+   "line": "Before you try anything here, find out what your plate actually is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 239.151,
+   "end": 245.38,
+   "line": "Is it textured P-E-I, smooth P-E-I, glass, or a specialty plate like Bambu's SuperTack?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 245.38,
+   "end": 248.065,
+   "line": "The answer changes everything in the next chapter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 248.065,
+   "end": 256.758,
+   "line": "Start with acetone. Bambu says to keep it off its P-E-I plates, Prusa says never on textured sheets, and it damages special coatings like the SuperTack.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 256.758,
+   "end": 259.59,
+   "line": "So on textured plates, acetone is off the table.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g03",
+   "start": 259.59,
+   "end": 266.376,
+   "line": "Smooth P-E-I can sometimes take an occasional acetone wipe, and Prusa allows one or two a month when alcohol isn't enough.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g04",
+   "start": 266.376,
+   "end": 272.401,
+   "line": "But some makers say no, and overdoing it can make the surface brittle, so check what your plate's maker says first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 272.401,
+   "end": 277.851,
+   "line": "Next, abrasives. Steel wool, sandpaper and scouring pads physically wear the surface.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 277.851,
+   "end": 282.715,
+   "line": "On a textured plate, that means scraping off the very texture you paid for, so keep them away.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 282.715,
+   "end": 284.889,
+   "line": "Smooth P-E-I is different.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "glitch",
+     "gain": -24
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 284.889,
+   "end": 292.12,
+   "line": "Prusa actually suggests a light sanding with very fine sandpaper, around six hundred to a thousand grit, to freshen up a worn sheet.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 292.12,
+   "end": 297.345,
+   "line": "Go gently, wash off every bit of dust after, and only do it if your plate's maker says it's okay.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g10",
+   "start": 297.345,
+   "end": 302.871,
+   "line": "Magic erasers are abrasive too, just finer, so keep them off textured plates and special coatings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 302.871,
+   "end": 305.018,
+   "line": "If you're on glass, that's the tough one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g12",
+   "start": 305.018,
+   "end": 311.906,
+   "line": "Acetone and a razor scraper are usually fine there, which is exactly why you don't want to borrow glass habits for a P-E-I plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g13",
+   "start": 311.906,
+   "end": 314.362,
+   "line": "For stuck-on glue, you don't need anything harsh.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g14",
+   "start": 314.362,
+   "end": 320.505,
+   "line": "Glue stick washes off with warm water, so just give it a little extra time under the warm tap with a drop of dish soap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g15",
+   "start": 320.505,
+   "end": 328.017,
+   "line": "And if a print left a little smear of filament behind, wait for the plate to cool down, then a plastic scraper usually lifts it without hurting the coating.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "g16",
+   "start": 328.017,
+   "end": 331.622,
+   "line": "Skip metal blades on textured plates, because they can gouge the texture.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g17",
+   "start": 331.622,
+   "end": 333.908,
+   "line": "And when in doubt, go back to soap and water.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g18",
+   "start": 333.908,
+   "end": 337.911,
+   "line": "It's the one method both Bambu and Prusa list for their textured plates.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 337.911,
+   "end": 341.636,
+   "line": "Sometimes no amount of cleaning will help, because the problem isn't dirt.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 341.636,
+   "end": 343.67,
+   "line": "Look at the plate under a bright light.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 343.67,
+   "end": 350.942,
+   "line": "If you see shiny, smooth patches where the texture used to be, or spots where the coating has worn through or peeled, cleaning can't fix that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 350.942,
+   "end": 353.453,
+   "line": "Prints will keep failing right over those spots.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 353.453,
+   "end": 359.586,
+   "line": "That's normal, by the way. Even the makers call build plates consumables, so wear after heavy use isn't your fault.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 359.586,
+   "end": 362.899,
+   "line": "If your plate is double-sided, flip it and use the other side.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 362.899,
+   "end": 368.267,
+   "line": "If not, it's time for a new plate, and for a lot of us that ends up cheaper than a stack of failed prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 368.267,
+   "end": 370.828,
+   "line": "Here's how to check your own plate instead of guessing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 370.828,
+   "end": 377.098,
+   "line": "Print a simple first-layer test, a grid of flat squares spread across the whole bed, one layer or two thick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 377.098,
+   "end": 381.836,
+   "line": "You can grab a free one from model sites like Printables, or make your own in the slicer in a minute.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 381.836,
+   "end": 386.439,
+   "line": "Use your normal filament and your normal temperatures, so the only thing you're testing is the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 386.439,
+   "end": 388.166,
+   "line": "Watch the corners while it prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 388.166,
+   "end": 390.449,
+   "line": "Then, once it's cool, look at each square.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 390.449,
+   "end": 392.779,
+   "line": "On a healthy plate, they all stick evenly.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i08",
+   "start": 392.779,
+   "end": 397.474,
+   "line": "If the squares in one area curl, smear or slide around, that's your problem spot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i09",
+   "start": 397.474,
+   "end": 406.173,
+   "line": "It's usually dirt or wear, but it can also mean the first layer is printing a little too high there, so if a good wash doesn't fix it, check your first-layer height and bed leveling.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i10",
+   "start": 406.173,
+   "end": 409.364,
+   "line": "Wash the plate, print the same test again, and compare.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i11",
+   "start": 409.364,
+   "end": 415.807,
+   "line": "If you want, put a little piece of tape on the back of the plate under any problem spot, so you can keep an eye on it over the next few weeks.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i12",
+   "start": 415.807,
+   "end": 419.342,
+   "line": "It takes a few minutes, and it tells you exactly where the problem lives.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j01",
+   "start": 419.342,
+   "end": 421.621,
+   "line": "A few habits keep you on the bottom rung.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j02",
+   "start": 421.621,
+   "end": 423.843,
+   "line": "Hold the plate by its edges, every time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j03",
+   "start": 423.843,
+   "end": 428.058,
+   "line": "If you're handling plates a lot, a pair of nitrile gloves makes that even easier.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j04",
+   "start": 428.058,
+   "end": 433.285,
+   "line": "Keep lotion and greasy snacks away from the printer, because whatever's on your hands ends up on the plate.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "j05",
+   "start": 433.285,
+   "end": 438.646,
+   "line": "Give it a quick alcohol wipe now and then, and a proper soap wash every so often, before problems show up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j06",
+   "start": 438.646,
+   "end": 444.432,
+   "line": "If you use glue stick, wash it off every so often too, because old layers build up into a lumpy film of their own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j07",
+   "start": 444.432,
+   "end": 447.764,
+   "line": "When you're not using a plate, store it somewhere it won't collect dust.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j08",
+   "start": 447.764,
+   "end": 456.994,
+   "line": "And if a print is lifting while you track down the cause, raising the bed temperature a little can buy you some grip, maybe nine to eighteen degrees Fahrenheit, that's five to ten Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j09",
+   "start": 456.994,
+   "end": 459.996,
+   "line": "Stay inside your filament's range, and don't overdo it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j10",
+   "start": 459.996,
+   "end": 465.507,
+   "line": "Too hot, and P-L-A can soften and squish out at the bottom, which is called elephant's foot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k01",
+   "start": 465.507,
+   "end": 467.59,
+   "line": "So, back to the question from the start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 467.59,
+   "end": 470.196,
+   "line": "If the plate looks clean, where's the grip going?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 470.196,
+   "end": 479.891,
+   "line": "Into the surface. A thin film of skin oil and grime sits in the texture, or just spreads across a smooth plate, where you can't see it, and the first layer ends up gripping that film instead of the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 479.891,
+   "end": 481.905,
+   "line": "A quick wipe handles the light stuff.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 481.905,
+   "end": 484.98,
+   "line": "A real wash gets out what the wipe leaves behind.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k06",
+   "start": 484.98,
+   "end": 488.532,
+   "line": "And if the surface itself is worn out, no cleaner will bring it back.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k07",
+   "start": 488.532,
+   "end": 494.263,
+   "line": "So start at the bottom of the ladder, climb only as far as you need, and know which rungs your plate can't take.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 494.263,
+   "end": 499.358,
+   "line": "Next time a print lets go on a plate that looks clean, take it to the sink before you touch a single setting.",
+   "scene": "",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 499.358,
+   "end": 501.544,
+   "line": "What's the worst plate disaster you've had?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 501.544,
+   "end": 506.124,
+   "line": "Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.",
+   "scene": "",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 40.623,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 40.623,
+   "end": 84.161,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 84.161,
+   "end": 134.317,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 134.317,
+   "end": 166.322,
+   "mood": "wonder",
+   "intensity": 0.42
+  },
+  {
+   "start": 166.322,
+   "end": 221.094,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 221.094,
+   "end": 248.065,
+   "mood": "tension",
+   "intensity": 0.38
+  },
+  {
+   "start": 248.065,
+   "end": 337.911,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 337.911,
+   "end": 368.267,
+   "mood": "calm",
+   "intensity": 0.38
+  },
+  {
+   "start": 368.267,
+   "end": 419.342,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 419.342,
+   "end": 465.507,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 465.507,
+   "end": 506.124,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,8695 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.17
+  },
+  {
+   "word": "2016,",
+   "start": 0.184,
+   "end": 0.481
+  },
+  {
+   "word": "a",
+   "start": 0.507,
+   "end": 0.634
+  },
+  {
+   "word": "pop-up",
+   "start": 0.645,
+   "end": 0.984
+  },
+  {
+   "word": "restaurant",
+   "start": 1.013,
+   "end": 1.522
+  },
+  {
+   "word": "in",
+   "start": 1.566,
+   "end": 1.736
+  },
+  {
+   "word": "London",
+   "start": 1.75,
+   "end": 2.09
+  },
+  {
+   "word": "served",
+   "start": 2.119,
+   "end": 2.458
+  },
+  {
+   "word": "a",
+   "start": 2.488,
+   "end": 2.615
+  },
+  {
+   "word": "full",
+   "start": 2.626,
+   "end": 2.88
+  },
+  {
+   "word": "meal",
+   "start": 2.902,
+   "end": 3.156
+  },
+  {
+   "word": "where",
+   "start": 3.178,
+   "end": 3.475
+  },
+  {
+   "word": "every",
+   "start": 3.501,
+   "end": 3.798
+  },
+  {
+   "word": "course",
+   "start": 3.823,
+   "end": 4.162
+  },
+  {
+   "word": "came",
+   "start": 4.192,
+   "end": 4.446
+  },
+  {
+   "word": "out",
+   "start": 4.468,
+   "end": 4.68
+  },
+  {
+   "word": "of",
+   "start": 4.699,
+   "end": 4.868
+  },
+  {
+   "word": "a",
+   "start": 4.883,
+   "end": 5.01
+  },
+  {
+   "word": "3D",
+   "start": 5.021,
+   "end": 5.191
+  },
+  {
+   "word": "printer.",
+   "start": 5.205,
+   "end": 5.629
+  },
+  {
+   "word": "The",
+   "start": 5.846,
+   "end": 6.059
+  },
+  {
+   "word": "food",
+   "start": 6.077,
+   "end": 6.332
+  },
+  {
+   "word": "was",
+   "start": 6.354,
+   "end": 6.567
+  },
+  {
+   "word": "printed,",
+   "start": 6.585,
+   "end": 7.01
+  },
+  {
+   "word": "and",
+   "start": 7.047,
+   "end": 7.26
+  },
+  {
+   "word": "so",
+   "start": 7.278,
+   "end": 7.448
+  },
+  {
+   "word": "were",
+   "start": 7.463,
+   "end": 7.718
+  },
+  {
+   "word": "the",
+   "start": 7.74,
+   "end": 7.953
+  },
+  {
+   "word": "plates,",
+   "start": 7.971,
+   "end": 8.354
+  },
+  {
+   "word": "the",
+   "start": 8.387,
+   "end": 8.6
+  },
+  {
+   "word": "cutlery",
+   "start": 8.618,
+   "end": 9.001
+  },
+  {
+   "word": "and",
+   "start": 9.034,
+   "end": 9.246
+  },
+  {
+   "word": "even",
+   "start": 9.265,
+   "end": 9.52
+  },
+  {
+   "word": "the",
+   "start": 9.542,
+   "end": 9.755
+  },
+  {
+   "word": "chairs.",
+   "start": 9.773,
+   "end": 10.156
+  },
+  {
+   "word": "That",
+   "start": 11.069,
+   "end": 11.393
+  },
+  {
+   "word": "was",
+   "start": 11.421,
+   "end": 11.691
+  },
+  {
+   "word": "a",
+   "start": 11.715,
+   "end": 11.877
+  },
+  {
+   "word": "one-off",
+   "start": 11.891,
+   "end": 12.377
+  },
+  {
+   "word": "event.",
+   "start": 12.419,
+   "end": 12.851
+  },
+  {
+   "word": "Food",
+   "start": 13.069,
+   "end": 13.346
+  },
+  {
+   "word": "printing",
+   "start": 13.37,
+   "end": 13.831
+  },
+  {
+   "word": "has",
+   "start": 13.871,
+   "end": 14.102
+  },
+  {
+   "word": "kept",
+   "start": 14.122,
+   "end": 14.398
+  },
+  {
+   "word": "going,",
+   "start": 14.422,
+   "end": 14.791
+  },
+  {
+   "word": "though,",
+   "start": 14.823,
+   "end": 15.238
+  },
+  {
+   "word": "in",
+   "start": 15.274,
+   "end": 15.459
+  },
+  {
+   "word": "restaurants,",
+   "start": 15.475,
+   "end": 16.12
+  },
+  {
+   "word": "care",
+   "start": 16.177,
+   "end": 16.453
+  },
+  {
+   "word": "home",
+   "start": 16.477,
+   "end": 16.754
+  },
+  {
+   "word": "research",
+   "start": 16.778,
+   "end": 17.239
+  },
+  {
+   "word": "and",
+   "start": 17.279,
+   "end": 17.51
+  },
+  {
+   "word": "space",
+   "start": 17.53,
+   "end": 17.853
+  },
+  {
+   "word": "programs.",
+   "start": 17.881,
+   "end": 18.388
+  },
+  {
+   "word": "And",
+   "start": 18.612,
+   "end": 18.779
+  },
+  {
+   "word": "the",
+   "start": 18.793,
+   "end": 18.96
+  },
+  {
+   "word": "machines",
+   "start": 18.975,
+   "end": 19.309
+  },
+  {
+   "word": "work",
+   "start": 19.338,
+   "end": 19.538
+  },
+  {
+   "word": "a",
+   "start": 19.555,
+   "end": 19.655
+  },
+  {
+   "word": "lot",
+   "start": 19.664,
+   "end": 19.831
+  },
+  {
+   "word": "like",
+   "start": 19.846,
+   "end": 20.046
+  },
+  {
+   "word": "the",
+   "start": 20.063,
+   "end": 20.23
+  },
+  {
+   "word": "printer",
+   "start": 20.245,
+   "end": 20.545
+  },
+  {
+   "word": "you",
+   "start": 20.571,
+   "end": 20.738
+  },
+  {
+   "word": "might",
+   "start": 20.753,
+   "end": 20.986
+  },
+  {
+   "word": "have",
+   "start": 21.007,
+   "end": 21.207
+  },
+  {
+   "word": "on",
+   "start": 21.224,
+   "end": 21.358
+  },
+  {
+   "word": "your",
+   "start": 21.369,
+   "end": 21.57
+  },
+  {
+   "word": "desk.",
+   "start": 21.587,
+   "end": 21.821
+  },
+  {
+   "word": "Over",
+   "start": 22.021,
+   "end": 22.236
+  },
+  {
+   "word": "the",
+   "start": 22.255,
+   "end": 22.434
+  },
+  {
+   "word": "next",
+   "start": 22.449,
+   "end": 22.664
+  },
+  {
+   "word": "few",
+   "start": 22.683,
+   "end": 22.862
+  },
+  {
+   "word": "minutes,",
+   "start": 22.878,
+   "end": 23.236
+  },
+  {
+   "word": "we'll",
+   "start": 23.267,
+   "end": 23.518
+  },
+  {
+   "word": "look",
+   "start": 23.54,
+   "end": 23.755
+  },
+  {
+   "word": "at",
+   "start": 23.773,
+   "end": 23.916
+  },
+  {
+   "word": "what",
+   "start": 23.929,
+   "end": 24.144
+  },
+  {
+   "word": "people",
+   "start": 24.163,
+   "end": 24.449
+  },
+  {
+   "word": "actually",
+   "start": 24.474,
+   "end": 24.832
+  },
+  {
+   "word": "print,",
+   "start": 24.863,
+   "end": 25.15
+  },
+  {
+   "word": "from",
+   "start": 25.175,
+   "end": 25.39
+  },
+  {
+   "word": "chocolate",
+   "start": 25.409,
+   "end": 25.803
+  },
+  {
+   "word": "to",
+   "start": 25.837,
+   "end": 25.98
+  },
+  {
+   "word": "plant-based",
+   "start": 25.993,
+   "end": 26.458
+  },
+  {
+   "word": "steak,",
+   "start": 26.499,
+   "end": 26.785
+  },
+  {
+   "word": "and",
+   "start": 26.81,
+   "end": 26.989
+  },
+  {
+   "word": "how",
+   "start": 27.005,
+   "end": 27.184
+  },
+  {
+   "word": "the",
+   "start": 27.2,
+   "end": 27.379
+  },
+  {
+   "word": "machines",
+   "start": 27.394,
+   "end": 27.753
+  },
+  {
+   "word": "manage",
+   "start": 27.784,
+   "end": 28.07
+  },
+  {
+   "word": "it.",
+   "start": 28.095,
+   "end": 28.274
+  },
+  {
+   "word": "I'm",
+   "start": 28.47,
+   "end": 28.688
+  },
+  {
+   "word": "also",
+   "start": 28.707,
+   "end": 28.969
+  },
+  {
+   "word": "saving",
+   "start": 28.992,
+   "end": 29.341
+  },
+  {
+   "word": "one",
+   "start": 29.372,
+   "end": 29.59
+  },
+  {
+   "word": "question",
+   "start": 29.609,
+   "end": 30.046
+  },
+  {
+   "word": "for",
+   "start": 30.084,
+   "end": 30.302
+  },
+  {
+   "word": "the",
+   "start": 30.321,
+   "end": 30.539
+  },
+  {
+   "word": "end.",
+   "start": 30.558,
+   "end": 30.82
+  },
+  {
+   "word": "If",
+   "start": 31.023,
+   "end": 31.169
+  },
+  {
+   "word": "all",
+   "start": 31.182,
+   "end": 31.365
+  },
+  {
+   "word": "of",
+   "start": 31.381,
+   "end": 31.527
+  },
+  {
+   "word": "this",
+   "start": 31.54,
+   "end": 31.759
+  },
+  {
+   "word": "works,",
+   "start": 31.779,
+   "end": 32.071
+  },
+  {
+   "word": "why",
+   "start": 32.097,
+   "end": 32.28
+  },
+  {
+   "word": "isn't",
+   "start": 32.296,
+   "end": 32.552
+  },
+  {
+   "word": "there",
+   "start": 32.574,
+   "end": 32.83
+  },
+  {
+   "word": "a",
+   "start": 32.852,
+   "end": 32.962
+  },
+  {
+   "word": "food",
+   "start": 32.972,
+   "end": 33.191
+  },
+  {
+   "word": "printer",
+   "start": 33.21,
+   "end": 33.539
+  },
+  {
+   "word": "sitting",
+   "start": 33.568,
+   "end": 33.897
+  },
+  {
+   "word": "next",
+   "start": 33.926,
+   "end": 34.146
+  },
+  {
+   "word": "to",
+   "start": 34.165,
+   "end": 34.311
+  },
+  {
+   "word": "your",
+   "start": 34.324,
+   "end": 34.543
+  },
+  {
+   "word": "toaster?",
+   "start": 34.562,
+   "end": 34.928
+  },
+  {
+   "word": "A",
+   "start": 35.14,
+   "end": 35.26
+  },
+  {
+   "word": "regular",
+   "start": 35.271,
+   "end": 35.631
+  },
+  {
+   "word": "3D",
+   "start": 35.662,
+   "end": 35.823
+  },
+  {
+   "word": "printer",
+   "start": 35.837,
+   "end": 36.197
+  },
+  {
+   "word": "melts",
+   "start": 36.228,
+   "end": 36.509
+  },
+  {
+   "word": "filament",
+   "start": 36.533,
+   "end": 36.933
+  },
+  {
+   "word": "in",
+   "start": 36.968,
+   "end": 37.129
+  },
+  {
+   "word": "a",
+   "start": 37.142,
+   "end": 37.263
+  },
+  {
+   "word": "hot",
+   "start": 37.273,
+   "end": 37.473
+  },
+  {
+   "word": "end",
+   "start": 37.491,
+   "end": 37.691
+  },
+  {
+   "word": "and",
+   "start": 37.708,
+   "end": 37.909
+  },
+  {
+   "word": "lays",
+   "start": 37.926,
+   "end": 38.166
+  },
+  {
+   "word": "it",
+   "start": 38.187,
+   "end": 38.347
+  },
+  {
+   "word": "down",
+   "start": 38.361,
+   "end": 38.602
+  },
+  {
+   "word": "one",
+   "start": 38.623,
+   "end": 38.823
+  },
+  {
+   "word": "thin",
+   "start": 38.84,
+   "end": 39.08
+  },
+  {
+   "word": "line",
+   "start": 39.101,
+   "end": 39.342
+  },
+  {
+   "word": "at",
+   "start": 39.363,
+   "end": 39.523
+  },
+  {
+   "word": "a",
+   "start": 39.537,
+   "end": 39.657
+  },
+  {
+   "word": "time.",
+   "start": 39.667,
+   "end": 39.948
+  },
+  {
+   "word": "Most",
+   "start": 40.152,
+   "end": 40.389
+  },
+  {
+   "word": "food",
+   "start": 40.41,
+   "end": 40.648
+  },
+  {
+   "word": "printers",
+   "start": 40.668,
+   "end": 41.064
+  },
+  {
+   "word": "do",
+   "start": 41.098,
+   "end": 41.257
+  },
+  {
+   "word": "the",
+   "start": 41.27,
+   "end": 41.468
+  },
+  {
+   "word": "same",
+   "start": 41.485,
+   "end": 41.723
+  },
+  {
+   "word": "thing",
+   "start": 41.744,
+   "end": 42.021
+  },
+  {
+   "word": "with",
+   "start": 42.045,
+   "end": 42.282
+  },
+  {
+   "word": "something",
+   "start": 42.303,
+   "end": 42.738
+  },
+  {
+   "word": "soft.",
+   "start": 42.776,
+   "end": 43.053
+  },
+  {
+   "word": "Instead",
+   "start": 43.257,
+   "end": 43.635
+  },
+  {
+   "word": "of",
+   "start": 43.667,
+   "end": 43.835
+  },
+  {
+   "word": "a",
+   "start": 43.85,
+   "end": 43.976
+  },
+  {
+   "word": "spool,",
+   "start": 43.987,
+   "end": 44.322
+  },
+  {
+   "word": "they",
+   "start": 44.351,
+   "end": 44.603
+  },
+  {
+   "word": "hold",
+   "start": 44.625,
+   "end": 44.877
+  },
+  {
+   "word": "a",
+   "start": 44.899,
+   "end": 45.024
+  },
+  {
+   "word": "syringe",
+   "start": 45.035,
+   "end": 45.413
+  },
+  {
+   "word": "or",
+   "start": 45.446,
+   "end": 45.613
+  },
+  {
+   "word": "a",
+   "start": 45.628,
+   "end": 45.754
+  },
+  {
+   "word": "capsule",
+   "start": 45.765,
+   "end": 46.142
+  },
+  {
+   "word": "full",
+   "start": 46.175,
+   "end": 46.427
+  },
+  {
+   "word": "of",
+   "start": 46.449,
+   "end": 46.617
+  },
+  {
+   "word": "paste.",
+   "start": 46.631,
+   "end": 46.967
+  },
+  {
+   "word": "A",
+   "start": 47.176,
+   "end": 47.295
+  },
+  {
+   "word": "motor",
+   "start": 47.305,
+   "end": 47.582
+  },
+  {
+   "word": "pushes",
+   "start": 47.606,
+   "end": 47.923
+  },
+  {
+   "word": "the",
+   "start": 47.95,
+   "end": 48.148
+  },
+  {
+   "word": "plunger,",
+   "start": 48.166,
+   "end": 48.561
+  },
+  {
+   "word": "the",
+   "start": 48.596,
+   "end": 48.794
+  },
+  {
+   "word": "paste",
+   "start": 48.811,
+   "end": 49.088
+  },
+  {
+   "word": "squeezes",
+   "start": 49.112,
+   "end": 49.508
+  },
+  {
+   "word": "out",
+   "start": 49.542,
+   "end": 49.74
+  },
+  {
+   "word": "of",
+   "start": 49.757,
+   "end": 49.916
+  },
+  {
+   "word": "a",
+   "start": 49.929,
+   "end": 50.048
+  },
+  {
+   "word": "nozzle,",
+   "start": 50.059,
+   "end": 50.415
+  },
+  {
+   "word": "and",
+   "start": 50.446,
+   "end": 50.644
+  },
+  {
+   "word": "the",
+   "start": 50.661,
+   "end": 50.859
+  },
+  {
+   "word": "head",
+   "start": 50.876,
+   "end": 51.113
+  },
+  {
+   "word": "draws",
+   "start": 51.134,
+   "end": 51.411
+  },
+  {
+   "word": "the",
+   "start": 51.435,
+   "end": 51.633
+  },
+  {
+   "word": "shape",
+   "start": 51.65,
+   "end": 51.927
+  },
+  {
+   "word": "layer",
+   "start": 51.952,
+   "end": 52.229
+  },
+  {
+   "word": "by",
+   "start": 52.253,
+   "end": 52.411
+  },
+  {
+   "word": "layer.",
+   "start": 52.425,
+   "end": 52.741
+  },
+  {
+   "word": "That",
+   "start": 52.949,
+   "end": 53.178
+  },
+  {
+   "word": "gives",
+   "start": 53.198,
+   "end": 53.465
+  },
+  {
+   "word": "you",
+   "start": 53.488,
+   "end": 53.679
+  },
+  {
+   "word": "the",
+   "start": 53.695,
+   "end": 53.886
+  },
+  {
+   "word": "main",
+   "start": 53.903,
+   "end": 54.131
+  },
+  {
+   "word": "rule",
+   "start": 54.151,
+   "end": 54.38
+  },
+  {
+   "word": "for",
+   "start": 54.4,
+   "end": 54.591
+  },
+  {
+   "word": "most",
+   "start": 54.607,
+   "end": 54.836
+  },
+  {
+   "word": "food",
+   "start": 54.856,
+   "end": 55.085
+  },
+  {
+   "word": "printers.",
+   "start": 55.105,
+   "end": 55.525
+  },
+  {
+   "word": "If",
+   "start": 55.741,
+   "end": 55.915
+  },
+  {
+   "word": "you",
+   "start": 55.93,
+   "end": 56.147
+  },
+  {
+   "word": "can't",
+   "start": 56.166,
+   "end": 56.471
+  },
+  {
+   "word": "squeeze",
+   "start": 56.497,
+   "end": 56.888
+  },
+  {
+   "word": "it,",
+   "start": 56.922,
+   "end": 57.14
+  },
+  {
+   "word": "you",
+   "start": 57.159,
+   "end": 57.376
+  },
+  {
+   "word": "can't",
+   "start": 57.395,
+   "end": 57.699
+  },
+  {
+   "word": "print",
+   "start": 57.726,
+   "end": 58.03
+  },
+  {
+   "word": "it.",
+   "start": 58.057,
+   "end": 58.274
+  },
+  {
+   "word": "Mashed",
+   "start": 58.473,
+   "end": 59.031
+  },
+  {
+   "word": "potato",
+   "start": 59.08,
+   "end": 59.638
+  },
+  {
+   "word": "works.",
+   "start": 59.686,
+   "end": 60.244
+  },
+  {
+   "word": "So",
+   "start": 60.473,
+   "end": 60.7
+  },
+  {
+   "word": "do",
+   "start": 60.72,
+   "end": 60.947
+  },
+  {
+   "word": "dough,",
+   "start": 60.967,
+   "end": 61.422
+  },
+  {
+   "word": "purees,",
+   "start": 61.461,
+   "end": 61.973
+  },
+  {
+   "word": "frosting",
+   "start": 62.017,
+   "end": 62.585
+  },
+  {
+   "word": "and",
+   "start": 62.635,
+   "end": 62.919
+  },
+  {
+   "word": "melted",
+   "start": 62.944,
+   "end": 63.398
+  },
+  {
+   "word": "chocolate.",
+   "start": 63.438,
+   "end": 64.12
+  },
+  {
+   "word": "A",
+   "start": 64.359,
+   "end": 64.538
+  },
+  {
+   "word": "whole",
+   "start": 64.554,
+   "end": 64.973
+  },
+  {
+   "word": "carrot",
+   "start": 65.009,
+   "end": 65.487
+  },
+  {
+   "word": "doesn't.",
+   "start": 65.529,
+   "end": 66.127
+  },
+  {
+   "word": "You'd",
+   "start": 66.359,
+   "end": 66.685
+  },
+  {
+   "word": "have",
+   "start": 66.713,
+   "end": 66.992
+  },
+  {
+   "word": "to",
+   "start": 67.016,
+   "end": 67.202
+  },
+  {
+   "word": "blend",
+   "start": 67.218,
+   "end": 67.544
+  },
+  {
+   "word": "it",
+   "start": 67.572,
+   "end": 67.758
+  },
+  {
+   "word": "first.",
+   "start": 67.775,
+   "end": 68.147
+  },
+  {
+   "word": "The",
+   "start": 68.359,
+   "end": 68.56
+  },
+  {
+   "word": "paste",
+   "start": 68.577,
+   "end": 68.859
+  },
+  {
+   "word": "also",
+   "start": 68.883,
+   "end": 69.124
+  },
+  {
+   "word": "has",
+   "start": 69.145,
+   "end": 69.346
+  },
+  {
+   "word": "to",
+   "start": 69.363,
+   "end": 69.524
+  },
+  {
+   "word": "be",
+   "start": 69.538,
+   "end": 69.699
+  },
+  {
+   "word": "just",
+   "start": 69.713,
+   "end": 69.954
+  },
+  {
+   "word": "the",
+   "start": 69.975,
+   "end": 70.176
+  },
+  {
+   "word": "right",
+   "start": 70.193,
+   "end": 70.474
+  },
+  {
+   "word": "thickness.",
+   "start": 70.499,
+   "end": 70.981
+  },
+  {
+   "word": "Too",
+   "start": 71.203,
+   "end": 71.403
+  },
+  {
+   "word": "runny,",
+   "start": 71.421,
+   "end": 71.742
+  },
+  {
+   "word": "and",
+   "start": 71.77,
+   "end": 71.97
+  },
+  {
+   "word": "the",
+   "start": 71.987,
+   "end": 72.188
+  },
+  {
+   "word": "lines",
+   "start": 72.205,
+   "end": 72.486
+  },
+  {
+   "word": "slump",
+   "start": 72.51,
+   "end": 72.791
+  },
+  {
+   "word": "into",
+   "start": 72.816,
+   "end": 73.056
+  },
+  {
+   "word": "a",
+   "start": 73.077,
+   "end": 73.197
+  },
+  {
+   "word": "puddle",
+   "start": 73.208,
+   "end": 73.529
+  },
+  {
+   "word": "before",
+   "start": 73.556,
+   "end": 73.877
+  },
+  {
+   "word": "the",
+   "start": 73.905,
+   "end": 74.106
+  },
+  {
+   "word": "next",
+   "start": 74.123,
+   "end": 74.364
+  },
+  {
+   "word": "layer",
+   "start": 74.385,
+   "end": 74.665
+  },
+  {
+   "word": "goes",
+   "start": 74.69,
+   "end": 74.93
+  },
+  {
+   "word": "on.",
+   "start": 74.951,
+   "end": 75.152
+  },
+  {
+   "word": "Too",
+   "start": 75.349,
+   "end": 75.58
+  },
+  {
+   "word": "stiff,",
+   "start": 75.601,
+   "end": 75.971
+  },
+  {
+   "word": "and",
+   "start": 76.003,
+   "end": 76.235
+  },
+  {
+   "word": "the",
+   "start": 76.255,
+   "end": 76.486
+  },
+  {
+   "word": "motor",
+   "start": 76.506,
+   "end": 76.83
+  },
+  {
+   "word": "can't",
+   "start": 76.859,
+   "end": 77.183
+  },
+  {
+   "word": "push",
+   "start": 77.211,
+   "end": 77.489
+  },
+  {
+   "word": "it",
+   "start": 77.513,
+   "end": 77.698
+  },
+  {
+   "word": "out.",
+   "start": 77.714,
+   "end": 77.992
+  },
+  {
+   "word": "A",
+   "start": 78.196,
+   "end": 78.312
+  },
+  {
+   "word": "lot",
+   "start": 78.322,
+   "end": 78.516
+  },
+  {
+   "word": "of",
+   "start": 78.533,
+   "end": 78.688
+  },
+  {
+   "word": "the",
+   "start": 78.702,
+   "end": 78.896
+  },
+  {
+   "word": "work",
+   "start": 78.913,
+   "end": 79.145
+  },
+  {
+   "word": "in",
+   "start": 79.166,
+   "end": 79.321
+  },
+  {
+   "word": "food",
+   "start": 79.334,
+   "end": 79.567
+  },
+  {
+   "word": "printing",
+   "start": 79.587,
+   "end": 79.975
+  },
+  {
+   "word": "is",
+   "start": 80.009,
+   "end": 80.164
+  },
+  {
+   "word": "really",
+   "start": 80.177,
+   "end": 80.488
+  },
+  {
+   "word": "recipe",
+   "start": 80.515,
+   "end": 80.825
+  },
+  {
+   "word": "work,",
+   "start": 80.852,
+   "end": 81.123
+  },
+  {
+   "word": "tweaking",
+   "start": 81.147,
+   "end": 81.535
+  },
+  {
+   "word": "the",
+   "start": 81.569,
+   "end": 81.762
+  },
+  {
+   "word": "mix",
+   "start": 81.779,
+   "end": 81.973
+  },
+  {
+   "word": "until",
+   "start": 81.99,
+   "end": 82.262
+  },
+  {
+   "word": "it",
+   "start": 82.285,
+   "end": 82.44
+  },
+  {
+   "word": "holds",
+   "start": 82.454,
+   "end": 82.725
+  },
+  {
+   "word": "its",
+   "start": 82.749,
+   "end": 82.943
+  },
+  {
+   "word": "shape.",
+   "start": 82.96,
+   "end": 83.27
+  },
+  {
+   "word": "Some",
+   "start": 83.477,
+   "end": 83.72
+  },
+  {
+   "word": "machines,",
+   "start": 83.741,
+   "end": 84.186
+  },
+  {
+   "word": "like",
+   "start": 84.225,
+   "end": 84.468
+  },
+  {
+   "word": "the",
+   "start": 84.489,
+   "end": 84.691
+  },
+  {
+   "word": "Foodini",
+   "start": 84.709,
+   "end": 85.073
+  },
+  {
+   "word": "from",
+   "start": 85.105,
+   "end": 85.348
+  },
+  {
+   "word": "a",
+   "start": 85.369,
+   "end": 85.49
+  },
+  {
+   "word": "company",
+   "start": 85.501,
+   "end": 85.865
+  },
+  {
+   "word": "in",
+   "start": 85.897,
+   "end": 86.059
+  },
+  {
+   "word": "Barcelona,",
+   "start": 86.073,
+   "end": 86.558
+  },
+  {
+   "word": "hold",
+   "start": 86.601,
+   "end": 86.843
+  },
+  {
+   "word": "several",
+   "start": 86.865,
+   "end": 87.229
+  },
+  {
+   "word": "capsules,",
+   "start": 87.26,
+   "end": 87.706
+  },
+  {
+   "word": "so",
+   "start": 87.744,
+   "end": 87.906
+  },
+  {
+   "word": "one",
+   "start": 87.92,
+   "end": 88.123
+  },
+  {
+   "word": "print",
+   "start": 88.14,
+   "end": 88.424
+  },
+  {
+   "word": "can",
+   "start": 88.448,
+   "end": 88.651
+  },
+  {
+   "word": "lay",
+   "start": 88.668,
+   "end": 88.871
+  },
+  {
+   "word": "down",
+   "start": 88.888,
+   "end": 89.131
+  },
+  {
+   "word": "dough",
+   "start": 89.152,
+   "end": 89.436
+  },
+  {
+   "word": "and",
+   "start": 89.46,
+   "end": 89.663
+  },
+  {
+   "word": "then",
+   "start": 89.68,
+   "end": 89.923
+  },
+  {
+   "word": "a",
+   "start": 89.944,
+   "end": 90.066
+  },
+  {
+   "word": "filling.",
+   "start": 90.076,
+   "end": 90.481
+  },
+  {
+   "word": "The",
+   "start": 90.696,
+   "end": 90.903
+  },
+  {
+   "word": "Foodini",
+   "start": 90.92,
+   "end": 91.292
+  },
+  {
+   "word": "can",
+   "start": 91.325,
+   "end": 91.531
+  },
+  {
+   "word": "warm",
+   "start": 91.549,
+   "end": 91.797
+  },
+  {
+   "word": "the",
+   "start": 91.818,
+   "end": 92.025
+  },
+  {
+   "word": "food,",
+   "start": 92.043,
+   "end": 92.332
+  },
+  {
+   "word": "but",
+   "start": 92.357,
+   "end": 92.564
+  },
+  {
+   "word": "like",
+   "start": 92.582,
+   "end": 92.829
+  },
+  {
+   "word": "most",
+   "start": 92.851,
+   "end": 93.099
+  },
+  {
+   "word": "food",
+   "start": 93.12,
+   "end": 93.368
+  },
+  {
+   "word": "printers,",
+   "start": 93.39,
+   "end": 93.844
+  },
+  {
+   "word": "it",
+   "start": 93.883,
+   "end": 94.049
+  },
+  {
+   "word": "doesn't",
+   "start": 94.063,
+   "end": 94.435
+  },
+  {
+   "word": "really",
+   "start": 94.467,
+   "end": 94.797
+  },
+  {
+   "word": "cook",
+   "start": 94.826,
+   "end": 95.074
+  },
+  {
+   "word": "it.",
+   "start": 95.096,
+   "end": 95.302
+  },
+  {
+   "word": "Keep",
+   "start": 95.5,
+   "end": 95.767
+  },
+  {
+   "word": "that",
+   "start": 95.79,
+   "end": 96.057
+  },
+  {
+   "word": "in",
+   "start": 96.081,
+   "end": 96.259
+  },
+  {
+   "word": "mind,",
+   "start": 96.274,
+   "end": 96.586
+  },
+  {
+   "word": "because",
+   "start": 96.613,
+   "end": 97.014
+  },
+  {
+   "word": "it",
+   "start": 97.048,
+   "end": 97.226
+  },
+  {
+   "word": "comes",
+   "start": 97.242,
+   "end": 97.554
+  },
+  {
+   "word": "back",
+   "start": 97.581,
+   "end": 97.848
+  },
+  {
+   "word": "later.",
+   "start": 97.871,
+   "end": 98.227
+  },
+  {
+   "word": "If",
+   "start": 98.438,
+   "end": 98.596
+  },
+  {
+   "word": "you",
+   "start": 98.61,
+   "end": 98.808
+  },
+  {
+   "word": "set",
+   "start": 98.825,
+   "end": 99.023
+  },
+  {
+   "word": "out",
+   "start": 99.04,
+   "end": 99.238
+  },
+  {
+   "word": "to",
+   "start": 99.256,
+   "end": 99.414
+  },
+  {
+   "word": "design",
+   "start": 99.428,
+   "end": 99.744
+  },
+  {
+   "word": "the",
+   "start": 99.772,
+   "end": 99.97
+  },
+  {
+   "word": "ideal",
+   "start": 99.987,
+   "end": 100.264
+  },
+  {
+   "word": "food",
+   "start": 100.288,
+   "end": 100.526
+  },
+  {
+   "word": "for",
+   "start": 100.546,
+   "end": 100.744
+  },
+  {
+   "word": "printing,",
+   "start": 100.762,
+   "end": 101.197
+  },
+  {
+   "word": "you'd",
+   "start": 101.235,
+   "end": 101.512
+  },
+  {
+   "word": "end",
+   "start": 101.536,
+   "end": 101.734
+  },
+  {
+   "word": "up",
+   "start": 101.751,
+   "end": 101.91
+  },
+  {
+   "word": "with",
+   "start": 101.923,
+   "end": 102.161
+  },
+  {
+   "word": "chocolate.",
+   "start": 102.182,
+   "end": 102.657
+  },
+  {
+   "word": "It",
+   "start": 102.878,
+   "end": 103.042
+  },
+  {
+   "word": "flows",
+   "start": 103.056,
+   "end": 103.342
+  },
+  {
+   "word": "when",
+   "start": 103.367,
+   "end": 103.613
+  },
+  {
+   "word": "it's",
+   "start": 103.634,
+   "end": 103.879
+  },
+  {
+   "word": "warm",
+   "start": 103.901,
+   "end": 104.146
+  },
+  {
+   "word": "and",
+   "start": 104.168,
+   "end": 104.372
+  },
+  {
+   "word": "sets",
+   "start": 104.39,
+   "end": 104.635
+  },
+  {
+   "word": "quickly",
+   "start": 104.657,
+   "end": 105.025
+  },
+  {
+   "word": "as",
+   "start": 105.057,
+   "end": 105.221
+  },
+  {
+   "word": "it",
+   "start": 105.235,
+   "end": 105.398
+  },
+  {
+   "word": "cools,",
+   "start": 105.413,
+   "end": 105.74
+  },
+  {
+   "word": "a",
+   "start": 105.768,
+   "end": 105.891
+  },
+  {
+   "word": "lot",
+   "start": 105.902,
+   "end": 106.106
+  },
+  {
+   "word": "like",
+   "start": 106.124,
+   "end": 106.37
+  },
+  {
+   "word": "filament",
+   "start": 106.391,
+   "end": 106.8
+  },
+  {
+   "word": "does.",
+   "start": 106.836,
+   "end": 107.122
+  },
+  {
+   "word": "The",
+   "start": 107.327,
+   "end": 107.553
+  },
+  {
+   "word": "tricky",
+   "start": 107.573,
+   "end": 107.935
+  },
+  {
+   "word": "part",
+   "start": 107.966,
+   "end": 108.238
+  },
+  {
+   "word": "is",
+   "start": 108.262,
+   "end": 108.443
+  },
+  {
+   "word": "temperature.",
+   "start": 108.458,
+   "end": 109.092
+  },
+  {
+   "word": "Chocolate",
+   "start": 109.327,
+   "end": 109.766
+  },
+  {
+   "word": "has",
+   "start": 109.805,
+   "end": 110.004
+  },
+  {
+   "word": "to",
+   "start": 110.022,
+   "end": 110.182
+  },
+  {
+   "word": "be",
+   "start": 110.196,
+   "end": 110.355
+  },
+  {
+   "word": "tempered",
+   "start": 110.369,
+   "end": 110.769
+  },
+  {
+   "word": "so",
+   "start": 110.804,
+   "end": 110.963
+  },
+  {
+   "word": "it",
+   "start": 110.977,
+   "end": 111.137
+  },
+  {
+   "word": "sets",
+   "start": 111.151,
+   "end": 111.391
+  },
+  {
+   "word": "shiny",
+   "start": 111.412,
+   "end": 111.691
+  },
+  {
+   "word": "and",
+   "start": 111.716,
+   "end": 111.915
+  },
+  {
+   "word": "snaps",
+   "start": 111.933,
+   "end": 112.212
+  },
+  {
+   "word": "cleanly.",
+   "start": 112.237,
+   "end": 112.636
+  },
+  {
+   "word": "Dark",
+   "start": 112.851,
+   "end": 113.11
+  },
+  {
+   "word": "chocolate",
+   "start": 113.132,
+   "end": 113.607
+  },
+  {
+   "word": "is",
+   "start": 113.648,
+   "end": 113.821
+  },
+  {
+   "word": "usually",
+   "start": 113.836,
+   "end": 114.224
+  },
+  {
+   "word": "worked",
+   "start": 114.258,
+   "end": 114.603
+  },
+  {
+   "word": "at",
+   "start": 114.634,
+   "end": 114.806
+  },
+  {
+   "word": "about",
+   "start": 114.821,
+   "end": 115.123
+  },
+  {
+   "word": "ninety",
+   "start": 115.15,
+   "end": 115.495
+  },
+  {
+   "word": "degrees",
+   "start": 115.525,
+   "end": 115.913
+  },
+  {
+   "word": "Fahrenheit,",
+   "start": 115.947,
+   "end": 116.508
+  },
+  {
+   "word": "that's",
+   "start": 116.557,
+   "end": 116.902
+  },
+  {
+   "word": "thirty-two",
+   "start": 116.932,
+   "end": 117.45
+  },
+  {
+   "word": "Celsius.",
+   "start": 117.495,
+   "end": 117.926
+  },
+  {
+   "word": "Go",
+   "start": 118.144,
+   "end": 118.312
+  },
+  {
+   "word": "a",
+   "start": 118.327,
+   "end": 118.453
+  },
+  {
+   "word": "few",
+   "start": 118.464,
+   "end": 118.674
+  },
+  {
+   "word": "degrees",
+   "start": 118.692,
+   "end": 119.07
+  },
+  {
+   "word": "too",
+   "start": 119.103,
+   "end": 119.313
+  },
+  {
+   "word": "warm",
+   "start": 119.331,
+   "end": 119.583
+  },
+  {
+   "word": "and",
+   "start": 119.605,
+   "end": 119.815
+  },
+  {
+   "word": "it",
+   "start": 119.833,
+   "end": 120.002
+  },
+  {
+   "word": "sets",
+   "start": 120.016,
+   "end": 120.268
+  },
+  {
+   "word": "dull",
+   "start": 120.29,
+   "end": 120.542
+  },
+  {
+   "word": "and",
+   "start": 120.564,
+   "end": 120.774
+  },
+  {
+   "word": "soft.",
+   "start": 120.792,
+   "end": 121.086
+  },
+  {
+   "word": "Go",
+   "start": 121.292,
+   "end": 121.448
+  },
+  {
+   "word": "too",
+   "start": 121.461,
+   "end": 121.656
+  },
+  {
+   "word": "cool",
+   "start": 121.673,
+   "end": 121.906
+  },
+  {
+   "word": "and",
+   "start": 121.927,
+   "end": 122.121
+  },
+  {
+   "word": "it",
+   "start": 122.138,
+   "end": 122.294
+  },
+  {
+   "word": "thickens",
+   "start": 122.308,
+   "end": 122.697
+  },
+  {
+   "word": "up",
+   "start": 122.731,
+   "end": 122.886
+  },
+  {
+   "word": "and",
+   "start": 122.9,
+   "end": 123.095
+  },
+  {
+   "word": "clogs",
+   "start": 123.111,
+   "end": 123.384
+  },
+  {
+   "word": "the",
+   "start": 123.408,
+   "end": 123.602
+  },
+  {
+   "word": "nozzle.",
+   "start": 123.619,
+   "end": 123.97
+  },
+  {
+   "word": "If",
+   "start": 124.18,
+   "end": 124.332
+  },
+  {
+   "word": "you've",
+   "start": 124.346,
+   "end": 124.65
+  },
+  {
+   "word": "ever",
+   "start": 124.677,
+   "end": 124.905
+  },
+  {
+   "word": "fought",
+   "start": 124.925,
+   "end": 125.229
+  },
+  {
+   "word": "a",
+   "start": 125.256,
+   "end": 125.37
+  },
+  {
+   "word": "clogged",
+   "start": 125.38,
+   "end": 125.723
+  },
+  {
+   "word": "hot",
+   "start": 125.753,
+   "end": 125.943
+  },
+  {
+   "word": "end,",
+   "start": 125.959,
+   "end": 126.188
+  },
+  {
+   "word": "that",
+   "start": 126.208,
+   "end": 126.436
+  },
+  {
+   "word": "should",
+   "start": 126.456,
+   "end": 126.761
+  },
+  {
+   "word": "sound",
+   "start": 126.787,
+   "end": 127.054
+  },
+  {
+   "word": "familiar.",
+   "start": 127.077,
+   "end": 127.496
+  },
+  {
+   "word": "Because",
+   "start": 127.712,
+   "end": 128.052
+  },
+  {
+   "word": "chocolate",
+   "start": 128.081,
+   "end": 128.496
+  },
+  {
+   "word": "prints",
+   "start": 128.533,
+   "end": 128.835
+  },
+  {
+   "word": "so",
+   "start": 128.861,
+   "end": 129.012
+  },
+  {
+   "word": "well,",
+   "start": 129.025,
+   "end": 129.289
+  },
+  {
+   "word": "it's",
+   "start": 129.312,
+   "end": 129.539
+  },
+  {
+   "word": "one",
+   "start": 129.558,
+   "end": 129.747
+  },
+  {
+   "word": "of",
+   "start": 129.764,
+   "end": 129.915
+  },
+  {
+   "word": "the",
+   "start": 129.928,
+   "end": 130.116
+  },
+  {
+   "word": "few",
+   "start": 130.133,
+   "end": 130.322
+  },
+  {
+   "word": "foods",
+   "start": 130.338,
+   "end": 130.602
+  },
+  {
+   "word": "you",
+   "start": 130.625,
+   "end": 130.814
+  },
+  {
+   "word": "can",
+   "start": 130.83,
+   "end": 131.019
+  },
+  {
+   "word": "print",
+   "start": 131.035,
+   "end": 131.3
+  },
+  {
+   "word": "at",
+   "start": 131.323,
+   "end": 131.474
+  },
+  {
+   "word": "home.",
+   "start": 131.487,
+   "end": 131.751
+  },
+  {
+   "word": "A",
+   "start": 131.954,
+   "end": 132.073
+  },
+  {
+   "word": "US",
+   "start": 132.083,
+   "end": 132.242
+  },
+  {
+   "word": "company",
+   "start": 132.256,
+   "end": 132.613
+  },
+  {
+   "word": "called",
+   "start": 132.644,
+   "end": 132.961
+  },
+  {
+   "word": "Cocoa",
+   "start": 132.988,
+   "end": 133.266
+  },
+  {
+   "word": "Press",
+   "start": 133.29,
+   "end": 133.568
+  },
+  {
+   "word": "sells",
+   "start": 133.592,
+   "end": 133.869
+  },
+  {
+   "word": "a",
+   "start": 133.894,
+   "end": 134.012
+  },
+  {
+   "word": "chocolate",
+   "start": 134.023,
+   "end": 134.459
+  },
+  {
+   "word": "printer",
+   "start": 134.497,
+   "end": 134.854
+  },
+  {
+   "word": "as",
+   "start": 134.885,
+   "end": 135.043
+  },
+  {
+   "word": "a",
+   "start": 135.057,
+   "end": 135.176
+  },
+  {
+   "word": "kit,",
+   "start": 135.187,
+   "end": 135.424
+  },
+  {
+   "word": "for",
+   "start": 135.445,
+   "end": 135.643
+  },
+  {
+   "word": "around",
+   "start": 135.661,
+   "end": 135.978
+  },
+  {
+   "word": "twelve",
+   "start": 136.005,
+   "end": 136.323
+  },
+  {
+   "word": "hundred",
+   "start": 136.35,
+   "end": 136.707
+  },
+  {
+   "word": "dollars",
+   "start": 136.738,
+   "end": 137.095
+  },
+  {
+   "word": "and",
+   "start": 137.126,
+   "end": 137.324
+  },
+  {
+   "word": "up.",
+   "start": 137.342,
+   "end": 137.54
+  },
+  {
+   "word": "Pastry",
+   "start": 137.737,
+   "end": 138.024
+  },
+  {
+   "word": "chefs",
+   "start": 138.049,
+   "end": 138.301
+  },
+  {
+   "word": "also",
+   "start": 138.323,
+   "end": 138.538
+  },
+  {
+   "word": "use",
+   "start": 138.557,
+   "end": 138.736
+  },
+  {
+   "word": "printers",
+   "start": 138.752,
+   "end": 139.111
+  },
+  {
+   "word": "for",
+   "start": 139.143,
+   "end": 139.322
+  },
+  {
+   "word": "shapes",
+   "start": 139.338,
+   "end": 139.625
+  },
+  {
+   "word": "that",
+   "start": 139.65,
+   "end": 139.866
+  },
+  {
+   "word": "would",
+   "start": 139.884,
+   "end": 140.136
+  },
+  {
+   "word": "be",
+   "start": 140.158,
+   "end": 140.301
+  },
+  {
+   "word": "really",
+   "start": 140.314,
+   "end": 140.601
+  },
+  {
+   "word": "hard",
+   "start": 140.626,
+   "end": 140.842
+  },
+  {
+   "word": "to",
+   "start": 140.86,
+   "end": 141.004
+  },
+  {
+   "word": "pull",
+   "start": 141.017,
+   "end": 141.232
+  },
+  {
+   "word": "out",
+   "start": 141.251,
+   "end": 141.43
+  },
+  {
+   "word": "of",
+   "start": 141.446,
+   "end": 141.59
+  },
+  {
+   "word": "a",
+   "start": 141.602,
+   "end": 141.71
+  },
+  {
+   "word": "mold,",
+   "start": 141.719,
+   "end": 141.971
+  },
+  {
+   "word": "like",
+   "start": 141.993,
+   "end": 142.208
+  },
+  {
+   "word": "hollow",
+   "start": 142.227,
+   "end": 142.514
+  },
+  {
+   "word": "lattice",
+   "start": 142.539,
+   "end": 142.863
+  },
+  {
+   "word": "spheres",
+   "start": 142.891,
+   "end": 143.214
+  },
+  {
+   "word": "and",
+   "start": 143.242,
+   "end": 143.422
+  },
+  {
+   "word": "tiny",
+   "start": 143.437,
+   "end": 143.653
+  },
+  {
+   "word": "lettering.",
+   "start": 143.671,
+   "end": 144.103
+  },
+  {
+   "word": "There",
+   "start": 144.32,
+   "end": 144.576
+  },
+  {
+   "word": "are",
+   "start": 144.599,
+   "end": 144.782
+  },
+  {
+   "word": "even",
+   "start": 144.797,
+   "end": 145.017
+  },
+  {
+   "word": "sugar",
+   "start": 145.036,
+   "end": 145.292
+  },
+  {
+   "word": "printers",
+   "start": 145.315,
+   "end": 145.681
+  },
+  {
+   "word": "that",
+   "start": 145.713,
+   "end": 145.932
+  },
+  {
+   "word": "work",
+   "start": 145.951,
+   "end": 146.171
+  },
+  {
+   "word": "a",
+   "start": 146.19,
+   "end": 146.3
+  },
+  {
+   "word": "different",
+   "start": 146.31,
+   "end": 146.712
+  },
+  {
+   "word": "way.",
+   "start": 146.747,
+   "end": 146.967
+  },
+  {
+   "word": "They",
+   "start": 147.166,
+   "end": 147.393
+  },
+  {
+   "word": "spread",
+   "start": 147.413,
+   "end": 147.716
+  },
+  {
+   "word": "a",
+   "start": 147.742,
+   "end": 147.856
+  },
+  {
+   "word": "thin",
+   "start": 147.866,
+   "end": 148.093
+  },
+  {
+   "word": "layer",
+   "start": 148.113,
+   "end": 148.378
+  },
+  {
+   "word": "of",
+   "start": 148.401,
+   "end": 148.553
+  },
+  {
+   "word": "fine",
+   "start": 148.566,
+   "end": 148.793
+  },
+  {
+   "word": "sugar",
+   "start": 148.813,
+   "end": 149.078
+  },
+  {
+   "word": "and",
+   "start": 149.101,
+   "end": 149.29
+  },
+  {
+   "word": "harden",
+   "start": 149.307,
+   "end": 149.61
+  },
+  {
+   "word": "it",
+   "start": 149.636,
+   "end": 149.788
+  },
+  {
+   "word": "with",
+   "start": 149.801,
+   "end": 150.028
+  },
+  {
+   "word": "tiny",
+   "start": 150.048,
+   "end": 150.275
+  },
+  {
+   "word": "drops",
+   "start": 150.295,
+   "end": 150.56
+  },
+  {
+   "word": "of",
+   "start": 150.583,
+   "end": 150.735
+  },
+  {
+   "word": "water,",
+   "start": 150.748,
+   "end": 151.051
+  },
+  {
+   "word": "a",
+   "start": 151.077,
+   "end": 151.191
+  },
+  {
+   "word": "bit",
+   "start": 151.201,
+   "end": 151.39
+  },
+  {
+   "word": "like",
+   "start": 151.406,
+   "end": 151.634
+  },
+  {
+   "word": "a",
+   "start": 151.653,
+   "end": 151.767
+  },
+  {
+   "word": "powder",
+   "start": 151.777,
+   "end": 152.08
+  },
+  {
+   "word": "printer.",
+   "start": 152.106,
+   "end": 152.485
+  },
+  {
+   "word": "Pasta",
+   "start": 152.698,
+   "end": 153.004
+  },
+  {
+   "word": "is",
+   "start": 153.03,
+   "end": 153.205
+  },
+  {
+   "word": "another",
+   "start": 153.22,
+   "end": 153.613
+  },
+  {
+   "word": "good",
+   "start": 153.647,
+   "end": 153.909
+  },
+  {
+   "word": "fit,",
+   "start": 153.932,
+   "end": 154.194
+  },
+  {
+   "word": "because",
+   "start": 154.217,
+   "end": 154.61
+  },
+  {
+   "word": "fresh",
+   "start": 154.644,
+   "end": 154.95
+  },
+  {
+   "word": "pasta",
+   "start": 154.976,
+   "end": 155.282
+  },
+  {
+   "word": "dough",
+   "start": 155.308,
+   "end": 155.614
+  },
+  {
+   "word": "is",
+   "start": 155.641,
+   "end": 155.815
+  },
+  {
+   "word": "basically",
+   "start": 155.831,
+   "end": 156.311
+  },
+  {
+   "word": "a",
+   "start": 156.353,
+   "end": 156.484
+  },
+  {
+   "word": "stiff",
+   "start": 156.495,
+   "end": 156.801
+  },
+  {
+   "word": "paste.",
+   "start": 156.827,
+   "end": 157.177
+  },
+  {
+   "word": "Normal",
+   "start": 157.387,
+   "end": 157.703
+  },
+  {
+   "word": "pasta",
+   "start": 157.731,
+   "end": 158.007
+  },
+  {
+   "word": "gets",
+   "start": 158.031,
+   "end": 158.269
+  },
+  {
+   "word": "pushed",
+   "start": 158.289,
+   "end": 158.605
+  },
+  {
+   "word": "through",
+   "start": 158.633,
+   "end": 158.989
+  },
+  {
+   "word": "a",
+   "start": 159.02,
+   "end": 159.138
+  },
+  {
+   "word": "metal",
+   "start": 159.149,
+   "end": 159.425
+  },
+  {
+   "word": "die,",
+   "start": 159.449,
+   "end": 159.686
+  },
+  {
+   "word": "which",
+   "start": 159.707,
+   "end": 159.984
+  },
+  {
+   "word": "is",
+   "start": 160.008,
+   "end": 160.166
+  },
+  {
+   "word": "why",
+   "start": 160.18,
+   "end": 160.377
+  },
+  {
+   "word": "most",
+   "start": 160.394,
+   "end": 160.632
+  },
+  {
+   "word": "shapes",
+   "start": 160.652,
+   "end": 160.968
+  },
+  {
+   "word": "are",
+   "start": 160.996,
+   "end": 161.194
+  },
+  {
+   "word": "tubes",
+   "start": 161.211,
+   "end": 161.487
+  },
+  {
+   "word": "and",
+   "start": 161.512,
+   "end": 161.709
+  },
+  {
+   "word": "ribbons.",
+   "start": 161.726,
+   "end": 162.122
+  },
+  {
+   "word": "A",
+   "start": 162.336,
+   "end": 162.451
+  },
+  {
+   "word": "printer",
+   "start": 162.461,
+   "end": 162.807
+  },
+  {
+   "word": "isn't",
+   "start": 162.837,
+   "end": 163.105
+  },
+  {
+   "word": "stuck",
+   "start": 163.129,
+   "end": 163.397
+  },
+  {
+   "word": "with",
+   "start": 163.421,
+   "end": 163.651
+  },
+  {
+   "word": "one",
+   "start": 163.671,
+   "end": 163.863
+  },
+  {
+   "word": "die",
+   "start": 163.88,
+   "end": 164.071
+  },
+  {
+   "word": "shape,",
+   "start": 164.088,
+   "end": 164.395
+  },
+  {
+   "word": "so",
+   "start": 164.422,
+   "end": 164.575
+  },
+  {
+   "word": "it",
+   "start": 164.589,
+   "end": 164.742
+  },
+  {
+   "word": "can",
+   "start": 164.756,
+   "end": 164.948
+  },
+  {
+   "word": "build",
+   "start": 164.964,
+   "end": 165.233
+  },
+  {
+   "word": "pasta",
+   "start": 165.256,
+   "end": 165.525
+  },
+  {
+   "word": "with",
+   "start": 165.548,
+   "end": 165.779
+  },
+  {
+   "word": "holes",
+   "start": 165.799,
+   "end": 166.067
+  },
+  {
+   "word": "and",
+   "start": 166.091,
+   "end": 166.282
+  },
+  {
+   "word": "curls",
+   "start": 166.299,
+   "end": 166.568
+  },
+  {
+   "word": "inside",
+   "start": 166.591,
+   "end": 166.898
+  },
+  {
+   "word": "that",
+   "start": 166.925,
+   "end": 167.155
+  },
+  {
+   "word": "a",
+   "start": 167.175,
+   "end": 167.29
+  },
+  {
+   "word": "die",
+   "start": 167.3,
+   "end": 167.492
+  },
+  {
+   "word": "can't",
+   "start": 167.509,
+   "end": 167.778
+  },
+  {
+   "word": "make.",
+   "start": 167.801,
+   "end": 168.07
+  },
+  {
+   "word": "Barilla,",
+   "start": 168.273,
+   "end": 168.776
+  },
+  {
+   "word": "the",
+   "start": 168.819,
+   "end": 169.071
+  },
+  {
+   "word": "big",
+   "start": 169.093,
+   "end": 169.344
+  },
+  {
+   "word": "Italian",
+   "start": 169.366,
+   "end": 169.818
+  },
+  {
+   "word": "pasta",
+   "start": 169.857,
+   "end": 170.209
+  },
+  {
+   "word": "brand,",
+   "start": 170.24,
+   "end": 170.642
+  },
+  {
+   "word": "spent",
+   "start": 170.677,
+   "end": 171.029
+  },
+  {
+   "word": "years",
+   "start": 171.06,
+   "end": 171.411
+  },
+  {
+   "word": "on",
+   "start": 171.442,
+   "end": 171.643
+  },
+  {
+   "word": "this.",
+   "start": 171.661,
+   "end": 172.012
+  },
+  {
+   "word": "Around",
+   "start": 172.223,
+   "end": 172.634
+  },
+  {
+   "word": "2019,",
+   "start": 172.67,
+   "end": 173.03
+  },
+  {
+   "word": "its",
+   "start": 173.062,
+   "end": 173.319
+  },
+  {
+   "word": "Blu",
+   "start": 173.341,
+   "end": 173.598
+  },
+  {
+   "word": "Rhapsody",
+   "start": 173.621,
+   "end": 174.135
+  },
+  {
+   "word": "brand",
+   "start": 174.18,
+   "end": 174.54
+  },
+  {
+   "word": "started",
+   "start": 174.571,
+   "end": 175.034
+  },
+  {
+   "word": "selling",
+   "start": 175.074,
+   "end": 175.537
+  },
+  {
+   "word": "printed",
+   "start": 175.577,
+   "end": 176.04
+  },
+  {
+   "word": "pasta",
+   "start": 176.08,
+   "end": 176.44
+  },
+  {
+   "word": "to",
+   "start": 176.472,
+   "end": 176.677
+  },
+  {
+   "word": "chefs,",
+   "start": 176.695,
+   "end": 177.107
+  },
+  {
+   "word": "then",
+   "start": 177.142,
+   "end": 177.451
+  },
+  {
+   "word": "online.",
+   "start": 177.478,
+   "end": 177.941
+  },
+  {
+   "word": "A",
+   "start": 178.161,
+   "end": 178.286
+  },
+  {
+   "word": "box",
+   "start": 178.297,
+   "end": 178.504
+  },
+  {
+   "word": "of",
+   "start": 178.523,
+   "end": 178.689
+  },
+  {
+   "word": "twelve",
+   "start": 178.703,
+   "end": 179.036
+  },
+  {
+   "word": "pieces",
+   "start": 179.065,
+   "end": 179.397
+  },
+  {
+   "word": "costs",
+   "start": 179.426,
+   "end": 179.717
+  },
+  {
+   "word": "more",
+   "start": 179.743,
+   "end": 179.992
+  },
+  {
+   "word": "than",
+   "start": 180.014,
+   "end": 180.263
+  },
+  {
+   "word": "twenty",
+   "start": 180.285,
+   "end": 180.618
+  },
+  {
+   "word": "euros,",
+   "start": 180.647,
+   "end": 180.979
+  },
+  {
+   "word": "so",
+   "start": 181.008,
+   "end": 181.174
+  },
+  {
+   "word": "it's",
+   "start": 181.189,
+   "end": 181.438
+  },
+  {
+   "word": "a",
+   "start": 181.46,
+   "end": 181.585
+  },
+  {
+   "word": "special-occasion",
+   "start": 181.596,
+   "end": 182.344
+  },
+  {
+   "word": "food,",
+   "start": 182.409,
+   "end": 182.7
+  },
+  {
+   "word": "not",
+   "start": 182.725,
+   "end": 182.933
+  },
+  {
+   "word": "a",
+   "start": 182.951,
+   "end": 183.076
+  },
+  {
+   "word": "weeknight",
+   "start": 183.087,
+   "end": 183.544
+  },
+  {
+   "word": "box",
+   "start": 183.584,
+   "end": 183.792
+  },
+  {
+   "word": "of",
+   "start": 183.81,
+   "end": 183.976
+  },
+  {
+   "word": "spaghetti.",
+   "start": 183.991,
+   "end": 184.49
+  },
+  {
+   "word": "In",
+   "start": 184.713,
+   "end": 184.882
+  },
+  {
+   "word": "2013,",
+   "start": 184.897,
+   "end": 185.193
+  },
+  {
+   "word": "NASA",
+   "start": 185.218,
+   "end": 185.472
+  },
+  {
+   "word": "gave",
+   "start": 185.494,
+   "end": 185.748
+  },
+  {
+   "word": "a",
+   "start": 185.77,
+   "end": 185.897
+  },
+  {
+   "word": "small",
+   "start": 185.908,
+   "end": 186.204
+  },
+  {
+   "word": "business",
+   "start": 186.229,
+   "end": 186.652
+  },
+  {
+   "word": "research",
+   "start": 186.689,
+   "end": 187.111
+  },
+  {
+   "word": "grant,",
+   "start": 187.148,
+   "end": 187.486
+  },
+  {
+   "word": "about",
+   "start": 187.516,
+   "end": 187.812
+  },
+  {
+   "word": "a",
+   "start": 187.837,
+   "end": 187.964
+  },
+  {
+   "word": "hundred",
+   "start": 187.975,
+   "end": 188.356
+  },
+  {
+   "word": "and",
+   "start": 188.389,
+   "end": 188.6
+  },
+  {
+   "word": "twenty-five",
+   "start": 188.618,
+   "end": 189.168
+  },
+  {
+   "word": "thousand",
+   "start": 189.216,
+   "end": 189.638
+  },
+  {
+   "word": "dollars,",
+   "start": 189.675,
+   "end": 190.098
+  },
+  {
+   "word": "to",
+   "start": 190.135,
+   "end": 190.304
+  },
+  {
+   "word": "a",
+   "start": 190.318,
+   "end": 190.445
+  },
+  {
+   "word": "Texas",
+   "start": 190.456,
+   "end": 190.752
+  },
+  {
+   "word": "company",
+   "start": 190.778,
+   "end": 191.158
+  },
+  {
+   "word": "where",
+   "start": 191.191,
+   "end": 191.487
+  },
+  {
+   "word": "Anjan",
+   "start": 191.513,
+   "end": 191.809
+  },
+  {
+   "word": "Contractor",
+   "start": 191.835,
+   "end": 192.342
+  },
+  {
+   "word": "was",
+   "start": 192.386,
+   "end": 192.597
+  },
+  {
+   "word": "an",
+   "start": 192.616,
+   "end": 192.785
+  },
+  {
+   "word": "engineer.",
+   "start": 192.8,
+   "end": 193.265
+  },
+  {
+   "word": "His",
+   "start": 193.485,
+   "end": 193.741
+  },
+  {
+   "word": "first",
+   "start": 193.763,
+   "end": 194.12
+  },
+  {
+   "word": "target",
+   "start": 194.152,
+   "end": 194.56
+  },
+  {
+   "word": "was",
+   "start": 194.596,
+   "end": 194.851
+  },
+  {
+   "word": "pizza.",
+   "start": 194.874,
+   "end": 195.282
+  },
+  {
+   "word": "The",
+   "start": 195.498,
+   "end": 195.787
+  },
+  {
+   "word": "thinking",
+   "start": 195.812,
+   "end": 196.389
+  },
+  {
+   "word": "was",
+   "start": 196.439,
+   "end": 196.728
+  },
+  {
+   "word": "simple.",
+   "start": 196.753,
+   "end": 197.273
+  },
+  {
+   "word": "On",
+   "start": 197.498,
+   "end": 197.673
+  },
+  {
+   "word": "a",
+   "start": 197.688,
+   "end": 197.819
+  },
+  {
+   "word": "long",
+   "start": 197.831,
+   "end": 198.093
+  },
+  {
+   "word": "trip",
+   "start": 198.116,
+   "end": 198.378
+  },
+  {
+   "word": "to",
+   "start": 198.401,
+   "end": 198.576
+  },
+  {
+   "word": "Mars,",
+   "start": 198.591,
+   "end": 198.897
+  },
+  {
+   "word": "astronauts",
+   "start": 198.924,
+   "end": 199.448
+  },
+  {
+   "word": "need",
+   "start": 199.494,
+   "end": 199.756
+  },
+  {
+   "word": "food",
+   "start": 199.779,
+   "end": 200.042
+  },
+  {
+   "word": "that",
+   "start": 200.064,
+   "end": 200.327
+  },
+  {
+   "word": "lasts",
+   "start": 200.349,
+   "end": 200.656
+  },
+  {
+   "word": "for",
+   "start": 200.682,
+   "end": 200.901
+  },
+  {
+   "word": "years.",
+   "start": 200.92,
+   "end": 201.27
+  },
+  {
+   "word": "Today's",
+   "start": 201.48,
+   "end": 201.839
+  },
+  {
+   "word": "packaged",
+   "start": 201.871,
+   "end": 202.27
+  },
+  {
+   "word": "meals",
+   "start": 202.305,
+   "end": 202.584
+  },
+  {
+   "word": "slowly",
+   "start": 202.609,
+   "end": 202.928
+  },
+  {
+   "word": "lose",
+   "start": 202.956,
+   "end": 203.196
+  },
+  {
+   "word": "flavor",
+   "start": 203.217,
+   "end": 203.536
+  },
+  {
+   "word": "and",
+   "start": 203.564,
+   "end": 203.764
+  },
+  {
+   "word": "some",
+   "start": 203.781,
+   "end": 204.021
+  },
+  {
+   "word": "vitamins",
+   "start": 204.041,
+   "end": 204.441
+  },
+  {
+   "word": "the",
+   "start": 204.476,
+   "end": 204.675
+  },
+  {
+   "word": "longer",
+   "start": 204.693,
+   "end": 205.012
+  },
+  {
+   "word": "they",
+   "start": 205.04,
+   "end": 205.28
+  },
+  {
+   "word": "sit.",
+   "start": 205.301,
+   "end": 205.54
+  },
+  {
+   "word": "Powders",
+   "start": 205.741,
+   "end": 206.073
+  },
+  {
+   "word": "and",
+   "start": 206.102,
+   "end": 206.286
+  },
+  {
+   "word": "oils",
+   "start": 206.302,
+   "end": 206.523
+  },
+  {
+   "word": "keep",
+   "start": 206.542,
+   "end": 206.764
+  },
+  {
+   "word": "much",
+   "start": 206.783,
+   "end": 207.004
+  },
+  {
+   "word": "longer,",
+   "start": 207.023,
+   "end": 207.355
+  },
+  {
+   "word": "so",
+   "start": 207.384,
+   "end": 207.531
+  },
+  {
+   "word": "you",
+   "start": 207.544,
+   "end": 207.728
+  },
+  {
+   "word": "could",
+   "start": 207.744,
+   "end": 208.002
+  },
+  {
+   "word": "store",
+   "start": 208.025,
+   "end": 208.283
+  },
+  {
+   "word": "the",
+   "start": 208.305,
+   "end": 208.49
+  },
+  {
+   "word": "ingredients",
+   "start": 208.506,
+   "end": 208.985
+  },
+  {
+   "word": "dry",
+   "start": 209.027,
+   "end": 209.211
+  },
+  {
+   "word": "and",
+   "start": 209.227,
+   "end": 209.411
+  },
+  {
+   "word": "print",
+   "start": 209.427,
+   "end": 209.685
+  },
+  {
+   "word": "a",
+   "start": 209.708,
+   "end": 209.818
+  },
+  {
+   "word": "meal",
+   "start": 209.828,
+   "end": 210.049
+  },
+  {
+   "word": "when",
+   "start": 210.068,
+   "end": 210.29
+  },
+  {
+   "word": "you",
+   "start": 210.309,
+   "end": 210.493
+  },
+  {
+   "word": "want",
+   "start": 210.509,
+   "end": 210.73
+  },
+  {
+   "word": "one.",
+   "start": 210.75,
+   "end": 210.971
+  },
+  {
+   "word": "It",
+   "start": 211.17,
+   "end": 211.308
+  },
+  {
+   "word": "would",
+   "start": 211.321,
+   "end": 211.563
+  },
+  {
+   "word": "also",
+   "start": 211.584,
+   "end": 211.792
+  },
+  {
+   "word": "give",
+   "start": 211.81,
+   "end": 212.018
+  },
+  {
+   "word": "the",
+   "start": 212.036,
+   "end": 212.209
+  },
+  {
+   "word": "crew",
+   "start": 212.224,
+   "end": 212.432
+  },
+  {
+   "word": "some",
+   "start": 212.45,
+   "end": 212.657
+  },
+  {
+   "word": "variety,",
+   "start": 212.675,
+   "end": 213.022
+  },
+  {
+   "word": "which",
+   "start": 213.052,
+   "end": 213.294
+  },
+  {
+   "word": "matters",
+   "start": 213.315,
+   "end": 213.627
+  },
+  {
+   "word": "more",
+   "start": 213.654,
+   "end": 213.862
+  },
+  {
+   "word": "than",
+   "start": 213.88,
+   "end": 214.087
+  },
+  {
+   "word": "you'd",
+   "start": 214.105,
+   "end": 214.348
+  },
+  {
+   "word": "think",
+   "start": 214.369,
+   "end": 214.611
+  },
+  {
+   "word": "when",
+   "start": 214.632,
+   "end": 214.84
+  },
+  {
+   "word": "you're",
+   "start": 214.858,
+   "end": 215.135
+  },
+  {
+   "word": "eating",
+   "start": 215.159,
+   "end": 215.436
+  },
+  {
+   "word": "the",
+   "start": 215.46,
+   "end": 215.633
+  },
+  {
+   "word": "same",
+   "start": 215.649,
+   "end": 215.856
+  },
+  {
+   "word": "menu",
+   "start": 215.874,
+   "end": 216.082
+  },
+  {
+   "word": "for",
+   "start": 216.1,
+   "end": 216.273
+  },
+  {
+   "word": "months.",
+   "start": 216.288,
+   "end": 216.6
+  },
+  {
+   "word": "His",
+   "start": 216.807,
+   "end": 217.004
+  },
+  {
+   "word": "team's",
+   "start": 217.021,
+   "end": 217.336
+  },
+  {
+   "word": "prototype",
+   "start": 217.363,
+   "end": 217.796
+  },
+  {
+   "word": "laid",
+   "start": 217.833,
+   "end": 218.069
+  },
+  {
+   "word": "down",
+   "start": 218.09,
+   "end": 218.326
+  },
+  {
+   "word": "a",
+   "start": 218.346,
+   "end": 218.464
+  },
+  {
+   "word": "layer",
+   "start": 218.475,
+   "end": 218.75
+  },
+  {
+   "word": "of",
+   "start": 218.774,
+   "end": 218.931
+  },
+  {
+   "word": "dough",
+   "start": 218.945,
+   "end": 219.221
+  },
+  {
+   "word": "on",
+   "start": 219.244,
+   "end": 219.402
+  },
+  {
+   "word": "a",
+   "start": 219.416,
+   "end": 219.534
+  },
+  {
+   "word": "heated",
+   "start": 219.544,
+   "end": 219.859
+  },
+  {
+   "word": "plate,",
+   "start": 219.886,
+   "end": 220.201
+  },
+  {
+   "word": "which",
+   "start": 220.228,
+   "end": 220.503
+  },
+  {
+   "word": "baked",
+   "start": 220.527,
+   "end": 220.803
+  },
+  {
+   "word": "it,",
+   "start": 220.827,
+   "end": 221.023
+  },
+  {
+   "word": "then",
+   "start": 221.04,
+   "end": 221.277
+  },
+  {
+   "word": "added",
+   "start": 221.297,
+   "end": 221.572
+  },
+  {
+   "word": "tomato",
+   "start": 221.596,
+   "end": 221.911
+  },
+  {
+   "word": "sauce",
+   "start": 221.938,
+   "end": 222.214
+  },
+  {
+   "word": "and",
+   "start": 222.238,
+   "end": 222.435
+  },
+  {
+   "word": "a",
+   "start": 222.452,
+   "end": 222.57
+  },
+  {
+   "word": "cheese",
+   "start": 222.58,
+   "end": 222.895
+  },
+  {
+   "word": "layer",
+   "start": 222.922,
+   "end": 223.197
+  },
+  {
+   "word": "on",
+   "start": 223.221,
+   "end": 223.379
+  },
+  {
+   "word": "top.",
+   "start": 223.392,
+   "end": 223.628
+  },
+  {
+   "word": "That",
+   "start": 223.829,
+   "end": 224.091
+  },
+  {
+   "word": "work",
+   "start": 224.114,
+   "end": 224.376
+  },
+  {
+   "word": "led",
+   "start": 224.399,
+   "end": 224.617
+  },
+  {
+   "word": "to",
+   "start": 224.636,
+   "end": 224.811
+  },
+  {
+   "word": "a",
+   "start": 224.826,
+   "end": 224.957
+  },
+  {
+   "word": "company",
+   "start": 224.969,
+   "end": 225.362
+  },
+  {
+   "word": "called",
+   "start": 225.396,
+   "end": 225.745
+  },
+  {
+   "word": "Bee",
+   "start": 225.776,
+   "end": 225.994
+  },
+  {
+   "word": "Hex.",
+   "start": 226.013,
+   "end": 226.275
+  },
+  {
+   "word": "It",
+   "start": 226.478,
+   "end": 226.633
+  },
+  {
+   "word": "built",
+   "start": 226.647,
+   "end": 226.919
+  },
+  {
+   "word": "pizza",
+   "start": 226.943,
+   "end": 227.214
+  },
+  {
+   "word": "printers",
+   "start": 227.238,
+   "end": 227.627
+  },
+  {
+   "word": "for",
+   "start": 227.66,
+   "end": 227.855
+  },
+  {
+   "word": "events,",
+   "start": 227.872,
+   "end": 228.221
+  },
+  {
+   "word": "and",
+   "start": 228.252,
+   "end": 228.446
+  },
+  {
+   "word": "now",
+   "start": 228.463,
+   "end": 228.657
+  },
+  {
+   "word": "it",
+   "start": 228.674,
+   "end": 228.829
+  },
+  {
+   "word": "makes",
+   "start": 228.843,
+   "end": 229.115
+  },
+  {
+   "word": "robots",
+   "start": 229.138,
+   "end": 229.449
+  },
+  {
+   "word": "that",
+   "start": 229.476,
+   "end": 229.709
+  },
+  {
+   "word": "print",
+   "start": 229.73,
+   "end": 230.002
+  },
+  {
+   "word": "frosting",
+   "start": 230.025,
+   "end": 230.414
+  },
+  {
+   "word": "on",
+   "start": 230.447,
+   "end": 230.603
+  },
+  {
+   "word": "cakes",
+   "start": 230.616,
+   "end": 230.888
+  },
+  {
+   "word": "in",
+   "start": 230.912,
+   "end": 231.067
+  },
+  {
+   "word": "grocery",
+   "start": 231.081,
+   "end": 231.431
+  },
+  {
+   "word": "stores.",
+   "start": 231.461,
+   "end": 231.811
+  },
+  {
+   "word": "Has",
+   "start": 232.021,
+   "end": 232.245
+  },
+  {
+   "word": "an",
+   "start": 232.264,
+   "end": 232.443
+  },
+  {
+   "word": "astronaut",
+   "start": 232.459,
+   "end": 232.951
+  },
+  {
+   "word": "eaten",
+   "start": 232.994,
+   "end": 233.307
+  },
+  {
+   "word": "a",
+   "start": 233.334,
+   "end": 233.468
+  },
+  {
+   "word": "printed",
+   "start": 233.48,
+   "end": 233.883
+  },
+  {
+   "word": "pizza",
+   "start": 233.918,
+   "end": 234.231
+  },
+  {
+   "word": "in",
+   "start": 234.258,
+   "end": 234.437
+  },
+  {
+   "word": "space?",
+   "start": 234.453,
+   "end": 234.811
+  },
+  {
+   "word": "Not",
+   "start": 235.022,
+   "end": 235.261
+  },
+  {
+   "word": "as",
+   "start": 235.282,
+   "end": 235.473
+  },
+  {
+   "word": "far",
+   "start": 235.49,
+   "end": 235.729
+  },
+  {
+   "word": "as",
+   "start": 235.75,
+   "end": 235.941
+  },
+  {
+   "word": "I",
+   "start": 235.958,
+   "end": 236.102
+  },
+  {
+   "word": "could",
+   "start": 236.114,
+   "end": 236.449
+  },
+  {
+   "word": "find.",
+   "start": 236.478,
+   "end": 236.813
+  },
+  {
+   "word": "But",
+   "start": 237.022,
+   "end": 237.215
+  },
+  {
+   "word": "the",
+   "start": 237.232,
+   "end": 237.424
+  },
+  {
+   "word": "project",
+   "start": 237.441,
+   "end": 237.788
+  },
+  {
+   "word": "got",
+   "start": 237.819,
+   "end": 238.011
+  },
+  {
+   "word": "a",
+   "start": 238.028,
+   "end": 238.144
+  },
+  {
+   "word": "lot",
+   "start": 238.154,
+   "end": 238.347
+  },
+  {
+   "word": "of",
+   "start": 238.364,
+   "end": 238.518
+  },
+  {
+   "word": "people",
+   "start": 238.531,
+   "end": 238.84
+  },
+  {
+   "word": "taking",
+   "start": 238.867,
+   "end": 239.175
+  },
+  {
+   "word": "food",
+   "start": 239.202,
+   "end": 239.434
+  },
+  {
+   "word": "printing",
+   "start": 239.454,
+   "end": 239.839
+  },
+  {
+   "word": "seriously.",
+   "start": 239.873,
+   "end": 240.336
+  },
+  {
+   "word": "The",
+   "start": 240.556,
+   "end": 240.77
+  },
+  {
+   "word": "strangest-sounding",
+   "start": 240.789,
+   "end": 241.645
+  },
+  {
+   "word": "one",
+   "start": 241.72,
+   "end": 241.934
+  },
+  {
+   "word": "is",
+   "start": 241.952,
+   "end": 242.124
+  },
+  {
+   "word": "printed",
+   "start": 242.139,
+   "end": 242.524
+  },
+  {
+   "word": "steak.",
+   "start": 242.558,
+   "end": 242.9
+  },
+  {
+   "word": "Companies",
+   "start": 243.11,
+   "end": 243.559
+  },
+  {
+   "word": "like",
+   "start": 243.598,
+   "end": 243.843
+  },
+  {
+   "word": "Redefine",
+   "start": 243.864,
+   "end": 244.272
+  },
+  {
+   "word": "Meat",
+   "start": 244.308,
+   "end": 244.553
+  },
+  {
+   "word": "in",
+   "start": 244.574,
+   "end": 244.737
+  },
+  {
+   "word": "Israel",
+   "start": 244.752,
+   "end": 245.078
+  },
+  {
+   "word": "and",
+   "start": 245.107,
+   "end": 245.311
+  },
+  {
+   "word": "Nova",
+   "start": 245.329,
+   "end": 245.573
+  },
+  {
+   "word": "Meat",
+   "start": 245.595,
+   "end": 245.84
+  },
+  {
+   "word": "in",
+   "start": 245.861,
+   "end": 246.024
+  },
+  {
+   "word": "Spain",
+   "start": 246.038,
+   "end": 246.324
+  },
+  {
+   "word": "print",
+   "start": 246.349,
+   "end": 246.635
+  },
+  {
+   "word": "plant-based",
+   "start": 246.66,
+   "end": 247.19
+  },
+  {
+   "word": "meat.",
+   "start": 247.236,
+   "end": 247.522
+  },
+  {
+   "word": "Plant",
+   "start": 247.727,
+   "end": 248.016
+  },
+  {
+   "word": "protein",
+   "start": 248.041,
+   "end": 248.412
+  },
+  {
+   "word": "gets",
+   "start": 248.444,
+   "end": 248.692
+  },
+  {
+   "word": "mixed",
+   "start": 248.713,
+   "end": 249.002
+  },
+  {
+   "word": "into",
+   "start": 249.027,
+   "end": 249.274
+  },
+  {
+   "word": "one",
+   "start": 249.296,
+   "end": 249.502
+  },
+  {
+   "word": "paste",
+   "start": 249.52,
+   "end": 249.809
+  },
+  {
+   "word": "that",
+   "start": 249.834,
+   "end": 250.081
+  },
+  {
+   "word": "acts",
+   "start": 250.103,
+   "end": 250.35
+  },
+  {
+   "word": "like",
+   "start": 250.372,
+   "end": 250.619
+  },
+  {
+   "word": "muscle,",
+   "start": 250.641,
+   "end": 251.012
+  },
+  {
+   "word": "and",
+   "start": 251.044,
+   "end": 251.25
+  },
+  {
+   "word": "a",
+   "start": 251.268,
+   "end": 251.392
+  },
+  {
+   "word": "second",
+   "start": 251.403,
+   "end": 251.733
+  },
+  {
+   "word": "paste",
+   "start": 251.761,
+   "end": 252.05
+  },
+  {
+   "word": "acts",
+   "start": 252.075,
+   "end": 252.323
+  },
+  {
+   "word": "like",
+   "start": 252.344,
+   "end": 252.592
+  },
+  {
+   "word": "fat.",
+   "start": 252.613,
+   "end": 252.86
+  },
+  {
+   "word": "The",
+   "start": 253.062,
+   "end": 253.246
+  },
+  {
+   "word": "printer",
+   "start": 253.262,
+   "end": 253.592
+  },
+  {
+   "word": "lays",
+   "start": 253.621,
+   "end": 253.841
+  },
+  {
+   "word": "them",
+   "start": 253.86,
+   "end": 254.081
+  },
+  {
+   "word": "down",
+   "start": 254.1,
+   "end": 254.32
+  },
+  {
+   "word": "in",
+   "start": 254.339,
+   "end": 254.486
+  },
+  {
+   "word": "a",
+   "start": 254.499,
+   "end": 254.609
+  },
+  {
+   "word": "pattern,",
+   "start": 254.619,
+   "end": 254.986
+  },
+  {
+   "word": "so",
+   "start": 255.018,
+   "end": 255.165
+  },
+  {
+   "word": "you",
+   "start": 255.177,
+   "end": 255.361
+  },
+  {
+   "word": "get",
+   "start": 255.377,
+   "end": 255.56
+  },
+  {
+   "word": "the",
+   "start": 255.576,
+   "end": 255.76
+  },
+  {
+   "word": "marbling",
+   "start": 255.776,
+   "end": 256.143
+  },
+  {
+   "word": "and",
+   "start": 256.175,
+   "end": 256.359
+  },
+  {
+   "word": "the",
+   "start": 256.375,
+   "end": 256.558
+  },
+  {
+   "word": "chew",
+   "start": 256.574,
+   "end": 256.795
+  },
+  {
+   "word": "of",
+   "start": 256.814,
+   "end": 256.961
+  },
+  {
+   "word": "a",
+   "start": 256.973,
+   "end": 257.083
+  },
+  {
+   "word": "real",
+   "start": 257.093,
+   "end": 257.313
+  },
+  {
+   "word": "cut.",
+   "start": 257.333,
+   "end": 257.553
+  },
+  {
+   "word": "That's",
+   "start": 257.752,
+   "end": 258.041
+  },
+  {
+   "word": "hard",
+   "start": 258.066,
+   "end": 258.282
+  },
+  {
+   "word": "to",
+   "start": 258.301,
+   "end": 258.446
+  },
+  {
+   "word": "get",
+   "start": 258.458,
+   "end": 258.639
+  },
+  {
+   "word": "from",
+   "start": 258.654,
+   "end": 258.871
+  },
+  {
+   "word": "the",
+   "start": 258.89,
+   "end": 259.07
+  },
+  {
+   "word": "kind",
+   "start": 259.086,
+   "end": 259.302
+  },
+  {
+   "word": "of",
+   "start": 259.321,
+   "end": 259.466
+  },
+  {
+   "word": "mix",
+   "start": 259.478,
+   "end": 259.659
+  },
+  {
+   "word": "that",
+   "start": 259.674,
+   "end": 259.891
+  },
+  {
+   "word": "goes",
+   "start": 259.91,
+   "end": 260.126
+  },
+  {
+   "word": "into",
+   "start": 260.145,
+   "end": 260.362
+  },
+  {
+   "word": "a",
+   "start": 260.381,
+   "end": 260.489
+  },
+  {
+   "word": "plant",
+   "start": 260.498,
+   "end": 260.751
+  },
+  {
+   "word": "burger.",
+   "start": 260.773,
+   "end": 261.098
+  },
+  {
+   "word": "Redefine",
+   "start": 261.306,
+   "end": 261.694
+  },
+  {
+   "word": "Meat's",
+   "start": 261.728,
+   "end": 262.039
+  },
+  {
+   "word": "products",
+   "start": 262.066,
+   "end": 262.454
+  },
+  {
+   "word": "have",
+   "start": 262.488,
+   "end": 262.721
+  },
+  {
+   "word": "been",
+   "start": 262.741,
+   "end": 262.974
+  },
+  {
+   "word": "served",
+   "start": 262.994,
+   "end": 263.305
+  },
+  {
+   "word": "in",
+   "start": 263.332,
+   "end": 263.487
+  },
+  {
+   "word": "restaurants",
+   "start": 263.501,
+   "end": 264.006
+  },
+  {
+   "word": "in",
+   "start": 264.05,
+   "end": 264.205
+  },
+  {
+   "word": "Europe",
+   "start": 264.218,
+   "end": 264.529
+  },
+  {
+   "word": "and",
+   "start": 264.556,
+   "end": 264.75
+  },
+  {
+   "word": "Israel.",
+   "start": 264.767,
+   "end": 265.117
+  },
+  {
+   "word": "And",
+   "start": 265.327,
+   "end": 265.553
+  },
+  {
+   "word": "in",
+   "start": 265.573,
+   "end": 265.754
+  },
+  {
+   "word": "2023,",
+   "start": 265.77,
+   "end": 266.086
+  },
+  {
+   "word": "a",
+   "start": 266.114,
+   "end": 266.25
+  },
+  {
+   "word": "supermarket",
+   "start": 266.261,
+   "end": 266.85
+  },
+  {
+   "word": "in",
+   "start": 266.901,
+   "end": 267.082
+  },
+  {
+   "word": "Vienna",
+   "start": 267.097,
+   "end": 267.459
+  },
+  {
+   "word": "started",
+   "start": 267.491,
+   "end": 267.898
+  },
+  {
+   "word": "selling",
+   "start": 267.934,
+   "end": 268.341
+  },
+  {
+   "word": "a",
+   "start": 268.376,
+   "end": 268.512
+  },
+  {
+   "word": "printed,",
+   "start": 268.524,
+   "end": 268.976
+  },
+  {
+   "word": "plant-based",
+   "start": 269.016,
+   "end": 269.604
+  },
+  {
+   "word": "salmon",
+   "start": 269.655,
+   "end": 270.017
+  },
+  {
+   "word": "fillet",
+   "start": 270.048,
+   "end": 270.41
+  },
+  {
+   "word": "from",
+   "start": 270.442,
+   "end": 270.713
+  },
+  {
+   "word": "a",
+   "start": 270.737,
+   "end": 270.873
+  },
+  {
+   "word": "company",
+   "start": 270.884,
+   "end": 271.292
+  },
+  {
+   "word": "called",
+   "start": 271.327,
+   "end": 271.689
+  },
+  {
+   "word": "Revo",
+   "start": 271.72,
+   "end": 271.992
+  },
+  {
+   "word": "Foods.",
+   "start": 272.016,
+   "end": 272.378
+  },
+  {
+   "word": "It's",
+   "start": 272.589,
+   "end": 272.836
+  },
+  {
+   "word": "often",
+   "start": 272.857,
+   "end": 273.145
+  },
+  {
+   "word": "called",
+   "start": 273.17,
+   "end": 273.499
+  },
+  {
+   "word": "the",
+   "start": 273.528,
+   "end": 273.734
+  },
+  {
+   "word": "first",
+   "start": 273.752,
+   "end": 274.04
+  },
+  {
+   "word": "printed",
+   "start": 274.065,
+   "end": 274.435
+  },
+  {
+   "word": "food",
+   "start": 274.467,
+   "end": 274.714
+  },
+  {
+   "word": "sold",
+   "start": 274.736,
+   "end": 274.982
+  },
+  {
+   "word": "in",
+   "start": 275.004,
+   "end": 275.168
+  },
+  {
+   "word": "a",
+   "start": 275.183,
+   "end": 275.306
+  },
+  {
+   "word": "supermarket.",
+   "start": 275.317,
+   "end": 275.893
+  },
+  {
+   "word": "Then",
+   "start": 276.123,
+   "end": 276.355
+  },
+  {
+   "word": "there's",
+   "start": 276.375,
+   "end": 276.722
+  },
+  {
+   "word": "cultivated",
+   "start": 276.753,
+   "end": 277.216
+  },
+  {
+   "word": "meat,",
+   "start": 277.256,
+   "end": 277.527
+  },
+  {
+   "word": "which",
+   "start": 277.55,
+   "end": 277.821
+  },
+  {
+   "word": "is",
+   "start": 277.844,
+   "end": 277.998
+  },
+  {
+   "word": "grown",
+   "start": 278.012,
+   "end": 278.282
+  },
+  {
+   "word": "from",
+   "start": 278.306,
+   "end": 278.537
+  },
+  {
+   "word": "real",
+   "start": 278.558,
+   "end": 278.789
+  },
+  {
+   "word": "animal",
+   "start": 278.809,
+   "end": 279.118
+  },
+  {
+   "word": "cells",
+   "start": 279.145,
+   "end": 279.416
+  },
+  {
+   "word": "instead",
+   "start": 279.439,
+   "end": 279.787
+  },
+  {
+   "word": "of",
+   "start": 279.817,
+   "end": 279.971
+  },
+  {
+   "word": "coming",
+   "start": 279.985,
+   "end": 280.294
+  },
+  {
+   "word": "from",
+   "start": 280.321,
+   "end": 280.552
+  },
+  {
+   "word": "a",
+   "start": 280.572,
+   "end": 280.688
+  },
+  {
+   "word": "whole",
+   "start": 280.698,
+   "end": 280.969
+  },
+  {
+   "word": "animal.",
+   "start": 280.992,
+   "end": 281.34
+  },
+  {
+   "word": "In",
+   "start": 281.55,
+   "end": 281.732
+  },
+  {
+   "word": "2021,",
+   "start": 281.748,
+   "end": 282.067
+  },
+  {
+   "word": "Aleph",
+   "start": 282.095,
+   "end": 282.414
+  },
+  {
+   "word": "Farms",
+   "start": 282.441,
+   "end": 282.76
+  },
+  {
+   "word": "and",
+   "start": 282.788,
+   "end": 283.016
+  },
+  {
+   "word": "researchers",
+   "start": 283.035,
+   "end": 283.628
+  },
+  {
+   "word": "at",
+   "start": 283.679,
+   "end": 283.861
+  },
+  {
+   "word": "the",
+   "start": 283.877,
+   "end": 284.105
+  },
+  {
+   "word": "Technion",
+   "start": 284.125,
+   "end": 284.58
+  },
+  {
+   "word": "in",
+   "start": 284.62,
+   "end": 284.802
+  },
+  {
+   "word": "Israel",
+   "start": 284.818,
+   "end": 285.183
+  },
+  {
+   "word": "printed",
+   "start": 285.214,
+   "end": 285.624
+  },
+  {
+   "word": "a",
+   "start": 285.66,
+   "end": 285.797
+  },
+  {
+   "word": "ribeye",
+   "start": 285.808,
+   "end": 286.173
+  },
+  {
+   "word": "using",
+   "start": 286.205,
+   "end": 286.523
+  },
+  {
+   "word": "living",
+   "start": 286.551,
+   "end": 286.916
+  },
+  {
+   "word": "cow",
+   "start": 286.947,
+   "end": 287.175
+  },
+  {
+   "word": "cells.",
+   "start": 287.195,
+   "end": 287.559
+  },
+  {
+   "word": "The",
+   "start": 287.771,
+   "end": 287.976
+  },
+  {
+   "word": "printer",
+   "start": 287.994,
+   "end": 288.363
+  },
+  {
+   "word": "built",
+   "start": 288.395,
+   "end": 288.681
+  },
+  {
+   "word": "the",
+   "start": 288.706,
+   "end": 288.911
+  },
+  {
+   "word": "shape,",
+   "start": 288.929,
+   "end": 289.257
+  },
+  {
+   "word": "and",
+   "start": 289.285,
+   "end": 289.49
+  },
+  {
+   "word": "the",
+   "start": 289.508,
+   "end": 289.713
+  },
+  {
+   "word": "cells",
+   "start": 289.731,
+   "end": 290.018
+  },
+  {
+   "word": "grew",
+   "start": 290.043,
+   "end": 290.288
+  },
+  {
+   "word": "into",
+   "start": 290.31,
+   "end": 290.556
+  },
+  {
+   "word": "tissue.",
+   "start": 290.577,
+   "end": 290.946
+  },
+  {
+   "word": "That",
+   "start": 291.158,
+   "end": 291.396
+  },
+  {
+   "word": "one's",
+   "start": 291.417,
+   "end": 291.695
+  },
+  {
+   "word": "still",
+   "start": 291.719,
+   "end": 291.997
+  },
+  {
+   "word": "mostly",
+   "start": 292.021,
+   "end": 292.339
+  },
+  {
+   "word": "a",
+   "start": 292.367,
+   "end": 292.486
+  },
+  {
+   "word": "lab",
+   "start": 292.496,
+   "end": 292.695
+  },
+  {
+   "word": "project,",
+   "start": 292.712,
+   "end": 293.109
+  },
+  {
+   "word": "so",
+   "start": 293.144,
+   "end": 293.303
+  },
+  {
+   "word": "you",
+   "start": 293.317,
+   "end": 293.515
+  },
+  {
+   "word": "won't",
+   "start": 293.533,
+   "end": 293.811
+  },
+  {
+   "word": "find",
+   "start": 293.835,
+   "end": 294.073
+  },
+  {
+   "word": "it",
+   "start": 294.094,
+   "end": 294.253
+  },
+  {
+   "word": "at",
+   "start": 294.267,
+   "end": 294.425
+  },
+  {
+   "word": "your",
+   "start": 294.439,
+   "end": 294.678
+  },
+  {
+   "word": "butcher",
+   "start": 294.698,
+   "end": 295.056
+  },
+  {
+   "word": "any",
+   "start": 295.087,
+   "end": 295.285
+  },
+  {
+   "word": "time",
+   "start": 295.303,
+   "end": 295.541
+  },
+  {
+   "word": "soon.",
+   "start": 295.562,
+   "end": 295.84
+  },
+  {
+   "word": "There's",
+   "start": 296.044,
+   "end": 296.397
+  },
+  {
+   "word": "still",
+   "start": 296.428,
+   "end": 296.702
+  },
+  {
+   "word": "one",
+   "start": 296.726,
+   "end": 296.922
+  },
+  {
+   "word": "food",
+   "start": 296.939,
+   "end": 297.174
+  },
+  {
+   "word": "printer",
+   "start": 297.195,
+   "end": 297.547
+  },
+  {
+   "word": "trick",
+   "start": 297.578,
+   "end": 297.853
+  },
+  {
+   "word": "I",
+   "start": 297.876,
+   "end": 297.994
+  },
+  {
+   "word": "haven't",
+   "start": 298.004,
+   "end": 298.357
+  },
+  {
+   "word": "shown",
+   "start": 298.388,
+   "end": 298.662
+  },
+  {
+   "word": "you,",
+   "start": 298.686,
+   "end": 298.921
+  },
+  {
+   "word": "and",
+   "start": 298.942,
+   "end": 299.138
+  },
+  {
+   "word": "it",
+   "start": 299.155,
+   "end": 299.312
+  },
+  {
+   "word": "involves",
+   "start": 299.325,
+   "end": 299.717
+  },
+  {
+   "word": "lasers.",
+   "start": 299.751,
+   "end": 300.104
+  },
+  {
+   "word": "But",
+   "start": 300.315,
+   "end": 300.532
+  },
+  {
+   "word": "first,",
+   "start": 300.551,
+   "end": 300.899
+  },
+  {
+   "word": "the",
+   "start": 300.929,
+   "end": 301.146
+  },
+  {
+   "word": "use",
+   "start": 301.165,
+   "end": 301.382
+  },
+  {
+   "word": "that",
+   "start": 301.401,
+   "end": 301.662
+  },
+  {
+   "word": "might",
+   "start": 301.684,
+   "end": 301.988
+  },
+  {
+   "word": "matter",
+   "start": 302.015,
+   "end": 302.362
+  },
+  {
+   "word": "most",
+   "start": 302.393,
+   "end": 302.653
+  },
+  {
+   "word": "of",
+   "start": 302.676,
+   "end": 302.85
+  },
+  {
+   "word": "all.",
+   "start": 302.865,
+   "end": 303.125
+  },
+  {
+   "word": "This",
+   "start": 303.328,
+   "end": 303.626
+  },
+  {
+   "word": "next",
+   "start": 303.652,
+   "end": 303.95
+  },
+  {
+   "word": "use",
+   "start": 303.976,
+   "end": 304.224
+  },
+  {
+   "word": "is",
+   "start": 304.246,
+   "end": 304.445
+  },
+  {
+   "word": "a",
+   "start": 304.462,
+   "end": 304.611
+  },
+  {
+   "word": "quiet",
+   "start": 304.624,
+   "end": 304.972
+  },
+  {
+   "word": "one.",
+   "start": 305.002,
+   "end": 305.3
+  },
+  {
+   "word": "A",
+   "start": 305.506,
+   "end": 305.625
+  },
+  {
+   "word": "lot",
+   "start": 305.635,
+   "end": 305.832
+  },
+  {
+   "word": "of",
+   "start": 305.85,
+   "end": 306.008
+  },
+  {
+   "word": "older",
+   "start": 306.021,
+   "end": 306.298
+  },
+  {
+   "word": "people,",
+   "start": 306.322,
+   "end": 306.678
+  },
+  {
+   "word": "and",
+   "start": 306.708,
+   "end": 306.906
+  },
+  {
+   "word": "people",
+   "start": 306.923,
+   "end": 307.239
+  },
+  {
+   "word": "recovering",
+   "start": 307.267,
+   "end": 307.741
+  },
+  {
+   "word": "from",
+   "start": 307.782,
+   "end": 308.019
+  },
+  {
+   "word": "a",
+   "start": 308.04,
+   "end": 308.158
+  },
+  {
+   "word": "stroke,",
+   "start": 308.169,
+   "end": 308.524
+  },
+  {
+   "word": "have",
+   "start": 308.555,
+   "end": 308.792
+  },
+  {
+   "word": "trouble",
+   "start": 308.813,
+   "end": 309.168
+  },
+  {
+   "word": "chewing",
+   "start": 309.199,
+   "end": 309.555
+  },
+  {
+   "word": "or",
+   "start": 309.586,
+   "end": 309.744
+  },
+  {
+   "word": "swallowing.",
+   "start": 309.758,
+   "end": 310.271
+  },
+  {
+   "word": "They're",
+   "start": 310.496,
+   "end": 310.83
+  },
+  {
+   "word": "often",
+   "start": 310.859,
+   "end": 311.119
+  },
+  {
+   "word": "served",
+   "start": 311.141,
+   "end": 311.438
+  },
+  {
+   "word": "pureed",
+   "start": 311.464,
+   "end": 311.761
+  },
+  {
+   "word": "food,",
+   "start": 311.787,
+   "end": 312.047
+  },
+  {
+   "word": "which",
+   "start": 312.069,
+   "end": 312.329
+  },
+  {
+   "word": "is",
+   "start": 312.351,
+   "end": 312.5
+  },
+  {
+   "word": "safer",
+   "start": 312.513,
+   "end": 312.773
+  },
+  {
+   "word": "to",
+   "start": 312.795,
+   "end": 312.944
+  },
+  {
+   "word": "eat",
+   "start": 312.957,
+   "end": 313.142
+  },
+  {
+   "word": "but",
+   "start": 313.158,
+   "end": 313.344
+  },
+  {
+   "word": "looks",
+   "start": 313.36,
+   "end": 313.62
+  },
+  {
+   "word": "like",
+   "start": 313.642,
+   "end": 313.865
+  },
+  {
+   "word": "a",
+   "start": 313.884,
+   "end": 313.996
+  },
+  {
+   "word": "scoop",
+   "start": 314.005,
+   "end": 314.265
+  },
+  {
+   "word": "of",
+   "start": 314.288,
+   "end": 314.436
+  },
+  {
+   "word": "mush",
+   "start": 314.449,
+   "end": 314.672
+  },
+  {
+   "word": "on",
+   "start": 314.691,
+   "end": 314.839
+  },
+  {
+   "word": "a",
+   "start": 314.852,
+   "end": 314.964
+  },
+  {
+   "word": "plate.",
+   "start": 314.973,
+   "end": 315.27
+  },
+  {
+   "word": "Studies",
+   "start": 315.476,
+   "end": 315.799
+  },
+  {
+   "word": "show",
+   "start": 315.827,
+   "end": 316.042
+  },
+  {
+   "word": "many",
+   "start": 316.06,
+   "end": 316.275
+  },
+  {
+   "word": "people",
+   "start": 316.294,
+   "end": 316.581
+  },
+  {
+   "word": "eat",
+   "start": 316.606,
+   "end": 316.785
+  },
+  {
+   "word": "less",
+   "start": 316.8,
+   "end": 317.015
+  },
+  {
+   "word": "when",
+   "start": 317.034,
+   "end": 317.249
+  },
+  {
+   "word": "their",
+   "start": 317.268,
+   "end": 317.519
+  },
+  {
+   "word": "meals",
+   "start": 317.541,
+   "end": 317.791
+  },
+  {
+   "word": "look",
+   "start": 317.813,
+   "end": 318.028
+  },
+  {
+   "word": "like",
+   "start": 318.047,
+   "end": 318.262
+  },
+  {
+   "word": "that,",
+   "start": 318.281,
+   "end": 318.532
+  },
+  {
+   "word": "and",
+   "start": 318.553,
+   "end": 318.733
+  },
+  {
+   "word": "eating",
+   "start": 318.748,
+   "end": 319.035
+  },
+  {
+   "word": "less",
+   "start": 319.06,
+   "end": 319.275
+  },
+  {
+   "word": "is",
+   "start": 319.293,
+   "end": 319.437
+  },
+  {
+   "word": "a",
+   "start": 319.449,
+   "end": 319.557
+  },
+  {
+   "word": "real",
+   "start": 319.566,
+   "end": 319.781
+  },
+  {
+   "word": "problem",
+   "start": 319.8,
+   "end": 320.122
+  },
+  {
+   "word": "when",
+   "start": 320.15,
+   "end": 320.365
+  },
+  {
+   "word": "you're",
+   "start": 320.384,
+   "end": 320.671
+  },
+  {
+   "word": "already",
+   "start": 320.696,
+   "end": 321.018
+  },
+  {
+   "word": "frail.",
+   "start": 321.046,
+   "end": 321.333
+  },
+  {
+   "word": "So",
+   "start": 321.538,
+   "end": 321.694
+  },
+  {
+   "word": "about",
+   "start": 321.707,
+   "end": 321.98
+  },
+  {
+   "word": "ten",
+   "start": 322.004,
+   "end": 322.199
+  },
+  {
+   "word": "years",
+   "start": 322.216,
+   "end": 322.488
+  },
+  {
+   "word": "ago,",
+   "start": 322.512,
+   "end": 322.746
+  },
+  {
+   "word": "a",
+   "start": 322.766,
+   "end": 322.883
+  },
+  {
+   "word": "European",
+   "start": 322.893,
+   "end": 323.283
+  },
+  {
+   "word": "research",
+   "start": 323.317,
+   "end": 323.706
+  },
+  {
+   "word": "project",
+   "start": 323.74,
+   "end": 324.091
+  },
+  {
+   "word": "tried",
+   "start": 324.121,
+   "end": 324.394
+  },
+  {
+   "word": "printing",
+   "start": 324.418,
+   "end": 324.807
+  },
+  {
+   "word": "those",
+   "start": 324.841,
+   "end": 325.114
+  },
+  {
+   "word": "same",
+   "start": 325.138,
+   "end": 325.371
+  },
+  {
+   "word": "purees",
+   "start": 325.392,
+   "end": 325.703
+  },
+  {
+   "word": "back",
+   "start": 325.731,
+   "end": 325.964
+  },
+  {
+   "word": "into",
+   "start": 325.985,
+   "end": 326.218
+  },
+  {
+   "word": "the",
+   "start": 326.239,
+   "end": 326.434
+  },
+  {
+   "word": "shape",
+   "start": 326.45,
+   "end": 326.723
+  },
+  {
+   "word": "of",
+   "start": 326.747,
+   "end": 326.903
+  },
+  {
+   "word": "the",
+   "start": 326.916,
+   "end": 327.111
+  },
+  {
+   "word": "original",
+   "start": 327.128,
+   "end": 327.518
+  },
+  {
+   "word": "food.",
+   "start": 327.552,
+   "end": 327.824
+  },
+  {
+   "word": "Broccoli",
+   "start": 328.028,
+   "end": 328.447
+  },
+  {
+   "word": "that",
+   "start": 328.483,
+   "end": 328.734
+  },
+  {
+   "word": "looks",
+   "start": 328.756,
+   "end": 329.049
+  },
+  {
+   "word": "like",
+   "start": 329.075,
+   "end": 329.326
+  },
+  {
+   "word": "broccoli.",
+   "start": 329.348,
+   "end": 329.808
+  },
+  {
+   "word": "A",
+   "start": 330.028,
+   "end": 330.149
+  },
+  {
+   "word": "slice",
+   "start": 330.16,
+   "end": 330.443
+  },
+  {
+   "word": "of",
+   "start": 330.467,
+   "end": 330.629
+  },
+  {
+   "word": "meat",
+   "start": 330.643,
+   "end": 330.885
+  },
+  {
+   "word": "that",
+   "start": 330.906,
+   "end": 331.149
+  },
+  {
+   "word": "looks",
+   "start": 331.17,
+   "end": 331.453
+  },
+  {
+   "word": "like",
+   "start": 331.477,
+   "end": 331.72
+  },
+  {
+   "word": "meat.",
+   "start": 331.741,
+   "end": 332.023
+  },
+  {
+   "word": "It's",
+   "start": 332.228,
+   "end": 332.464
+  },
+  {
+   "word": "still",
+   "start": 332.485,
+   "end": 332.76
+  },
+  {
+   "word": "soft",
+   "start": 332.784,
+   "end": 333.021
+  },
+  {
+   "word": "enough",
+   "start": 333.041,
+   "end": 333.356
+  },
+  {
+   "word": "to",
+   "start": 333.383,
+   "end": 333.541
+  },
+  {
+   "word": "eat",
+   "start": 333.555,
+   "end": 333.752
+  },
+  {
+   "word": "safely,",
+   "start": 333.769,
+   "end": 334.123
+  },
+  {
+   "word": "but",
+   "start": 334.154,
+   "end": 334.351
+  },
+  {
+   "word": "it",
+   "start": 334.368,
+   "end": 334.525
+  },
+  {
+   "word": "looks",
+   "start": 334.539,
+   "end": 334.815
+  },
+  {
+   "word": "like",
+   "start": 334.839,
+   "end": 335.075
+  },
+  {
+   "word": "dinner",
+   "start": 335.095,
+   "end": 335.41
+  },
+  {
+   "word": "again.",
+   "start": 335.438,
+   "end": 335.753
+  },
+  {
+   "word": "Hundreds",
+   "start": 335.96,
+   "end": 336.36
+  },
+  {
+   "word": "of",
+   "start": 336.395,
+   "end": 336.555
+  },
+  {
+   "word": "care",
+   "start": 336.568,
+   "end": 336.808
+  },
+  {
+   "word": "homes",
+   "start": 336.829,
+   "end": 337.109
+  },
+  {
+   "word": "in",
+   "start": 337.133,
+   "end": 337.293
+  },
+  {
+   "word": "Germany",
+   "start": 337.307,
+   "end": 337.667
+  },
+  {
+   "word": "already",
+   "start": 337.699,
+   "end": 338.058
+  },
+  {
+   "word": "serve",
+   "start": 338.09,
+   "end": 338.37
+  },
+  {
+   "word": "shaped",
+   "start": 338.394,
+   "end": 338.714
+  },
+  {
+   "word": "purees,",
+   "start": 338.742,
+   "end": 339.101
+  },
+  {
+   "word": "though",
+   "start": 339.133,
+   "end": 339.453
+  },
+  {
+   "word": "most",
+   "start": 339.48,
+   "end": 339.72
+  },
+  {
+   "word": "of",
+   "start": 339.741,
+   "end": 339.901
+  },
+  {
+   "word": "those",
+   "start": 339.915,
+   "end": 340.195
+  },
+  {
+   "word": "are",
+   "start": 340.219,
+   "end": 340.419
+  },
+  {
+   "word": "made",
+   "start": 340.437,
+   "end": 340.677
+  },
+  {
+   "word": "in",
+   "start": 340.697,
+   "end": 340.857
+  },
+  {
+   "word": "molds.",
+   "start": 340.871,
+   "end": 341.191
+  },
+  {
+   "word": "The",
+   "start": 341.399,
+   "end": 341.584
+  },
+  {
+   "word": "project",
+   "start": 341.6,
+   "end": 341.934
+  },
+  {
+   "word": "showed",
+   "start": 341.963,
+   "end": 342.259
+  },
+  {
+   "word": "a",
+   "start": 342.285,
+   "end": 342.396
+  },
+  {
+   "word": "printer",
+   "start": 342.405,
+   "end": 342.739
+  },
+  {
+   "word": "could",
+   "start": 342.768,
+   "end": 343.027
+  },
+  {
+   "word": "make",
+   "start": 343.049,
+   "end": 343.272
+  },
+  {
+   "word": "them",
+   "start": 343.291,
+   "end": 343.513
+  },
+  {
+   "word": "too.",
+   "start": 343.532,
+   "end": 343.755
+  },
+  {
+   "word": "A",
+   "start": 343.954,
+   "end": 344.07
+  },
+  {
+   "word": "printer",
+   "start": 344.08,
+   "end": 344.426
+  },
+  {
+   "word": "helps",
+   "start": 344.457,
+   "end": 344.726
+  },
+  {
+   "word": "because",
+   "start": 344.75,
+   "end": 345.097
+  },
+  {
+   "word": "every",
+   "start": 345.127,
+   "end": 345.397
+  },
+  {
+   "word": "portion",
+   "start": 345.42,
+   "end": 345.767
+  },
+  {
+   "word": "comes",
+   "start": 345.797,
+   "end": 346.067
+  },
+  {
+   "word": "out",
+   "start": 346.09,
+   "end": 346.283
+  },
+  {
+   "word": "the",
+   "start": 346.3,
+   "end": 346.492
+  },
+  {
+   "word": "same",
+   "start": 346.509,
+   "end": 346.74
+  },
+  {
+   "word": "size",
+   "start": 346.76,
+   "end": 346.992
+  },
+  {
+   "word": "and",
+   "start": 347.012,
+   "end": 347.204
+  },
+  {
+   "word": "texture.",
+   "start": 347.221,
+   "end": 347.606
+  },
+  {
+   "word": "The",
+   "start": 347.82,
+   "end": 348.032
+  },
+  {
+   "word": "kitchen",
+   "start": 348.05,
+   "end": 348.431
+  },
+  {
+   "word": "can",
+   "start": 348.464,
+   "end": 348.675
+  },
+  {
+   "word": "also",
+   "start": 348.694,
+   "end": 348.948
+  },
+  {
+   "word": "make",
+   "start": 348.97,
+   "end": 349.223
+  },
+  {
+   "word": "one",
+   "start": 349.246,
+   "end": 349.457
+  },
+  {
+   "word": "resident's",
+   "start": 349.475,
+   "end": 349.983
+  },
+  {
+   "word": "meal",
+   "start": 350.027,
+   "end": 350.281
+  },
+  {
+   "word": "extra",
+   "start": 350.303,
+   "end": 350.599
+  },
+  {
+   "word": "smooth.",
+   "start": 350.625,
+   "end": 351.006
+  },
+  {
+   "word": "Remember",
+   "start": 351.219,
+   "end": 351.634
+  },
+  {
+   "word": "how",
+   "start": 351.67,
+   "end": 351.877
+  },
+  {
+   "word": "most",
+   "start": 351.895,
+   "end": 352.144
+  },
+  {
+   "word": "food",
+   "start": 352.166,
+   "end": 352.415
+  },
+  {
+   "word": "printers",
+   "start": 352.437,
+   "end": 352.852
+  },
+  {
+   "word": "don't",
+   "start": 352.888,
+   "end": 353.178
+  },
+  {
+   "word": "cook?",
+   "start": 353.203,
+   "end": 353.494
+  },
+  {
+   "word": "A",
+   "start": 353.699,
+   "end": 353.82
+  },
+  {
+   "word": "lab",
+   "start": 353.83,
+   "end": 354.031
+  },
+  {
+   "word": "at",
+   "start": 354.049,
+   "end": 354.21
+  },
+  {
+   "word": "Columbia",
+   "start": 354.224,
+   "end": 354.626
+  },
+  {
+   "word": "University",
+   "start": 354.661,
+   "end": 355.144
+  },
+  {
+   "word": "in",
+   "start": 355.186,
+   "end": 355.347
+  },
+  {
+   "word": "New",
+   "start": 355.361,
+   "end": 355.562
+  },
+  {
+   "word": "York",
+   "start": 355.58,
+   "end": 355.821
+  },
+  {
+   "word": "has",
+   "start": 355.842,
+   "end": 356.043
+  },
+  {
+   "word": "been",
+   "start": 356.061,
+   "end": 356.302
+  },
+  {
+   "word": "working",
+   "start": 356.323,
+   "end": 356.685
+  },
+  {
+   "word": "on",
+   "start": 356.717,
+   "end": 356.878
+  },
+  {
+   "word": "that.",
+   "start": 356.892,
+   "end": 357.174
+  },
+  {
+   "word": "Their",
+   "start": 357.378,
+   "end": 357.638
+  },
+  {
+   "word": "idea",
+   "start": 357.66,
+   "end": 357.883
+  },
+  {
+   "word": "is",
+   "start": 357.902,
+   "end": 358.05
+  },
+  {
+   "word": "to",
+   "start": 358.063,
+   "end": 358.211
+  },
+  {
+   "word": "print",
+   "start": 358.224,
+   "end": 358.484
+  },
+  {
+   "word": "the",
+   "start": 358.506,
+   "end": 358.692
+  },
+  {
+   "word": "food",
+   "start": 358.708,
+   "end": 358.93
+  },
+  {
+   "word": "and",
+   "start": 358.95,
+   "end": 359.135
+  },
+  {
+   "word": "then",
+   "start": 359.151,
+   "end": 359.373
+  },
+  {
+   "word": "cook",
+   "start": 359.393,
+   "end": 359.615
+  },
+  {
+   "word": "it",
+   "start": 359.635,
+   "end": 359.783
+  },
+  {
+   "word": "with",
+   "start": 359.796,
+   "end": 360.018
+  },
+  {
+   "word": "lasers,",
+   "start": 360.038,
+   "end": 360.371
+  },
+  {
+   "word": "right",
+   "start": 360.4,
+   "end": 360.66
+  },
+  {
+   "word": "there",
+   "start": 360.682,
+   "end": 360.942
+  },
+  {
+   "word": "on",
+   "start": 360.964,
+   "end": 361.113
+  },
+  {
+   "word": "the",
+   "start": 361.126,
+   "end": 361.311
+  },
+  {
+   "word": "printer.",
+   "start": 361.327,
+   "end": 361.698
+  },
+  {
+   "word": "In",
+   "start": 361.91,
+   "end": 362.065
+  },
+  {
+   "word": "one",
+   "start": 362.078,
+   "end": 362.271
+  },
+  {
+   "word": "study,",
+   "start": 362.288,
+   "end": 362.597
+  },
+  {
+   "word": "the",
+   "start": 362.624,
+   "end": 362.817
+  },
+  {
+   "word": "team",
+   "start": 362.834,
+   "end": 363.066
+  },
+  {
+   "word": "printed",
+   "start": 363.086,
+   "end": 363.434
+  },
+  {
+   "word": "thin",
+   "start": 363.464,
+   "end": 363.696
+  },
+  {
+   "word": "layers",
+   "start": 363.716,
+   "end": 364.025
+  },
+  {
+   "word": "of",
+   "start": 364.052,
+   "end": 364.207
+  },
+  {
+   "word": "chicken",
+   "start": 364.22,
+   "end": 364.568
+  },
+  {
+   "word": "and",
+   "start": 364.598,
+   "end": 364.791
+  },
+  {
+   "word": "tried",
+   "start": 364.808,
+   "end": 365.078
+  },
+  {
+   "word": "cooking",
+   "start": 365.102,
+   "end": 365.45
+  },
+  {
+   "word": "them",
+   "start": 365.48,
+   "end": 365.712
+  },
+  {
+   "word": "with",
+   "start": 365.732,
+   "end": 365.964
+  },
+  {
+   "word": "different",
+   "start": 365.984,
+   "end": 366.409
+  },
+  {
+   "word": "lasers.",
+   "start": 366.446,
+   "end": 366.794
+  },
+  {
+   "word": "A",
+   "start": 367.004,
+   "end": 367.125
+  },
+  {
+   "word": "blue",
+   "start": 367.135,
+   "end": 367.376
+  },
+  {
+   "word": "laser",
+   "start": 367.397,
+   "end": 367.679
+  },
+  {
+   "word": "could",
+   "start": 367.703,
+   "end": 367.984
+  },
+  {
+   "word": "cook",
+   "start": 368.009,
+   "end": 368.25
+  },
+  {
+   "word": "into",
+   "start": 368.271,
+   "end": 368.512
+  },
+  {
+   "word": "the",
+   "start": 368.533,
+   "end": 368.734
+  },
+  {
+   "word": "meat,",
+   "start": 368.752,
+   "end": 369.033
+  },
+  {
+   "word": "and",
+   "start": 369.057,
+   "end": 369.258
+  },
+  {
+   "word": "an",
+   "start": 369.276,
+   "end": 369.437
+  },
+  {
+   "word": "infrared",
+   "start": 369.451,
+   "end": 369.853
+  },
+  {
+   "word": "laser",
+   "start": 369.888,
+   "end": 370.169
+  },
+  {
+   "word": "browned",
+   "start": 370.193,
+   "end": 370.555
+  },
+  {
+   "word": "the",
+   "start": 370.587,
+   "end": 370.788
+  },
+  {
+   "word": "surface.",
+   "start": 370.805,
+   "end": 371.207
+  },
+  {
+   "word": "The",
+   "start": 371.422,
+   "end": 371.6
+  },
+  {
+   "word": "laser-cooked",
+   "start": 371.616,
+   "end": 372.115
+  },
+  {
+   "word": "chicken",
+   "start": 372.158,
+   "end": 372.479
+  },
+  {
+   "word": "shrank",
+   "start": 372.507,
+   "end": 372.792
+  },
+  {
+   "word": "about",
+   "start": 372.817,
+   "end": 373.066
+  },
+  {
+   "word": "half",
+   "start": 373.088,
+   "end": 373.302
+  },
+  {
+   "word": "as",
+   "start": 373.321,
+   "end": 373.463
+  },
+  {
+   "word": "much",
+   "start": 373.476,
+   "end": 373.689
+  },
+  {
+   "word": "as",
+   "start": 373.708,
+   "end": 373.851
+  },
+  {
+   "word": "oven-cooked",
+   "start": 373.863,
+   "end": 374.326
+  },
+  {
+   "word": "samples",
+   "start": 374.367,
+   "end": 374.688
+  },
+  {
+   "word": "and",
+   "start": 374.715,
+   "end": 374.894
+  },
+  {
+   "word": "kept",
+   "start": 374.909,
+   "end": 375.123
+  },
+  {
+   "word": "more",
+   "start": 375.142,
+   "end": 375.355
+  },
+  {
+   "word": "of",
+   "start": 375.374,
+   "end": 375.517
+  },
+  {
+   "word": "its",
+   "start": 375.529,
+   "end": 375.707
+  },
+  {
+   "word": "moisture.",
+   "start": 375.723,
+   "end": 376.115
+  },
+  {
+   "word": "In",
+   "start": 376.329,
+   "end": 376.488
+  },
+  {
+   "word": "a",
+   "start": 376.502,
+   "end": 376.622
+  },
+  {
+   "word": "blind",
+   "start": 376.632,
+   "end": 376.911
+  },
+  {
+   "word": "taste",
+   "start": 376.935,
+   "end": 377.214
+  },
+  {
+   "word": "test,",
+   "start": 377.238,
+   "end": 377.517
+  },
+  {
+   "word": "both",
+   "start": 377.541,
+   "end": 377.78
+  },
+  {
+   "word": "of",
+   "start": 377.801,
+   "end": 377.96
+  },
+  {
+   "word": "the",
+   "start": 377.974,
+   "end": 378.173
+  },
+  {
+   "word": "two",
+   "start": 378.191,
+   "end": 378.39
+  },
+  {
+   "word": "tasters",
+   "start": 378.407,
+   "end": 378.766
+  },
+  {
+   "word": "preferred",
+   "start": 378.797,
+   "end": 379.235
+  },
+  {
+   "word": "the",
+   "start": 379.273,
+   "end": 379.472
+  },
+  {
+   "word": "laser-cooked",
+   "start": 379.49,
+   "end": 380.047
+  },
+  {
+   "word": "meat.",
+   "start": 380.096,
+   "end": 380.375
+  },
+  {
+   "word": "That's",
+   "start": 380.579,
+   "end": 380.972
+  },
+  {
+   "word": "a",
+   "start": 381.006,
+   "end": 381.154
+  },
+  {
+   "word": "tiny",
+   "start": 381.167,
+   "end": 381.461
+  },
+  {
+   "word": "test,",
+   "start": 381.487,
+   "end": 381.831
+  },
+  {
+   "word": "but",
+   "start": 381.861,
+   "end": 382.107
+  },
+  {
+   "word": "it's",
+   "start": 382.128,
+   "end": 382.423
+  },
+  {
+   "word": "a",
+   "start": 382.448,
+   "end": 382.596
+  },
+  {
+   "word": "start.",
+   "start": 382.609,
+   "end": 383.002
+  },
+  {
+   "word": "Lasers",
+   "start": 383.216,
+   "end": 383.502
+  },
+  {
+   "word": "can",
+   "start": 383.527,
+   "end": 383.705
+  },
+  {
+   "word": "also",
+   "start": 383.721,
+   "end": 383.935
+  },
+  {
+   "word": "cook",
+   "start": 383.954,
+   "end": 384.169
+  },
+  {
+   "word": "just",
+   "start": 384.187,
+   "end": 384.402
+  },
+  {
+   "word": "one",
+   "start": 384.42,
+   "end": 384.599
+  },
+  {
+   "word": "part",
+   "start": 384.614,
+   "end": 384.829
+  },
+  {
+   "word": "of",
+   "start": 384.848,
+   "end": 384.99
+  },
+  {
+   "word": "a",
+   "start": 385.003,
+   "end": 385.11
+  },
+  {
+   "word": "print",
+   "start": 385.119,
+   "end": 385.37
+  },
+  {
+   "word": "and",
+   "start": 385.391,
+   "end": 385.57
+  },
+  {
+   "word": "leave",
+   "start": 385.586,
+   "end": 385.836
+  },
+  {
+   "word": "the",
+   "start": 385.858,
+   "end": 386.036
+  },
+  {
+   "word": "rest",
+   "start": 386.052,
+   "end": 386.266
+  },
+  {
+   "word": "alone,",
+   "start": 386.285,
+   "end": 386.571
+  },
+  {
+   "word": "so",
+   "start": 386.596,
+   "end": 386.739
+  },
+  {
+   "word": "in",
+   "start": 386.751,
+   "end": 386.894
+  },
+  {
+   "word": "theory",
+   "start": 386.906,
+   "end": 387.192
+  },
+  {
+   "word": "you",
+   "start": 387.217,
+   "end": 387.396
+  },
+  {
+   "word": "could",
+   "start": 387.411,
+   "end": 387.662
+  },
+  {
+   "word": "have",
+   "start": 387.683,
+   "end": 387.898
+  },
+  {
+   "word": "a",
+   "start": 387.916,
+   "end": 388.024
+  },
+  {
+   "word": "crispy",
+   "start": 388.033,
+   "end": 388.319
+  },
+  {
+   "word": "edge",
+   "start": 388.344,
+   "end": 388.558
+  },
+  {
+   "word": "and",
+   "start": 388.577,
+   "end": 388.755
+  },
+  {
+   "word": "a",
+   "start": 388.771,
+   "end": 388.878
+  },
+  {
+   "word": "soft",
+   "start": 388.888,
+   "end": 389.102
+  },
+  {
+   "word": "middle",
+   "start": 389.121,
+   "end": 389.407
+  },
+  {
+   "word": "in",
+   "start": 389.431,
+   "end": 389.574
+  },
+  {
+   "word": "the",
+   "start": 389.587,
+   "end": 389.765
+  },
+  {
+   "word": "same",
+   "start": 389.781,
+   "end": 389.995
+  },
+  {
+   "word": "piece,",
+   "start": 390.014,
+   "end": 390.3
+  },
+  {
+   "word": "all",
+   "start": 390.325,
+   "end": 390.504
+  },
+  {
+   "word": "set",
+   "start": 390.519,
+   "end": 390.698
+  },
+  {
+   "word": "by",
+   "start": 390.713,
+   "end": 390.856
+  },
+  {
+   "word": "software.",
+   "start": 390.869,
+   "end": 391.262
+  },
+  {
+   "word": "The",
+   "start": 391.476,
+   "end": 391.658
+  },
+  {
+   "word": "bigger",
+   "start": 391.673,
+   "end": 391.964
+  },
+  {
+   "word": "goal",
+   "start": 391.989,
+   "end": 392.207
+  },
+  {
+   "word": "is",
+   "start": 392.226,
+   "end": 392.371
+  },
+  {
+   "word": "one",
+   "start": 392.384,
+   "end": 392.566
+  },
+  {
+   "word": "machine",
+   "start": 392.581,
+   "end": 392.908
+  },
+  {
+   "word": "that",
+   "start": 392.937,
+   "end": 393.155
+  },
+  {
+   "word": "prints",
+   "start": 393.174,
+   "end": 393.464
+  },
+  {
+   "word": "and",
+   "start": 393.49,
+   "end": 393.671
+  },
+  {
+   "word": "cooks",
+   "start": 393.687,
+   "end": 393.941
+  },
+  {
+   "word": "a",
+   "start": 393.963,
+   "end": 394.072
+  },
+  {
+   "word": "whole",
+   "start": 394.082,
+   "end": 394.336
+  },
+  {
+   "word": "meal",
+   "start": 394.358,
+   "end": 394.576
+  },
+  {
+   "word": "from",
+   "start": 394.595,
+   "end": 394.813
+  },
+  {
+   "word": "a",
+   "start": 394.832,
+   "end": 394.941
+  },
+  {
+   "word": "digital",
+   "start": 394.95,
+   "end": 395.277
+  },
+  {
+   "word": "recipe.",
+   "start": 395.306,
+   "end": 395.633
+  },
+  {
+   "word": "You'd",
+   "start": 395.841,
+   "end": 396.126
+  },
+  {
+   "word": "send",
+   "start": 396.151,
+   "end": 396.395
+  },
+  {
+   "word": "it",
+   "start": 396.416,
+   "end": 396.579
+  },
+  {
+   "word": "a",
+   "start": 396.593,
+   "end": 396.715
+  },
+  {
+   "word": "file,",
+   "start": 396.725,
+   "end": 397.01
+  },
+  {
+   "word": "just",
+   "start": 397.035,
+   "end": 397.279
+  },
+  {
+   "word": "like",
+   "start": 397.3,
+   "end": 397.544
+  },
+  {
+   "word": "you",
+   "start": 397.566,
+   "end": 397.769
+  },
+  {
+   "word": "do",
+   "start": 397.787,
+   "end": 397.949
+  },
+  {
+   "word": "with",
+   "start": 397.964,
+   "end": 398.208
+  },
+  {
+   "word": "your",
+   "start": 398.229,
+   "end": 398.473
+  },
+  {
+   "word": "printer",
+   "start": 398.494,
+   "end": 398.86
+  },
+  {
+   "word": "today.",
+   "start": 398.892,
+   "end": 399.218
+  },
+  {
+   "word": "Food",
+   "start": 399.426,
+   "end": 399.677
+  },
+  {
+   "word": "printing",
+   "start": 399.699,
+   "end": 400.116
+  },
+  {
+   "word": "does",
+   "start": 400.153,
+   "end": 400.403
+  },
+  {
+   "word": "have",
+   "start": 400.425,
+   "end": 400.676
+  },
+  {
+   "word": "some",
+   "start": 400.698,
+   "end": 400.948
+  },
+  {
+   "word": "big",
+   "start": 400.97,
+   "end": 401.179
+  },
+  {
+   "word": "problems.",
+   "start": 401.197,
+   "end": 401.657
+  },
+  {
+   "word": "The",
+   "start": 401.877,
+   "end": 402.226
+  },
+  {
+   "word": "first",
+   "start": 402.256,
+   "end": 402.745
+  },
+  {
+   "word": "is",
+   "start": 402.787,
+   "end": 403.066
+  },
+  {
+   "word": "speed.",
+   "start": 403.09,
+   "end": 403.648
+  },
+  {
+   "word": "The",
+   "start": 403.877,
+   "end": 404.074
+  },
+  {
+   "word": "printer",
+   "start": 404.091,
+   "end": 404.445
+  },
+  {
+   "word": "squeezes",
+   "start": 404.476,
+   "end": 404.87
+  },
+  {
+   "word": "out",
+   "start": 404.904,
+   "end": 405.101
+  },
+  {
+   "word": "one",
+   "start": 405.118,
+   "end": 405.315
+  },
+  {
+   "word": "thin",
+   "start": 405.332,
+   "end": 405.568
+  },
+  {
+   "word": "line",
+   "start": 405.589,
+   "end": 405.825
+  },
+  {
+   "word": "at",
+   "start": 405.846,
+   "end": 406.003
+  },
+  {
+   "word": "a",
+   "start": 406.017,
+   "end": 406.135
+  },
+  {
+   "word": "time,",
+   "start": 406.145,
+   "end": 406.421
+  },
+  {
+   "word": "so",
+   "start": 406.445,
+   "end": 406.602
+  },
+  {
+   "word": "even",
+   "start": 406.616,
+   "end": 406.852
+  },
+  {
+   "word": "a",
+   "start": 406.873,
+   "end": 406.991
+  },
+  {
+   "word": "simple",
+   "start": 407.001,
+   "end": 407.316
+  },
+  {
+   "word": "shape",
+   "start": 407.343,
+   "end": 407.619
+  },
+  {
+   "word": "takes",
+   "start": 407.643,
+   "end": 407.919
+  },
+  {
+   "word": "minutes,",
+   "start": 407.943,
+   "end": 408.336
+  },
+  {
+   "word": "and",
+   "start": 408.37,
+   "end": 408.567
+  },
+  {
+   "word": "a",
+   "start": 408.584,
+   "end": 408.703
+  },
+  {
+   "word": "detailed",
+   "start": 408.713,
+   "end": 409.107
+  },
+  {
+   "word": "piece",
+   "start": 409.141,
+   "end": 409.416
+  },
+  {
+   "word": "can",
+   "start": 409.44,
+   "end": 409.637
+  },
+  {
+   "word": "take",
+   "start": 409.654,
+   "end": 409.891
+  },
+  {
+   "word": "much",
+   "start": 409.911,
+   "end": 410.147
+  },
+  {
+   "word": "longer.",
+   "start": 410.168,
+   "end": 410.522
+  },
+  {
+   "word": "You",
+   "start": 410.733,
+   "end": 410.923
+  },
+  {
+   "word": "could",
+   "start": 410.94,
+   "end": 411.206
+  },
+  {
+   "word": "make",
+   "start": 411.23,
+   "end": 411.458
+  },
+  {
+   "word": "a",
+   "start": 411.478,
+   "end": 411.592
+  },
+  {
+   "word": "sandwich",
+   "start": 411.602,
+   "end": 411.983
+  },
+  {
+   "word": "by",
+   "start": 412.016,
+   "end": 412.168
+  },
+  {
+   "word": "hand",
+   "start": 412.181,
+   "end": 412.41
+  },
+  {
+   "word": "before",
+   "start": 412.43,
+   "end": 412.734
+  },
+  {
+   "word": "it",
+   "start": 412.761,
+   "end": 412.913
+  },
+  {
+   "word": "finishes",
+   "start": 412.926,
+   "end": 413.307
+  },
+  {
+   "word": "a",
+   "start": 413.34,
+   "end": 413.454
+  },
+  {
+   "word": "cracker.",
+   "start": 413.464,
+   "end": 413.845
+  },
+  {
+   "word": "Then",
+   "start": 414.058,
+   "end": 414.515
+  },
+  {
+   "word": "there's",
+   "start": 414.554,
+   "end": 415.239
+  },
+  {
+   "word": "prep.",
+   "start": 415.299,
+   "end": 415.832
+  },
+  {
+   "word": "Most",
+   "start": 416.058,
+   "end": 416.283
+  },
+  {
+   "word": "kitchen",
+   "start": 416.303,
+   "end": 416.641
+  },
+  {
+   "word": "food",
+   "start": 416.67,
+   "end": 416.895
+  },
+  {
+   "word": "printers",
+   "start": 416.915,
+   "end": 417.29
+  },
+  {
+   "word": "need",
+   "start": 417.323,
+   "end": 417.548
+  },
+  {
+   "word": "everything",
+   "start": 417.567,
+   "end": 418.018
+  },
+  {
+   "word": "as",
+   "start": 418.057,
+   "end": 418.207
+  },
+  {
+   "word": "a",
+   "start": 418.22,
+   "end": 418.333
+  },
+  {
+   "word": "paste,",
+   "start": 418.342,
+   "end": 418.643
+  },
+  {
+   "word": "so",
+   "start": 418.669,
+   "end": 418.819
+  },
+  {
+   "word": "you're",
+   "start": 418.832,
+   "end": 419.132
+  },
+  {
+   "word": "blending",
+   "start": 419.158,
+   "end": 419.534
+  },
+  {
+   "word": "and",
+   "start": 419.566,
+   "end": 419.754
+  },
+  {
+   "word": "filling",
+   "start": 419.77,
+   "end": 420.108
+  },
+  {
+   "word": "capsules",
+   "start": 420.137,
+   "end": 420.513
+  },
+  {
+   "word": "before",
+   "start": 420.545,
+   "end": 420.845
+  },
+  {
+   "word": "the",
+   "start": 420.872,
+   "end": 421.059
+  },
+  {
+   "word": "print",
+   "start": 421.076,
+   "end": 421.338
+  },
+  {
+   "word": "even",
+   "start": 421.361,
+   "end": 421.586
+  },
+  {
+   "word": "starts.",
+   "start": 421.606,
+   "end": 421.944
+  },
+  {
+   "word": "That",
+   "start": 422.153,
+   "end": 422.375
+  },
+  {
+   "word": "eats",
+   "start": 422.394,
+   "end": 422.617
+  },
+  {
+   "word": "up",
+   "start": 422.636,
+   "end": 422.784
+  },
+  {
+   "word": "most",
+   "start": 422.797,
+   "end": 423.019
+  },
+  {
+   "word": "of",
+   "start": 423.038,
+   "end": 423.186
+  },
+  {
+   "word": "the",
+   "start": 423.199,
+   "end": 423.384
+  },
+  {
+   "word": "time",
+   "start": 423.4,
+   "end": 423.623
+  },
+  {
+   "word": "you",
+   "start": 423.642,
+   "end": 423.827
+  },
+  {
+   "word": "were",
+   "start": 423.843,
+   "end": 424.065
+  },
+  {
+   "word": "hoping",
+   "start": 424.084,
+   "end": 424.381
+  },
+  {
+   "word": "to",
+   "start": 424.406,
+   "end": 424.554
+  },
+  {
+   "word": "save.",
+   "start": 424.567,
+   "end": 424.826
+  },
+  {
+   "word": "And",
+   "start": 425.029,
+   "end": 425.262
+  },
+  {
+   "word": "cleaning",
+   "start": 425.282,
+   "end": 425.747
+  },
+  {
+   "word": "is",
+   "start": 425.787,
+   "end": 425.973
+  },
+  {
+   "word": "a",
+   "start": 425.99,
+   "end": 426.129
+  },
+  {
+   "word": "real",
+   "start": 426.141,
+   "end": 426.42
+  },
+  {
+   "word": "chore.",
+   "start": 426.445,
+   "end": 426.817
+  },
+  {
+   "word": "Food",
+   "start": 427.029,
+   "end": 427.259
+  },
+  {
+   "word": "is",
+   "start": 427.279,
+   "end": 427.432
+  },
+  {
+   "word": "a",
+   "start": 427.446,
+   "end": 427.561
+  },
+  {
+   "word": "great",
+   "start": 427.571,
+   "end": 427.839
+  },
+  {
+   "word": "place",
+   "start": 427.862,
+   "end": 428.13
+  },
+  {
+   "word": "for",
+   "start": 428.154,
+   "end": 428.345
+  },
+  {
+   "word": "bacteria",
+   "start": 428.362,
+   "end": 428.745
+  },
+  {
+   "word": "to",
+   "start": 428.779,
+   "end": 428.932
+  },
+  {
+   "word": "grow,",
+   "start": 428.945,
+   "end": 429.214
+  },
+  {
+   "word": "so",
+   "start": 429.237,
+   "end": 429.39
+  },
+  {
+   "word": "every",
+   "start": 429.404,
+   "end": 429.672
+  },
+  {
+   "word": "part",
+   "start": 429.695,
+   "end": 429.925
+  },
+  {
+   "word": "the",
+   "start": 429.945,
+   "end": 430.137
+  },
+  {
+   "word": "food",
+   "start": 430.153,
+   "end": 430.383
+  },
+  {
+   "word": "touches",
+   "start": 430.403,
+   "end": 430.748
+  },
+  {
+   "word": "has",
+   "start": 430.778,
+   "end": 430.97
+  },
+  {
+   "word": "to",
+   "start": 430.987,
+   "end": 431.14
+  },
+  {
+   "word": "come",
+   "start": 431.153,
+   "end": 431.383
+  },
+  {
+   "word": "apart",
+   "start": 431.403,
+   "end": 431.672
+  },
+  {
+   "word": "and",
+   "start": 431.695,
+   "end": 431.887
+  },
+  {
+   "word": "get",
+   "start": 431.903,
+   "end": 432.095
+  },
+  {
+   "word": "washed",
+   "start": 432.111,
+   "end": 432.418
+  },
+  {
+   "word": "properly.",
+   "start": 432.445,
+   "end": 432.866
+  },
+  {
+   "word": "If",
+   "start": 433.083,
+   "end": 433.234
+  },
+  {
+   "word": "you've",
+   "start": 433.247,
+   "end": 433.549
+  },
+  {
+   "word": "cleared",
+   "start": 433.575,
+   "end": 433.914
+  },
+  {
+   "word": "a",
+   "start": 433.944,
+   "end": 434.057
+  },
+  {
+   "word": "clogged",
+   "start": 434.067,
+   "end": 434.406
+  },
+  {
+   "word": "nozzle,",
+   "start": 434.436,
+   "end": 434.775
+  },
+  {
+   "word": "you",
+   "start": 434.805,
+   "end": 434.994
+  },
+  {
+   "word": "know",
+   "start": 435.01,
+   "end": 435.236
+  },
+  {
+   "word": "how",
+   "start": 435.256,
+   "end": 435.445
+  },
+  {
+   "word": "fiddly",
+   "start": 435.461,
+   "end": 435.763
+  },
+  {
+   "word": "that",
+   "start": 435.789,
+   "end": 436.015
+  },
+  {
+   "word": "can",
+   "start": 436.035,
+   "end": 436.224
+  },
+  {
+   "word": "be.",
+   "start": 436.24,
+   "end": 436.429
+  },
+  {
+   "word": "Now",
+   "start": 436.625,
+   "end": 436.841
+  },
+  {
+   "word": "picture",
+   "start": 436.859,
+   "end": 437.247
+  },
+  {
+   "word": "the",
+   "start": 437.281,
+   "end": 437.497
+  },
+  {
+   "word": "clog",
+   "start": 437.516,
+   "end": 437.774
+  },
+  {
+   "word": "being",
+   "start": 437.797,
+   "end": 438.099
+  },
+  {
+   "word": "yesterday's",
+   "start": 438.125,
+   "end": 438.685
+  },
+  {
+   "word": "mashed",
+   "start": 438.734,
+   "end": 439.079
+  },
+  {
+   "word": "potato.",
+   "start": 439.109,
+   "end": 439.497
+  },
+  {
+   "word": "That's",
+   "start": 439.711,
+   "end": 439.998
+  },
+  {
+   "word": "also",
+   "start": 440.023,
+   "end": 440.238
+  },
+  {
+   "word": "why",
+   "start": 440.257,
+   "end": 440.436
+  },
+  {
+   "word": "you",
+   "start": 440.452,
+   "end": 440.631
+  },
+  {
+   "word": "shouldn't",
+   "start": 440.647,
+   "end": 441.041
+  },
+  {
+   "word": "try",
+   "start": 441.076,
+   "end": 441.255
+  },
+  {
+   "word": "running",
+   "start": 441.271,
+   "end": 441.593
+  },
+  {
+   "word": "food",
+   "start": 441.622,
+   "end": 441.837
+  },
+  {
+   "word": "through",
+   "start": 441.855,
+   "end": 442.178
+  },
+  {
+   "word": "your",
+   "start": 442.206,
+   "end": 442.422
+  },
+  {
+   "word": "filament",
+   "start": 442.44,
+   "end": 442.799
+  },
+  {
+   "word": "printer's",
+   "start": 442.83,
+   "end": 443.225
+  },
+  {
+   "word": "hot",
+   "start": 443.259,
+   "end": 443.438
+  },
+  {
+   "word": "end.",
+   "start": 443.454,
+   "end": 443.669
+  },
+  {
+   "word": "It",
+   "start": 443.868,
+   "end": 444.009
+  },
+  {
+   "word": "isn't",
+   "start": 444.021,
+   "end": 444.268
+  },
+  {
+   "word": "built",
+   "start": 444.29,
+   "end": 444.537
+  },
+  {
+   "word": "to",
+   "start": 444.558,
+   "end": 444.699
+  },
+  {
+   "word": "come",
+   "start": 444.711,
+   "end": 444.923
+  },
+  {
+   "word": "apart",
+   "start": 444.941,
+   "end": 445.188
+  },
+  {
+   "word": "and",
+   "start": 445.21,
+   "end": 445.386
+  },
+  {
+   "word": "be",
+   "start": 445.401,
+   "end": 445.542
+  },
+  {
+   "word": "washed",
+   "start": 445.555,
+   "end": 445.837
+  },
+  {
+   "word": "like",
+   "start": 445.861,
+   "end": 446.073
+  },
+  {
+   "word": "kitchen",
+   "start": 446.091,
+   "end": 446.409
+  },
+  {
+   "word": "gear,",
+   "start": 446.436,
+   "end": 446.683
+  },
+  {
+   "word": "and",
+   "start": 446.705,
+   "end": 446.881
+  },
+  {
+   "word": "a",
+   "start": 446.896,
+   "end": 447.002
+  },
+  {
+   "word": "standard",
+   "start": 447.011,
+   "end": 447.364
+  },
+  {
+   "word": "brass",
+   "start": 447.395,
+   "end": 447.642
+  },
+  {
+   "word": "nozzle",
+   "start": 447.663,
+   "end": 447.945
+  },
+  {
+   "word": "has",
+   "start": 447.97,
+   "end": 448.146
+  },
+  {
+   "word": "a",
+   "start": 448.161,
+   "end": 448.267
+  },
+  {
+   "word": "little",
+   "start": 448.276,
+   "end": 448.558
+  },
+  {
+   "word": "lead",
+   "start": 448.583,
+   "end": 448.795
+  },
+  {
+   "word": "in",
+   "start": 448.813,
+   "end": 448.954
+  },
+  {
+   "word": "it.",
+   "start": 448.966,
+   "end": 449.143
+  },
+  {
+   "word": "Printing",
+   "start": 449.338,
+   "end": 449.752
+  },
+  {
+   "word": "things",
+   "start": 449.788,
+   "end": 450.119
+  },
+  {
+   "word": "that",
+   "start": 450.148,
+   "end": 450.396
+  },
+  {
+   "word": "touch",
+   "start": 450.417,
+   "end": 450.707
+  },
+  {
+   "word": "food,",
+   "start": 450.732,
+   "end": 451.022
+  },
+  {
+   "word": "like",
+   "start": 451.047,
+   "end": 451.295
+  },
+  {
+   "word": "cookie",
+   "start": 451.317,
+   "end": 451.648
+  },
+  {
+   "word": "cutters,",
+   "start": 451.677,
+   "end": 452.091
+  },
+  {
+   "word": "is",
+   "start": 452.127,
+   "end": 452.292
+  },
+  {
+   "word": "a",
+   "start": 452.307,
+   "end": 452.431
+  },
+  {
+   "word": "different",
+   "start": 452.441,
+   "end": 452.897
+  },
+  {
+   "word": "question.",
+   "start": 452.936,
+   "end": 453.391
+  },
+  {
+   "word": "I've",
+   "start": 453.611,
+   "end": 453.837
+  },
+  {
+   "word": "got",
+   "start": 453.857,
+   "end": 454.046
+  },
+  {
+   "word": "a",
+   "start": 454.062,
+   "end": 454.175
+  },
+  {
+   "word": "whole",
+   "start": 454.185,
+   "end": 454.449
+  },
+  {
+   "word": "video",
+   "start": 454.472,
+   "end": 454.736
+  },
+  {
+   "word": "on",
+   "start": 454.759,
+   "end": 454.91
+  },
+  {
+   "word": "that,",
+   "start": 454.923,
+   "end": 455.187
+  },
+  {
+   "word": "with",
+   "start": 455.21,
+   "end": 455.437
+  },
+  {
+   "word": "the",
+   "start": 455.456,
+   "end": 455.645
+  },
+  {
+   "word": "filaments,",
+   "start": 455.661,
+   "end": 456.114
+  },
+  {
+   "word": "the",
+   "start": 456.153,
+   "end": 456.342
+  },
+  {
+   "word": "stainless",
+   "start": 456.358,
+   "end": 456.773
+  },
+  {
+   "word": "nozzle",
+   "start": 456.81,
+   "end": 457.111
+  },
+  {
+   "word": "and",
+   "start": 457.138,
+   "end": 457.326
+  },
+  {
+   "word": "how",
+   "start": 457.343,
+   "end": 457.531
+  },
+  {
+   "word": "to",
+   "start": 457.548,
+   "end": 457.699
+  },
+  {
+   "word": "wash",
+   "start": 457.712,
+   "end": 457.938
+  },
+  {
+   "word": "them,",
+   "start": 457.958,
+   "end": 458.222
+  },
+  {
+   "word": "linked",
+   "start": 458.245,
+   "end": 458.547
+  },
+  {
+   "word": "in",
+   "start": 458.573,
+   "end": 458.724
+  },
+  {
+   "word": "the",
+   "start": 458.737,
+   "end": 458.926
+  },
+  {
+   "word": "description.",
+   "start": 458.942,
+   "end": 459.47
+  },
+  {
+   "word": "Add",
+   "start": 459.696,
+   "end": 459.875
+  },
+  {
+   "word": "a",
+   "start": 459.891,
+   "end": 459.999
+  },
+  {
+   "word": "price",
+   "start": 460.008,
+   "end": 460.259
+  },
+  {
+   "word": "tag",
+   "start": 460.281,
+   "end": 460.461
+  },
+  {
+   "word": "that's",
+   "start": 460.476,
+   "end": 460.763
+  },
+  {
+   "word": "a",
+   "start": 460.788,
+   "end": 460.896
+  },
+  {
+   "word": "lot",
+   "start": 460.905,
+   "end": 461.085
+  },
+  {
+   "word": "higher",
+   "start": 461.1,
+   "end": 461.388
+  },
+  {
+   "word": "than",
+   "start": 461.413,
+   "end": 461.628
+  },
+  {
+   "word": "a",
+   "start": 461.647,
+   "end": 461.754
+  },
+  {
+   "word": "blender's,",
+   "start": 461.764,
+   "end": 462.194
+  },
+  {
+   "word": "and",
+   "start": 462.232,
+   "end": 462.411
+  },
+  {
+   "word": "you",
+   "start": 462.427,
+   "end": 462.606
+  },
+  {
+   "word": "can",
+   "start": 462.622,
+   "end": 462.801
+  },
+  {
+   "word": "see",
+   "start": 462.817,
+   "end": 462.996
+  },
+  {
+   "word": "why",
+   "start": 463.012,
+   "end": 463.192
+  },
+  {
+   "word": "food",
+   "start": 463.207,
+   "end": 463.422
+  },
+  {
+   "word": "printers",
+   "start": 463.441,
+   "end": 463.8
+  },
+  {
+   "word": "mostly",
+   "start": 463.831,
+   "end": 464.118
+  },
+  {
+   "word": "live",
+   "start": 464.143,
+   "end": 464.359
+  },
+  {
+   "word": "in",
+   "start": 464.377,
+   "end": 464.521
+  },
+  {
+   "word": "bakeries",
+   "start": 464.534,
+   "end": 464.892
+  },
+  {
+   "word": "and",
+   "start": 464.924,
+   "end": 465.103
+  },
+  {
+   "word": "restaurant",
+   "start": 465.119,
+   "end": 465.549
+  },
+  {
+   "word": "kitchens.",
+   "start": 465.587,
+   "end": 465.982
+  },
+  {
+   "word": "So,",
+   "start": 466.196,
+   "end": 466.406
+  },
+  {
+   "word": "why",
+   "start": 466.424,
+   "end": 466.634
+  },
+  {
+   "word": "isn't",
+   "start": 466.652,
+   "end": 466.946
+  },
+  {
+   "word": "there",
+   "start": 466.972,
+   "end": 467.266
+  },
+  {
+   "word": "a",
+   "start": 467.292,
+   "end": 467.418
+  },
+  {
+   "word": "food",
+   "start": 467.428,
+   "end": 467.68
+  },
+  {
+   "word": "printer",
+   "start": 467.702,
+   "end": 468.08
+  },
+  {
+   "word": "next",
+   "start": 468.113,
+   "end": 468.365
+  },
+  {
+   "word": "to",
+   "start": 468.387,
+   "end": 468.555
+  },
+  {
+   "word": "your",
+   "start": 468.57,
+   "end": 468.822
+  },
+  {
+   "word": "toaster?",
+   "start": 468.844,
+   "end": 469.263
+  },
+  {
+   "word": "For",
+   "start": 469.48,
+   "end": 469.689
+  },
+  {
+   "word": "everyday",
+   "start": 469.707,
+   "end": 470.124
+  },
+  {
+   "word": "cooking,",
+   "start": 470.16,
+   "end": 470.577
+  },
+  {
+   "word": "it",
+   "start": 470.614,
+   "end": 470.78
+  },
+  {
+   "word": "solves",
+   "start": 470.795,
+   "end": 471.129
+  },
+  {
+   "word": "a",
+   "start": 471.158,
+   "end": 471.283
+  },
+  {
+   "word": "problem",
+   "start": 471.294,
+   "end": 471.669
+  },
+  {
+   "word": "you",
+   "start": 471.702,
+   "end": 471.91
+  },
+  {
+   "word": "don't",
+   "start": 471.928,
+   "end": 472.22
+  },
+  {
+   "word": "really",
+   "start": 472.246,
+   "end": 472.58
+  },
+  {
+   "word": "have.",
+   "start": 472.609,
+   "end": 472.901
+  },
+  {
+   "word": "Apart",
+   "start": 473.106,
+   "end": 473.416
+  },
+  {
+   "word": "from",
+   "start": 473.443,
+   "end": 473.708
+  },
+  {
+   "word": "treats",
+   "start": 473.731,
+   "end": 474.085
+  },
+  {
+   "word": "like",
+   "start": 474.116,
+   "end": 474.381
+  },
+  {
+   "word": "chocolate,",
+   "start": 474.404,
+   "end": 474.935
+  },
+  {
+   "word": "a",
+   "start": 474.982,
+   "end": 475.114
+  },
+  {
+   "word": "knife",
+   "start": 475.126,
+   "end": 475.436
+  },
+  {
+   "word": "and",
+   "start": 475.463,
+   "end": 475.684
+  },
+  {
+   "word": "a",
+   "start": 475.703,
+   "end": 475.836
+  },
+  {
+   "word": "pan",
+   "start": 475.847,
+   "end": 476.068
+  },
+  {
+   "word": "are",
+   "start": 476.088,
+   "end": 476.309
+  },
+  {
+   "word": "faster.",
+   "start": 476.328,
+   "end": 476.726
+  },
+  {
+   "word": "Where",
+   "start": 476.941,
+   "end": 477.248
+  },
+  {
+   "word": "printing",
+   "start": 477.274,
+   "end": 477.712
+  },
+  {
+   "word": "wins",
+   "start": 477.75,
+   "end": 478.013
+  },
+  {
+   "word": "is",
+   "start": 478.036,
+   "end": 478.211
+  },
+  {
+   "word": "shape",
+   "start": 478.227,
+   "end": 478.533
+  },
+  {
+   "word": "and",
+   "start": 478.56,
+   "end": 478.779
+  },
+  {
+   "word": "control.",
+   "start": 478.798,
+   "end": 479.236
+  },
+  {
+   "word": "You",
+   "start": 479.454,
+   "end": 479.659
+  },
+  {
+   "word": "get",
+   "start": 479.677,
+   "end": 479.883
+  },
+  {
+   "word": "chocolate",
+   "start": 479.9,
+   "end": 480.352
+  },
+  {
+   "word": "shapes",
+   "start": 480.392,
+   "end": 480.72
+  },
+  {
+   "word": "a",
+   "start": 480.749,
+   "end": 480.872
+  },
+  {
+   "word": "mold",
+   "start": 480.883,
+   "end": 481.129
+  },
+  {
+   "word": "can't",
+   "start": 481.15,
+   "end": 481.438
+  },
+  {
+   "word": "easily",
+   "start": 481.463,
+   "end": 481.792
+  },
+  {
+   "word": "make,",
+   "start": 481.82,
+   "end": 482.108
+  },
+  {
+   "word": "and",
+   "start": 482.133,
+   "end": 482.338
+  },
+  {
+   "word": "steak-like",
+   "start": 482.356,
+   "end": 482.849
+  },
+  {
+   "word": "texture",
+   "start": 482.892,
+   "end": 483.261
+  },
+  {
+   "word": "from",
+   "start": 483.293,
+   "end": 483.54
+  },
+  {
+   "word": "plants.",
+   "start": 483.561,
+   "end": 483.931
+  },
+  {
+   "word": "Care-home",
+   "start": 484.143,
+   "end": 484.587
+  },
+  {
+   "word": "meals",
+   "start": 484.626,
+   "end": 484.909
+  },
+  {
+   "word": "can",
+   "start": 484.933,
+   "end": 485.135
+  },
+  {
+   "word": "look",
+   "start": 485.153,
+   "end": 485.395
+  },
+  {
+   "word": "like",
+   "start": 485.416,
+   "end": 485.659
+  },
+  {
+   "word": "real",
+   "start": 485.68,
+   "end": 485.922
+  },
+  {
+   "word": "food",
+   "start": 485.943,
+   "end": 486.186
+  },
+  {
+   "word": "again.",
+   "start": 486.207,
+   "end": 486.53
+  },
+  {
+   "word": "And",
+   "start": 486.738,
+   "end": 486.941
+  },
+  {
+   "word": "maybe",
+   "start": 486.958,
+   "end": 487.242
+  },
+  {
+   "word": "one",
+   "start": 487.267,
+   "end": 487.47
+  },
+  {
+   "word": "day,",
+   "start": 487.487,
+   "end": 487.731
+  },
+  {
+   "word": "astronauts",
+   "start": 487.752,
+   "end": 488.239
+  },
+  {
+   "word": "will",
+   "start": 488.281,
+   "end": 488.524
+  },
+  {
+   "word": "eat",
+   "start": 488.546,
+   "end": 488.748
+  },
+  {
+   "word": "meals",
+   "start": 488.766,
+   "end": 489.05
+  },
+  {
+   "word": "made",
+   "start": 489.075,
+   "end": 489.318
+  },
+  {
+   "word": "from",
+   "start": 489.339,
+   "end": 489.583
+  },
+  {
+   "word": "ingredients",
+   "start": 489.604,
+   "end": 490.131
+  },
+  {
+   "word": "that",
+   "start": 490.177,
+   "end": 490.42
+  },
+  {
+   "word": "keep",
+   "start": 490.441,
+   "end": 490.685
+  },
+  {
+   "word": "for",
+   "start": 490.706,
+   "end": 490.909
+  },
+  {
+   "word": "years.",
+   "start": 490.926,
+   "end": 491.251
+  },
+  {
+   "word": "Some",
+   "start": 491.459,
+   "end": 491.684
+  },
+  {
+   "word": "researchers",
+   "start": 491.703,
+   "end": 492.19
+  },
+  {
+   "word": "want",
+   "start": 492.232,
+   "end": 492.457
+  },
+  {
+   "word": "to",
+   "start": 492.477,
+   "end": 492.626
+  },
+  {
+   "word": "go",
+   "start": 492.639,
+   "end": 492.789
+  },
+  {
+   "word": "further",
+   "start": 492.802,
+   "end": 493.139
+  },
+  {
+   "word": "and",
+   "start": 493.169,
+   "end": 493.356
+  },
+  {
+   "word": "print",
+   "start": 493.372,
+   "end": 493.634
+  },
+  {
+   "word": "meals",
+   "start": 493.657,
+   "end": 493.919
+  },
+  {
+   "word": "tuned",
+   "start": 493.942,
+   "end": 494.204
+  },
+  {
+   "word": "to",
+   "start": 494.227,
+   "end": 494.377
+  },
+  {
+   "word": "one",
+   "start": 494.39,
+   "end": 494.577
+  },
+  {
+   "word": "person's",
+   "start": 494.593,
+   "end": 494.968
+  },
+  {
+   "word": "nutrition,",
+   "start": 495.0,
+   "end": 495.45
+  },
+  {
+   "word": "with",
+   "start": 495.489,
+   "end": 495.713
+  },
+  {
+   "word": "the",
+   "start": 495.733,
+   "end": 495.92
+  },
+  {
+   "word": "exact",
+   "start": 495.936,
+   "end": 496.198
+  },
+  {
+   "word": "amount",
+   "start": 496.221,
+   "end": 496.521
+  },
+  {
+   "word": "of",
+   "start": 496.547,
+   "end": 496.697
+  },
+  {
+   "word": "protein",
+   "start": 496.71,
+   "end": 497.047
+  },
+  {
+   "word": "or",
+   "start": 497.076,
+   "end": 497.226
+  },
+  {
+   "word": "vitamins",
+   "start": 497.239,
+   "end": 497.613
+  },
+  {
+   "word": "they",
+   "start": 497.646,
+   "end": 497.871
+  },
+  {
+   "word": "need.",
+   "start": 497.89,
+   "end": 498.152
+  },
+  {
+   "word": "That's",
+   "start": 498.355,
+   "end": 498.937
+  },
+  {
+   "word": "still",
+   "start": 498.988,
+   "end": 499.498
+  },
+  {
+   "word": "early.",
+   "start": 499.542,
+   "end": 500.124
+  },
+  {
+   "word": "But",
+   "start": 500.355,
+   "end": 500.563
+  },
+  {
+   "word": "it's",
+   "start": 500.581,
+   "end": 500.83
+  },
+  {
+   "word": "the",
+   "start": 500.852,
+   "end": 501.06
+  },
+  {
+   "word": "same",
+   "start": 501.078,
+   "end": 501.327
+  },
+  {
+   "word": "idea",
+   "start": 501.349,
+   "end": 501.598
+  },
+  {
+   "word": "as",
+   "start": 501.62,
+   "end": 501.786
+  },
+  {
+   "word": "the",
+   "start": 501.8,
+   "end": 502.008
+  },
+  {
+   "word": "printer",
+   "start": 502.026,
+   "end": 502.4
+  },
+  {
+   "word": "on",
+   "start": 502.433,
+   "end": 502.599
+  },
+  {
+   "word": "your",
+   "start": 502.613,
+   "end": 502.863
+  },
+  {
+   "word": "desk,",
+   "start": 502.884,
+   "end": 503.175
+  },
+  {
+   "word": "one",
+   "start": 503.201,
+   "end": 503.408
+  },
+  {
+   "word": "layer",
+   "start": 503.426,
+   "end": 503.717
+  },
+  {
+   "word": "at",
+   "start": 503.743,
+   "end": 503.909
+  },
+  {
+   "word": "a",
+   "start": 503.923,
+   "end": 504.048
+  },
+  {
+   "word": "time.",
+   "start": 504.059,
+   "end": 504.35
+  },
+  {
+   "word": "So,",
+   "start": 504.555,
+   "end": 504.753
+  },
+  {
+   "word": "would",
+   "start": 504.77,
+   "end": 505.048
+  },
+  {
+   "word": "you",
+   "start": 505.072,
+   "end": 505.27
+  },
+  {
+   "word": "eat",
+   "start": 505.287,
+   "end": 505.485
+  },
+  {
+   "word": "a",
+   "start": 505.502,
+   "end": 505.621
+  },
+  {
+   "word": "printed",
+   "start": 505.631,
+   "end": 505.988
+  },
+  {
+   "word": "steak,",
+   "start": 506.019,
+   "end": 506.336
+  },
+  {
+   "word": "or",
+   "start": 506.363,
+   "end": 506.522
+  },
+  {
+   "word": "would",
+   "start": 506.536,
+   "end": 506.813
+  },
+  {
+   "word": "you",
+   "start": 506.837,
+   "end": 507.035
+  },
+  {
+   "word": "stick",
+   "start": 507.052,
+   "end": 507.33
+  },
+  {
+   "word": "with",
+   "start": 507.354,
+   "end": 507.591
+  },
+  {
+   "word": "the",
+   "start": 507.612,
+   "end": 507.81
+  },
+  {
+   "word": "chocolate?",
+   "start": 507.827,
+   "end": 508.303
+  },
+  {
+   "word": "Tell",
+   "start": 508.524,
+   "end": 508.859
+  },
+  {
+   "word": "me",
+   "start": 508.888,
+   "end": 509.111
+  },
+  {
+   "word": "in",
+   "start": 509.131,
+   "end": 509.354
+  },
+  {
+   "word": "the",
+   "start": 509.373,
+   "end": 509.652
+  },
+  {
+   "word": "comments.",
+   "start": 509.677,
+   "end": 510.291
+  },
+  {
+   "word": "If",
+   "start": 510.524,
+   "end": 510.691
+  },
+  {
+   "word": "you",
+   "start": 510.706,
+   "end": 510.915
+  },
+  {
+   "word": "learned",
+   "start": 510.933,
+   "end": 511.31
+  },
+  {
+   "word": "something,",
+   "start": 511.342,
+   "end": 511.844
+  },
+  {
+   "word": "give",
+   "start": 511.888,
+   "end": 512.139
+  },
+  {
+   "word": "this",
+   "start": 512.161,
+   "end": 512.412
+  },
+  {
+   "word": "a",
+   "start": 512.433,
+   "end": 512.559
+  },
+  {
+   "word": "like.",
+   "start": 512.57,
+   "end": 512.863
+  },
+  {
+   "word": "Share",
+   "start": 513.068,
+   "end": 513.328
+  },
+  {
+   "word": "it",
+   "start": 513.351,
+   "end": 513.5
+  },
+  {
+   "word": "with",
+   "start": 513.513,
+   "end": 513.736
+  },
+  {
+   "word": "a",
+   "start": 513.755,
+   "end": 513.867
+  },
+  {
+   "word": "friend",
+   "start": 513.877,
+   "end": 514.174
+  },
+  {
+   "word": "who'd",
+   "start": 514.2,
+   "end": 514.461
+  },
+  {
+   "word": "try",
+   "start": 514.483,
+   "end": 514.669
+  },
+  {
+   "word": "anything",
+   "start": 514.685,
+   "end": 515.057
+  },
+  {
+   "word": "once,",
+   "start": 515.09,
+   "end": 515.35
+  },
+  {
+   "word": "and",
+   "start": 515.373,
+   "end": 515.559
+  },
+  {
+   "word": "subscribe",
+   "start": 515.575,
+   "end": 515.984
+  },
+  {
+   "word": "for",
+   "start": 516.02,
+   "end": 516.206
+  },
+  {
+   "word": "more",
+   "start": 516.222,
+   "end": 516.445
+  },
+  {
+   "word": "on",
+   "start": 516.465,
+   "end": 516.614
+  },
+  {
+   "word": "how",
+   "start": 516.626,
+   "end": 516.812
+  },
+  {
+   "word": "printing",
+   "start": 516.829,
+   "end": 517.201
+  },
+  {
+   "word": "really",
+   "start": 517.233,
+   "end": 517.531
+  },
+  {
+   "word": "works.",
+   "start": 517.557,
+   "end": 517.854
+  }
+ ]
+}

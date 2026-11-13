@@ -1,0 +1,30 @@
+// Vertical Short (1080x1920): "Can You 3D Print Food?" — title near the top, picture in the middle, captions at y≈1330.
+import { E, layer, ease, prog, clamp, lerp, shade, alpha } from '/engine/core.js';
+import { registerShot, INK, cam, wt, blob, flat, box, sbox, line, curve, soft, pill, hand } from '/engine/sketch-kit.js';
+import { lot } from '/engine/lottie-kit.js';
+import { printer, nozzle, arrow } from '../props.js';
+import { pw, popAt, inAt, sc, YEL, RED, GRN, CREAM, SLATE, BLUE, BRASS } from '../food.js';
+import { paper } from '../sets.js';
+import { hotend } from '../noz.js';
+import { CHOC, MEAT, FAT, SALMON, syringe, foodPrinter, potato, chocBar, salmon, fridge, pack, steak, stripes, plate, toaster, lattice } from '../fprint.js';
+
+const S = (id, fn, c = [1, 1.05, 0, 0, 0, -10]) => registerShot(id, { draw(g, t, info) { layer(g, cam(t, info.dur, ...c), 1, (g) => { paper(g); fn(g, t, info); }); } });
+const title = (g, str, t, col = INK, size = 110, y = 300) => hand(g, str, 540, y, { size, color: col, shadow: col === INK ? null : INK, alpha: ease.out(prog(t, 0, 0.3)) });
+const Q = (g, x, y, s = 1, a = 1) => { if (a > 0) hand(g, '?', x, y, { size: 220 * s, color: YEL, shadow: INK, alpha: clamp(a) }); };
+const strands = (g, x, y, k, t) => { for (let i = 0; i < 7; i++) { const kk = clamp(k * 7 - i); if (kk <= 0) break; const yy = y - 120 + i * 40; line(g, [[x - 300, yy], [x - 300 + 600 * kk, yy]], 26, SALMON); if (i % 2) line(g, [[x - 280, yy + 20], [x - 280 + 560 * kk, yy + 20]], 8, '#ffe1d4'); } };
+
+S('s01', (g, t) => { hand(g, 'THIS CAME OUT', 540, 260, { size: 110, color: CREAM, shadow: INK, alpha: popAt(t, 0.05) > 0 ? 1 : 0 }); hand(g, 'OF A 3D PRINTER', 540, 400, { size: 100, color: YEL, shadow: INK, alpha: ease.out(prog(t, 0.3, 0.6)) }); plate(g, 540, 940, 400); salmon(g, 540, 900, 1.3 * inAt(t, 0.2, 0.6) + 0.01); lot(g, 'star', 860, 640, 150, t - 1.0); });
+S('s02', (g, t, info) => { title(g, 'VIENNA · 2023', t, BLUE, 110, 300); fridge(g, 540, 1220, 1.15, (g) => { pack(g, 0, -300, 1, (g) => salmon(g, 0, 0, 0.9)); pack(g, -150, -470, 0.7); pack(g, 150, -470, 0.7); pack(g, 0, -140, 0.8); }); pill(g, 'A SUPERMARKET STARTED SELLING IT', 540, 470, pw(info, 'selling', 3.6, t), { size: 40, bg: YEL }); });
+S('s03', (g, t, info) => { title(g, 'PLANT-BASED', t, GRN, 120, 300); strands(g, 540, 900, clamp(t / (info.dur * 0.8)), t); pill(g, 'FAT WOVEN INTO PROTEIN', 540, 1160, pw(info, 'weaves', 1.6, t), { size: 46, bg: CREAM }); });
+S('s04', (g, t) => { title(g, 'WORKS LIKE', t, INK, 110, 260); hand(g, 'YOUR PRINTER', 540, 390, { size: 100, color: YEL, shadow: INK, alpha: popAt(t, 0.3) > 0 ? 1 : 0 }); printer(g, 300, 1150, 0.55, { t }); hand(g, '≈', 540, 920, { size: 140, alpha: popAt(t, 0.8) }); foodPrinter(g, 790, 1150, 0.55, { t }); });
+S('s05', (g, t, info) => { title(g, 'SQUEEZE A PASTE', t, INK, 100, 300); foodPrinter(g, 540, 1200, 1.15, { t, k: clamp(t / info.dur) }); hand(g, 'layer by layer', 540, 430, { size: 60, color: SLATE, alpha: pw(info, 'layer', 3.6, t) }); });
+S('s06', (g, t, info) => { title(g, 'THESE WORK', t, GRN, 110, 300); chocBar(g, 320, 820, 1); potato(g, 760, 840, 1.1); lot(g, 'check', 320, 620, 110, t - wt(info, 'chocolate', 0.4)); lot(g, 'check', 760, 620, 110, t - wt(info, 'potato', 1.2)); });
+S('s07', (g, t) => { title(g, 'PRINTED STEAK', t, RED, 120, 300); steak(g, 540, 880, 1.2 * inAt(t, 0.1, 0.5) + 0.01); });
+S('s08', (g, t, info) => { title(g, 'MUSCLE + FAT', t, INK, 110, 300); syringe(g, 340, 860, 1.1, MEAT, 0.85, 0.2); syringe(g, 740, 860, 1.1, FAT, 0.85, 0.2); pill(g, 'MUSCLE', 340, 960, pw(info, 'muscle', 2.4, t), { size: 44, bg: '#ffb8a8' }); pill(g, 'FAT', 740, 960, pw(info, 'fat', 4.0, t), { size: 44, bg: CREAM }); const k = clamp((t - wt(info, 'marbling', 5.0)) / 0.8); if (k > 0) { g.save(); g.globalAlpha *= k; stripes(g, 540, 1180, 640, 6, 1); g.restore(); } });
+S('s09', (g, t) => { title(g, 'ON THE MENU', t, BLUE, 110, 300); plate(g, 540, 900, 380); steak(g, 540, 860, 0.7); pill(g, 'EUROPE + ISRAEL', 540, 1160, popAt(t, 1.0), { size: 52, bg: YEL }); lot(g, 'check', 860, 640, 130, t - 1.6); });
+S('s10', (g, t) => { title(g, 'ONE WARNING', t, RED, 130, 600); lot(g, 'warn', 540, 900, 260, t - 0.1); });
+S('s11', (g, t, info) => { title(g, 'NOT THROUGH', t, RED, 110, 260); hand(g, 'YOUR HOT END', 540, 390, { size: 100, color: CREAM, shadow: INK, alpha: popAt(t, 0.3) > 0 ? 1 : 0 }); hotend(g, 540, 1040, 0.85); chocBar(g, 540, 1200, 0.7); lot(g, 'cross', 540, 1080, 260, t - wt(info, 'hot', 1.6)); });
+S('s12', (g, t, info) => { title(g, "CAN'T WASH IT", t, INK, 110, 300); hotend(g, 330, 1000, 0.9); nozzle(g, 760, 900, 1.2, BRASS); pill(g, 'NOT KITCHEN GEAR', 330, 1100, pw(info, 'kitchen', 1.8, t), { size: 40, bg: CREAM }); pill(g, 'BRASS: Pb ~3%', 760, 1100, pw(info, 'lead', 4.6, t), { size: 44, bg: YEL }); });
+S('s13', (g, t) => { title(g, 'SO WHY NOT', t, INK, 110, 260); hand(g, 'IN YOUR KITCHEN?', 540, 390, { size: 96, color: YEL, shadow: INK, alpha: popAt(t, 0.3) > 0 ? 1 : 0 }); box(g, 120, 1140, 840, 26, 8, '#c98b4f'); toaster(g, 330, 1140, 1); g.save(); g.setLineDash([16, 12]); g.strokeStyle = SLATE; g.lineWidth = 5; g.strokeRect(560, 780, 360, 360); g.restore(); Q(g, 740, 1000, 0.7, popAt(t, 0.6)); });
+S('s14', (g, t, info) => { title(g, 'THE ANSWER', t, GRN, 110, 300); hand(g, '+ the pizza printer', 540, 520, { size: 64, alpha: pw(info, 'pizza', 2.2, t) }); hand(g, 'NASA paid for', 540, 610, { size: 64, color: BLUE, alpha: pw(info, 'nasa', 2.8, t) }); lattice(g, 540, 940, 190, t); });
+S('s15', (g, t, info) => { hand(g, 'FULL VIDEO', 540, 460, { size: 140, color: YEL, shadow: INK, alpha: popAt(t, 0.1) > 0 ? 1 : 0 }); hand(g, 'ON MY CHANNEL', 540, 620, { size: 110, color: BLUE, shadow: INK, alpha: popAt(t, 0.3) > 0 ? 1 : 0 }); pill(g, 'LIKE', 260, 900, pw(info, 'like', 2.0, t), { size: 50, bg: CREAM }); pill(g, 'SHARE', 540, 900, pw(info, 'share', 2.3, t), { size: 50, bg: CREAM }); pill(g, 'SUBSCRIBE', 820, 900, pw(info, 'subscribe', 2.8, t), { size: 46, bg: RED, fg: '#ffffff' }); lot(g, 'heart', 540, 1130, 160, t - 2.4); });

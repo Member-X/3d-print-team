@@ -1,0 +1,806 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.615,
+  "text": "When a print breaks, most people turn up the infill."
+ },
+ {
+  "i": 1,
+  "start": 2.775,
+  "end": 7.108,
+  "text": "Twenty percent becomes forty, forty becomes eighty, and the print takes a lot longer."
+ },
+ {
+  "i": 2,
+  "start": 7.268,
+  "end": 10.336,
+  "text": "But the part of a print that holds the load is usually the outside."
+ },
+ {
+  "i": 3,
+  "start": 10.496,
+  "end": 16.143,
+  "text": "A couple of extra walls can do more than a pile of extra infill, and on a lot of parts they use less filament too."
+ },
+ {
+  "i": 4,
+  "start": 16.483,
+  "end": 17.859,
+  "text": "So let's look inside a print."
+ },
+ {
+  "i": 5,
+  "start": 18.019,
+  "end": 22.951,
+  "text": "We'll cover what walls do, what infill does, and why the outer shell takes most of the stress."
+ },
+ {
+  "i": 6,
+  "start": 23.111,
+  "end": 25.876,
+  "text": "Then we'll go through which infill patterns are worth using."
+ },
+ {
+  "i": 7,
+  "start": 26.036,
+  "end": 29.825,
+  "text": "There's also a quick test you can run at home with two little bars and a bucket of water."
+ },
+ {
+  "i": 8,
+  "start": 29.985,
+  "end": 31.744,
+  "text": "And at the end, we'll answer the big one."
+ },
+ {
+  "i": 9,
+  "start": 32.194,
+  "end": 34.266,
+  "text": "When is high infill actually worth it?"
+ },
+ {
+  "i": 10,
+  "start": 34.606,
+  "end": 36.867,
+  "text": "A print is built from three kinds of lines."
+ },
+ {
+  "i": 11,
+  "start": 37.027,
+  "end": 39.915,
+  "text": "The walls are the loops that trace the outline on every layer."
+ },
+ {
+  "i": 12,
+  "start": 40.075,
+  "end": 43.741,
+  "text": "Depending on the slicer, they're called walls, perimeters or wall loops."
+ },
+ {
+  "i": 13,
+  "start": 43.901,
+  "end": 49.289,
+  "text": "The top and bottom layers are solid sheets that close the part off, like the lid and base of a box."
+ },
+ {
+  "i": 14,
+  "start": 49.449,
+  "end": 50.757,
+  "text": "Everything else is infill."
+ },
+ {
+  "i": 15,
+  "start": 50.917,
+  "end": 55.706,
+  "text": "That's the pattern inside, and the percentage is roughly how much of that inside space gets filled."
+ },
+ {
+  "i": 16,
+  "start": 55.866,
+  "end": 58.215,
+  "text": "So at fifteen percent, most of it is air."
+ },
+ {
+  "i": 17,
+  "start": 58.375,
+  "end": 61.935,
+  "text": "Most slicers start you at two walls and fifteen to twenty percent infill."
+ },
+ {
+  "i": 18,
+  "start": 62.095,
+  "end": 65.749,
+  "text": "That's a sensible default for looks and speed, but it isn't tuned for strength."
+ },
+ {
+  "i": 19,
+  "start": 65.909,
+  "end": 70.9,
+  "text": "The test print in my nozzle video used those same two default walls, and it was fine for that job."
+ },
+ {
+  "i": 20,
+  "start": 71.06,
+  "end": 73.445,
+  "text": "A bracket holding up a shelf is a different story."
+ },
+ {
+  "i": 21,
+  "start": 73.785,
+  "end": 75.363,
+  "text": "Grab a ruler and bend it."
+ },
+ {
+  "i": 22,
+  "start": 75.523,
+  "end": 79.91,
+  "text": "The top face stretches, the bottom face squeezes, and the middle barely does anything at all."
+ },
+ {
+  "i": 23,
+  "start": 80.07,
+  "end": 81.697,
+  "text": "That's how bending works in anything."
+ },
+ {
+  "i": 24,
+  "start": 81.857,
+  "end": 85.289,
+  "text": "The farther the material sits from the center, the harder it fights the bend."
+ },
+ {
+  "i": 25,
+  "start": 85.449,
+  "end": 88.442,
+  "text": "That's why steel beams are shaped like a capital I."
+ },
+ {
+  "i": 26,
+  "start": 88.602,
+  "end": 92.08,
+  "text": "Most of the metal sits at the top and bottom, with a thin strip joining them."
+ },
+ {
+  "i": 27,
+  "start": 92.24,
+  "end": 96.895,
+  "text": "Putting the metal where the stress is lets the beam stay just as stiff with far less steel."
+ },
+ {
+  "i": 28,
+  "start": 97.055,
+  "end": 98.591,
+  "text": "A print works the same way."
+ },
+ {
+  "i": 29,
+  "start": 98.751,
+  "end": 103.991,
+  "text": "Its outer shell, the walls plus the top and bottom layers, sits right where bending puts the most stress."
+ },
+ {
+  "i": 30,
+  "start": 104.151,
+  "end": 106.987,
+  "text": "Infill is like the thin middle strip of that I-beam."
+ },
+ {
+  "i": 31,
+  "start": 107.147,
+  "end": 110.812,
+  "text": "It holds the outer skins together, but it doesn't need to be thick to do that job."
+ },
+ {
+  "i": 32,
+  "start": 110.972,
+  "end": 112.743,
+  "text": "There's one more reason walls win."
+ },
+ {
+  "i": 33,
+  "start": 112.903,
+  "end": 118.664,
+  "text": "Each wall is one unbroken line that runs the whole way around the part, so it pulls in the same direction as the load."
+ },
+ {
+  "i": 34,
+  "start": 118.824,
+  "end": 122.671,
+  "text": "Infill lines zigzag at angles and keep crossing, so they can't do that."
+ },
+ {
+  "i": 35,
+  "start": 122.831,
+  "end": 124.391,
+  "text": "Twisting follows the same rule."
+ },
+ {
+  "i": 36,
+  "start": 124.551,
+  "end": 130.195,
+  "text": "A thick-walled tube resists twisting nearly as well as a solid rod with the same outside size, and it's a lot lighter."
+ },
+ {
+  "i": 37,
+  "start": 130.355,
+  "end": 133.925,
+  "text": "Take a rod and bore a hole down the middle that's half as wide as the rod."
+ },
+ {
+  "i": 38,
+  "start": 134.085,
+  "end": 139.025,
+  "text": "It keeps about ninety-four percent of its stiffness against twisting, and it loses a quarter of its weight."
+ },
+ {
+  "i": 39,
+  "start": 139.185,
+  "end": 140.898,
+  "text": "The middle just wasn't doing much."
+ },
+ {
+  "i": 40,
+  "start": 141.058,
+  "end": 143.632,
+  "text": "Prusa's own guide says the same thing about prints."
+ },
+ {
+  "i": 41,
+  "start": 143.792,
+  "end": 147.165,
+  "text": "Strength comes mostly from the number of perimeters, not from the infill."
+ },
+ {
+  "i": 42,
+  "start": 147.505,
+  "end": 149.225,
+  "text": "That doesn't make infill useless."
+ },
+ {
+  "i": 43,
+  "start": 149.385,
+  "end": 150.69,
+  "text": "It has its own jobs."
+ },
+ {
+  "i": 44,
+  "start": 150.85,
+  "end": 152.73,
+  "text": "First, it holds up the top layers."
+ },
+ {
+  "i": 45,
+  "start": 152.89,
+  "end": 158.873,
+  "text": "With too little infill, or too few top layers, the top surface sags between the lines and ends up lumpy."
+ },
+ {
+  "i": 46,
+  "start": 159.033,
+  "end": 160.285,
+  "text": "People call that pillowing."
+ },
+ {
+  "i": 47,
+  "start": 160.445,
+  "end": 167.111,
+  "text": "Second, it stops the walls from caving in when the part gets squeezed, like a foot you'll stand on or a part that gets clamped in a vise."
+ },
+ {
+  "i": 48,
+  "start": 167.271,
+  "end": 169.798,
+  "text": "And third, it backs up the walls around a screw hole."
+ },
+ {
+  "i": 49,
+  "start": 169.958,
+  "end": 172.952,
+  "text": "Take infill all the way to zero and you'll see why it's there."
+ },
+ {
+  "i": 50,
+  "start": 173.112,
+  "end": 178.461,
+  "text": "The top layers have nothing to sit on, so they droop into the hollow, and the walls can flex in when you squeeze them."
+ },
+ {
+  "i": 51,
+  "start": 178.621,
+  "end": 180.223,
+  "text": "A little infill fixes both."
+ },
+ {
+  "i": 52,
+  "start": 180.383,
+  "end": 182.578,
+  "text": "A lot of infill mostly adds weight."
+ },
+ {
+  "i": 53,
+  "start": 182.738,
+  "end": 187.844,
+  "text": "So think of infill as the scaffolding inside the part, while the outer shell carries most of the load."
+ },
+ {
+  "i": 54,
+  "start": 188.184,
+  "end": 190.623,
+  "text": "Your slicer offers a dozen infill patterns."
+ },
+ {
+  "i": 55,
+  "start": 190.783,
+  "end": 194.505,
+  "text": "Four of them cover most prints, plus whatever your slicer picks by default."
+ },
+ {
+  "i": 56,
+  "start": 194.665,
+  "end": 197.729,
+  "text": "Grid is two sets of straight lines crossing on every layer."
+ },
+ {
+  "i": 57,
+  "start": 197.889,
+  "end": 198.954,
+  "text": "It's quick and decent."
+ },
+ {
+  "i": 58,
+  "start": 199.114,
+  "end": 203.965,
+  "text": "But where the lines cross, filament builds up into little bumps, and the nozzle can knock into them."
+ },
+ {
+  "i": 59,
+  "start": 204.125,
+  "end": 205.654,
+  "text": "Gyroid is the wavy one."
+ },
+ {
+  "i": 60,
+  "start": 205.814,
+  "end": 210.016,
+  "text": "It's about as strong in every direction, and the nozzle never crosses itself on a layer."
+ },
+ {
+  "i": 61,
+  "start": 210.176,
+  "end": 214.737,
+  "text": "It's a great all-rounder for parts that need to work, though the curves can print a little slower."
+ },
+ {
+  "i": 62,
+  "start": 214.897,
+  "end": 219.161,
+  "text": "Cubic stacks tilted cubes through the part, so it holds up from all three directions too."
+ },
+ {
+  "i": 63,
+  "start": 219.321,
+  "end": 223.165,
+  "text": "Like grid, its lines cross, so gyroid is the smoother choice."
+ },
+ {
+  "i": 64,
+  "start": 223.325,
+  "end": 224.41,
+  "text": "Then there's lightning."
+ },
+ {
+  "i": 65,
+  "start": 224.57,
+  "end": 227.504,
+  "text": "It only grows branches where the top surface needs holding up."
+ },
+ {
+  "i": 66,
+  "start": 227.664,
+  "end": 232.203,
+  "text": "It prints really fast and uses almost no filament, but it adds almost no strength."
+ },
+ {
+  "i": 67,
+  "start": 232.363,
+  "end": 235.793,
+  "text": "It's great for a figure on a shelf, but it's the wrong choice for a hook."
+ },
+ {
+  "i": 68,
+  "start": 235.953,
+  "end": 237.156,
+  "text": "The pattern does matter."
+ },
+ {
+  "i": 69,
+  "start": 237.316,
+  "end": 242.983,
+  "text": "It usually matters less than how many walls you have, though, and the test coming up is the easiest way to see that for yourself."
+ },
+ {
+  "i": 70,
+  "start": 243.143,
+  "end": 244.905,
+  "text": "The result surprises a lot of people."
+ },
+ {
+  "i": 71,
+  "start": 245.245,
+  "end": 248.901,
+  "text": "Make a simple bar, about four inches long and half an inch square."
+ },
+ {
+  "i": 72,
+  "start": 249.061,
+  "end": 251.859,
+  "text": "In metric, that's about a hundred millimeters by twelve."
+ },
+ {
+  "i": 73,
+  "start": 252.019,
+  "end": 257.578,
+  "text": "Print it twice, in the same filament, both lying flat on the plate, with the same number of top and bottom layers."
+ },
+ {
+  "i": 74,
+  "start": 257.738,
+  "end": 259.129,
+  "text": "That last part matters."
+ },
+ {
+  "i": 75,
+  "start": 259.289,
+  "end": 266.721,
+  "text": "In this test, the top and bottom skins take a big share of the load, so if they're the same on both bars, the only thing you're comparing is walls against infill."
+ },
+ {
+  "i": 76,
+  "start": 266.881,
+  "end": 269.582,
+  "text": "Give Bar One two walls and fifty percent infill."
+ },
+ {
+  "i": 77,
+  "start": 269.742,
+  "end": 272.805,
+  "text": "Give Bar Two four walls and fifteen percent infill."
+ },
+ {
+  "i": 78,
+  "start": 272.965,
+  "end": 276.986,
+  "text": "Before you print, check what the slicer says about each bar's filament and time."
+ },
+ {
+  "i": 79,
+  "start": 277.146,
+  "end": 280.708,
+  "text": "On a bar this size, Bar Two should use about a fifth less filament."
+ },
+ {
+  "i": 80,
+  "start": 280.868,
+  "end": 281.757,
+  "text": "Now test them."
+ },
+ {
+  "i": 81,
+  "start": 281.917,
+  "end": 285.361,
+  "text": "Clamp one end to a sturdy table so the bar sticks out over the edge."
+ },
+ {
+  "i": 82,
+  "start": 285.521,
+  "end": 291.871,
+  "text": "Hang a five-gallon bucket from the free end, just a few inches above the floor, and pour water in a little at a time until the bar snaps."
+ },
+ {
+  "i": 83,
+  "start": 292.031,
+  "end": 296.466,
+  "text": "A bar this thick can hold more than you'd think, so a small bucket might run out first."
+ },
+ {
+  "i": 84,
+  "start": 296.626,
+  "end": 300.706,
+  "text": "Keep your feet out from under it, and do this away from your printer and any power cords."
+ },
+ {
+  "i": 85,
+  "start": 300.866,
+  "end": 305.47,
+  "text": "And wear safety glasses, because P-L-A can break with a sharp crack and throw bits around."
+ },
+ {
+  "i": 86,
+  "start": 305.63,
+  "end": 311.612,
+  "text": "P-E-T-G is more likely to bend than snap, so with that one, compare how much water it took to bend."
+ },
+ {
+  "i": 87,
+  "start": 311.772,
+  "end": 317.198,
+  "text": "In published break tests, the bar with more walls usually takes more load, even though it has less filament."
+ },
+ {
+  "i": 88,
+  "start": 317.358,
+  "end": 321.065,
+  "text": "Try it with your own filament and printer, because your numbers are the ones that count."
+ },
+ {
+  "i": 89,
+  "start": 321.405,
+  "end": 326.072,
+  "text": "There's one weakness wall and infill settings can't fix, and that's the bond between layers."
+ },
+ {
+  "i": 90,
+  "start": 326.232,
+  "end": 328.259,
+  "text": "A print is strongest along its layers."
+ },
+ {
+  "i": 91,
+  "start": 328.419,
+  "end": 331.345,
+  "text": "It's weakest when the force tries to pull one layer off the next."
+ },
+ {
+  "i": 92,
+  "start": 331.505,
+  "end": 338.251,
+  "text": "In CNC Kitchen's tests, test pieces printed standing up held only about half as much as the same pieces printed flat."
+ },
+ {
+  "i": 93,
+  "start": 338.411,
+  "end": 341.932,
+  "text": "That's a bigger difference than most wall or infill changes will ever make."
+ },
+ {
+  "i": 94,
+  "start": 342.092,
+  "end": 346.62,
+  "text": "Picture an L-shaped shelf bracket printed with one leg flat on the plate and the other pointing up."
+ },
+ {
+  "i": 95,
+  "start": 346.78,
+  "end": 350.285,
+  "text": "Put weight on the shelf and it can split right at the bend, along a layer line."
+ },
+ {
+  "i": 96,
+  "start": 350.445,
+  "end": 355.337,
+  "text": "Print the same bracket on its side, so every layer is a complete L, and it can take far more."
+ },
+ {
+  "i": 97,
+  "start": 355.497,
+  "end": 359.89,
+  "text": "Just go easy tightening screws in that one, because now the screw holes run along the layers."
+ },
+ {
+  "i": 98,
+  "start": 360.05,
+  "end": 364.092,
+  "text": "Printing a little hotter, with less cooling fan, also helps the layers fuse better."
+ },
+ {
+  "i": 99,
+  "start": 364.252,
+  "end": 365.606,
+  "text": "So does dry filament."
+ },
+ {
+  "i": 100,
+  "start": 365.766,
+  "end": 369.998,
+  "text": "Wet filament bubbles as it melts, and those bubbles leave weak spots between the layers."
+ },
+ {
+  "i": 101,
+  "start": 370.158,
+  "end": 373.552,
+  "text": "But before you change any setting, look at how the part sits on the plate."
+ },
+ {
+  "i": 102,
+  "start": 373.712,
+  "end": 376.66,
+  "text": "Turn it so the load runs along the layers, not across them."
+ },
+ {
+  "i": 103,
+  "start": 376.82,
+  "end": 380.112,
+  "text": "Orientation comes first, then walls, then infill."
+ },
+ {
+  "i": 104,
+  "start": 380.452,
+  "end": 382.984,
+  "text": "Here's a good starting point for parts that have to hold up."
+ },
+ {
+  "i": 105,
+  "start": 383.144,
+  "end": 384.792,
+  "text": "Use three or four walls."
+ },
+ {
+  "i": 106,
+  "start": 384.952,
+  "end": 388.352,
+  "text": "In Bambu Studio and Orca, that's Wall loops, under Strength."
+ },
+ {
+  "i": 107,
+  "start": 388.512,
+  "end": 392.544,
+  "text": "PrusaSlicer calls it Perimeters, and Cura calls it Wall Line Count."
+ },
+ {
+  "i": 108,
+  "start": 392.704,
+  "end": 395.184,
+  "text": "What really counts is how thick the walls end up."
+ },
+ {
+  "i": 109,
+  "start": 395.344,
+  "end": 402.961,
+  "text": "That's the number of walls times the width of each line, so most slicers also let you print the wall lines a little wider than the nozzle, and that helps too."
+ },
+ {
+  "i": 110,
+  "start": 403.121,
+  "end": 407.152,
+  "text": "Set infill to fifteen to twenty-five percent, in gyroid or cubic."
+ },
+ {
+  "i": 111,
+  "start": 407.312,
+  "end": 410.78,
+  "text": "Add a top and bottom layer or two beyond the default, so the skin is thicker."
+ },
+ {
+  "i": 112,
+  "start": 410.94,
+  "end": 417.367,
+  "text": "Around screw holes or heat-set inserts, extra walls help the most, because that's where screws and inserts grip."
+ },
+ {
+  "i": 113,
+  "start": 417.527,
+  "end": 419.27,
+  "text": "Extra walls do add print time."
+ },
+ {
+  "i": 114,
+  "start": 419.43,
+  "end": 425.129,
+  "text": "On bigger, chunkier parts, going from two walls to four usually costs less time than doubling the infill."
+ },
+ {
+  "i": 115,
+  "start": 425.289,
+  "end": 428.663,
+  "text": "On thin parts it can cost a bit more, but it still buys you more strength."
+ },
+ {
+  "i": 116,
+  "start": 428.823,
+  "end": 433.841,
+  "text": "And your results will change with the filament, so a P-L-A test won't match P-E-T-G."
+ },
+ {
+  "i": 117,
+  "start": 434.181,
+  "end": 436.292,
+  "text": "So when does high infill make sense?"
+ },
+ {
+  "i": 118,
+  "start": 436.742,
+  "end": 438.907,
+  "text": "When the part gets crushed rather than bent."
+ },
+ {
+  "i": 119,
+  "start": 439.067,
+  "end": 442.221,
+  "text": "Think the feet under a heavy shelf, or a block you'll hit with a hammer."
+ },
+ {
+  "i": 120,
+  "start": 442.381,
+  "end": 448.922,
+  "text": "It also makes sense when you want the weight, like a counterweight or a paperweight, or for a part you'll drill or sand after printing."
+ },
+ {
+  "i": 121,
+  "start": 449.082,
+  "end": 453.388,
+  "text": "And on tiny parts it barely matters, because a small part is almost all walls anyway."
+ },
+ {
+  "i": 122,
+  "start": 453.548,
+  "end": 458.349,
+  "text": "Four walls on each side of a thin clip can leave almost no room inside for infill at all."
+ },
+ {
+  "i": 123,
+  "start": 458.509,
+  "end": 459.712,
+  "text": "You can check that yourself."
+ },
+ {
+  "i": 124,
+  "start": 459.872,
+  "end": 463.177,
+  "text": "Most slicers have a preview that colors each kind of line differently."
+ },
+ {
+  "i": 125,
+  "start": 463.337,
+  "end": 467.505,
+  "text": "Slice a small part, scrub through the layers, and see how little infill there really is."
+ },
+ {
+  "i": 126,
+  "start": 467.665,
+  "end": 472.824,
+  "text": "For everything else, think about orientation first, then walls, and only then infill."
+ },
+ {
+  "i": 127,
+  "start": 472.984,
+  "end": 480.244,
+  "text": "Cranking infill to eighty percent mostly buys you a longer print and an emptier spool, for a lot less strength than the same filament spent on walls."
+ },
+ {
+  "i": 128,
+  "start": 480.584,
+  "end": 483.028,
+  "text": "Next time a part cracks, look at where it broke."
+ },
+ {
+  "i": 129,
+  "start": 483.188,
+  "end": 485.722,
+  "text": "If it split along a layer line, turn the part."
+ },
+ {
+  "i": 130,
+  "start": 485.882,
+  "end": 489.214,
+  "text": "If not, add a couple of walls before you touch the infill slider."
+ },
+ {
+  "i": 131,
+  "start": 489.374,
+  "end": 491.805,
+  "text": "What's your go-to wall count for functional prints?"
+ },
+ {
+  "i": 132,
+  "start": 491.965,
+  "end": 492.995,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 133,
+  "start": 493.155,
+  "end": 496.463,
+  "text": "And subscribe for more of the simple science behind the stuff we print."
+ }
+]

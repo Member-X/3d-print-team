@@ -1,0 +1,495 @@
+1
+00:00:00,000 --> 00:00:02,431
+You just printed a perfect TPU phone case.
+
+2
+00:00:02,591 --> 00:00:05,357
+It's soft, it bends, it fits like a glove.
+
+3
+00:00:05,517 --> 00:00:09,190
+Then you try to pull it off the plate, and it doesn't pop free like P-L-A would.
+
+4
+00:00:09,350 --> 00:00:15,882
+It stretches, it holds on, and when it finally lets go, there's a shiny scar in your build plate where a piece of the coating used to be.
+
+5
+00:00:16,042 --> 00:00:18,767
+TPU is one of the most fun filaments you can print.
+
+6
+00:00:18,927 --> 00:00:21,361
+It's also one of the easiest ways to wreck a plate.
+
+7
+00:00:21,701 --> 00:00:32,719
+In this video we'll go through why TPU behaves so differently, how the number on the spool changes everything, which plates TPU is safe on and which ones it can ruin, and the simple release layer that protects your plate.
+
+8
+00:00:32,879 --> 00:00:40,536
+Then we'll cover the bed and printer settings that keep it from jamming, including a few notes for Snapmaker owners, and the right way to get a finished print off without tearing anything.
+
+9
+00:00:40,696 --> 00:00:44,362
+And if something's already stuck, you'll see what to do before you make it worse.
+
+10
+00:00:44,812 --> 00:00:46,259
+Keep one question in mind.
+
+11
+00:00:46,419 --> 00:00:50,715
+The things that make TPU so useful are exactly what make it dangerous for your plate.
+
+12
+00:00:50,875 --> 00:00:51,676
+Why is that?
+
+13
+00:00:51,836 --> 00:00:53,189
+We'll come back to it at the end.
+
+14
+00:00:53,529 --> 00:00:55,568
+TPU is a flexible filament.
+
+15
+00:00:55,728 --> 00:00:59,978
+It sticks to itself really well, so layers bond strongly and parts come out tough.
+
+16
+00:01:00,138 --> 00:01:04,263
+It also barely warps, so it rarely lifts at the corners the way A-B-S can.
+
+17
+00:01:04,423 --> 00:01:06,302
+But it grips your build plate hard too.
+
+18
+00:01:06,462 --> 00:01:07,761
+And here's where it gets tricky.
+
+19
+00:01:07,921 --> 00:01:11,778
+With P-L-A, you flex a spring steel sheet and the stiff print pops free.
+
+20
+00:01:11,938 --> 00:01:14,457
+TPU mostly just bends along with the sheet.
+
+21
+00:01:14,617 --> 00:01:20,099
+There's often no snap, so the usual trick doesn't work, and people end up pulling harder and harder.
+
+22
+00:01:20,439 --> 00:01:24,204
+Not all TPU is the same, and the number on the spool changes the rules.
+
+23
+00:01:24,364 --> 00:01:29,128
+That number is the hardness on the Shore scale, and on the A scale, lower means softer.
+
+24
+00:01:29,288 --> 00:01:34,861
+Ninety-five A is the firm, easy one, about as firm as a phone case, and it's where most people start.
+
+25
+00:01:35,021 --> 00:01:39,770
+Ninety A and eighty-five A are softer and more rubbery, and they're much harder to feed.
+
+26
+00:01:39,930 --> 00:01:48,772
+In fact, Bambu lists its eighty-five A as not compatible with its A series printers, so on an A1, ninety A is as soft as Bambu's own TPU goes.
+
+27
+00:01:48,932 --> 00:01:53,507
+Seventy-five A is softer still, closer to the rubbery feel of a running shoe sole.
+
+28
+00:01:53,667 --> 00:01:59,365
+Bambu's TPU seventy-five A doesn't even come in the usual one point seven five millimeter size.
+
+29
+00:01:59,525 --> 00:02:09,190
+It's a thicker two point eight five millimeter filament that only runs on Bambu's H-3-C with a dedicated hot end, so it isn't something you can load into an A1 or a P2S.
+
+30
+00:02:09,350 --> 00:02:12,377
+At the other end, there's Bambu's TPU for A-M-S.
+
+31
+00:02:12,537 --> 00:02:14,837
+It's rated sixty-eight on the Shore D scale.
+
+32
+00:02:14,997 --> 00:02:23,438
+The D scale is a different ruler made for harder materials, and ninety-five A is only about forty-five D, so sixty-eight D is a lot stiffer than anything else here.
+
+33
+00:02:23,598 --> 00:02:30,001
+As a rule, the softer the TPU, the slower you print, and the shorter the path from the extruder to the nozzle needs to be.
+
+34
+00:02:30,341 --> 00:02:31,873
+So let's go plate by plate.
+
+35
+00:02:32,033 --> 00:02:34,279
+Smooth P-E-I is the risky one.
+
+36
+00:02:34,439 --> 00:02:42,958
+Prusa says soft TPU can stick to it so strongly that it damages the sheet when you pull it off, and it says to use a separating layer on smooth and satin sheets.
+
+37
+00:02:43,118 --> 00:02:47,698
+Textured P-E-I is the usual pick, and it's the plate that comes with the P2S.
+
+38
+00:02:47,858 --> 00:02:52,480
+Those little bumps mean less surface for the TPU to grab, so it usually releases more easily.
+
+39
+00:02:52,640 --> 00:02:54,858
+It's safer, though, not bulletproof.
+
+40
+00:02:55,018 --> 00:02:59,873
+Hackaday covered tests where TPU welded itself to a textured plate when the glue was skipped.
+
+41
+00:03:00,033 --> 00:03:02,693
+Bambu's Cool Plate SuperTack is a hard no.
+
+42
+00:03:02,853 --> 00:03:09,786
+The plate's own page says printing TPU on it will damage it, so even if you see SuperTack listed somewhere else, trust the plate's own warning.
+
+43
+00:03:09,946 --> 00:03:12,744
+And if you're on glass, never print TPU on it bare.
+
+44
+00:03:12,904 --> 00:03:17,967
+It can grab so hard it pulls little chips out of the glass, so always put glue down first.
+
+45
+00:03:18,127 --> 00:03:21,933
+Whatever plate you have, check its maker's chart before your first TPU print.
+
+46
+00:03:22,273 --> 00:03:24,436
+The simplest plate protector is a glue stick.
+
+47
+00:03:24,596 --> 00:03:28,567
+A thin, even layer gives the TPU something to stick to that isn't your plate.
+
+48
+00:03:28,727 --> 00:03:33,754
+When it's time to remove the print, the part lets go at the glue layer instead of tearing the coating underneath.
+
+49
+00:03:33,914 --> 00:03:42,269
+Prusa recommends exactly this on smooth and satin sheets, and Bambu lists glue on the spec sheets for its own TPUs, even the firmer ninety-five A.
+
+50
+00:03:42,429 --> 00:03:49,532
+On textured plates, plenty of people skip it, but since TPU can still weld itself to textured, a thin swipe of glue is cheap insurance.
+
+51
+00:03:49,692 --> 00:03:50,531
+Keep it thin.
+
+52
+00:03:50,691 --> 00:03:53,304
+Big wet streaks leave lumps on the bottom of your part.
+
+53
+00:03:53,464 --> 00:03:58,854
+And because glue stick is water-washable, cleanup afterward is just warm water and a little dish soap.
+
+54
+00:03:59,304 --> 00:04:00,975
+Now, the glue protects the plate.
+
+55
+00:04:01,135 --> 00:04:03,647
+The next part is getting TPU to print at all.
+
+56
+00:04:03,987 --> 00:04:05,756
+TPU doesn't want a hot bed.
+
+57
+00:04:05,916 --> 00:04:16,661
+Bambu's TPU spool sheets, including the ninety-five A H-F, the ninety A and the eighty-five A, list about eighty-six to ninety-five Fahrenheit, that's thirty to thirty-five Celsius, with glue.
+
+58
+00:04:16,821 --> 00:04:23,076
+Bambu's plate chart goes a little warmer for TPU, up to about a hundred and thirteen Fahrenheit, that's forty-five Celsius.
+
+59
+00:04:23,236 --> 00:04:26,893
+A hotter bed makes the bond even stronger and can make the bottom layers squishy.
+
+60
+00:04:27,053 --> 00:04:32,820
+And don't mash the first layer down hard like you would with P-L-A, because extra squish just means extra grip.
+
+61
+00:04:32,980 --> 00:04:37,353
+Always start from your filament maker's numbers, since different TPUs vary a lot.
+
+62
+00:04:37,513 --> 00:04:49,593
+If your bed ever runs above that hundred and thirteen Fahrenheit on an enclosed printer like the P2S, Bambu says to open the door or lift the top glass, especially in a warm room, because trapped heat can soften TPU before it reaches the nozzle.
+
+63
+00:04:49,753 --> 00:04:53,042
+And because TPU doesn't warp much, you usually don't need a brim.
+
+64
+00:04:53,492 --> 00:04:57,154
+Coming up, the mistake that jams more TPU prints than anything else.
+
+65
+00:04:57,314 --> 00:04:58,533
+It isn't the plate at all.
+
+66
+00:04:58,873 --> 00:05:01,122
+Soft filament behaves like a wet noodle.
+
+67
+00:05:01,282 --> 00:05:04,218
+Push it too hard and it buckles before it ever reaches the nozzle.
+
+68
+00:05:04,378 --> 00:05:13,805
+That's why softer TPU likes slow print speeds, and why printers with the extruder right above the hot end, called direct drive, handle it much better than ones that push filament down a long tube.
+
+69
+00:05:13,965 --> 00:05:18,804
+The high-flow grades, the ones marked H-F, are built to print faster, but still start slow.
+
+70
+00:05:18,964 --> 00:05:24,577
+On a Bambu, feed TPU from the external spool holder unless the spool says it's made for the A-M-S.
+
+71
+00:05:24,737 --> 00:05:29,529
+Bambu says even its ninety-five A is too soft for the A-M-S and the A-M-S lite.
+
+72
+00:05:29,689 --> 00:05:36,032
+The newer A-M-S H-T can take its eighty-five A and ninety A, but only if you follow Bambu's feeding steps exactly.
+
+73
+00:05:36,192 --> 00:05:37,817
+Skip the point two nozzle too.
+
+74
+00:05:37,977 --> 00:05:41,272
+Bambu's own chart says the clog risk is extremely high.
+
+75
+00:05:41,432 --> 00:05:46,668
+Keep retractions short or off, since pulling soft filament back and forth is another way to jam it.
+
+76
+00:05:46,828 --> 00:05:48,890
+And dry your TPU before printing.
+
+77
+00:05:49,050 --> 00:05:53,560
+Bambu says seventy Celsius, that's a hundred and fifty-eight Fahrenheit, for eight hours.
+
+78
+00:05:53,720 --> 00:05:55,888
+Wet TPU strings and bubbles.
+
+79
+00:05:56,228 --> 00:06:00,081
+If you're on a Snapmaker U1, the same rules apply, with a few specifics.
+
+80
+00:06:00,241 --> 00:06:09,901
+For the U1, Snapmaker offers two TPUs of its own, a ninety-five A H-F and a ninety A, and Snapmaker Orca has profiles tuned for both, so start with those.
+
+81
+00:06:10,061 --> 00:06:13,532
+Anything softer than ninety A is outside what Snapmaker tests.
+
+82
+00:06:13,692 --> 00:06:15,709
+Snapmaker is blunt about loading.
+
+83
+00:06:15,869 --> 00:06:19,262
+Load TPU by hand, and don't use the automatic feeder.
+
+84
+00:06:19,422 --> 00:06:25,670
+It also says to skip the point two nozzle for both of its TPUs, and to keep the spool dry and sealed for the whole print.
+
+85
+00:06:25,830 --> 00:06:33,445
+Its own drying guidance is about six hours at roughly a hundred and fifty to a hundred and sixty Fahrenheit, that's about sixty-five to seventy Celsius.
+
+86
+00:06:33,605 --> 00:06:42,538
+The U1 prints on flexible steel plates with a P-E-I surface, and Snapmaker lists both of its TPUs as fine on them, so everything about plates in this video applies there too.
+
+87
+00:06:42,698 --> 00:06:49,485
+And when a TPU part is hard to remove, Snapmaker suggests spraying a little alcohol right where the part meets the plate while you peel.
+
+88
+00:06:49,825 --> 00:06:52,040
+Now for the moment that ruins most plates.
+
+89
+00:06:52,200 --> 00:06:53,533
+First, wait.
+
+90
+00:06:53,693 --> 00:06:57,817
+Let the plate and the part cool all the way down to room temperature before you try anything.
+
+91
+00:06:57,977 --> 00:07:02,399
+On a textured sheet, Prusa says TPU usually lets go by itself once it's cool.
+
+92
+00:07:02,559 --> 00:07:06,753
+Just don't throw the sheet in the freezer to speed things up, because Prusa says never to do that.
+
+93
+00:07:06,913 --> 00:07:09,479
+Then take the plate off the printer and set it on the bench.
+
+94
+00:07:09,639 --> 00:07:16,541
+Instead of yanking straight up, find a corner and peel slowly, low and close to the plate, rolling the print back on itself like a sticker.
+
+95
+00:07:16,701 --> 00:07:20,679
+That spreads the force out, instead of putting it all on one tiny spot of coating.
+
+96
+00:07:20,839 --> 00:07:26,597
+If a corner won't start, slide a plastic scraper just under the edge, gently, and never dig in with a metal blade.
+
+97
+00:07:26,757 --> 00:07:30,183
+And if you feel the coating start to lift with the print, stop right there.
+
+98
+00:07:30,343 --> 00:07:33,451
+Pulling harder is how a small problem turns into a torn plate.
+
+99
+00:07:33,791 --> 00:07:35,640
+So what if it's already welded on?
+
+100
+00:07:35,800 --> 00:07:36,604
+Don't keep pulling.
+
+101
+00:07:36,764 --> 00:07:44,690
+Prusa's trick is to heat the bed back up to printing temperature for a few minutes, then let it cool all the way down again, and a stubborn part often lets go on its own.
+
+102
+00:07:44,850 --> 00:07:48,777
+A little isopropyl alcohol wicked in under a lifted edge helps too.
+
+103
+00:07:48,937 --> 00:07:58,092
+If you printed on glue, glue stick washes off with warm water, so a little time under the warm tap with a drop of dish soap can soften the glue layer, and the part should peel more easily.
+
+104
+00:07:58,252 --> 00:08:01,779
+Just don't leave the plate sitting in water, since some sheets aren't waterproof.
+
+105
+00:08:01,939 --> 00:08:04,322
+Afterward, check the plate under a bright light.
+
+106
+00:08:04,482 --> 00:08:08,274
+If a patch of coating came off, prints may not stick well over that spot anymore.
+
+107
+00:08:08,434 --> 00:08:10,952
+On a double-sided plate, you can flip to the other side.
+
+108
+00:08:11,112 --> 00:08:13,849
+If not, a new plate may be the only real fix.
+
+109
+00:08:14,189 --> 00:08:15,217
+Here's the short version.
+
+110
+00:08:15,377 --> 00:08:21,399
+Know your hardness, and on a Bambu, feed TPU from outside the A-M-S unless the spool says it's made for it.
+
+111
+00:08:21,559 --> 00:08:28,503
+Print on textured P-E-I with a thin swipe of glue, or always glue on smooth, satin and glass, and never on SuperTack.
+
+112
+00:08:28,663 --> 00:08:30,821
+Keep the bed cool and the first layer gentle.
+
+113
+00:08:30,981 --> 00:08:34,105
+Print slow, skip the point two nozzle, and dry the spool.
+
+114
+00:08:34,265 --> 00:08:37,708
+When it's done, wait for the plate to cool, then peel low and slow.
+
+115
+00:08:38,048 --> 00:08:39,805
+So, back to the question from the start.
+
+116
+00:08:39,965 --> 00:08:43,220
+Why are the best things about TPU so dangerous for your plate?
+
+117
+00:08:43,380 --> 00:08:45,416
+Because TPU grips and stretches.
+
+118
+00:08:45,576 --> 00:08:49,328
+That grip is what makes layers bond so well and parts so tough.
+
+119
+00:08:49,488 --> 00:08:52,331
+And the stretch is why it doesn't pop off when you flex the sheet.
+
+120
+00:08:52,491 --> 00:08:56,934
+It holds on and pulls, and the weakest thing in that tug-of-war is your plate's coating.
+
+121
+00:08:57,094 --> 00:09:02,060
+Give it the right surface and a little glue, and you get all of the good parts and a lot fewer scars.
+
+122
+00:09:02,400 --> 00:09:06,299
+Next time you print something squishy, think about the plate before you hit print.
+
+123
+00:09:06,459 --> 00:09:08,715
+What's the coolest thing you've made with TPU?
+
+124
+00:09:08,875 --> 00:09:13,083
+Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.

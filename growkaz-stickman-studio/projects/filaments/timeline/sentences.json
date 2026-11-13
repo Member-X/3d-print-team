@@ -1,0 +1,302 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.033,
+  "text": "You print a perfect part and leave it on your car's dashboard one summer afternoon."
+ },
+ {
+  "i": 1,
+  "start": 4.213,
+  "end": 6.222,
+  "text": "When you come back, it's bent like a banana."
+ },
+ {
+  "i": 2,
+  "start": 6.402,
+  "end": 8.429,
+  "text": "The printer was fine, and so was the file."
+ },
+ {
+  "i": 3,
+  "start": 8.609,
+  "end": 10.133,
+  "text": "You just picked the wrong plastic."
+ },
+ {
+  "i": 4,
+  "start": 10.763,
+  "end": 15.375,
+  "text": "Your printer can only be as good as the filament you feed it, and every filament gives something up."
+ },
+ {
+  "i": 5,
+  "start": 15.555,
+  "end": 17.175,
+  "text": "Some are strong but fussy to print."
+ },
+ {
+  "i": 6,
+  "start": 17.355,
+  "end": 19.199,
+  "text": "Others are easy but can't take much heat."
+ },
+ {
+  "i": 7,
+  "start": 19.379,
+  "end": 23.777,
+  "text": "Let's go through seven of the most common ones, what each is good at, and what it's quietly bad at."
+ },
+ {
+  "i": 8,
+  "start": 23.957,
+  "end": 26.812,
+  "text": "Then I'll tell you the mistake a lot of people make when they choose."
+ },
+ {
+  "i": 9,
+  "start": 27.442,
+  "end": 28.973,
+  "text": "Most people start with PLA."
+ },
+ {
+  "i": 10,
+  "start": 29.153,
+  "end": 34.637,
+  "text": "It's made from plants like corn or sugarcane, prints at low temperatures, barely warps, and holds crisp detail."
+ },
+ {
+  "i": 11,
+  "start": 34.817,
+  "end": 36.027,
+  "text": "Heat is its weak spot."
+ },
+ {
+  "i": 12,
+  "start": 36.207,
+  "end": 43.695,
+  "text": "PLA starts to soften around a hundred and forty Fahrenheit, about sixty degrees Celsius, and a closed car can get that hot on a summer day."
+ },
+ {
+  "i": 13,
+  "start": 43.875,
+  "end": 48.3,
+  "text": "Use it for figurines, prototypes, décor and cosplay, and keep it away from anywhere hot."
+ },
+ {
+  "i": 14,
+  "start": 48.93,
+  "end": 51.933,
+  "text": "PETG is a cousin of the plastic in water bottles."
+ },
+ {
+  "i": 15,
+  "start": 52.113,
+  "end": 56.944,
+  "text": "It's tougher than PLA, bends a little before it breaks, doesn't mind water, and handles more heat."
+ },
+ {
+  "i": 16,
+  "start": 57.124,
+  "end": 58.906,
+  "text": "It does string like melted cheese, though."
+ },
+ {
+  "i": 17,
+  "start": 59.086,
+  "end": 63.537,
+  "text": "And on some print beds it sticks so well that it can tear off a piece of the surface when you remove it."
+ },
+ {
+  "i": 18,
+  "start": 63.717,
+  "end": 68.453,
+  "text": "Reach for it when you need brackets, planters, containers, or anything that's going to get knocked around."
+ },
+ {
+  "i": 19,
+  "start": 69.083,
+  "end": 72.176,
+  "text": "ABS comes from the same plastic family as LEGO bricks."
+ },
+ {
+  "i": 20,
+  "start": 72.356,
+  "end": 77.718,
+  "text": "It's tough and handles real heat, up to around two hundred and twelve Fahrenheit, or a hundred degrees Celsius."
+ },
+ {
+  "i": 21,
+  "start": 77.898,
+  "end": 79.495,
+  "text": "The trouble starts while it cools."
+ },
+ {
+  "i": 22,
+  "start": 79.675,
+  "end": 85.973,
+  "text": "It shrinks, so the corners curl up off the bed, and it gives off fumes while it prints, so you'll want an enclosure and good ventilation."
+ },
+ {
+  "i": 23,
+  "start": 86.153,
+  "end": 90.033,
+  "text": "People use it for car interior parts, tool housings and electronics cases."
+ },
+ {
+  "i": 24,
+  "start": 90.663,
+  "end": 93.272,
+  "text": "ASA is basically ABS made for the outdoors."
+ },
+ {
+  "i": 25,
+  "start": 93.452,
+  "end": 99.303,
+  "text": "It warps and smells about the same, but sunlight doesn't break it down, so it won't fade and crack after a summer outside."
+ },
+ {
+  "i": 26,
+  "start": 99.483,
+  "end": 103.296,
+  "text": "That makes it a good pick for garden fixtures, mailbox parts and car trim."
+ },
+ {
+  "i": 27,
+  "start": 103.926,
+  "end": 105.433,
+  "text": "TPU is the rubbery one."
+ },
+ {
+  "i": 28,
+  "start": 105.613,
+  "end": 108.217,
+  "text": "You can squish it and stretch it, and it springs right back."
+ },
+ {
+  "i": 29,
+  "start": 108.397,
+  "end": 115.658,
+  "text": "You have to print it slowly, and in some printers the soft strand buckles on its way to the nozzle, kind of like trying to push a wet noodle through a straw."
+ },
+ {
+  "i": 30,
+  "start": 115.838,
+  "end": 119.556,
+  "text": "It's what you'd use for phone cases, gaskets, bumpers, and even little tires."
+ },
+ {
+  "i": 31,
+  "start": 120.186,
+  "end": 121.526,
+  "text": "Nylon is a workhorse."
+ },
+ {
+  "i": 32,
+  "start": 121.706,
+  "end": 124.316,
+  "text": "It's very tough and slippery, and it stands up to wear."
+ },
+ {
+  "i": 33,
+  "start": 124.496,
+  "end": 127.679,
+  "text": "Its weak spot is a strange one: it pulls water out of the air."
+ },
+ {
+  "i": 34,
+  "start": 127.859,
+  "end": 132.944,
+  "text": "Print from a damp spool and you'll hear it pop and hiss, and the part comes out weak, so dry it before you print."
+ },
+ {
+  "i": 35,
+  "start": 133.124,
+  "end": 135.734,
+  "text": "It's a great fit for gears, hinges, clips and tools."
+ },
+ {
+  "i": 36,
+  "start": 136.364,
+  "end": 138.058,
+  "text": "Last up, carbon fiber blends."
+ },
+ {
+  "i": 37,
+  "start": 138.238,
+  "end": 143.952,
+  "text": "These are regular plastics with tiny chopped fibers mixed in, which makes them stiff and light, with a nice matte finish."
+ },
+ {
+  "i": 38,
+  "start": 144.132,
+  "end": 145.638,
+  "text": "Those fibers are abrasive, though."
+ },
+ {
+  "i": 39,
+  "start": 145.818,
+  "end": 149.591,
+  "text": "Over time they wear down a standard brass nozzle, so you'll need a hardened one."
+ },
+ {
+  "i": 40,
+  "start": 149.771,
+  "end": 152.457,
+  "text": "You'll see them in drone frames, jigs and stiff brackets."
+ },
+ {
+  "i": 41,
+  "start": 153.087,
+  "end": 154.303,
+  "text": "So which one's the best?"
+ },
+ {
+  "i": 42,
+  "start": 154.483,
+  "end": 157.67,
+  "text": "A lot of people go looking for the strongest filament they can find."
+ },
+ {
+  "i": 43,
+  "start": 157.85,
+  "end": 164.83,
+  "text": "But a really strong part can still fail in a hot car if it's the wrong plastic, and the toughest filament won't help you if your printer can't print it."
+ },
+ {
+  "i": 44,
+  "start": 165.01,
+  "end": 170.632,
+  "text": "A better way to pick is to look at each filament's weak spot, and choose one where that weakness won't matter for your part."
+ },
+ {
+  "i": 45,
+  "start": 171.262,
+  "end": 174.586,
+  "text": "Next time you start a print, think about where the part is going to live."
+ },
+ {
+  "i": 46,
+  "start": 174.766,
+  "end": 176.99,
+  "text": "Will it sit in the sun, get wet, or take a beating?"
+ },
+ {
+  "i": 47,
+  "start": 177.17,
+  "end": 178.931,
+  "text": "That tells you which filament to grab."
+ },
+ {
+  "i": 48,
+  "start": 179.111,
+  "end": 181.944,
+  "text": "Has a filament ever saved a print for you, or ruined one?"
+ },
+ {
+  "i": 49,
+  "start": 182.124,
+  "end": 186.468,
+  "text": "Tell me in the comments, and subscribe if you want more of the science behind the stuff we make."
+ }
+]

@@ -1,0 +1,286 @@
+{
+ "title": "Can Your Printer Handle ASA and ABS Short",
+ "duration": 48.004,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.244,
+   "line": "Check your printer before you buy ASA or ABS.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 3.244,
+   "end": 5.272,
+   "line": "It can save you from a wasted spool.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 5.272,
+   "end": 9.971,
+   "line": "ABS and ASA shrink as they cool, so corners curl.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 9.971,
+   "end": 12.764,
+   "line": "An enclosure keeps the air warm, which helps with that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 12.764,
+   "end": 19.077,
+   "line": "They also release potentially harmful emissions, so good ventilation matters, ideally with exhaust to the outdoors.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 19.077,
+   "end": 23.344,
+   "line": "But an enclosure alone isn't enough, and some open printers shouldn't be enclosed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 23.344,
+   "end": 29.73,
+   "line": "So look up your printer maker's guidance for ABS and ASA, including supported filaments and nozzle and bed limits.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 29.73,
+   "end": 33.163,
+   "line": "Some nylons print in the open, so check your exact filament too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 33.163,
+   "end": 35.879,
+   "line": "PLA and PETG don't need an enclosure.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 35.879,
+   "end": 39.324,
+   "line": "If you're new, start with those two and learn your printer first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 39.324,
+   "end": 41.944,
+   "line": "Good ventilation is worth having whatever you print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 41.944,
+   "end": 45.644,
+   "line": "The full video goes through how hard each common filament is to print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 45.644,
+   "end": 48.004,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 23.344,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 23.344,
+   "end": 48.004,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

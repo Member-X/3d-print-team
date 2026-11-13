@@ -1,0 +1,1010 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 1.431,
+  "text": "PLA for everything?"
+ },
+ {
+  "i": 1,
+  "start": 1.611,
+  "end": 3.22,
+  "text": "Not if it lives in a parked car."
+ },
+ {
+  "i": 2,
+  "start": 3.4,
+  "end": 7.561,
+  "text": "A PLA phone mount left in the sun can droop like a candle before you get back."
+ },
+ {
+  "i": 3,
+  "start": 7.741,
+  "end": 8.757,
+  "text": "The print was fine."
+ },
+ {
+  "i": 4,
+  "start": 8.937,
+  "end": 10.585,
+  "text": "The filament didn't match the job."
+ },
+ {
+  "i": 5,
+  "start": 11.465,
+  "end": 15.756,
+  "text": "So let's choose the other way around, starting with the job and working back to the filament."
+ },
+ {
+  "i": 6,
+  "start": 15.936,
+  "end": 18.9,
+  "text": "Almost every filament question comes down to five things."
+ },
+ {
+  "i": 7,
+  "start": 19.08,
+  "end": 20.524,
+  "text": "How hot will the part get?"
+ },
+ {
+  "i": 8,
+  "start": 20.704,
+  "end": 21.721,
+  "text": "Does it need to bend?"
+ },
+ {
+  "i": 9,
+  "start": 21.901,
+  "end": 23.011,
+  "text": "Will it live outside?"
+ },
+ {
+  "i": 10,
+  "start": 23.191,
+  "end": 24.492,
+  "text": "How hard is it to print?"
+ },
+ {
+  "i": 11,
+  "start": 24.672,
+  "end": 25.86,
+  "text": "And does food touch it?"
+ },
+ {
+  "i": 12,
+  "start": 26.04,
+  "end": 28.424,
+  "text": "Answer those, and the pick mostly makes itself."
+ },
+ {
+  "i": 13,
+  "start": 28.604,
+  "end": 31.413,
+  "text": "We'll go through the common jobs one at a time and give each a pick."
+ },
+ {
+  "i": 14,
+  "start": 31.593,
+  "end": 35.621,
+  "text": "At the end, I'll tell you the two spools I'd keep on the shelf if that was all I could have."
+ },
+ {
+  "i": 15,
+  "start": 36.501,
+  "end": 37.426,
+  "text": "One note first."
+ },
+ {
+  "i": 16,
+  "start": 37.606,
+  "end": 44.443,
+  "text": "Heat numbers vary from brand to brand and test to test, so I'll give rough ranges, and the data sheet for your spool has the details."
+ },
+ {
+  "i": 17,
+  "start": 44.623,
+  "end": 48.608,
+  "text": "If the part carries a load, also think about how heavy it is and for how long."
+ },
+ {
+  "i": 18,
+  "start": 48.788,
+  "end": 50.491,
+  "text": "Let's start with the easy default."
+ },
+ {
+  "i": 19,
+  "start": 50.671,
+  "end": 55.593,
+  "text": "For figurines, desk toys, prototypes, cosplay and display pieces, PLA is the pick."
+ },
+ {
+  "i": 20,
+  "start": 55.773,
+  "end": 61.112,
+  "text": "It's made from plants like corn and sugarcane, it prints at low temperatures, and it barely warps."
+ },
+ {
+  "i": 21,
+  "start": 61.292,
+  "end": 65.623,
+  "text": "That makes it the friendliest filament for a new printer, and it holds fine detail well."
+ },
+ {
+  "i": 22,
+  "start": 65.803,
+  "end": 68.957,
+  "text": "PLA also tends to be one of the cheapest spools you can buy."
+ },
+ {
+  "i": 23,
+  "start": 69.137,
+  "end": 70.475,
+  "text": "The catch is heat."
+ },
+ {
+  "i": 24,
+  "start": 70.655,
+  "end": 75.488,
+  "text": "PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius."
+ },
+ {
+  "i": 25,
+  "start": 75.668,
+  "end": 78.655,
+  "text": "A closed car or a sunny windowsill can get there in summer."
+ },
+ {
+  "i": 26,
+  "start": 78.835,
+  "end": 82.686,
+  "text": "If the part is staying on a shelf or a desk, PLA is hard to beat."
+ },
+ {
+  "i": 27,
+  "start": 82.866,
+  "end": 84.936,
+  "text": "If it's going somewhere hot, keep watching."
+ },
+ {
+  "i": 28,
+  "start": 85.116,
+  "end": 86.227,
+  "text": "Now the hot places."
+ },
+ {
+  "i": 29,
+  "start": 86.407,
+  "end": 90.337,
+  "text": "Think of a car, a garage in July, or a part that sits near a warm motor."
+ },
+ {
+  "i": 30,
+  "start": 90.517,
+  "end": 92.369,
+  "text": "PETG is the first step up."
+ },
+ {
+  "i": 31,
+  "start": 92.549,
+  "end": 102.182,
+  "text": "Depending on the brand and the test, it handles roughly a hundred and fifty to a hundred and seventy-five Fahrenheit, about sixty-five to eighty Celsius, so it copes with a warm car where PLA gives up."
+ },
+ {
+  "i": 32,
+  "start": 102.362,
+  "end": 109.704,
+  "text": "ABS and ASA go higher, roughly a hundred and eighty-five to two hundred and twelve Fahrenheit, that's about eighty-five to a hundred Celsius."
+ },
+ {
+  "i": 33,
+  "start": 109.884,
+  "end": 111.375,
+  "text": "So the ladder runs like this."
+ },
+ {
+  "i": 34,
+  "start": 111.555,
+  "end": 118.401,
+  "text": "PLA at the bottom, PETG a notch above, and ABS or ASA at the top of the common ones."
+ },
+ {
+  "i": 35,
+  "start": 118.581,
+  "end": 122.054,
+  "text": "These are rough heat-resistance guides, not safe working temperatures."
+ },
+ {
+  "i": 36,
+  "start": 122.234,
+  "end": 125.988,
+  "text": "Data sheets use different tests, so compare the same test and load."
+ },
+ {
+  "i": 37,
+  "start": 126.168,
+  "end": 130.246,
+  "text": "A part under load can sag well before it looks soft, so leave yourself margin."
+ },
+ {
+  "i": 38,
+  "start": 130.426,
+  "end": 136.786,
+  "text": "Sunlit car surfaces can exceed PETG's useful range, and cars can get extremely hot in summer, depending on where you live."
+ },
+ {
+  "i": 39,
+  "start": 136.966,
+  "end": 142.083,
+  "text": "ASA gives more heat margin, but check the mounting spot, the load and your exact filament."
+ },
+ {
+  "i": 40,
+  "start": 142.263,
+  "end": 147.015,
+  "text": "Pick the lowest rung that clears your part's worst day, because the higher rungs are harder to print."
+ },
+ {
+  "i": 41,
+  "start": 147.195,
+  "end": 152.989,
+  "text": "For anything hotter, like a part touching an engine, check the maker's rating, because it may need a specialty material."
+ },
+ {
+  "i": 42,
+  "start": 153.169,
+  "end": 154.936,
+  "text": "Outdoors is a different test."
+ },
+ {
+  "i": 43,
+  "start": 155.116,
+  "end": 158.496,
+  "text": "Sun, rain and temperature swings all work on a part at once."
+ },
+ {
+  "i": 44,
+  "start": 158.676,
+  "end": 160.116,
+  "text": "ASA is the pick here."
+ },
+ {
+  "i": 45,
+  "start": 160.296,
+  "end": 166.513,
+  "text": "It's in the same family as ABS, but it's made to stand up to sunlight, so it holds its color and shape better outside."
+ },
+ {
+  "i": 46,
+  "start": 166.693,
+  "end": 170.95,
+  "text": "That makes it a good fit for things like garden stakes, planter hooks and outdoor brackets."
+ },
+ {
+  "i": 47,
+  "start": 171.13,
+  "end": 175.469,
+  "text": "PETG can work for shaded or covered spots, since it handles water and some heat."
+ },
+ {
+  "i": 48,
+  "start": 175.649,
+  "end": 182.54,
+  "text": "PLA outdoors in a sunny place is the one to avoid, because the heat can soften it, and long sun exposure can wear it down over time."
+ },
+ {
+  "i": 49,
+  "start": 182.72,
+  "end": 184.789,
+  "text": "Cold is the other half of outdoors."
+ },
+ {
+  "i": 50,
+  "start": 184.969,
+  "end": 190.761,
+  "text": "Most filaments get more brittle as the temperature drops, and PLA is the one to watch, because it has little give to start with."
+ },
+ {
+  "i": 51,
+  "start": 190.941,
+  "end": 194.906,
+  "text": "A PLA part that survives a bump in July may crack in a freeze."
+ },
+ {
+  "i": 52,
+  "start": 195.086,
+  "end": 198.093,
+  "text": "Water can also soak into layer lines and hollow parts."
+ },
+ {
+  "i": 53,
+  "start": 198.273,
+  "end": 201.16,
+  "text": "If it freezes, it expands, and that may crack the part."
+ },
+ {
+  "i": 54,
+  "start": 201.34,
+  "end": 207.446,
+  "text": "So planters and anything that holds water need extra thought, like thicker walls, a sealed finish, or a drain hole."
+ },
+ {
+  "i": 55,
+  "start": 207.626,
+  "end": 214.567,
+  "text": "Parts shrink a little in the cold, too, and metal screws and inserts move differently from plastic, so tight fits can loosen or bind."
+ },
+ {
+  "i": 56,
+  "start": 214.747,
+  "end": 221.81,
+  "text": "Blends differ, but PETG and ASA are generally a safer bet than PLA in the cold, and ASA is still my outdoor pick."
+ },
+ {
+  "i": 57,
+  "start": 221.99,
+  "end": 228.196,
+  "text": "TPU usually stays flexible, though it stiffens a bit when it gets very cold, so it suits outdoor rubbery parts."
+ },
+ {
+  "i": 58,
+  "start": 228.376,
+  "end": 232.226,
+  "text": "Most filament makers don't publish a cold rating, so don't count on finding one."
+ },
+ {
+  "i": 59,
+  "start": 232.406,
+  "end": 239.449,
+  "text": "Print a test part, leave it in the freezer overnight, which is about zero degrees Fahrenheit, minus eighteen Celsius, then give it a knock."
+ },
+ {
+  "i": 60,
+  "start": 239.629,
+  "end": 241.975,
+  "text": "Better yet, leave one outside for a winter."
+ },
+ {
+  "i": 61,
+  "start": 242.155,
+  "end": 245.62,
+  "text": "If a part has to take a knock, ask whether it should bend or snap."
+ },
+ {
+  "i": 62,
+  "start": 245.8,
+  "end": 249.46,
+  "text": "PLA is stiff but brittle, so it can snap without much warning."
+ },
+ {
+  "i": 63,
+  "start": 249.64,
+  "end": 250.853,
+  "text": "PETG is tougher."
+ },
+ {
+  "i": 64,
+  "start": 251.033,
+  "end": 256.699,
+  "text": "It flexes a little before it breaks, which suits brackets, planters, tool holders and anything that gets bumped."
+ },
+ {
+  "i": 65,
+  "start": 256.879,
+  "end": 258.033,
+  "text": "It does have habits."
+ },
+ {
+  "i": 66,
+  "start": 258.213,
+  "end": 259.926,
+  "text": "It strings more than PLA."
+ },
+ {
+  "i": 67,
+  "start": 260.106,
+  "end": 266.864,
+  "text": "It can also bond so well to a smooth plate that it pulls up a piece of the surface, so a thin layer of glue stick as a release layer is worth using."
+ },
+ {
+  "i": 68,
+  "start": 267.044,
+  "end": 270.287,
+  "text": "My build plate video and my print fails video cover both."
+ },
+ {
+  "i": 69,
+  "start": 270.467,
+  "end": 276.676,
+  "text": "For parts that rub and wear, like gears, hinges and clips, nylon is the usual choice, because it's tough and slippery."
+ },
+ {
+  "i": 70,
+  "start": 276.856,
+  "end": 278.299,
+  "text": "Nylon has a weak spot, though."
+ },
+ {
+  "i": 71,
+  "start": 278.479,
+  "end": 282.369,
+  "text": "It pulls water out of the air, so a damp spool prints weak and noisy."
+ },
+ {
+  "i": 72,
+  "start": 282.549,
+  "end": 285.112,
+  "text": "Dry it as the maker recommends, and store it sealed."
+ },
+ {
+  "i": 73,
+  "start": 285.292,
+  "end": 289.588,
+  "text": "A printed nylon part can also soak up moisture later, which can change how it fits."
+ },
+ {
+  "i": 74,
+  "start": 289.768,
+  "end": 291.331,
+  "text": "Sometimes the job is bending."
+ },
+ {
+  "i": 75,
+  "start": 291.511,
+  "end": 294.853,
+  "text": "Phone cases, gaskets, bumpers, little tires, feet for a speaker."
+ },
+ {
+  "i": 76,
+  "start": 295.033,
+  "end": 297.159,
+  "text": "That's TPU, the rubbery one."
+ },
+ {
+  "i": 77,
+  "start": 297.339,
+  "end": 300.265,
+  "text": "You can squish it and stretch it, and it springs right back."
+ },
+ {
+  "i": 78,
+  "start": 300.445,
+  "end": 306.163,
+  "text": "Hardness is often rated in Shore A, where lower numbers are softer, and harder grades may use Shore D."
+ },
+ {
+  "i": 79,
+  "start": 306.343,
+  "end": 308.011,
+  "text": "The softer ones are harder to print."
+ },
+ {
+  "i": 80,
+  "start": 308.191,
+  "end": 310.067,
+  "text": "TPU likes slow speeds."
+ },
+ {
+  "i": 81,
+  "start": 310.247,
+  "end": 317.102,
+  "text": "It also does better on a direct drive printer, where the extruder sits right above the hot end, than on one that pushes filament down a long tube."
+ },
+ {
+  "i": 82,
+  "start": 317.282,
+  "end": 322.855,
+  "text": "TPU can also bond hard to some plates, and I covered that in another video, which is linked in the description."
+ },
+ {
+  "i": 83,
+  "start": 323.035,
+  "end": 327.614,
+  "text": "Next comes the part that can save you real money: what your own printer can actually handle."
+ },
+ {
+  "i": 84,
+  "start": 327.794,
+  "end": 332.676,
+  "text": "For parts that need to be stiff, like drone frames, jigs and braces, there are carbon fiber blends."
+ },
+ {
+  "i": 85,
+  "start": 332.856,
+  "end": 337.647,
+  "text": "They're a regular filament, such as nylon or PETG, with tiny chopped fibers mixed in."
+ },
+ {
+  "i": 86,
+  "start": 337.827,
+  "end": 344.066,
+  "text": "The fibers can add stiffness, but some blends lose toughness or layer strength, so check the data sheet for parts that take knocks."
+ },
+ {
+  "i": 87,
+  "start": 344.246,
+  "end": 349.029,
+  "text": "The fibers also wear down a standard brass nozzle over time, so use a hardened steel one."
+ },
+ {
+  "i": 88,
+  "start": 349.209,
+  "end": 352.235,
+  "text": "My nozzle video goes through that, and it's linked in the description."
+ },
+ {
+  "i": 89,
+  "start": 352.415,
+  "end": 355.926,
+  "text": "Some printers ship with a hardened nozzle and some don't, so check yours."
+ },
+ {
+  "i": 90,
+  "start": 356.106,
+  "end": 361.952,
+  "text": "Carbon fiber and nylon spools also tend to cost more, so test a small part before you buy a big spool."
+ },
+ {
+  "i": 91,
+  "start": 362.132,
+  "end": 365.486,
+  "text": "A filament can be perfect for the job and still be wrong for your printer."
+ },
+ {
+  "i": 92,
+  "start": 365.666,
+  "end": 367.429,
+  "text": "PLA is the easiest."
+ },
+ {
+  "i": 93,
+  "start": 367.609,
+  "end": 369.755,
+  "text": "It barely warps and prints on almost anything."
+ },
+ {
+  "i": 94,
+  "start": 369.935,
+  "end": 373.227,
+  "text": "PETG is easy too, but it strings and likes a clean plate."
+ },
+ {
+  "i": 95,
+  "start": 373.407,
+  "end": 376.261,
+  "text": "TPU sits in the middle, because you have to slow down."
+ },
+ {
+  "i": 96,
+  "start": 376.441,
+  "end": 379.285,
+  "text": "ABS and ASA are the warpers."
+ },
+ {
+  "i": 97,
+  "start": 379.465,
+  "end": 381.808,
+  "text": "They shrink as they cool, so corners curl."
+ },
+ {
+  "i": 98,
+  "start": 381.988,
+  "end": 389.118,
+  "text": "An enclosure keeps the air warm and helps with that, and because they give off stronger fumes, an enclosure with good ventilation is the usual advice."
+ },
+ {
+  "i": 99,
+  "start": 389.298,
+  "end": 392.223,
+  "text": "PLA and PETG are fine on an open printer."
+ },
+ {
+  "i": 100,
+  "start": 392.403,
+  "end": 395.78,
+  "text": "Good ventilation is worth having when you 3D print with any material."
+ },
+ {
+  "i": 101,
+  "start": 395.96,
+  "end": 400.065,
+  "text": "Nylon is often the hardest of the common ones, because it needs to be dry and hot."
+ },
+ {
+  "i": 102,
+  "start": 400.245,
+  "end": 404.046,
+  "text": "Some nylons print in the open, so check your exact filament and printer."
+ },
+ {
+  "i": 103,
+  "start": 404.226,
+  "end": 408.569,
+  "text": "For ABS, ASA and nylon, check your printer's requirements first."
+ },
+ {
+  "i": 104,
+  "start": 408.749,
+  "end": 412.826,
+  "text": "An enclosure alone isn't enough, and some open printers shouldn't be enclosed."
+ },
+ {
+  "i": 105,
+  "start": 413.006,
+  "end": 417.587,
+  "text": "That's not a loss for most people, because PLA and PETG cover many everyday jobs."
+ },
+ {
+  "i": 106,
+  "start": 417.767,
+  "end": 420.426,
+  "text": "And if you're new, start with PLA and PETG."
+ },
+ {
+  "i": 107,
+  "start": 420.606,
+  "end": 421.58,
+  "text": "What about food?"
+ },
+ {
+  "i": 108,
+  "start": 421.76,
+  "end": 425.286,
+  "text": "I went deep on this in the food safe video, so this is the short version."
+ },
+ {
+  "i": 109,
+  "start": 425.466,
+  "end": 427.848,
+  "text": "A food-safe spool is only part of the answer."
+ },
+ {
+  "i": 110,
+  "start": 428.028,
+  "end": 433.655,
+  "text": "The nozzle, the layer lines and the heat all matter too, and PLA's heat limit rules out the dishwasher."
+ },
+ {
+  "i": 111,
+  "start": 433.835,
+  "end": 442.735,
+  "text": "For a short-contact job like a cookie cutter, that video's checklist applies: a filament with food-contact paperwork, a stainless steel nozzle, a clean print, and hand washing."
+ },
+ {
+  "i": 112,
+  "start": 442.915,
+  "end": 452.34,
+  "text": "Bambu's PLA Pure is made for food contact, and Bambu says it has been tested for it, though it doesn't certify your finished cutter, and like other PLA it isn't dishwasher safe."
+ },
+ {
+  "i": 113,
+  "start": 452.52,
+  "end": 455.898,
+  "text": "Bambu also advises against bed glue for food-contact prints."
+ },
+ {
+  "i": 114,
+  "start": 456.078,
+  "end": 458.468,
+  "text": "That lowers the risk, but it isn't a guarantee."
+ },
+ {
+  "i": 115,
+  "start": 458.648,
+  "end": 464.671,
+  "text": "Some PP grades are made for dishwasher use, but check the maker's guidance for your exact filament, and it's hard to print."
+ },
+ {
+  "i": 116,
+  "start": 464.851,
+  "end": 466.507,
+  "text": "That video is linked in the description."
+ },
+ {
+  "i": 117,
+  "start": 466.687,
+  "end": 469.677,
+  "text": "Once you've picked a type, the spool itself tells you a lot."
+ },
+ {
+  "i": 118,
+  "start": 469.857,
+  "end": 475.568,
+  "text": "Look for the printing temperature range, the recommended bed temperature, and any note about drying or an enclosure."
+ },
+ {
+  "i": 119,
+  "start": 475.748,
+  "end": 478.965,
+  "text": "Flexible filaments list a hardness, often Shore A."
+ },
+ {
+  "i": 120,
+  "start": 479.145,
+  "end": 482.044,
+  "text": "Many makers also publish a data sheet with heat ratings."
+ },
+ {
+  "i": 121,
+  "start": 482.224,
+  "end": 487.153,
+  "text": "Check which test they used and what load they applied, because that number beats any rule of thumb I can give you."
+ },
+ {
+  "i": 122,
+  "start": 487.333,
+  "end": 490.95,
+  "text": "Two spools of the same type can behave differently from different brands."
+ },
+ {
+  "i": 123,
+  "start": 491.13,
+  "end": 495.243,
+  "text": "So when a job really matters, check the data sheet for the exact one in your hand."
+ },
+ {
+  "i": 124,
+  "start": 495.423,
+  "end": 498.04,
+  "text": "Before the test, three mistakes I see a lot."
+ },
+ {
+  "i": 125,
+  "start": 498.22,
+  "end": 503.593,
+  "text": "The first is shopping for the strongest filament, when the job really needed one that survives the heat or the sun."
+ },
+ {
+  "i": 126,
+  "start": 503.773,
+  "end": 506.029,
+  "text": "Strength won't save a part that's gone soft."
+ },
+ {
+  "i": 127,
+  "start": 506.209,
+  "end": 511.202,
+  "text": "The second is buying something exotic before you've printed a few spools of PLA and PETG."
+ },
+ {
+  "i": 128,
+  "start": 511.382,
+  "end": 515.398,
+  "text": "Starting there helps you learn your printer before you tackle more demanding materials."
+ },
+ {
+  "i": 129,
+  "start": 515.578,
+  "end": 519.566,
+  "text": "The third is choosing by how the part prints instead of where it will live."
+ },
+ {
+  "i": 130,
+  "start": 519.746,
+  "end": 525.87,
+  "text": "If a part will live in a hot car or out in the garden, pick for that place, then make sure your printer can produce it reliably."
+ },
+ {
+  "i": 131,
+  "start": 526.05,
+  "end": 528.854,
+  "text": "Let's run the five questions on six real jobs."
+ },
+ {
+  "i": 132,
+  "start": 529.034,
+  "end": 536.612,
+  "text": "A phone mount for the car: cars can get extremely hot in summer, and it gets knocked around, so start with ASA, then check the heat and the load."
+ },
+ {
+  "i": 133,
+  "start": 536.792,
+  "end": 539.952,
+  "text": "A desk organizer: cool and still, so PLA."
+ },
+ {
+  "i": 134,
+  "start": 540.132,
+  "end": 546.736,
+  "text": "A hose holder on the garden wall: sun and rain, so ASA if your printer can do it, or PETG in a shaded spot."
+ },
+ {
+  "i": 135,
+  "start": 546.916,
+  "end": 551.119,
+  "text": "A set of rubber feet for a speaker: it has to squish, so TPU."
+ },
+ {
+  "i": 136,
+  "start": 551.299,
+  "end": 557.917,
+  "text": "A small gear or hinge that rubs all day: that's wear, so nylon, printed dry, and check the fit afterward."
+ },
+ {
+  "i": 137,
+  "start": 558.097,
+  "end": 565.587,
+  "text": "A light-duty shelf bracket: PETG, but check the load and the direction of the layers, and don't trust a printed part with anything heavy or dangerous."
+ },
+ {
+  "i": 138,
+  "start": 565.767,
+  "end": 568.967,
+  "text": "Each one took a few seconds, and I never started with the filament."
+ },
+ {
+  "i": 139,
+  "start": 569.147,
+  "end": 571.261,
+  "text": "If you're not sure, test before you commit."
+ },
+ {
+  "i": 140,
+  "start": 571.441,
+  "end": 576.461,
+  "text": "Print matching small parts in PLA and PETG, with the same shape and the same layer direction."
+ },
+ {
+  "i": 141,
+  "start": 576.641,
+  "end": 580.167,
+  "text": "Use separate pieces for each test, so one doesn't spoil the next."
+ },
+ {
+  "i": 142,
+  "start": 580.347,
+  "end": 583.955,
+  "text": "Leave one of each in a sunny window for an afternoon and see if either sags."
+ },
+ {
+  "i": 143,
+  "start": 584.135,
+  "end": 588.075,
+  "text": "Bend another until it flexes or snaps, and wear safety glasses for that."
+ },
+ {
+  "i": 144,
+  "start": 588.255,
+  "end": 590.322,
+  "text": "Soak a third overnight and measure it again."
+ },
+ {
+  "i": 145,
+  "start": 590.502,
+  "end": 591.973,
+  "text": "It takes almost no filament."
+ },
+ {
+  "i": 146,
+  "start": 592.153,
+  "end": 596.663,
+  "text": "These checks can reveal problems, but they don't prove a part will last, so write down what you see."
+ },
+ {
+  "i": 147,
+  "start": 596.843,
+  "end": 597.836,
+  "text": "Here's the cheat sheet."
+ },
+ {
+  "i": 148,
+  "start": 598.016,
+  "end": 601.169,
+  "text": "Display pieces and prototypes: PLA."
+ },
+ {
+  "i": 149,
+  "start": 601.349,
+  "end": 606.643,
+  "text": "Inside a car: ASA, because of the heat, if your printer can handle it, then check the load."
+ },
+ {
+  "i": 150,
+  "start": 606.823,
+  "end": 609.031,
+  "text": "A warm garage: PETG."
+ },
+ {
+  "i": 151,
+  "start": 609.211,
+  "end": 613.414,
+  "text": "Outdoors in sun or cold: ASA, tested where it lives."
+ },
+ {
+  "i": 152,
+  "start": 613.594,
+  "end": 615.891,
+  "text": "Things that get bumped: PETG."
+ },
+ {
+  "i": 153,
+  "start": 616.071,
+  "end": 619.144,
+  "text": "Gears and moving parts: nylon, printed dry."
+ },
+ {
+  "i": 154,
+  "start": 619.324,
+  "end": 621.298,
+  "text": "Rubbery parts: TPU."
+ },
+ {
+  "i": 155,
+  "start": 621.478,
+  "end": 624.742,
+  "text": "Stiff parts: a carbon fiber blend, with a hardened nozzle."
+ },
+ {
+  "i": 156,
+  "start": 624.922,
+  "end": 627.263,
+  "text": "Kitchen: follow the food safe checklist."
+ },
+ {
+  "i": 157,
+  "start": 627.443,
+  "end": 629.116,
+  "text": "So back to the question I promised."
+ },
+ {
+  "i": 158,
+  "start": 629.296,
+  "end": 633.363,
+  "text": "If I could only keep two spools on the shelf, I'd pick PLA and PETG."
+ },
+ {
+  "i": 159,
+  "start": 633.543,
+  "end": 639.76,
+  "text": "PLA covers the shelf and the desk, and PETG covers plenty of everyday parts that get warm, wet or bumped."
+ },
+ {
+  "i": 160,
+  "start": 639.94,
+  "end": 643.332,
+  "text": "That's my own take, and it assumes your printer handles PETG."
+ },
+ {
+  "i": 161,
+  "start": 643.512,
+  "end": 650.372,
+  "text": "Add ASA when something has to live outside, TPU when something has to bend, and the rest when a job asks for it."
+ },
+ {
+  "i": 162,
+  "start": 650.552,
+  "end": 655.986,
+  "text": "One more thing worth knowing is that filament soaks up water from the air, and some soak up more than others."
+ },
+ {
+  "i": 163,
+  "start": 656.166,
+  "end": 658.272,
+  "text": "I'll cover that properly in an upcoming video."
+ },
+ {
+  "i": 164,
+  "start": 658.452,
+  "end": 660.988,
+  "text": "What's the oddest job you've ever picked a filament for?"
+ },
+ {
+  "i": 165,
+  "start": 661.168,
+  "end": 662.246,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 166,
+  "start": 662.426,
+  "end": 664.317,
+  "text": "If this helped you choose, give it a like."
+ },
+ {
+  "i": 167,
+  "start": 664.497,
+  "end": 668.715,
+  "text": "Share it with someone who's about to buy a spool, and subscribe for more facts worth repeating."
+ }
+]

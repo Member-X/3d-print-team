@@ -1,0 +1,572 @@
+1
+00:00:00,000 --> 00:00:01,475
+You start a print before bed.
+
+2
+00:00:01,655 --> 00:00:03,071
+In the morning, there's no part.
+
+3
+00:00:03,251 --> 00:00:07,576
+There's a big tangle of plastic on the bed, and the nozzle is still drawing loops in the air.
+
+4
+00:00:07,756 --> 00:00:11,239
+Almost everyone who owns a printer has woken up to this at least once.
+
+5
+00:00:11,419 --> 00:00:13,583
+The good news is that a failed print isn't random.
+
+6
+00:00:13,763 --> 00:00:17,567
+Every one leaves clues, and once you can read them, you'll know exactly what to change.
+
+7
+00:00:18,197 --> 00:00:20,873
+We're counting down seven of the most common print fails.
+
+8
+00:00:21,053 --> 00:00:25,375
+For each one, you'll see what it looks like, what's going on inside the printer, and how to fix it.
+
+9
+00:00:25,555 --> 00:00:27,584
+Some fixes are one setting in the slicer.
+
+10
+00:00:27,764 --> 00:00:29,048
+Some are a two-minute clean.
+
+11
+00:00:29,228 --> 00:00:31,419
+Seven fails sounds like a lot to remember.
+
+12
+00:00:31,599 --> 00:00:37,021
+By the end, though, you'll see that most of them come back to just two causes, and two simple habits that prevent them.
+
+13
+00:00:37,651 --> 00:00:40,221
+Number seven is ghosting, sometimes called ringing.
+
+14
+00:00:40,401 --> 00:00:46,618
+Look closely at a flat wall right after a sharp corner or a raised letter, and you'll see faint ripples, like an echo of the shape.
+
+15
+00:00:46,798 --> 00:00:48,824
+A lot of people blame the filament for this.
+
+16
+00:00:49,004 --> 00:00:50,547
+It's really the printer shaking.
+
+17
+00:00:50,727 --> 00:00:57,172
+Every time the print head changes direction fast, the frame wobbles for a moment, and the nozzle draws that wobble right into the wall.
+
+18
+00:00:57,352 --> 00:00:59,007
+So the fixes are all about the machine.
+
+19
+00:00:59,187 --> 00:01:04,991
+Slow down the outer walls, or lower the acceleration in your slicer, which is how hard the head speeds up and stops.
+
+20
+00:01:05,171 --> 00:01:06,682
+Tighten loose belts and screws.
+
+21
+00:01:06,862 --> 00:01:09,936
+Put the printer on a heavy, solid table instead of a wobbly one.
+
+22
+00:01:10,116 --> 00:01:13,024
+Many newer printers also have a vibration check built in.
+
+23
+00:01:13,204 --> 00:01:19,043
+They shake themselves on purpose, measure how the frame responds, and then adjust their moves to cancel most of the ripple.
+
+24
+00:01:19,223 --> 00:01:21,876
+If yours has it, run it again after you move the printer.
+
+25
+00:01:22,056 --> 00:01:23,847
+Ghosting is mostly a looks problem.
+
+26
+00:01:24,027 --> 00:01:26,473
+The next one can stop your parts from fitting together.
+
+27
+00:01:27,103 --> 00:01:28,654
+Number six is elephant foot.
+
+28
+00:01:28,834 --> 00:01:34,343
+The bottom few layers bulge out wider than the rest of the part, like it's standing in a little puddle of plastic.
+
+29
+00:01:34,523 --> 00:01:37,553
+Say you print a box and a lid that are supposed to snap together.
+
+30
+00:01:37,733 --> 00:01:43,295
+Everything measures right, except the bottom edge is a fraction of a millimeter too wide, and the lid won't go on.
+
+31
+00:01:43,475 --> 00:01:44,881
+Two things usually cause it.
+
+32
+00:01:45,061 --> 00:01:54,663
+Either the nozzle sits too close to the bed on the first layer, so that layer gets squished and spreads out, or the bed is hot enough to keep the bottom layers soft while the rest of the print presses down on them.
+
+33
+00:01:54,843 --> 00:01:57,735
+To fix it, raise the nozzle a tiny bit for the first layer.
+
+34
+00:01:57,915 --> 00:01:59,888
+That setting is usually called Z offset.
+
+35
+00:02:00,068 --> 00:02:02,470
+You can also drop the bed temperature a few degrees.
+
+36
+00:02:02,650 --> 00:02:08,343
+Most slicers have an elephant foot setting too, which shrinks the very bottom layer slightly to make up for the bulge.
+
+37
+00:02:08,523 --> 00:02:12,578
+And if you design your own parts, a small bevel on the bottom edge hides it completely.
+
+38
+00:02:13,208 --> 00:02:14,475
+Number five is stringing.
+
+39
+00:02:14,655 --> 00:02:18,967
+Thin hairs stretch between the separate parts of your print, like a spider moved in overnight.
+
+40
+00:02:19,147 --> 00:02:23,494
+It happens during travel moves, when the nozzle hops across an open gap without printing.
+
+41
+00:02:23,674 --> 00:02:28,024
+Melted plastic keeps oozing out of the tip, and the nozzle drags it along into a string.
+
+42
+00:02:28,204 --> 00:02:29,821
+PETG is famous for this.
+
+43
+00:02:30,001 --> 00:02:31,138
+Start with temperature.
+
+44
+00:02:31,318 --> 00:02:33,551
+Hotter plastic is runnier, so it oozes more.
+
+45
+00:02:33,731 --> 00:02:37,911
+Try lowering the nozzle about ten degrees Fahrenheit, that's around five Celsius.
+
+46
+00:02:38,091 --> 00:02:39,990
+Better yet, print a temperature tower.
+
+47
+00:02:40,170 --> 00:02:45,901
+It's a small test tower that steps the temperature down every few layers, so you can see which level comes out cleanest.
+
+48
+00:02:46,081 --> 00:02:47,351
+Then look at retraction.
+
+49
+00:02:47,531 --> 00:02:52,294
+That's when the printer pulls the filament back a little before a travel move, so less plastic leaks out.
+
+50
+00:02:52,474 --> 00:02:54,454
+A bit more distance or speed often helps.
+
+51
+00:02:54,634 --> 00:03:00,545
+If stringing suddenly got worse on a spool that used to print fine, the filament has probably soaked up water from the air.
+
+52
+00:03:00,725 --> 00:03:02,685
+You might even hear little pops at the nozzle.
+
+53
+00:03:02,865 --> 00:03:04,045
+That's the water boiling.
+
+54
+00:03:04,225 --> 00:03:05,929
+Drying the spool usually fixes it.
+
+55
+00:03:06,109 --> 00:03:11,968
+For PLA, that's around a hundred and twenty Fahrenheit, about fifty Celsius, for a few hours in a filament dryer.
+
+56
+00:03:12,148 --> 00:03:16,314
+For strings that are already there, a quick pass with a heat gun shrinks most of them away.
+
+57
+00:03:16,944 --> 00:03:18,487
+Number four is under-extrusion.
+
+58
+00:03:18,667 --> 00:03:20,431
+Picture a print that starts out great.
+
+59
+00:03:20,611 --> 00:03:26,664
+Then, about halfway up, the walls start looking thin and see-through, there are gaps between the lines, and the top layer has holes in it.
+
+60
+00:03:26,844 --> 00:03:31,073
+The printer thinks it's pushing out the right amount of plastic, and less is actually coming out.
+
+61
+00:03:31,253 --> 00:03:32,606
+Start with the simple stuff.
+
+62
+00:03:32,786 --> 00:03:33,933
+Go look at the spool.
+
+63
+00:03:34,113 --> 00:03:38,226
+If the filament is tangled or snagging on its way in, the extruder can't pull it through.
+
+64
+00:03:38,406 --> 00:03:40,803
+That alone explains a lot of halfway-up failures.
+
+65
+00:03:40,983 --> 00:03:41,945
+Next, listen.
+
+66
+00:03:42,125 --> 00:03:48,231
+A clicking sound from the extruder means its gear is slipping on the filament, usually because something further down is blocked.
+
+67
+00:03:48,411 --> 00:03:49,955
+That points to a partial clog.
+
+68
+00:03:50,135 --> 00:03:51,762
+A cold pull clears most of them.
+
+69
+00:03:51,942 --> 00:03:57,479
+You heat the nozzle, push filament in, let it cool partway, then pull it out, and the gunk comes out stuck to the tip.
+
+70
+00:03:57,659 --> 00:04:00,757
+If that doesn't work, nozzles are cheap, so just swap in a new one.
+
+71
+00:04:00,937 --> 00:04:02,079
+And watch your speed.
+
+72
+00:04:02,259 --> 00:04:05,026
+The hot end can only melt so much plastic per second.
+
+73
+00:04:05,206 --> 00:04:08,647
+Print faster than that and it falls behind, even with a perfect nozzle.
+
+74
+00:04:08,827 --> 00:04:11,005
+Wet filament can cause under-extrusion too.
+
+75
+00:04:11,185 --> 00:04:13,616
+Keep that in mind, because it comes back at the end.
+
+76
+00:04:14,246 --> 00:04:15,346
+That's four down.
+
+77
+00:04:15,526 --> 00:04:20,898
+The last three are the ones that can wreck a whole print, and number one is the one almost everybody has run into.
+
+78
+00:04:21,528 --> 00:04:23,020
+Number three is layer shift.
+
+79
+00:04:23,200 --> 00:04:27,491
+Partway up, the whole print suddenly steps sideways, like a stack of books somebody bumped.
+
+80
+00:04:27,671 --> 00:04:31,085
+Everything below the shift looks fine, and everything above it looks fine.
+
+81
+00:04:31,265 --> 00:04:32,744
+It's just in the wrong place.
+
+82
+00:04:32,924 --> 00:04:34,185
+One of the motors skipped.
+
+83
+00:04:34,365 --> 00:04:39,537
+Most printers know where the nozzle is by counting motor steps, and they can't tell when a step gets lost.
+
+84
+00:04:39,717 --> 00:04:42,799
+So the printer keeps going, totally confident, in the wrong spot.
+
+85
+00:04:42,979 --> 00:04:44,475
+There are a few usual reasons.
+
+86
+00:04:44,655 --> 00:04:46,262
+A belt has gotten loose and slips.
+
+87
+00:04:46,442 --> 00:04:48,781
+A tiny screw on a motor pulley has worked loose.
+
+88
+00:04:48,961 --> 00:04:51,237
+You're printing faster than the motors can handle.
+
+89
+00:04:51,417 --> 00:04:55,145
+Or the nozzle crashed into something, often a corner of the part that curled up.
+
+90
+00:04:55,325 --> 00:04:59,411
+To check, turn the printer off and slowly push the print head by hand in each direction.
+
+91
+00:04:59,591 --> 00:05:01,658
+It should glide smoothly with no tight spots.
+
+92
+00:05:01,838 --> 00:05:03,722
+Then pluck each belt like a guitar string.
+
+93
+00:05:03,902 --> 00:05:06,356
+It should feel firm and give a little twang, not flop.
+
+94
+00:05:06,536 --> 00:05:10,414
+Tighten what's loose, bring the speed down a notch, and keep an eye out for curled corners.
+
+95
+00:05:10,594 --> 00:05:12,844
+Those curled corners are where number two starts.
+
+96
+00:05:13,474 --> 00:05:14,714
+Number two is warping.
+
+97
+00:05:14,894 --> 00:05:20,431
+The corners of your part lift off the bed while it's still printing, and the bottom ends up curved like a potato chip.
+
+98
+00:05:20,611 --> 00:05:22,082
+Plastic shrinks as it cools.
+
+99
+00:05:22,262 --> 00:05:26,332
+Each new layer cools and pulls inward, and that pull adds up across the whole part.
+
+100
+00:05:26,512 --> 00:05:31,174
+Big flat parts get it worst, and the corners give first because that's where the pull is strongest.
+
+101
+00:05:31,354 --> 00:05:32,671
+Material matters a lot.
+
+102
+00:05:32,851 --> 00:05:37,096
+PLA shrinks fairly little, so it mostly warps on big parts or a dirty bed.
+
+103
+00:05:37,276 --> 00:05:40,719
+ABS and ASA shrink a lot more, and they're the classic warpers.
+
+104
+00:05:40,899 --> 00:05:42,417
+Nylon is right up there with them.
+
+105
+00:05:42,597 --> 00:05:43,830
+Start with a clean bed.
+
+106
+00:05:44,010 --> 00:05:50,799
+The oil from your fingers is enough to make plastic let go, so wash the plate with dish soap and water now and then, and try not to touch it.
+
+107
+00:05:50,979 --> 00:05:53,676
+Make sure the bed is at the right temperature for your plastic.
+
+108
+00:05:53,856 --> 00:05:58,400
+For PLA, that's usually around a hundred and forty Fahrenheit, about sixty Celsius.
+
+109
+00:05:58,580 --> 00:05:59,539
+Then add a brim.
+
+110
+00:05:59,719 --> 00:06:06,144
+It's a thin ring of plastic printed around the bottom of the part that gives the corners more to hold on to, and it peels off afterward.
+
+111
+00:06:06,324 --> 00:06:07,705
+Watch out for drafts, too.
+
+112
+00:06:07,885 --> 00:06:11,969
+An air conditioner or a fan blowing across the printer can be enough to start a curl.
+
+113
+00:06:12,149 --> 00:06:17,602
+For ABS and ASA, an enclosure keeps the air around the print warm, so it cools slowly and evenly.
+
+114
+00:06:18,232 --> 00:06:20,497
+And number one is the bird's nest from the start.
+
+115
+00:06:20,677 --> 00:06:25,450
+Spaghetti happens when the part comes loose from the bed or tips over, and the printer has no idea.
+
+116
+00:06:25,630 --> 00:06:30,834
+It just keeps going, laying plastic onto thin air, layer after layer, until it's a big tangled mess.
+
+117
+00:06:31,014 --> 00:06:35,329
+Sometimes the mess even wraps around the hot end, and that's a much bigger cleanup job.
+
+118
+00:06:35,509 --> 00:06:37,220
+Most of the time it starts with grip.
+
+119
+00:06:37,400 --> 00:06:42,069
+The first layer didn't stick well, the part warped a little, and the nozzle eventually knocked it loose.
+
+120
+00:06:42,249 --> 00:06:46,840
+Tall, skinny parts are at extra risk, because they have a small footprint and a lot of leverage.
+
+121
+00:06:47,020 --> 00:06:48,374
+A brim helps those a lot.
+
+122
+00:06:48,554 --> 00:06:51,523
+The other common cause is an overhang that needed supports.
+
+123
+00:06:51,703 --> 00:06:58,541
+If part of your model sticks out over empty air at a steep angle, the printer has nothing to build on, and that section turns into noodles.
+
+124
+00:06:58,721 --> 00:07:03,280
+A good rule of thumb is that anything leaning out more than about forty-five degrees needs support.
+
+125
+00:07:03,460 --> 00:07:05,247
+Watch the first layer of every print.
+
+126
+00:07:05,427 --> 00:07:08,750
+It only takes a minute, and it catches most spaghetti before it starts.
+
+127
+00:07:08,930 --> 00:07:13,418
+Some printers now have a camera that watches the print for you and pauses when it spots a mess.
+
+128
+00:07:13,598 --> 00:07:14,983
+If yours has that, turn it on.
+
+129
+00:07:15,163 --> 00:07:16,588
+It saves a lot of filament.
+
+130
+00:07:17,218 --> 00:07:18,793
+Back to the question from the start.
+
+131
+00:07:18,973 --> 00:07:20,912
+Line all seven up and the pattern shows.
+
+132
+00:07:21,092 --> 00:07:24,920
+Spaghetti, warping and elephant foot all start at the bed and the first layer.
+
+133
+00:07:25,100 --> 00:07:29,585
+Layer shift often starts with a corner that curled up from warping, so that's the bed again.
+
+134
+00:07:29,765 --> 00:07:33,115
+Stringing and under-extrusion both get a lot worse with wet filament.
+
+135
+00:07:33,295 --> 00:07:36,899
+That leaves ghosting as the odd one out, since that's just the printer shaking.
+
+136
+00:07:37,079 --> 00:07:39,943
+So the two habits that prevent most of these are kind of boring.
+
+137
+00:07:40,123 --> 00:07:42,498
+Keep your bed clean and your first layer dialed in.
+
+138
+00:07:42,678 --> 00:07:46,810
+And keep your filament dry, in a sealed box with a bag of desiccant, or in a dryer.
+
+139
+00:07:47,440 --> 00:07:50,396
+Next time a print fails, don't throw it in the trash right away.
+
+140
+00:07:50,576 --> 00:07:51,837
+Pick it up and look at it.
+
+141
+00:07:52,017 --> 00:07:54,330
+It's probably telling you exactly what to change.
+
+142
+00:07:54,510 --> 00:07:56,225
+Which of these seven gets you the most?
+
+143
+00:07:56,405 --> 00:07:59,922
+Let me know in the comments, and subscribe if you want more fixes like these.
+

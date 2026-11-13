@@ -1,0 +1,496 @@
+1
+00:00:00,000 --> 00:00:07,008
+In 2016, a pop-up restaurant in London served a full meal where every course came out of a 3D printer.
+
+2
+00:00:07,188 --> 00:00:11,522
+The food was printed, and so were the plates, the cutlery and even the chairs.
+
+3
+00:00:12,402 --> 00:00:13,937
+That was a one-off event.
+
+4
+00:00:14,117 --> 00:00:19,333
+Food printing has kept going, though, in restaurants, care home research and space programs.
+
+5
+00:00:19,513 --> 00:00:23,525
+And the machines work a lot like the printer you might have on your desk.
+
+6
+00:00:23,705 --> 00:00:30,945
+Over the next few minutes, we'll look at what people actually print, from chocolate to plant-based steak, and how the machines manage it.
+
+7
+00:00:31,125 --> 00:00:33,715
+I'm also saving one question for the end.
+
+8
+00:00:33,895 --> 00:00:38,513
+If all of this works, why isn't there a food printer sitting next to your toaster?
+
+9
+00:00:38,693 --> 00:00:44,900
+A regular 3D printer melts filament in a hot end and lays it down one thin line at a time.
+
+10
+00:00:45,080 --> 00:00:48,257
+Most food printers do the same thing with something soft.
+
+11
+00:00:48,437 --> 00:00:52,204
+Instead of a spool, they hold a syringe or a capsule full of paste.
+
+12
+00:00:52,384 --> 00:00:58,797
+A motor pushes the plunger, the paste squeezes out of a nozzle, and the head draws the shape layer by layer.
+
+13
+00:00:58,977 --> 00:01:01,778
+That gives you the main rule for most food printers.
+
+14
+00:01:01,958 --> 00:01:04,125
+If you can't squeeze it, you can't print it.
+
+15
+00:01:04,305 --> 00:01:05,784
+Mashed potato works.
+
+16
+00:01:05,964 --> 00:01:09,071
+So do dough, purees, frosting and melted chocolate.
+
+17
+00:01:09,251 --> 00:01:10,732
+A whole carrot doesn't.
+
+18
+00:01:10,912 --> 00:01:12,618
+You'd have to blend it first.
+
+19
+00:01:12,798 --> 00:01:15,530
+The paste also has to be just the right thickness.
+
+20
+00:01:15,710 --> 00:01:20,166
+Too runny, and the lines slump into a puddle before the next layer goes on.
+
+21
+00:01:20,346 --> 00:01:22,682
+Too stiff, and the motor can't push it out.
+
+22
+00:01:22,862 --> 00:01:28,930
+A lot of the work in food printing is really recipe work, tweaking the mix until it holds its shape.
+
+23
+00:01:29,110 --> 00:01:37,322
+Some machines, like the Foodini from a company in Barcelona, hold several capsules, so one print can lay down dough and then a filling.
+
+24
+00:01:37,502 --> 00:01:42,402
+The Foodini can warm the food, but like most food printers, it doesn't really cook it.
+
+25
+00:01:42,582 --> 00:01:45,298
+Keep that in mind, because it comes back later.
+
+26
+00:01:45,478 --> 00:01:50,265
+If you set out to design the ideal food for printing, you'd end up with chocolate.
+
+27
+00:01:50,445 --> 00:01:55,457
+It flows when it's warm and sets quickly as it cools, a lot like filament does.
+
+28
+00:01:55,637 --> 00:01:57,478
+The tricky part is temperature.
+
+29
+00:01:57,658 --> 00:02:01,427
+Chocolate has to be tempered so it sets shiny and snaps cleanly.
+
+30
+00:02:01,607 --> 00:02:07,393
+Dark chocolate is usually worked at about ninety degrees Fahrenheit, that's thirty-two Celsius.
+
+31
+00:02:07,573 --> 00:02:10,797
+Go a few degrees too warm and it sets dull and soft.
+
+32
+00:02:10,977 --> 00:02:14,049
+Go too cool and it thickens up and clogs the nozzle.
+
+33
+00:02:14,229 --> 00:02:17,923
+If you've ever fought a clogged hot end, that should sound familiar.
+
+34
+00:02:18,103 --> 00:02:22,772
+Because chocolate prints so well, it's one of the few foods you can print at home.
+
+35
+00:02:22,952 --> 00:02:30,236
+A US company called Cocoa Press sells a chocolate printer as a kit, for around twelve hundred dollars and up.
+
+36
+00:02:30,416 --> 00:02:38,826
+Pastry chefs also use printers for shapes that would be really hard to pull out of a mold, like hollow lattice spheres and tiny lettering.
+
+37
+00:02:39,006 --> 00:02:42,089
+There are even sugar printers that work a different way.
+
+38
+00:02:42,269 --> 00:02:48,965
+They spread a thin layer of fine sugar and harden it with tiny drops of water, a bit like a powder printer.
+
+39
+00:02:49,145 --> 00:02:54,056
+Pasta is another good fit, because fresh pasta dough is basically a stiff paste.
+
+40
+00:02:54,236 --> 00:02:59,777
+Normal pasta gets pushed through a metal die, which is why most shapes are tubes and ribbons.
+
+41
+00:02:59,957 --> 00:03:07,099
+A printer isn't stuck with one die shape, so it can build pasta with holes and curls inside that a die can't make.
+
+42
+00:03:07,279 --> 00:03:10,922
+Barilla, the big Italian pasta brand, spent years on this.
+
+43
+00:03:11,102 --> 00:03:17,471
+Around 2019, its Blu Rhapsody brand started selling printed pasta to chefs, then online.
+
+44
+00:03:17,651 --> 00:03:24,924
+A box of twelve pieces costs more than twenty euros, so it's a special-occasion food, not a weeknight box of spaghetti.
+
+45
+00:03:25,104 --> 00:03:35,463
+In 2013, NASA gave a small business research grant, about a hundred and twenty-five thousand dollars, to a Texas company where Anjan Contractor was an engineer.
+
+46
+00:03:35,643 --> 00:03:37,509
+His first target was pizza.
+
+47
+00:03:37,689 --> 00:03:39,178
+The thinking was simple.
+
+48
+00:03:39,358 --> 00:03:43,506
+On a long trip to Mars, astronauts need food that lasts for years.
+
+49
+00:03:43,686 --> 00:03:48,702
+Today's packaged meals slowly lose flavor and some vitamins the longer they sit.
+
+50
+00:03:48,882 --> 00:03:55,150
+Powders and oils keep much longer, so you could store the ingredients dry and print a meal when you want one.
+
+51
+00:03:55,330 --> 00:04:01,949
+It would also give the crew some variety, which matters more than you'd think when you're eating the same menu for months.
+
+52
+00:04:02,129 --> 00:04:10,287
+His team's prototype laid down a layer of dough on a heated plate, which baked it, then added tomato sauce and a cheese layer on top.
+
+53
+00:04:10,467 --> 00:04:13,007
+That work led to a company called Bee Hex.
+
+54
+00:04:13,187 --> 00:04:19,880
+It built pizza printers for events, and now it makes robots that print frosting on cakes in grocery stores.
+
+55
+00:04:20,060 --> 00:04:22,998
+Has an astronaut eaten a printed pizza in space?
+
+56
+00:04:23,178 --> 00:04:24,928
+Not as far as I could find.
+
+57
+00:04:25,108 --> 00:04:29,053
+But the project got a lot of people taking food printing seriously.
+
+58
+00:04:29,233 --> 00:04:31,775
+The strangest-sounding one is printed steak.
+
+59
+00:04:31,955 --> 00:04:37,323
+Companies like Redefine Meat in Israel and Nova Meat in Spain print plant-based meat.
+
+60
+00:04:37,503 --> 00:04:43,484
+Plant protein gets mixed into one paste that acts like muscle, and a second paste acts like fat.
+
+61
+00:04:43,664 --> 00:04:49,013
+The printer lays them down in a pattern, so you get the marbling and the chew of a real cut.
+
+62
+00:04:49,193 --> 00:04:53,073
+That's hard to get from the kind of mix that goes into a plant burger.
+
+63
+00:04:53,253 --> 00:04:57,829
+Redefine Meat's products have been served in restaurants in Europe and Israel.
+
+64
+00:04:58,009 --> 00:05:06,823
+And in 2023, a company in Vienna called Revo Foods put a printed, plant-based salmon fillet on supermarket shelves in Austria.
+
+65
+00:05:07,003 --> 00:05:10,742
+It's often called the first printed food sold in a supermarket.
+
+66
+00:05:10,922 --> 00:05:17,324
+Then there's cultivated meat, which is grown from real animal cells instead of coming from a whole animal.
+
+67
+00:05:17,504 --> 00:05:24,769
+In 2021, Aleph Farms and researchers at the Technion in Israel printed a ribeye using living cow cells.
+
+68
+00:05:24,949 --> 00:05:28,203
+The printer built the shape, and the cells grew into tissue.
+
+69
+00:05:28,383 --> 00:05:33,546
+That one's still mostly a lab project, so you won't find it at your butcher any time soon.
+
+70
+00:05:33,726 --> 00:05:38,580
+There's still one food printer trick I haven't shown you, and it involves lasers.
+
+71
+00:05:38,760 --> 00:05:41,618
+But first, the use that might matter most of all.
+
+72
+00:05:41,798 --> 00:05:43,734
+This next use is a quiet one.
+
+73
+00:05:43,914 --> 00:05:49,297
+A lot of older people, and people recovering from a stroke, have trouble chewing or swallowing.
+
+74
+00:05:49,477 --> 00:05:55,136
+They're often served pureed food, which is safer to eat but looks like a scoop of mush on a plate.
+
+75
+00:05:55,316 --> 00:06:02,416
+Studies show many people eat less when their meals look like that, and eating less is a real problem when you're already frail.
+
+76
+00:06:02,596 --> 00:06:10,535
+So about ten years ago, a European research project tried printing those same purees back into the shape of the original food.
+
+77
+00:06:10,715 --> 00:06:12,694
+Broccoli that looks like broccoli.
+
+78
+00:06:12,874 --> 00:06:14,969
+A slice of meat that looks like meat.
+
+79
+00:06:15,149 --> 00:06:18,911
+It's still soft enough to eat safely, but it looks like dinner again.
+
+80
+00:06:19,091 --> 00:06:25,175
+Hundreds of care homes in Germany already serve shaped purees, though most of those are made in molds.
+
+81
+00:06:25,355 --> 00:06:27,909
+The project showed a printer could make them too.
+
+82
+00:06:28,089 --> 00:06:32,489
+A printer helps because every portion comes out the same size and texture.
+
+83
+00:06:32,669 --> 00:06:36,335
+The kitchen can also make one resident's meal extra smooth.
+
+84
+00:06:36,515 --> 00:06:39,060
+Remember how most food printers don't cook?
+
+85
+00:06:39,240 --> 00:06:43,330
+A lab at Columbia University in New York has been working on that.
+
+86
+00:06:43,510 --> 00:06:48,439
+Their idea is to print the food and then cook it with lasers, right there on the printer.
+
+87
+00:06:48,619 --> 00:06:54,441
+In one study, the team printed thin layers of chicken and tried cooking them with different lasers.
+
+88
+00:06:54,621 --> 00:06:59,493
+A blue laser could cook into the meat, and an infrared laser browned the surface.
+
+89
+00:06:59,673 --> 00:07:05,740
+The laser-cooked chicken shrank about half as much as oven-cooked samples and kept more of its moisture.
+
+90
+00:07:05,920 --> 00:07:10,605
+In a blind taste test, both of the two tasters preferred the laser-cooked meat.
+
+91
+00:07:10,785 --> 00:07:12,916
+That's a tiny test, but it's a start.
+
+92
+00:07:13,096 --> 00:07:23,750
+Lasers can also cook just one part of a print and leave the rest alone, so in theory you could have a crispy edge and a soft middle in the same piece, all set by software.
+
+93
+00:07:23,930 --> 00:07:29,244
+The bigger goal is one machine that prints and cooks a whole meal from a digital recipe.
+
+94
+00:07:29,424 --> 00:07:32,879
+You'd send it a file, just like you do with your printer today.
+
+95
+00:07:33,059 --> 00:07:35,537
+Food printing does have some big problems.
+
+96
+00:07:35,717 --> 00:07:37,150
+The first is speed.
+
+97
+00:07:37,330 --> 00:07:45,220
+The printer squeezes out one thin line at a time, so even a simple shape takes minutes, and a detailed piece can take much longer.
+
+98
+00:07:45,400 --> 00:07:48,874
+You could make a sandwich by hand before it finishes a cracker.
+
+99
+00:07:49,054 --> 00:07:50,267
+Then there's prep.
+
+100
+00:07:50,447 --> 00:07:57,932
+Most kitchen food printers need everything as a paste, so you're blending and filling capsules before the print even starts.
+
+101
+00:07:58,112 --> 00:08:01,218
+That eats up most of the time you were hoping to save.
+
+102
+00:08:01,398 --> 00:08:03,165
+And cleaning is a real chore.
+
+103
+00:08:03,345 --> 00:08:10,608
+Food is a great place for bacteria to grow, so every part the food touches has to come apart and get washed properly.
+
+104
+00:08:10,788 --> 00:08:14,396
+If you've cleared a clogged nozzle, you know how fiddly that can be.
+
+105
+00:08:14,576 --> 00:08:17,900
+Now picture the clog being yesterday's mashed potato.
+
+106
+00:08:18,080 --> 00:08:23,989
+That's also why you shouldn't try squeezing chocolate or frosting through the printer you use for filament.
+
+107
+00:08:24,169 --> 00:08:32,247
+Its hot end and extruder aren't built to come apart and be washed like food parts, and a standard brass nozzle has a little lead in it.
+
+108
+00:08:32,427 --> 00:08:36,573
+Printing things that touch food, like cookie cutters, is a different question.
+
+109
+00:08:36,753 --> 00:08:43,290
+I've got a whole video on that, with the filaments, the stainless nozzle and how to wash them, linked in the description.
+
+110
+00:08:43,470 --> 00:08:51,288
+Add a price tag that's a lot higher than a blender's, and you can see why food printers mostly live in bakeries and restaurant kitchens.
+
+111
+00:08:51,468 --> 00:08:54,581
+So, why isn't there a food printer next to your toaster?
+
+112
+00:08:54,761 --> 00:08:58,575
+For everyday cooking, it solves a problem you don't really have.
+
+113
+00:08:58,755 --> 00:09:02,585
+Apart from treats like chocolate, a knife and a pan are faster.
+
+114
+00:09:02,765 --> 00:09:05,096
+Where printing wins is shape and control.
+
+115
+00:09:05,276 --> 00:09:10,333
+You get chocolate shapes a mold can't easily make, and steak-like texture from plants.
+
+116
+00:09:10,513 --> 00:09:13,223
+Care-home meals can look like real food again.
+
+117
+00:09:13,403 --> 00:09:18,640
+And maybe one day, astronauts will eat meals made from ingredients that keep for years.
+
+118
+00:09:18,820 --> 00:09:27,660
+Some researchers want to go further and print meals tuned to one person's nutrition, with the exact amount of protein or vitamins they need.
+
+119
+00:09:27,840 --> 00:09:29,158
+That's still early.
+
+120
+00:09:29,338 --> 00:09:33,646
+But it's the same idea as the printer on your desk, one layer at a time.
+
+121
+00:09:33,826 --> 00:09:37,491
+So, would you eat a printed steak, or would you stick with the chocolate?
+
+122
+00:09:37,671 --> 00:09:39,075
+Tell me in the comments.
+
+123
+00:09:39,255 --> 00:09:41,652
+If you learned something, give this a like.
+
+124
+00:09:41,832 --> 00:09:47,493
+Share it with a friend who'd try anything once, and subscribe for more on how printing really works.
+

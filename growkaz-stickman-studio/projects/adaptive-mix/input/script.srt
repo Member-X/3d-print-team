@@ -1,0 +1,548 @@
+1
+00:00:00,000 --> 00:00:03,718
+Print a dome, a helmet or a figure's head, and look closely at the top.
+
+2
+00:00:03,898 --> 00:00:08,744
+The sides come out smooth, but the top looks like a contour map, with rings stacked on rings.
+
+3
+00:00:09,624 --> 00:00:14,480
+That's stair-stepping, and there's a slicer setting that shrinks those steps without doubling your print time.
+
+4
+00:00:14,660 --> 00:00:24,867
+In this video we'll look at why curves step in the first place, what adaptive layer height actually changes, and how to turn it on in PrusaSlicer, Bambu Studio, OrcaSlicer and Cura.
+
+5
+00:00:25,047 --> 00:00:28,358
+You'll also see where it's worth using and where it does nothing at all.
+
+6
+00:00:28,538 --> 00:00:30,390
+And I'm keeping one question for the end.
+
+7
+00:00:30,570 --> 00:00:34,233
+If thin layers look better, why not just print everything with thin layers?
+
+8
+00:00:34,413 --> 00:00:36,898
+Your printer builds everything out of flat slices.
+
+9
+00:00:37,078 --> 00:00:43,005
+Each layer is a flat sheet, so a curved surface turns into a stack of flat sheets, each one a little smaller than the one below.
+
+10
+00:00:43,185 --> 00:00:45,383
+On a straight vertical wall, that doesn't matter.
+
+11
+00:00:45,563 --> 00:00:49,943
+Every layer sits right on top of the last one, so the edge lines up and the wall looks flat.
+
+12
+00:00:50,123 --> 00:00:53,518
+On a gentle slope, though, each layer has to step inward a little.
+
+13
+00:00:53,698 --> 00:00:58,050
+The shallower the slope, the wider each step gets, until you can see every single one.
+
+14
+00:00:58,230 --> 00:00:59,675
+You can put a rough number on it.
+
+15
+00:00:59,855 --> 00:01:08,365
+On a slope of forty-five degrees, each step sticks out about as far as the layer is tall, so a zero point two millimeter layer leaves a ledge about point two wide.
+
+16
+00:01:08,545 --> 00:01:14,301
+Lay that slope down until it's only ten degrees off flat, and the same layer leaves a ledge over a millimeter wide.
+
+17
+00:01:14,481 --> 00:01:17,780
+That's more than five times the step, from the exact same layer.
+
+18
+00:01:17,960 --> 00:01:20,940
+That's why the top of a dome looks worse than its sides.
+
+19
+00:01:21,120 --> 00:01:27,237
+Near the top, the surface is almost flat, so a point two layer leaves a wide, flat ledge every time the shape narrows.
+
+20
+00:01:27,417 --> 00:01:28,900
+The steps are always there.
+
+21
+00:01:29,080 --> 00:01:31,608
+On steep surfaces they're just too small to notice.
+
+22
+00:01:31,788 --> 00:01:33,715
+The obvious fix is thinner layers.
+
+23
+00:01:33,895 --> 00:01:39,917
+Drop from point two millimeters to point zero eight, and each step gets much smaller, so the curve looks far smoother.
+
+24
+00:01:40,097 --> 00:01:41,252
+The problem is time.
+
+25
+00:01:41,432 --> 00:01:49,225
+A point zero eight layer is two and a half times thinner than a point two, so the printer needs about two and a half times as many layers to reach the same height.
+
+26
+00:01:49,405 --> 00:01:55,694
+Each layer takes about as long as a thick one, so a print at point zero eight can take two to two and a half times as long.
+
+27
+00:01:55,874 --> 00:02:01,680
+And most of those extra layers go into parts of the model that didn't need them, like straight walls that already looked fine.
+
+28
+00:02:01,860 --> 00:02:03,072
+So you're stuck choosing.
+
+29
+00:02:03,252 --> 00:02:05,964
+Fast with steps, or smooth and slow.
+
+30
+00:02:06,144 --> 00:02:08,296
+Adaptive layer height gives you a middle option.
+
+31
+00:02:08,476 --> 00:02:12,777
+Some slicers call this adaptive layer height and some call it variable layer height.
+
+32
+00:02:12,957 --> 00:02:14,165
+It's the same idea.
+
+33
+00:02:14,345 --> 00:02:17,133
+The slicer stops using one layer height for the whole print.
+
+34
+00:02:17,313 --> 00:02:20,965
+It looks at the shape of your model at every height and asks a simple question.
+
+35
+00:02:21,145 --> 00:02:22,758
+How steep is the surface here?
+
+36
+00:02:22,938 --> 00:02:27,706
+Where the walls are vertical or steep, it uses thick layers, because steps there are tiny anyway.
+
+37
+00:02:27,886 --> 00:02:32,546
+Where the surface curves over and gets shallow, it switches to thin layers to keep the steps small.
+
+38
+00:02:32,726 --> 00:02:36,508
+You get fine layers where your eye would notice them, and fast layers everywhere else.
+
+39
+00:02:36,688 --> 00:02:41,858
+It's the same idea as a painter who uses a big brush for the background and a tiny brush for the eyes.
+
+40
+00:02:42,038 --> 00:02:46,014
+Most of the model gets printed quickly, and only the tricky parts get the slow treatment.
+
+41
+00:02:46,194 --> 00:02:48,531
+How much time you save depends on the shape.
+
+42
+00:02:48,711 --> 00:02:52,498
+A tall vase with a rounded top can save a lot, because most of it is straight.
+
+43
+00:02:52,678 --> 00:02:57,569
+A ball saves less, because it curves almost everywhere, so most of it needs thin layers anyway.
+
+44
+00:02:57,749 --> 00:03:02,374
+In PrusaSlicer, select your model and click the variable layer height tool in the top toolbar.
+
+45
+00:03:02,554 --> 00:03:06,717
+A panel opens with an Adaptive button, a quality and speed slider, and a Smooth button.
+
+46
+00:03:06,897 --> 00:03:09,553
+Press Adaptive and the slicer picks layer heights for you.
+
+47
+00:03:09,733 --> 00:03:14,697
+You can also click along the layer height bar beside the model to make layers thinner or thicker by hand.
+
+48
+00:03:14,877 --> 00:03:19,632
+Bambu Studio and OrcaSlicer have the same tool, because they're built on PrusaSlicer's code.
+
+49
+00:03:19,812 --> 00:03:25,376
+Look for the variable layer height tool in the top toolbar, and you'll find the same Adaptive and Smooth controls.
+
+50
+00:03:25,556 --> 00:03:27,091
+Cura does it a little differently.
+
+51
+00:03:27,271 --> 00:03:32,421
+Search the settings for Use Adaptive Layers, tick the box, and Cura handles it during slicing.
+
+52
+00:03:32,601 --> 00:03:39,300
+It gives you a maximum variation, which is how far the layers can move from your base layer height, and a step size for how quickly they can change.
+
+53
+00:03:39,480 --> 00:03:46,223
+So with a base of point two millimeters and a maximum variation of point one, Cura can go anywhere from point one up to point three.
+
+54
+00:03:46,403 --> 00:03:50,615
+There's also a setting called Topography Size that decides how sensitive it is to slopes.
+
+55
+00:03:50,795 --> 00:03:53,313
+If nothing seems to change, that's the one to look at.
+
+56
+00:03:53,493 --> 00:03:58,069
+Whichever slicer you use, open the preview afterward and switch the color view to layer height.
+
+57
+00:03:58,249 --> 00:04:01,011
+You'll see the thin bands sitting right where the curves are.
+
+58
+00:04:01,191 --> 00:04:03,075
+If you don't, the setting didn't take.
+
+59
+00:04:03,255 --> 00:04:08,022
+And if you rescale the model later, run Adaptive again, because the old profile won't fit anymore.
+
+60
+00:04:08,202 --> 00:04:09,370
+Turning it on is easy.
+
+61
+00:04:09,550 --> 00:04:12,993
+There are three settings behind it that are worth checking, and we'll go through them next.
+
+62
+00:04:13,173 --> 00:04:15,380
+First, the quality and speed slider.
+
+63
+00:04:15,560 --> 00:04:21,440
+In PrusaSlicer and the slicers built on it, sliding toward quality makes the slicer more eager to use thin layers.
+
+64
+00:04:21,620 --> 00:04:28,133
+Sliding toward speed makes it fussier, so it only uses thin layers where the surface is flattest, like the very top of a dome.
+
+65
+00:04:28,313 --> 00:04:30,289
+The middle setting is a good place to start.
+
+66
+00:04:30,469 --> 00:04:31,859
+Second, the limits.
+
+67
+00:04:32,039 --> 00:04:35,326
+The slicer won't go thinner or thicker than your printer profile allows.
+
+68
+00:04:35,506 --> 00:04:39,424
+A common rule of thumb is about a quarter to three quarters of your nozzle size.
+
+69
+00:04:39,604 --> 00:04:45,599
+For a point four nozzle, that's roughly point one to point three millimeters, and most printer profiles land close to that.
+
+70
+00:04:45,779 --> 00:04:50,219
+Your profile usually sets these for you, so check them before you go hunting for other settings.
+
+71
+00:04:50,399 --> 00:04:51,703
+Third, smoothing.
+
+72
+00:04:51,883 --> 00:04:54,631
+Adaptive can jump from a thick layer straight to a thin one.
+
+73
+00:04:54,811 --> 00:04:58,420
+Those sudden jumps can leave a faint line on the wall where the layer height changes.
+
+74
+00:04:58,600 --> 00:05:03,942
+The Smooth button spreads each change across several layers, so the switch is gradual and harder to spot.
+
+75
+00:05:04,122 --> 00:05:08,244
+Sometimes you know exactly which part needs the detail, and you don't want the slicer guessing.
+
+76
+00:05:08,424 --> 00:05:11,360
+Say you're printing a tall planter with a rounded rim at the top.
+
+77
+00:05:11,540 --> 00:05:17,524
+The straight body can print at point two or even point two eight, and only the last couple of centimeters need fine layers.
+
+78
+00:05:17,704 --> 00:05:23,058
+PrusaSlicer, Bambu Studio and OrcaSlicer all let you add a height range modifier for that.
+
+79
+00:05:23,238 --> 00:05:26,857
+You pick a start and an end height, and give that section its own layer height.
+
+80
+00:05:27,037 --> 00:05:28,933
+Everything below keeps your normal setting.
+
+81
+00:05:29,113 --> 00:05:31,787
+It's more work than one click, but you're in full control.
+
+82
+00:05:31,967 --> 00:05:38,222
+In PrusaSlicer, you can then open the variable layer height tool and press Smooth, so the change between the two sections is gradual.
+
+83
+00:05:38,402 --> 00:05:41,444
+A fair question is whether mixing layer heights makes a part weaker.
+
+84
+00:05:41,624 --> 00:05:44,112
+For most prints, not in any way you'd notice.
+
+85
+00:05:44,292 --> 00:05:46,862
+Thin layers mean more layer lines in that section.
+
+86
+00:05:47,042 --> 00:05:53,086
+But how well layers stick depends mostly on temperature, cooling and filament, and much less on the layer height itself.
+
+87
+00:05:53,266 --> 00:05:56,931
+If a part has to be strong, how you turn it on the plate matters most.
+
+88
+00:05:57,111 --> 00:06:00,301
+After that come the walls and infill we covered in an earlier video.
+
+89
+00:06:00,481 --> 00:06:02,415
+Both matter far more than this setting.
+
+90
+00:06:02,595 --> 00:06:07,041
+Adaptive layer height is best on models that are mostly steep with a few gentle curves.
+
+91
+00:06:07,221 --> 00:06:12,891
+Figurines, helmets, busts, domes, and bottles or vases with rounded shoulders get the biggest win.
+
+92
+00:06:13,071 --> 00:06:16,409
+The slicer saves time on the straight parts and spends it on the curves.
+
+93
+00:06:16,589 --> 00:06:18,122
+One catch with vases.
+
+94
+00:06:18,302 --> 00:06:23,651
+If you print them in vase mode, the height climbs in one smooth spiral, so this tool usually won't apply.
+
+95
+00:06:23,831 --> 00:06:25,172
+Check the preview to be sure.
+
+96
+00:06:25,352 --> 00:06:30,104
+On a box, a bracket or anything with straight walls and flat tops, it barely does anything.
+
+97
+00:06:30,284 --> 00:06:34,072
+There are no gentle curves to fix, so you'll get about the same print as before.
+
+98
+00:06:34,252 --> 00:06:36,195
+It won't hurt, but there's no reason to bother.
+
+99
+00:06:36,375 --> 00:06:39,085
+It also can't fix a surface that's completely flat.
+
+100
+00:06:39,265 --> 00:06:42,234
+A flat top sits at one height, so there's no slope to step.
+
+101
+00:06:42,414 --> 00:06:47,040
+If a flat top looks rough, that's a job for ironing or better top layer settings.
+
+102
+00:06:47,220 --> 00:06:49,022
+And it won't rescue a steep overhang.
+
+103
+00:06:49,202 --> 00:06:54,816
+Thin layers can help a borderline one a little, but anything past about forty-five degrees still needs supports.
+
+104
+00:06:54,996 --> 00:06:57,062
+One heads-up if you use tree supports.
+
+105
+00:06:57,242 --> 00:07:02,186
+The organic style doesn't work with variable layers in PrusaSlicer, Bambu Studio or Orca.
+
+106
+00:07:02,366 --> 00:07:07,698
+Pick another tree style, or let the slicer swap it for you, and don't be surprised if your supports look a little different.
+
+107
+00:07:07,878 --> 00:07:09,383
+A few things can catch you out.
+
+108
+00:07:09,563 --> 00:07:14,173
+Thin layers and thick layers can look slightly different, because the light catches them in different ways.
+
+109
+00:07:14,353 --> 00:07:18,419
+On a shiny or silk filament, you might see a band where the layer height changes.
+
+110
+00:07:18,599 --> 00:07:21,229
+Smoothing helps, and a matte filament hides it better.
+
+111
+00:07:21,409 --> 00:07:27,020
+Thin layers also print quickly when the model is small, so the printer can come back around to the same spot very fast.
+
+112
+00:07:27,200 --> 00:07:31,180
+If your cooling is weak, the top of a small dome can sag or look blobby.
+
+113
+00:07:31,360 --> 00:07:36,613
+Most slicers have a minimum layer time setting that slows things down when that happens, so make sure it's on.
+
+114
+00:07:36,793 --> 00:07:39,773
+Another easy trick is printing two or three copies at once.
+
+115
+00:07:39,953 --> 00:07:44,158
+The nozzle has to travel between them, and that gives each one a little more time to cool.
+
+116
+00:07:44,338 --> 00:07:49,682
+And if you're printing in several colors with a prime tower, every object on the plate needs the same layer heights.
+
+117
+00:07:49,862 --> 00:07:53,437
+So for multicolor prints, adaptive works best on one model at a time.
+
+118
+00:07:53,617 --> 00:07:56,094
+None of this is a reason to avoid adaptive layers.
+
+119
+00:07:56,274 --> 00:07:59,983
+It's just worth checking your first print up close before you print a whole batch.
+
+120
+00:08:00,163 --> 00:08:01,866
+Here's a quick way to see it for yourself.
+
+121
+00:08:02,046 --> 00:08:05,988
+Grab a simple dome or half sphere, about four or five centimeters across.
+
+122
+00:08:06,168 --> 00:08:10,658
+Slice it once at a fixed point two millimeter layer height, and once with adaptive turned on.
+
+123
+00:08:10,838 --> 00:08:15,545
+Write down the print time for each, and keep it to one color so the prime tower doesn't get in the way.
+
+124
+00:08:15,725 --> 00:08:20,352
+Print both, then hold them side by side under a lamp, so the light comes in from the side.
+
+125
+00:08:20,532 --> 00:08:23,065
+The fixed layer one will show its rings near the top.
+
+126
+00:08:23,245 --> 00:08:25,683
+The adaptive one should look noticeably smoother there.
+
+127
+00:08:25,863 --> 00:08:31,025
+It'll take a bit longer than the point two print, but far less than printing the whole thing at point zero eight.
+
+128
+00:08:31,205 --> 00:08:33,104
+So, back to the question from the start.
+
+129
+00:08:33,284 --> 00:08:35,585
+Why not just print everything with thin layers?
+
+130
+00:08:35,765 --> 00:08:37,618
+Because most of your model doesn't need them.
+
+131
+00:08:37,798 --> 00:08:41,775
+Straight walls already look smooth, and thin layers there just add hours.
+
+132
+00:08:41,955 --> 00:08:46,217
+Adaptive layer height spends the extra time only where it changes how the print looks.
+
+133
+00:08:46,397 --> 00:08:52,367
+There are still times when fine layers everywhere make sense, like a small miniature with detail on every surface.
+
+134
+00:08:52,547 --> 00:08:57,572
+But for the usual model with a few curves, adaptive gets you most of the smooth look in much less time.
+
+135
+00:08:57,752 --> 00:09:00,462
+Have you tried adaptive layers yet, and did you see a difference?
+
+136
+00:09:00,642 --> 00:09:01,712
+Tell me in the comments.
+
+137
+00:09:01,892 --> 00:09:09,025
+If this helped, give it a like, share it with someone whose domes look like contour maps, and subscribe for more of the simple science behind the stuff we print.
+

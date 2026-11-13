@@ -1,0 +1,510 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Your",
+   "start": 0.0,
+   "end": 0.224
+  },
+  {
+   "word": "build",
+   "start": 0.243,
+   "end": 0.504
+  },
+  {
+   "word": "plate",
+   "start": 0.527,
+   "end": 0.788
+  },
+  {
+   "word": "looks",
+   "start": 0.811,
+   "end": 1.072
+  },
+  {
+   "word": "clean,",
+   "start": 1.095,
+   "end": 1.393
+  },
+  {
+   "word": "but",
+   "start": 1.419,
+   "end": 1.606
+  },
+  {
+   "word": "prints",
+   "start": 1.622,
+   "end": 1.92
+  },
+  {
+   "word": "keep",
+   "start": 1.946,
+   "end": 2.17
+  },
+  {
+   "word": "letting",
+   "start": 2.189,
+   "end": 2.525
+  },
+  {
+   "word": "go.",
+   "start": 2.554,
+   "end": 2.741
+  },
+  {
+   "word": "On",
+   "start": 2.917,
+   "end": 3.091
+  },
+  {
+   "word": "a",
+   "start": 3.106,
+   "end": 3.236
+  },
+  {
+   "word": "textured",
+   "start": 3.248,
+   "end": 3.682
+  },
+  {
+   "word": "plate,",
+   "start": 3.72,
+   "end": 4.068
+  },
+  {
+   "word": "skin",
+   "start": 4.098,
+   "end": 4.359
+  },
+  {
+   "word": "oil",
+   "start": 4.382,
+   "end": 4.599
+  },
+  {
+   "word": "hides",
+   "start": 4.618,
+   "end": 4.922
+  },
+  {
+   "word": "down",
+   "start": 4.948,
+   "end": 5.209
+  },
+  {
+   "word": "in",
+   "start": 5.232,
+   "end": 5.406
+  },
+  {
+   "word": "the",
+   "start": 5.421,
+   "end": 5.638
+  },
+  {
+   "word": "bumps.",
+   "start": 5.657,
+   "end": 6.005
+  },
+  {
+   "word": "A",
+   "start": 6.375,
+   "end": 6.49
+  },
+  {
+   "word": "quick",
+   "start": 6.5,
+   "end": 6.767
+  },
+  {
+   "word": "alcohol",
+   "start": 6.79,
+   "end": 7.135
+  },
+  {
+   "word": "wipe",
+   "start": 7.164,
+   "end": 7.394
+  },
+  {
+   "word": "is",
+   "start": 7.414,
+   "end": 7.567
+  },
+  {
+   "word": "fine",
+   "start": 7.58,
+   "end": 7.809
+  },
+  {
+   "word": "between",
+   "start": 7.829,
+   "end": 8.173
+  },
+  {
+   "word": "prints,",
+   "start": 8.203,
+   "end": 8.547
+  },
+  {
+   "word": "but",
+   "start": 8.577,
+   "end": 8.768
+  },
+  {
+   "word": "it",
+   "start": 8.785,
+   "end": 8.938
+  },
+  {
+   "word": "can",
+   "start": 8.951,
+   "end": 9.142
+  },
+  {
+   "word": "spread",
+   "start": 9.159,
+   "end": 9.465
+  },
+  {
+   "word": "that",
+   "start": 9.491,
+   "end": 9.721
+  },
+  {
+   "word": "oil",
+   "start": 9.741,
+   "end": 9.932
+  },
+  {
+   "word": "around",
+   "start": 9.948,
+   "end": 10.254
+  },
+  {
+   "word": "instead",
+   "start": 10.281,
+   "end": 10.625
+  },
+  {
+   "word": "of",
+   "start": 10.655,
+   "end": 10.808
+  },
+  {
+   "word": "lifting",
+   "start": 10.821,
+   "end": 11.165
+  },
+  {
+   "word": "it",
+   "start": 11.195,
+   "end": 11.348
+  },
+  {
+   "word": "all",
+   "start": 11.361,
+   "end": 11.552
+  },
+  {
+   "word": "out.",
+   "start": 11.569,
+   "end": 11.798
+  },
+  {
+   "word": "Bambu's",
+   "start": 11.978,
+   "end": 12.346
+  },
+  {
+   "word": "default",
+   "start": 12.378,
+   "end": 12.747
+  },
+  {
+   "word": "for",
+   "start": 12.779,
+   "end": 12.984
+  },
+  {
+   "word": "textured",
+   "start": 13.001,
+   "end": 13.411
+  },
+  {
+   "word": "plates",
+   "start": 13.446,
+   "end": 13.774
+  },
+  {
+   "word": "is",
+   "start": 13.802,
+   "end": 13.966
+  },
+  {
+   "word": "warm",
+   "start": 13.98,
+   "end": 14.226
+  },
+  {
+   "word": "water",
+   "start": 14.247,
+   "end": 14.534
+  },
+  {
+   "word": "and",
+   "start": 14.559,
+   "end": 14.764
+  },
+  {
+   "word": "dish",
+   "start": 14.781,
+   "end": 15.027
+  },
+  {
+   "word": "soap.",
+   "start": 15.048,
+   "end": 15.335
+  },
+  {
+   "word": "So",
+   "start": 15.7,
+   "end": 15.838
+  },
+  {
+   "word": "take",
+   "start": 15.85,
+   "end": 16.056
+  },
+  {
+   "word": "it",
+   "start": 16.074,
+   "end": 16.212
+  },
+  {
+   "word": "to",
+   "start": 16.224,
+   "end": 16.362
+  },
+  {
+   "word": "the",
+   "start": 16.374,
+   "end": 16.546
+  },
+  {
+   "word": "sink.",
+   "start": 16.561,
+   "end": 16.802
+  },
+  {
+   "word": "Warm",
+   "start": 16.983,
+   "end": 17.291
+  },
+  {
+   "word": "water,",
+   "start": 17.317,
+   "end": 17.728
+  },
+  {
+   "word": "not",
+   "start": 17.763,
+   "end": 18.02
+  },
+  {
+   "word": "hot,",
+   "start": 18.042,
+   "end": 18.35
+  },
+  {
+   "word": "plain",
+   "start": 18.376,
+   "end": 18.735
+  },
+  {
+   "word": "dish",
+   "start": 18.767,
+   "end": 19.074
+  },
+  {
+   "word": "soap,",
+   "start": 19.101,
+   "end": 19.46
+  },
+  {
+   "word": "and",
+   "start": 19.491,
+   "end": 19.747
+  },
+  {
+   "word": "a",
+   "start": 19.77,
+   "end": 19.924
+  },
+  {
+   "word": "soft",
+   "start": 19.937,
+   "end": 20.245
+  },
+  {
+   "word": "sponge.",
+   "start": 20.271,
+   "end": 20.733
+  },
+  {
+   "word": "Rinse",
+   "start": 20.933,
+   "end": 21.203
+  },
+  {
+   "word": "it",
+   "start": 21.227,
+   "end": 21.382
+  },
+  {
+   "word": "well",
+   "start": 21.395,
+   "end": 21.627
+  },
+  {
+   "word": "and",
+   "start": 21.647,
+   "end": 21.84
+  },
+  {
+   "word": "dry",
+   "start": 21.857,
+   "end": 22.05
+  },
+  {
+   "word": "it",
+   "start": 22.067,
+   "end": 22.222
+  },
+  {
+   "word": "right",
+   "start": 22.235,
+   "end": 22.505
+  },
+  {
+   "word": "away.",
+   "start": 22.529,
+   "end": 22.799
+  },
+  {
+   "word": "And",
+   "start": 23.163,
+   "end": 23.374
+  },
+  {
+   "word": "keep",
+   "start": 23.393,
+   "end": 23.646
+  },
+  {
+   "word": "acetone",
+   "start": 23.668,
+   "end": 24.048
+  },
+  {
+   "word": "and",
+   "start": 24.081,
+   "end": 24.292
+  },
+  {
+   "word": "steel",
+   "start": 24.311,
+   "end": 24.606
+  },
+  {
+   "word": "wool",
+   "start": 24.632,
+   "end": 24.885
+  },
+  {
+   "word": "off",
+   "start": 24.907,
+   "end": 25.118
+  },
+  {
+   "word": "textured",
+   "start": 25.137,
+   "end": 25.559
+  },
+  {
+   "word": "plates.",
+   "start": 25.596,
+   "end": 25.976
+  },
+  {
+   "word": "They",
+   "start": 26.169,
+   "end": 26.372
+  },
+  {
+   "word": "can",
+   "start": 26.39,
+   "end": 26.559
+  },
+  {
+   "word": "ruin",
+   "start": 26.574,
+   "end": 26.777
+  },
+  {
+   "word": "the",
+   "start": 26.794,
+   "end": 26.964
+  },
+  {
+   "word": "surface",
+   "start": 26.978,
+   "end": 27.283
+  },
+  {
+   "word": "for",
+   "start": 27.31,
+   "end": 27.479
+  },
+  {
+   "word": "good.",
+   "start": 27.493,
+   "end": 27.73
+  },
+  {
+   "word": "The",
+   "start": 28.091,
+   "end": 28.266
+  },
+  {
+   "word": "full",
+   "start": 28.281,
+   "end": 28.491
+  },
+  {
+   "word": "breakdown",
+   "start": 28.509,
+   "end": 28.893
+  },
+  {
+   "word": "is",
+   "start": 28.927,
+   "end": 29.066
+  },
+  {
+   "word": "on",
+   "start": 29.078,
+   "end": 29.218
+  },
+  {
+   "word": "my",
+   "start": 29.23,
+   "end": 29.37
+  },
+  {
+   "word": "channel.",
+   "start": 29.382,
+   "end": 29.732
+  }
+ ]
+}

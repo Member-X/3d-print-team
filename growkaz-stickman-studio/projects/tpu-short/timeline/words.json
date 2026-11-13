@@ -1,0 +1,480 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "TPU",
+   "start": 0.0,
+   "end": 0.207
+  },
+  {
+   "word": "grips",
+   "start": 0.225,
+   "end": 0.516
+  },
+  {
+   "word": "your",
+   "start": 0.541,
+   "end": 0.79
+  },
+  {
+   "word": "build",
+   "start": 0.812,
+   "end": 1.102
+  },
+  {
+   "word": "plate",
+   "start": 1.127,
+   "end": 1.418
+  },
+  {
+   "word": "so",
+   "start": 1.443,
+   "end": 1.609
+  },
+  {
+   "word": "hard",
+   "start": 1.623,
+   "end": 1.872
+  },
+  {
+   "word": "it",
+   "start": 1.894,
+   "end": 2.06
+  },
+  {
+   "word": "can",
+   "start": 2.074,
+   "end": 2.282
+  },
+  {
+   "word": "tear",
+   "start": 2.3,
+   "end": 2.549
+  },
+  {
+   "word": "the",
+   "start": 2.57,
+   "end": 2.778
+  },
+  {
+   "word": "coating",
+   "start": 2.796,
+   "end": 3.169
+  },
+  {
+   "word": "right",
+   "start": 3.202,
+   "end": 3.492
+  },
+  {
+   "word": "off.",
+   "start": 3.517,
+   "end": 3.766
+  },
+  {
+   "word": "Print",
+   "start": 4.128,
+   "end": 4.453
+  },
+  {
+   "word": "it",
+   "start": 4.481,
+   "end": 4.666
+  },
+  {
+   "word": "on",
+   "start": 4.682,
+   "end": 4.868
+  },
+  {
+   "word": "textured",
+   "start": 4.884,
+   "end": 5.348
+  },
+  {
+   "word": "P-E-I,",
+   "start": 5.388,
+   "end": 5.759
+  },
+  {
+   "word": "and",
+   "start": 5.791,
+   "end": 6.023
+  },
+  {
+   "word": "put",
+   "start": 6.043,
+   "end": 6.275
+  },
+  {
+   "word": "glue",
+   "start": 6.295,
+   "end": 6.574
+  },
+  {
+   "word": "down",
+   "start": 6.598,
+   "end": 6.876
+  },
+  {
+   "word": "on",
+   "start": 6.9,
+   "end": 7.086
+  },
+  {
+   "word": "smooth",
+   "start": 7.102,
+   "end": 7.473
+  },
+  {
+   "word": "or",
+   "start": 7.505,
+   "end": 7.691
+  },
+  {
+   "word": "glass.",
+   "start": 7.707,
+   "end": 8.078
+  },
+  {
+   "word": "Bambu's",
+   "start": 8.27,
+   "end": 8.702
+  },
+  {
+   "word": "SuperTack",
+   "start": 8.739,
+   "end": 9.267
+  },
+  {
+   "word": "plate",
+   "start": 9.313,
+   "end": 9.649
+  },
+  {
+   "word": "warns",
+   "start": 9.678,
+   "end": 10.014
+  },
+  {
+   "word": "never",
+   "start": 10.044,
+   "end": 10.38
+  },
+  {
+   "word": "to",
+   "start": 10.409,
+   "end": 10.601
+  },
+  {
+   "word": "print",
+   "start": 10.617,
+   "end": 10.953
+  },
+  {
+   "word": "TPU",
+   "start": 10.983,
+   "end": 11.223
+  },
+  {
+   "word": "on",
+   "start": 11.244,
+   "end": 11.435
+  },
+  {
+   "word": "it.",
+   "start": 11.452,
+   "end": 11.692
+  },
+  {
+   "word": "Keep",
+   "start": 12.053,
+   "end": 12.312
+  },
+  {
+   "word": "the",
+   "start": 12.334,
+   "end": 12.55
+  },
+  {
+   "word": "bed",
+   "start": 12.569,
+   "end": 12.784
+  },
+  {
+   "word": "cool.",
+   "start": 12.803,
+   "end": 13.105
+  },
+  {
+   "word": "Bambu",
+   "start": 13.291,
+   "end": 13.628
+  },
+  {
+   "word": "lists",
+   "start": 13.657,
+   "end": 13.994
+  },
+  {
+   "word": "about",
+   "start": 14.023,
+   "end": 14.36
+  },
+  {
+   "word": "eighty-six",
+   "start": 14.389,
+   "end": 14.967
+  },
+  {
+   "word": "to",
+   "start": 15.017,
+   "end": 15.209
+  },
+  {
+   "word": "ninety-five",
+   "start": 15.226,
+   "end": 15.851
+  },
+  {
+   "word": "Fahrenheit",
+   "start": 15.906,
+   "end": 16.483
+  },
+  {
+   "word": "for",
+   "start": 16.533,
+   "end": 16.774
+  },
+  {
+   "word": "its",
+   "start": 16.795,
+   "end": 17.035
+  },
+  {
+   "word": "TPU.",
+   "start": 17.056,
+   "end": 17.345
+  },
+  {
+   "word": "And",
+   "start": 17.53,
+   "end": 17.727
+  },
+  {
+   "word": "feed",
+   "start": 17.744,
+   "end": 17.98
+  },
+  {
+   "word": "it",
+   "start": 18.001,
+   "end": 18.158
+  },
+  {
+   "word": "from",
+   "start": 18.172,
+   "end": 18.408
+  },
+  {
+   "word": "the",
+   "start": 18.429,
+   "end": 18.626
+  },
+  {
+   "word": "external",
+   "start": 18.643,
+   "end": 19.037
+  },
+  {
+   "word": "spool,",
+   "start": 19.071,
+   "end": 19.386
+  },
+  {
+   "word": "not",
+   "start": 19.413,
+   "end": 19.61
+  },
+  {
+   "word": "the",
+   "start": 19.627,
+   "end": 19.824
+  },
+  {
+   "word": "A-M-S,",
+   "start": 19.841,
+   "end": 20.156
+  },
+  {
+   "word": "unless",
+   "start": 20.184,
+   "end": 20.499
+  },
+  {
+   "word": "the",
+   "start": 20.526,
+   "end": 20.723
+  },
+  {
+   "word": "spool",
+   "start": 20.74,
+   "end": 21.016
+  },
+  {
+   "word": "says",
+   "start": 21.04,
+   "end": 21.276
+  },
+  {
+   "word": "it's",
+   "start": 21.296,
+   "end": 21.533
+  },
+  {
+   "word": "made",
+   "start": 21.553,
+   "end": 21.789
+  },
+  {
+   "word": "for",
+   "start": 21.81,
+   "end": 22.007
+  },
+  {
+   "word": "it.",
+   "start": 22.024,
+   "end": 22.221
+  },
+  {
+   "word": "When",
+   "start": 22.578,
+   "end": 22.81
+  },
+  {
+   "word": "it's",
+   "start": 22.83,
+   "end": 23.062
+  },
+  {
+   "word": "done,",
+   "start": 23.083,
+   "end": 23.353
+  },
+  {
+   "word": "let",
+   "start": 23.377,
+   "end": 23.57
+  },
+  {
+   "word": "the",
+   "start": 23.587,
+   "end": 23.781
+  },
+  {
+   "word": "plate",
+   "start": 23.797,
+   "end": 24.068
+  },
+  {
+   "word": "cool,",
+   "start": 24.092,
+   "end": 24.363
+  },
+  {
+   "word": "then",
+   "start": 24.386,
+   "end": 24.618
+  },
+  {
+   "word": "peel",
+   "start": 24.638,
+   "end": 24.871
+  },
+  {
+   "word": "slowly",
+   "start": 24.891,
+   "end": 25.2
+  },
+  {
+   "word": "from",
+   "start": 25.227,
+   "end": 25.459
+  },
+  {
+   "word": "a",
+   "start": 25.48,
+   "end": 25.596
+  },
+  {
+   "word": "corner,",
+   "start": 25.606,
+   "end": 25.954
+  },
+  {
+   "word": "low",
+   "start": 25.984,
+   "end": 26.178
+  },
+  {
+   "word": "and",
+   "start": 26.194,
+   "end": 26.388
+  },
+  {
+   "word": "close,",
+   "start": 26.405,
+   "end": 26.714
+  },
+  {
+   "word": "like",
+   "start": 26.741,
+   "end": 26.973
+  },
+  {
+   "word": "a",
+   "start": 26.993,
+   "end": 27.109
+  },
+  {
+   "word": "sticker.",
+   "start": 27.119,
+   "end": 27.506
+  },
+  {
+   "word": "The",
+   "start": 27.88,
+   "end": 28.049
+  },
+  {
+   "word": "full",
+   "start": 28.064,
+   "end": 28.267
+  },
+  {
+   "word": "breakdown",
+   "start": 28.285,
+   "end": 28.657
+  },
+  {
+   "word": "is",
+   "start": 28.689,
+   "end": 28.825
+  },
+  {
+   "word": "on",
+   "start": 28.837,
+   "end": 28.972
+  },
+  {
+   "word": "my",
+   "start": 28.984,
+   "end": 29.119
+  },
+  {
+   "word": "channel.",
+   "start": 29.131,
+   "end": 29.47
+  }
+ ]
+}

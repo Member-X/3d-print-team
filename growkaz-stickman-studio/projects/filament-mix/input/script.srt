@@ -1,0 +1,672 @@
+1
+00:00:00,000 --> 00:00:01,431
+PLA for everything?
+
+2
+00:00:01,611 --> 00:00:03,220
+Not if it lives in a parked car.
+
+3
+00:00:03,400 --> 00:00:07,561
+A PLA phone mount left in the sun can droop like a candle before you get back.
+
+4
+00:00:07,741 --> 00:00:08,757
+The print was fine.
+
+5
+00:00:08,937 --> 00:00:10,585
+The filament didn't match the job.
+
+6
+00:00:11,465 --> 00:00:15,756
+So let's choose the other way around, starting with the job and working back to the filament.
+
+7
+00:00:15,936 --> 00:00:18,900
+Almost every filament question comes down to five things.
+
+8
+00:00:19,080 --> 00:00:20,524
+How hot will the part get?
+
+9
+00:00:20,704 --> 00:00:21,721
+Does it need to bend?
+
+10
+00:00:21,901 --> 00:00:23,011
+Will it live outside?
+
+11
+00:00:23,191 --> 00:00:24,492
+How hard is it to print?
+
+12
+00:00:24,672 --> 00:00:25,860
+And does food touch it?
+
+13
+00:00:26,040 --> 00:00:28,424
+Answer those, and the pick mostly makes itself.
+
+14
+00:00:28,604 --> 00:00:31,413
+We'll go through the common jobs one at a time and give each a pick.
+
+15
+00:00:31,593 --> 00:00:35,621
+At the end, I'll tell you the two spools I'd keep on the shelf if that was all I could have.
+
+16
+00:00:36,501 --> 00:00:37,426
+One note first.
+
+17
+00:00:37,606 --> 00:00:44,443
+Heat numbers vary from brand to brand and test to test, so I'll give rough ranges, and the data sheet for your spool has the details.
+
+18
+00:00:44,623 --> 00:00:48,608
+If the part carries a load, also think about how heavy it is and for how long.
+
+19
+00:00:48,788 --> 00:00:50,491
+Let's start with the easy default.
+
+20
+00:00:50,671 --> 00:00:55,593
+For figurines, desk toys, prototypes, cosplay and display pieces, PLA is the pick.
+
+21
+00:00:55,773 --> 00:01:01,112
+It's made from plants like corn and sugarcane, it prints at low temperatures, and it barely warps.
+
+22
+00:01:01,292 --> 00:01:05,623
+That makes it the friendliest filament for a new printer, and it holds fine detail well.
+
+23
+00:01:05,803 --> 00:01:08,957
+PLA also tends to be one of the cheapest spools you can buy.
+
+24
+00:01:09,137 --> 00:01:10,475
+The catch is heat.
+
+25
+00:01:10,655 --> 00:01:15,488
+PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius.
+
+26
+00:01:15,668 --> 00:01:18,655
+A closed car or a sunny windowsill can get there in summer.
+
+27
+00:01:18,835 --> 00:01:22,686
+If the part is staying on a shelf or a desk, PLA is hard to beat.
+
+28
+00:01:22,866 --> 00:01:24,936
+If it's going somewhere hot, keep watching.
+
+29
+00:01:25,116 --> 00:01:26,227
+Now the hot places.
+
+30
+00:01:26,407 --> 00:01:30,337
+Think of a car, a garage in July, or a part that sits near a warm motor.
+
+31
+00:01:30,517 --> 00:01:32,369
+PETG is the first step up.
+
+32
+00:01:32,549 --> 00:01:42,182
+Depending on the brand and the test, it handles roughly a hundred and fifty to a hundred and seventy-five Fahrenheit, about sixty-five to eighty Celsius, so it copes with a warm car where PLA gives up.
+
+33
+00:01:42,362 --> 00:01:49,704
+ABS and ASA go higher, roughly a hundred and eighty-five to two hundred and twelve Fahrenheit, that's about eighty-five to a hundred Celsius.
+
+34
+00:01:49,884 --> 00:01:51,375
+So the ladder runs like this.
+
+35
+00:01:51,555 --> 00:01:58,401
+PLA at the bottom, PETG a notch above, and ABS or ASA at the top of the common ones.
+
+36
+00:01:58,581 --> 00:02:02,054
+These are rough heat-resistance guides, not safe working temperatures.
+
+37
+00:02:02,234 --> 00:02:05,988
+Data sheets use different tests, so compare the same test and load.
+
+38
+00:02:06,168 --> 00:02:10,246
+A part under load can sag well before it looks soft, so leave yourself margin.
+
+39
+00:02:10,426 --> 00:02:16,786
+Sunlit car surfaces can exceed PETG's useful range, and cars can get extremely hot in summer, depending on where you live.
+
+40
+00:02:16,966 --> 00:02:22,083
+ASA gives more heat margin, but check the mounting spot, the load and your exact filament.
+
+41
+00:02:22,263 --> 00:02:27,015
+Pick the lowest rung that clears your part's worst day, because the higher rungs are harder to print.
+
+42
+00:02:27,195 --> 00:02:32,989
+For anything hotter, like a part touching an engine, check the maker's rating, because it may need a specialty material.
+
+43
+00:02:33,169 --> 00:02:34,936
+Outdoors is a different test.
+
+44
+00:02:35,116 --> 00:02:38,496
+Sun, rain and temperature swings all work on a part at once.
+
+45
+00:02:38,676 --> 00:02:40,116
+ASA is the pick here.
+
+46
+00:02:40,296 --> 00:02:46,513
+It's in the same family as ABS, but it's made to stand up to sunlight, so it holds its color and shape better outside.
+
+47
+00:02:46,693 --> 00:02:50,950
+That makes it a good fit for things like garden stakes, planter hooks and outdoor brackets.
+
+48
+00:02:51,130 --> 00:02:55,469
+PETG can work for shaded or covered spots, since it handles water and some heat.
+
+49
+00:02:55,649 --> 00:03:02,540
+PLA outdoors in a sunny place is the one to avoid, because the heat can soften it, and long sun exposure can wear it down over time.
+
+50
+00:03:02,720 --> 00:03:04,789
+Cold is the other half of outdoors.
+
+51
+00:03:04,969 --> 00:03:10,761
+Most filaments get more brittle as the temperature drops, and PLA is the one to watch, because it has little give to start with.
+
+52
+00:03:10,941 --> 00:03:14,906
+A PLA part that survives a bump in July may crack in a freeze.
+
+53
+00:03:15,086 --> 00:03:18,093
+Water can also soak into layer lines and hollow parts.
+
+54
+00:03:18,273 --> 00:03:21,160
+If it freezes, it expands, and that may crack the part.
+
+55
+00:03:21,340 --> 00:03:27,446
+So planters and anything that holds water need extra thought, like thicker walls, a sealed finish, or a drain hole.
+
+56
+00:03:27,626 --> 00:03:34,567
+Parts shrink a little in the cold, too, and metal screws and inserts move differently from plastic, so tight fits can loosen or bind.
+
+57
+00:03:34,747 --> 00:03:41,810
+Blends differ, but PETG and ASA are generally a safer bet than PLA in the cold, and ASA is still my outdoor pick.
+
+58
+00:03:41,990 --> 00:03:48,196
+TPU usually stays flexible, though it stiffens a bit when it gets very cold, so it suits outdoor rubbery parts.
+
+59
+00:03:48,376 --> 00:03:52,226
+Most filament makers don't publish a cold rating, so don't count on finding one.
+
+60
+00:03:52,406 --> 00:03:59,449
+Print a test part, leave it in the freezer overnight, which is about zero degrees Fahrenheit, minus eighteen Celsius, then give it a knock.
+
+61
+00:03:59,629 --> 00:04:01,975
+Better yet, leave one outside for a winter.
+
+62
+00:04:02,155 --> 00:04:05,620
+If a part has to take a knock, ask whether it should bend or snap.
+
+63
+00:04:05,800 --> 00:04:09,460
+PLA is stiff but brittle, so it can snap without much warning.
+
+64
+00:04:09,640 --> 00:04:10,853
+PETG is tougher.
+
+65
+00:04:11,033 --> 00:04:16,699
+It flexes a little before it breaks, which suits brackets, planters, tool holders and anything that gets bumped.
+
+66
+00:04:16,879 --> 00:04:18,033
+It does have habits.
+
+67
+00:04:18,213 --> 00:04:19,926
+It strings more than PLA.
+
+68
+00:04:20,106 --> 00:04:26,864
+It can also bond so well to a smooth plate that it pulls up a piece of the surface, so a thin layer of glue stick as a release layer is worth using.
+
+69
+00:04:27,044 --> 00:04:30,287
+My build plate video and my print fails video cover both.
+
+70
+00:04:30,467 --> 00:04:36,676
+For parts that rub and wear, like gears, hinges and clips, nylon is the usual choice, because it's tough and slippery.
+
+71
+00:04:36,856 --> 00:04:38,299
+Nylon has a weak spot, though.
+
+72
+00:04:38,479 --> 00:04:42,369
+It pulls water out of the air, so a damp spool prints weak and noisy.
+
+73
+00:04:42,549 --> 00:04:45,112
+Dry it as the maker recommends, and store it sealed.
+
+74
+00:04:45,292 --> 00:04:49,588
+A printed nylon part can also soak up moisture later, which can change how it fits.
+
+75
+00:04:49,768 --> 00:04:51,331
+Sometimes the job is bending.
+
+76
+00:04:51,511 --> 00:04:54,853
+Phone cases, gaskets, bumpers, little tires, feet for a speaker.
+
+77
+00:04:55,033 --> 00:04:57,159
+That's TPU, the rubbery one.
+
+78
+00:04:57,339 --> 00:05:00,265
+You can squish it and stretch it, and it springs right back.
+
+79
+00:05:00,445 --> 00:05:06,163
+Hardness is often rated in Shore A, where lower numbers are softer, and harder grades may use Shore D.
+
+80
+00:05:06,343 --> 00:05:08,011
+The softer ones are harder to print.
+
+81
+00:05:08,191 --> 00:05:10,067
+TPU likes slow speeds.
+
+82
+00:05:10,247 --> 00:05:17,102
+It also does better on a direct drive printer, where the extruder sits right above the hot end, than on one that pushes filament down a long tube.
+
+83
+00:05:17,282 --> 00:05:22,855
+TPU can also bond hard to some plates, and I covered that in another video, which is linked in the description.
+
+84
+00:05:23,035 --> 00:05:27,614
+Next comes the part that can save you real money: what your own printer can actually handle.
+
+85
+00:05:27,794 --> 00:05:32,676
+For parts that need to be stiff, like drone frames, jigs and braces, there are carbon fiber blends.
+
+86
+00:05:32,856 --> 00:05:37,647
+They're a regular filament, such as nylon or PETG, with tiny chopped fibers mixed in.
+
+87
+00:05:37,827 --> 00:05:44,066
+The fibers can add stiffness, but some blends lose toughness or layer strength, so check the data sheet for parts that take knocks.
+
+88
+00:05:44,246 --> 00:05:49,029
+The fibers also wear down a standard brass nozzle over time, so use a hardened steel one.
+
+89
+00:05:49,209 --> 00:05:52,235
+My nozzle video goes through that, and it's linked in the description.
+
+90
+00:05:52,415 --> 00:05:55,926
+Some printers ship with a hardened nozzle and some don't, so check yours.
+
+91
+00:05:56,106 --> 00:06:01,952
+Carbon fiber and nylon spools also tend to cost more, so test a small part before you buy a big spool.
+
+92
+00:06:02,132 --> 00:06:05,486
+A filament can be perfect for the job and still be wrong for your printer.
+
+93
+00:06:05,666 --> 00:06:07,429
+PLA is the easiest.
+
+94
+00:06:07,609 --> 00:06:09,755
+It barely warps and prints on almost anything.
+
+95
+00:06:09,935 --> 00:06:13,227
+PETG is easy too, but it strings and likes a clean plate.
+
+96
+00:06:13,407 --> 00:06:16,261
+TPU sits in the middle, because you have to slow down.
+
+97
+00:06:16,441 --> 00:06:19,285
+ABS and ASA are the warpers.
+
+98
+00:06:19,465 --> 00:06:21,808
+They shrink as they cool, so corners curl.
+
+99
+00:06:21,988 --> 00:06:29,118
+An enclosure keeps the air warm and helps with that, and because they give off stronger fumes, an enclosure with good ventilation is the usual advice.
+
+100
+00:06:29,298 --> 00:06:32,223
+PLA and PETG are fine on an open printer.
+
+101
+00:06:32,403 --> 00:06:35,780
+Good ventilation is worth having when you 3D print with any material.
+
+102
+00:06:35,960 --> 00:06:40,065
+Nylon is often the hardest of the common ones, because it needs to be dry and hot.
+
+103
+00:06:40,245 --> 00:06:44,046
+Some nylons print in the open, so check your exact filament and printer.
+
+104
+00:06:44,226 --> 00:06:48,569
+For ABS, ASA and nylon, check your printer's requirements first.
+
+105
+00:06:48,749 --> 00:06:52,826
+An enclosure alone isn't enough, and some open printers shouldn't be enclosed.
+
+106
+00:06:53,006 --> 00:06:57,587
+That's not a loss for most people, because PLA and PETG cover many everyday jobs.
+
+107
+00:06:57,767 --> 00:07:00,426
+And if you're new, start with PLA and PETG.
+
+108
+00:07:00,606 --> 00:07:01,580
+What about food?
+
+109
+00:07:01,760 --> 00:07:05,286
+I went deep on this in the food safe video, so this is the short version.
+
+110
+00:07:05,466 --> 00:07:07,848
+A food-safe spool is only part of the answer.
+
+111
+00:07:08,028 --> 00:07:13,655
+The nozzle, the layer lines and the heat all matter too, and PLA's heat limit rules out the dishwasher.
+
+112
+00:07:13,835 --> 00:07:22,735
+For a short-contact job like a cookie cutter, that video's checklist applies: a filament with food-contact paperwork, a stainless steel nozzle, a clean print, and hand washing.
+
+113
+00:07:22,915 --> 00:07:32,340
+Bambu's PLA Pure is made for food contact, and Bambu says it has been tested for it, though it doesn't certify your finished cutter, and like other PLA it isn't dishwasher safe.
+
+114
+00:07:32,520 --> 00:07:35,898
+Bambu also advises against bed glue for food-contact prints.
+
+115
+00:07:36,078 --> 00:07:38,468
+That lowers the risk, but it isn't a guarantee.
+
+116
+00:07:38,648 --> 00:07:44,671
+Some PP grades are made for dishwasher use, but check the maker's guidance for your exact filament, and it's hard to print.
+
+117
+00:07:44,851 --> 00:07:46,507
+That video is linked in the description.
+
+118
+00:07:46,687 --> 00:07:49,677
+Once you've picked a type, the spool itself tells you a lot.
+
+119
+00:07:49,857 --> 00:07:55,568
+Look for the printing temperature range, the recommended bed temperature, and any note about drying or an enclosure.
+
+120
+00:07:55,748 --> 00:07:58,965
+Flexible filaments list a hardness, often Shore A.
+
+121
+00:07:59,145 --> 00:08:02,044
+Many makers also publish a data sheet with heat ratings.
+
+122
+00:08:02,224 --> 00:08:07,153
+Check which test they used and what load they applied, because that number beats any rule of thumb I can give you.
+
+123
+00:08:07,333 --> 00:08:10,950
+Two spools of the same type can behave differently from different brands.
+
+124
+00:08:11,130 --> 00:08:15,243
+So when a job really matters, check the data sheet for the exact one in your hand.
+
+125
+00:08:15,423 --> 00:08:18,040
+Before the test, three mistakes I see a lot.
+
+126
+00:08:18,220 --> 00:08:23,593
+The first is shopping for the strongest filament, when the job really needed one that survives the heat or the sun.
+
+127
+00:08:23,773 --> 00:08:26,029
+Strength won't save a part that's gone soft.
+
+128
+00:08:26,209 --> 00:08:31,202
+The second is buying something exotic before you've printed a few spools of PLA and PETG.
+
+129
+00:08:31,382 --> 00:08:35,398
+Starting there helps you learn your printer before you tackle more demanding materials.
+
+130
+00:08:35,578 --> 00:08:39,566
+The third is choosing by how the part prints instead of where it will live.
+
+131
+00:08:39,746 --> 00:08:45,870
+If a part will live in a hot car or out in the garden, pick for that place, then make sure your printer can produce it reliably.
+
+132
+00:08:46,050 --> 00:08:48,854
+Let's run the five questions on six real jobs.
+
+133
+00:08:49,034 --> 00:08:56,612
+A phone mount for the car: cars can get extremely hot in summer, and it gets knocked around, so start with ASA, then check the heat and the load.
+
+134
+00:08:56,792 --> 00:08:59,952
+A desk organizer: cool and still, so PLA.
+
+135
+00:09:00,132 --> 00:09:06,736
+A hose holder on the garden wall: sun and rain, so ASA if your printer can do it, or PETG in a shaded spot.
+
+136
+00:09:06,916 --> 00:09:11,119
+A set of rubber feet for a speaker: it has to squish, so TPU.
+
+137
+00:09:11,299 --> 00:09:17,917
+A small gear or hinge that rubs all day: that's wear, so nylon, printed dry, and check the fit afterward.
+
+138
+00:09:18,097 --> 00:09:25,587
+A light-duty shelf bracket: PETG, but check the load and the direction of the layers, and don't trust a printed part with anything heavy or dangerous.
+
+139
+00:09:25,767 --> 00:09:28,967
+Each one took a few seconds, and I never started with the filament.
+
+140
+00:09:29,147 --> 00:09:31,261
+If you're not sure, test before you commit.
+
+141
+00:09:31,441 --> 00:09:36,461
+Print matching small parts in PLA and PETG, with the same shape and the same layer direction.
+
+142
+00:09:36,641 --> 00:09:40,167
+Use separate pieces for each test, so one doesn't spoil the next.
+
+143
+00:09:40,347 --> 00:09:43,955
+Leave one of each in a sunny window for an afternoon and see if either sags.
+
+144
+00:09:44,135 --> 00:09:48,075
+Bend another until it flexes or snaps, and wear safety glasses for that.
+
+145
+00:09:48,255 --> 00:09:50,322
+Soak a third overnight and measure it again.
+
+146
+00:09:50,502 --> 00:09:51,973
+It takes almost no filament.
+
+147
+00:09:52,153 --> 00:09:56,663
+These checks can reveal problems, but they don't prove a part will last, so write down what you see.
+
+148
+00:09:56,843 --> 00:09:57,836
+Here's the cheat sheet.
+
+149
+00:09:58,016 --> 00:10:01,169
+Display pieces and prototypes: PLA.
+
+150
+00:10:01,349 --> 00:10:06,643
+Inside a car: ASA, because of the heat, if your printer can handle it, then check the load.
+
+151
+00:10:06,823 --> 00:10:09,031
+A warm garage: PETG.
+
+152
+00:10:09,211 --> 00:10:13,414
+Outdoors in sun or cold: ASA, tested where it lives.
+
+153
+00:10:13,594 --> 00:10:15,891
+Things that get bumped: PETG.
+
+154
+00:10:16,071 --> 00:10:19,144
+Gears and moving parts: nylon, printed dry.
+
+155
+00:10:19,324 --> 00:10:21,298
+Rubbery parts: TPU.
+
+156
+00:10:21,478 --> 00:10:24,742
+Stiff parts: a carbon fiber blend, with a hardened nozzle.
+
+157
+00:10:24,922 --> 00:10:27,263
+Kitchen: follow the food safe checklist.
+
+158
+00:10:27,443 --> 00:10:29,116
+So back to the question I promised.
+
+159
+00:10:29,296 --> 00:10:33,363
+If I could only keep two spools on the shelf, I'd pick PLA and PETG.
+
+160
+00:10:33,543 --> 00:10:39,760
+PLA covers the shelf and the desk, and PETG covers plenty of everyday parts that get warm, wet or bumped.
+
+161
+00:10:39,940 --> 00:10:43,332
+That's my own take, and it assumes your printer handles PETG.
+
+162
+00:10:43,512 --> 00:10:50,372
+Add ASA when something has to live outside, TPU when something has to bend, and the rest when a job asks for it.
+
+163
+00:10:50,552 --> 00:10:55,986
+One more thing worth knowing is that filament soaks up water from the air, and some soak up more than others.
+
+164
+00:10:56,166 --> 00:10:58,272
+I'll cover that properly in an upcoming video.
+
+165
+00:10:58,452 --> 00:11:00,988
+What's the oddest job you've ever picked a filament for?
+
+166
+00:11:01,168 --> 00:11:02,246
+Tell me in the comments.
+
+167
+00:11:02,426 --> 00:11:04,317
+If this helped you choose, give it a like.
+
+168
+00:11:04,497 --> 00:11:08,715
+Share it with someone who's about to buy a spool, and subscribe for more facts worth repeating.
+

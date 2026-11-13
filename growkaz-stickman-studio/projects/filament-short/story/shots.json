@@ -1,0 +1,516 @@
+{
+ "title": "Which Filament Should You Use",
+ "duration": 53.2,
+ "shots": [
+  {
+   "id": "k01",
+   "start": 0,
+   "end": 2.171,
+   "line": "Every 3D printing filament has a weak spot,",
+   "scene": "Hook: spools tumble into a tower, WHICH FILAMENT? header",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 2.171,
+   "end": 4.554,
+   "line": "and the wrong one can ruin a good print.",
+   "scene": "Drooping mount, red X, RUINED PRINT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 4.554,
+   "end": 6.71,
+   "line": "Let's run through seven, fast.",
+   "scene": "Seven spools pop into two rows, 7 IN 50 SECONDS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.25,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 6.71,
+   "end": 8.229,
+   "line": "PLA is the easy one.",
+   "scene": "PLA card: the easy one",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 8.229,
+   "end": 12.807,
+   "line": "It also starts going soft around a hundred and forty Fahrenheit, that's about sixty Celsius,",
+   "scene": "Thermometer 140°F / 60°C, PLA block softens",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k06",
+   "start": 12.807,
+   "end": 14.878,
+   "line": "so a hot car can wreck it.",
+   "scene": "Car in the sun, heat waves, HOT CAR",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k07",
+   "start": 14.878,
+   "end": 17.556,
+   "line": "PETG is tougher and doesn't care about water.",
+   "scene": "PETG card, water drops bounce off",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k08",
+   "start": 17.556,
+   "end": 19.919,
+   "line": "It does string like melted cheese, though.",
+   "scene": "Cheese strings between two towers",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k09",
+   "start": 19.919,
+   "end": 21.578,
+   "line": "ABS handles real heat.",
+   "scene": "ABS card, sun with check: handles heat",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k10",
+   "start": 21.578,
+   "end": 23.148,
+   "line": "As it cools, the corners curl up,",
+   "scene": "Corners curl up off the bed",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k11",
+   "start": 23.148,
+   "end": 26.191,
+   "line": "and it gives off fumes, so you'll want an enclosure.",
+   "scene": "Fumes rise, enclosure drops over the printer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k12",
+   "start": 26.191,
+   "end": 28.418,
+   "line": "ASA is basically outdoor ABS.",
+   "scene": "ASA card: outdoor ABS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k13",
+   "start": 28.418,
+   "end": 31.394,
+   "line": "Sunlight won't fade it, but it warps just as much.",
+   "scene": "ABS fades in the sun, ASA stays bright; WARPS TOO",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k14",
+   "start": 31.394,
+   "end": 33.288,
+   "line": "TPU is rubber you can print.",
+   "scene": "TPU card with a squishing block",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k15",
+   "start": 33.288,
+   "end": 37.124,
+   "line": "Go slow, or the soft strand can buckle before it reaches the nozzle.",
+   "scene": "GO SLOW snail, then the strand buckles in the feed tube",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k17",
+   "start": 37.124,
+   "end": 40.504,
+   "line": "Nylon is crazy tough, and it pulls water right out of the air.",
+   "scene": "Nylon card, droplets swirl into the spool",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k18",
+   "start": 40.504,
+   "end": 42.351,
+   "line": "Dry it before you print.",
+   "scene": "Spool drops into a dryer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k19",
+   "start": 42.351,
+   "end": 44.345,
+   "line": "Carbon fiber blends are stiff and light,",
+   "scene": "Carbon fiber card: STIFF + LIGHT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k20",
+   "start": 44.345,
+   "end": 48.173,
+   "line": "but those fibers chew up a brass nozzle, so use a hardened one.",
+   "scene": "Brass nozzle wears, hardened one swaps in",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 1.4
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k21",
+   "start": 48.173,
+   "end": 50.76,
+   "line": "Pick the one whose weak spot won't matter for your part.",
+   "scene": "Seven spools with weak-spot tags, PLA lights up for a figurine",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k22",
+   "start": 50.76,
+   "end": 53.2,
+   "line": "The full breakdown is on my channel.",
+   "scene": "End: FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 48.2,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 48.2,
+   "end": 53.2,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

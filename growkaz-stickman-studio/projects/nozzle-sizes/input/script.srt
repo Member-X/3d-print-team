@@ -1,0 +1,552 @@
+1
+00:00:00,000 --> 00:00:03,651
+Your printer came with one nozzle, and there's a good chance you've never changed it.
+
+2
+00:00:03,831 --> 00:00:08,137
+It's a little metal tip with a hole about as wide as four sheets of paper stacked together.
+
+3
+00:00:08,317 --> 00:00:12,241
+Swap it for one that's just a little wider, and a big print can finish hours sooner.
+
+4
+00:00:12,421 --> 00:00:16,596
+Swap it for a narrower one, and you can print text so small you'd need to squint to read it.
+
+5
+00:00:17,226 --> 00:00:20,584
+Almost every printer ships with a zero point four millimeter nozzle.
+
+6
+00:00:20,764 --> 00:00:23,937
+Most people print with it forever, and for a lot of things that's fine.
+
+7
+00:00:24,117 --> 00:00:26,922
+But the nozzle is one of the cheapest parts on the whole machine.
+
+8
+00:00:27,102 --> 00:00:33,535
+On some printers, like Bambu Lab's, you swap the whole hot end instead of just the tip, and it's still one of the cheaper upgrades you can make.
+
+9
+00:00:33,715 --> 00:00:36,717
+And it changes speed, strength and detail all at the same time.
+
+10
+00:00:36,897 --> 00:00:42,816
+In this video we'll look at what nozzle size actually controls and the simple math behind why bigger prints faster.
+
+11
+00:00:42,996 --> 00:00:47,203
+Then we'll see where big nozzles fall apart, and when the tiny point two is worth the wait.
+
+12
+00:00:48,083 --> 00:00:50,575
+Keep one question in the back of your mind while we go.
+
+13
+00:00:50,755 --> 00:00:56,190
+If bigger nozzles are faster and often stronger, why does nearly every printer still ship with a point four?
+
+14
+00:00:56,370 --> 00:00:57,660
+We'll answer that at the end.
+
+15
+00:00:58,290 --> 00:01:00,331
+Think about a fat marker and a sharp pencil.
+
+16
+00:01:00,511 --> 00:01:04,827
+The marker fills a poster in a few strokes, but it can't write your name on a grain of rice.
+
+17
+00:01:05,007 --> 00:01:08,133
+The pencil can, but filling that poster would take all afternoon.
+
+18
+00:01:08,313 --> 00:01:09,824
+A nozzle works the same way.
+
+19
+00:01:10,004 --> 00:01:12,987
+The size of its hole sets how wide each line of filament can be.
+
+20
+00:01:13,167 --> 00:01:20,700
+Most slicers draw a line a little wider than the hole, so a point four nozzle usually lays lines somewhere around point four to point four five wide.
+
+21
+00:01:20,880 --> 00:01:24,015
+There's a second setting people mix up with it, and that's layer height.
+
+22
+00:01:24,195 --> 00:01:27,100
+Layer height is how tall each line is, and it's a separate dial.
+
+23
+00:01:27,280 --> 00:01:33,862
+A common rule of thumb is to keep your layers under about three quarters of the nozzle width, so a point four tops out around point three.
+
+24
+00:01:34,042 --> 00:01:36,818
+So the nozzle sets the width, and the layer height sets the height.
+
+25
+00:01:36,998 --> 00:01:39,678
+Width decides how fine the detail is from side to side.
+
+26
+00:01:39,858 --> 00:01:42,713
+Layer height decides how smooth things look as the print climbs.
+
+27
+00:01:42,893 --> 00:01:45,493
+Hang on to that, because the next part is all about width.
+
+28
+00:01:46,123 --> 00:01:49,183
+Picture one line of filament cut in half, like slicing a noodle.
+
+29
+00:01:49,363 --> 00:01:54,695
+With a point four nozzle and a point two layer, that slice is roughly point four five wide and point two tall.
+
+30
+00:01:54,875 --> 00:01:57,551
+Now switch to a point six nozzle with a point three layer.
+
+31
+00:01:57,731 --> 00:02:00,571
+The line is about point six five wide and point three tall.
+
+32
+00:02:00,751 --> 00:02:04,865
+Multiply those out, and the bigger line carries a little over twice as much filament.
+
+33
+00:02:05,045 --> 00:02:09,880
+Twice the filament in every pass means the printer needs far fewer passes to build the same part.
+
+34
+00:02:10,060 --> 00:02:11,053
+There's a catch, though.
+
+35
+00:02:11,233 --> 00:02:13,577
+The hot end can only melt filament so fast.
+
+36
+00:02:13,757 --> 00:02:21,780
+If your printer already runs close to that melting limit, a bigger nozzle can't just double your speed, because it would need to melt filament twice as fast to keep up.
+
+37
+00:02:21,960 --> 00:02:25,133
+On older or slower printers the savings can come close to half.
+
+38
+00:02:25,313 --> 00:02:31,364
+On fast printers they're smaller, but big chunky parts like bins, brackets and planters still finish noticeably sooner.
+
+39
+00:02:31,544 --> 00:02:33,896
+You can check this yourself in about thirty seconds.
+
+40
+00:02:34,076 --> 00:02:39,811
+Slice the same file once with a point four profile and once with a point six profile, and compare the time estimates.
+
+41
+00:02:40,441 --> 00:02:42,456
+This next one surprises a lot of people.
+
+42
+00:02:42,636 --> 00:02:47,615
+You'd expect a bigger, faster nozzle to make sloppier, weaker parts, but it often goes the other way.
+
+43
+00:02:47,795 --> 00:02:52,021
+Most of a part's strength lives in its walls, the lines that run around the outside edge.
+
+44
+00:02:52,201 --> 00:02:56,584
+Slicers like Bambu Studio, Orca and PrusaSlicer set walls as a number of lines.
+
+45
+00:02:56,764 --> 00:03:00,730
+So two walls with a point four nozzle add up to about point nine of a millimeter.
+
+46
+00:03:00,910 --> 00:03:03,431
+Two walls with a point six make about one point three.
+
+47
+00:03:03,611 --> 00:03:08,576
+You changed nothing in the settings, and almost half again as much filament is holding your part together.
+
+48
+00:03:08,756 --> 00:03:13,139
+When CNC Kitchen tested this, the big-nozzle parts took a lot more force to break.
+
+49
+00:03:13,319 --> 00:03:15,541
+The layers didn't stick together any better, though.
+
+50
+00:03:15,721 --> 00:03:17,676
+There was simply more filament in the walls.
+
+51
+00:03:17,856 --> 00:03:21,672
+Match the wall thickness in millimeters, and the difference pretty much disappears.
+
+52
+00:03:21,852 --> 00:03:26,772
+A point four with an extra wall is just as strong, and the big nozzle just gets there a lot faster.
+
+53
+00:03:26,952 --> 00:03:33,306
+You can even fake some of this on a point four by turning up the line width in your slicer, and in those same tests it held up just as well.
+
+54
+00:03:33,486 --> 00:03:39,242
+Still, for a shelf bracket, a tool holder, or anything that has to carry weight, a point six is a good friend to have.
+
+55
+00:03:39,872 --> 00:03:41,604
+That extra strength isn't free, though.
+
+56
+00:03:41,784 --> 00:03:43,754
+A bigger nozzle uses more filament.
+
+57
+00:03:43,934 --> 00:03:47,904
+Here's a real print I sliced on my own printer, model and supports together.
+
+58
+00:03:48,084 --> 00:03:54,742
+With a point four at point two layers, it came to about a hundred and twenty grams, and the slicer said seven hours and thirty-one minutes.
+
+59
+00:03:54,922 --> 00:04:01,026
+With a point six at point three layers, it came to about a hundred and seventy-seven grams, and six hours and two minutes.
+
+60
+00:04:01,206 --> 00:04:05,973
+So I got about an hour and a half back, and paid for it with about fifty-seven grams more filament.
+
+61
+00:04:06,153 --> 00:04:07,954
+That's about forty-seven percent more.
+
+62
+00:04:08,134 --> 00:04:14,499
+Most of the extra goes into thicker walls and thicker top and bottom layers, the same extra filament that makes the part stronger.
+
+63
+00:04:14,679 --> 00:04:19,247
+And notice the time only dropped by about a fifth, because my printer is already a fast one.
+
+64
+00:04:19,427 --> 00:04:20,487
+So is it worth it?
+
+65
+00:04:20,667 --> 00:04:25,885
+If your spool costs around twenty dollars a kilo, those fifty-seven grams cost a little over a dollar.
+
+66
+00:04:26,065 --> 00:04:30,787
+For a bracket or a tool holder, an hour and a half back plus a tougher part is a pretty good deal.
+
+67
+00:04:30,967 --> 00:04:33,712
+For a decoration that just sits on a shelf, probably not.
+
+68
+00:04:33,892 --> 00:04:37,291
+And if you want the speed without all that extra weight, leave your walls at two.
+
+69
+00:04:37,471 --> 00:04:41,069
+One wall on its own is weak, because any little gap in it goes straight through.
+
+70
+00:04:41,249 --> 00:04:47,104
+For parts that don't need to be strong, try a little less infill instead, and check the weight in your slicer before you print.
+
+71
+00:04:47,284 --> 00:04:52,032
+Also make sure switching to the point six profile didn't quietly raise your wall count or infill.
+
+72
+00:04:52,662 --> 00:04:53,928
+Of course there's a trade.
+
+73
+00:04:54,108 --> 00:04:55,215
+Remember the marker.
+
+74
+00:04:55,395 --> 00:04:59,615
+A wide line can't draw a really sharp corner, so corners come out a little rounder.
+
+75
+00:04:59,795 --> 00:05:01,473
+Small text turns into blobs.
+
+76
+00:05:01,653 --> 00:05:03,790
+Tiny holes shrink, or close up completely.
+
+77
+00:05:03,970 --> 00:05:05,902
+Really thin walls can be a problem too.
+
+78
+00:05:06,082 --> 00:05:13,212
+Newer slicers can squeeze in a skinnier line to save a wall that's a little too thin, but if it's way thinner than one line, the slicer just leaves it out.
+
+79
+00:05:13,392 --> 00:05:14,714
+And supports get tougher.
+
+80
+00:05:14,894 --> 00:05:19,737
+Thicker lines grab on harder, so supports from a big nozzle can be a real pain to pull off.
+
+81
+00:05:19,917 --> 00:05:23,747
+Layer lines show more too, because a point six usually runs taller layers.
+
+82
+00:05:23,927 --> 00:05:31,167
+You can print thin layers with a big nozzle, but you give back a lot of the speed, and in CNC Kitchen's tests those prints often looked worse too.
+
+83
+00:05:31,347 --> 00:05:35,571
+So a big nozzle is great for a storage bin and not so great for a figurine's face.
+
+84
+00:05:36,451 --> 00:05:43,822
+And stick around after the next chapter, because the filaments that wear nozzles out have a rule of their own, and it's the one people get wrong most often.
+
+85
+00:05:44,452 --> 00:05:48,115
+Now picture printing a tabletop miniature, the kind that fits on your thumbnail.
+
+86
+00:05:48,295 --> 00:05:51,308
+With a point four, the eyes and fingers melt into little bumps.
+
+87
+00:05:51,488 --> 00:05:57,141
+With a point two, each line is about half as wide, so you can see buckles, fingers, even tiny letters on a shield.
+
+88
+00:05:57,321 --> 00:05:58,434
+The price is time.
+
+89
+00:05:58,614 --> 00:06:07,447
+At the thin layers people usually pair with it, each line from a point two carries roughly a quarter of the filament of a point four line, so the same print can take several times longer.
+
+90
+00:06:07,627 --> 00:06:12,680
+That's why most people save it for small things like miniatures, jewelry, fine text and little gears.
+
+91
+00:06:12,860 --> 00:06:13,932
+It's pickier too.
+
+92
+00:06:14,112 --> 00:06:17,473
+A speck of dust or a burnt bit of filament can block a hole that small.
+
+93
+00:06:17,653 --> 00:06:20,540
+Filaments with fibers or glitter mixed in can jam it fast.
+
+94
+00:06:20,720 --> 00:06:27,793
+Bambu Lab says never to run carbon or glass fiber through a point two, and it lists flexible TPU as not recommended in one too.
+
+95
+00:06:27,973 --> 00:06:30,381
+So treat it like a special tool for special prints.
+
+96
+00:06:31,011 --> 00:06:33,094
+A lot of printers come with a brass nozzle.
+
+97
+00:06:33,274 --> 00:06:35,370
+Brass is great at moving heat, but it's soft.
+
+98
+00:06:35,550 --> 00:06:40,930
+Some filaments are mixed with carbon fiber, glass fiber, or the glowing powder in glow-in-the-dark filament.
+
+99
+00:06:41,110 --> 00:06:46,653
+Those bits act like sandpaper running through the hole, and over time they wear a brass nozzle wider and wider.
+
+100
+00:06:46,833 --> 00:06:52,306
+The signs are lines that look uneven, parts that come out a bit off size, or a tip that's worn rounded and shiny.
+
+101
+00:06:52,486 --> 00:06:54,447
+For those filaments you want hardened steel.
+
+102
+00:06:54,627 --> 00:07:00,411
+Bambu Lab, for example, says you need a hardened steel nozzle for its carbon fiber, glass fiber and glow filaments.
+
+103
+00:07:00,591 --> 00:07:05,694
+If you've got an A1, the stock nozzle is stainless steel, so swap in the hardened steel hot end first.
+
+104
+00:07:05,874 --> 00:07:11,572
+And even then, Bambu only lists its own PLA and PETG carbon fiber as good picks on the A1.
+
+105
+00:07:11,752 --> 00:07:13,980
+The P2S already comes with hardened steel.
+
+106
+00:07:14,160 --> 00:07:17,506
+A lot of makers also pair fiber-filled filaments with a point six.
+
+107
+00:07:17,686 --> 00:07:21,898
+The fibers are short and stiff, and a wider hole gives them room to pass without jamming.
+
+108
+00:07:22,078 --> 00:07:29,782
+Steel doesn't move heat quite as well as brass, so some people bump the temperature up a little, about ten to twenty Fahrenheit, that's five to ten Celsius.
+
+109
+00:07:29,962 --> 00:07:36,726
+And if you saw our food safe video, you'll remember brass often contains a little lead, so for food prints people use a stainless steel nozzle.
+
+110
+00:07:36,906 --> 00:07:38,429
+Not hardened steel, stainless.
+
+111
+00:07:39,059 --> 00:07:44,272
+Swapping a nozzle used to mean heating the hot end, wrestling with a wrench, and hoping you didn't strip a thread.
+
+112
+00:07:44,452 --> 00:07:46,501
+On a lot of newer printers it's much easier.
+
+113
+00:07:46,681 --> 00:07:51,124
+The Bambu Lab A1, for example, has a hot end you can swap by hand, without tools.
+
+114
+00:07:51,304 --> 00:07:54,233
+Whatever printer you have, two things matter after the swap.
+
+115
+00:07:54,413 --> 00:07:57,080
+First, tell your slicer and your printer which nozzle is in.
+
+116
+00:07:57,260 --> 00:08:04,062
+If they think it's a point four and you've put in a point six, the printer pushes out the wrong amount of filament for that hole, and the print looks messy.
+
+117
+00:08:04,242 --> 00:08:06,862
+Bambu printers will even warn you when they don't match.
+
+118
+00:08:07,042 --> 00:08:09,128
+Second, pick a profile made for that nozzle.
+
+119
+00:08:09,308 --> 00:08:14,969
+Most slicers come with ready-made profiles for each size, so you don't have to work out speeds and retraction yourself.
+
+120
+00:08:15,149 --> 00:08:16,934
+And keep your spares in a labeled bag.
+
+121
+00:08:17,114 --> 00:08:21,284
+Once they're off the printer, a point four and a point six look almost exactly alike.
+
+122
+00:08:21,914 --> 00:08:23,171
+A simple way to choose.
+
+123
+00:08:23,351 --> 00:08:28,504
+Use a point two for miniatures, jewelry, tiny text and little gears, when detail matters more than time.
+
+124
+00:08:28,684 --> 00:08:32,929
+The point four is your everyday nozzle, for toys, gadgets and most of what you'll download.
+
+125
+00:08:33,109 --> 00:08:39,726
+Grab a point six for big functional parts like brackets, bins, organizers and tool holders, and for fiber-filled filaments.
+
+126
+00:08:39,906 --> 00:08:44,241
+The point eight is for big and simple prints, like planters, storage boxes and vases.
+
+127
+00:08:44,421 --> 00:08:50,144
+In vase mode, a point eight lays a single wall about twice as thick as a point four, so the vase comes out a lot sturdier.
+
+128
+00:08:50,324 --> 00:08:52,749
+If you only buy one extra, make it a point six.
+
+129
+00:08:52,929 --> 00:08:55,049
+It covers the most prints you're likely to make.
+
+130
+00:08:55,679 --> 00:08:57,422
+So, back to the question from the start.
+
+131
+00:08:57,602 --> 00:09:02,640
+If bigger nozzles are faster and often stronger, why does almost every printer ship with a point four?
+
+132
+00:09:02,820 --> 00:09:04,282
+Because it sits right in the middle.
+
+133
+00:09:04,462 --> 00:09:10,650
+It's fine enough for most detail, fast enough for most parts, and it handles nearly every common filament without any fuss.
+
+134
+00:09:10,830 --> 00:09:14,202
+It's rarely the best choice for a print, but it's almost never the wrong one.
+
+135
+00:09:14,382 --> 00:09:18,697
+That makes it a great place to start, and it's also why owning one or two others is worth it.
+
+136
+00:09:19,327 --> 00:09:24,624
+Next time your slicer says a print will take fourteen hours, take a second look at the nozzle before you hit start.
+
+137
+00:09:24,804 --> 00:09:26,514
+What would you print first with a point eight?
+
+138
+00:09:26,694 --> 00:09:31,204
+Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.
+

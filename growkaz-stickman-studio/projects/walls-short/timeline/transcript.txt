@@ -1,0 +1,8 @@
+[00:00.00 -> 00:02.13] Print broke, so you turned up the infill?
+[00:02.29 -> 00:03.75] Try more walls first.
+[00:04.09 -> 00:09.11] When a part bends, the stress sits in the outer shell, like the top and bottom of a steel I-beam.
+[00:09.27 -> 00:10.62] That's where your walls are.
+[00:10.78 -> 00:15.34] Prusa's own guide says strength comes mostly from the number of perimeters, not the infill.
+[00:15.68 -> 00:20.99] For parts that have to hold up, try three or four walls with fifteen to twenty-five percent infill.
+[00:21.33 -> 00:24.22] And if it snapped along a layer line, turn the part instead.
+[00:24.56 -> 00:27.27] The full video has a two-bar test you can try at home.

@@ -1,0 +1,192 @@
+{
+ "title": "Don't Let TPU Wreck Your Build Plate",
+ "duration": 29.839,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 4.008,
+   "line": "TPU grips your build plate so hard it can tear the coating right off.",
+   "scene": "TPU vs YOUR PLATE, tearing",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "kick",
+     "gain": -14
+    },
+    {
+     "at": 2.8,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 4.008,
+   "end": 8.15,
+   "line": "Print it on textured P-E-I, and put glue down on smooth or glass.",
+   "scene": "Textured; glue on smooth/glass",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 8.15,
+   "end": 11.933,
+   "line": "Bambu's SuperTack plate warns never to print TPU on it.",
+   "scene": "Never on SuperTack",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 11.933,
+   "end": 17.41,
+   "line": "Keep the bed cool. Bambu lists about eighty-six to ninety-five Fahrenheit for its TPU.",
+   "scene": "Cool bed 86-95F",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 17.41,
+   "end": 22.458,
+   "line": "And feed it from the external spool, not the A-M-S, unless the spool says it's made for it.",
+   "scene": "External spool, not AMS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    },
+    {
+     "at": 1.2,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 22.458,
+   "end": 27.76,
+   "line": "When it's done, let the plate cool, then peel slowly from a corner, low and close, like a sticker.",
+   "scene": "Cool, then peel low and slow",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 27.76,
+   "end": 29.839,
+   "line": "The full breakdown is on my channel.",
+   "scene": "FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 17.41,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 17.41,
+   "end": 22.458,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 22.458,
+   "end": 29.839,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

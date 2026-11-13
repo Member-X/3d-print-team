@@ -1,0 +1,136 @@
+[00:00.00 -> 00:02.20] You print a cookie cutter for your kid's birthday.
+[00:02.38 -> 00:06.93] It comes off the bed looking perfect, and you're about to press it into the dough when a thought stops you.
+[00:07.11 -> 00:09.16] Is this thing actually safe to touch food?
+[00:09.34 -> 00:12.47] The spool said PLA, and you've heard PLA is made from corn.
+[00:12.65 -> 00:13.78] Surely that's fine?
+[00:14.66 -> 00:18.62] The answer turns out to depend on three things, and the filament is only one of them.
+[00:19.25 -> 00:24.27] A lot of people print stuff for the kitchen: cookie cutters, measuring scoops, cup holders, even mugs.
+[00:24.45 -> 00:26.55] And there's a lot of confusing advice out there.
+[00:26.73 -> 00:28.48] One forum says everything is fine.
+[00:28.66 -> 00:31.41] The next says layer lines are full of germs and you'll get sick.
+[00:31.59 -> 00:33.21] So in this video, we'll sort it out.
+[00:33.39 -> 00:42.69] You'll find out what "food safe" really means on a spool, which filaments hold up and which ones don't, the hidden metal problem inside your printer, and whether layer lines really trap germs.
+[00:42.87 -> 00:45.44] That last one has some actual research behind it now.
+[00:45.62 -> 00:47.66] And at the end I'll answer the big question.
+[00:47.84 -> 00:50.27] Can you print a cup you'd drink from every single day?
+[00:50.90 -> 00:52.05] Let's start with a myth.
+[00:52.23 -> 00:54.83] You might see a spool online that says "FDA approved.
+[00:55.01 -> 00:57.23] The FDA doesn't actually approve filament.
+[00:57.41 -> 01:02.26] In the U.S., the rules for plastics that touch food live in a part of federal law called Title 21.
+[01:02.44 -> 01:08.78] A company can test its filament and say it complies with those rules, but that's the company's own claim, and it covers the raw material.
+[01:08.96 -> 01:10.63] It doesn't cover the part you print.
+[01:10.81 -> 01:11.92] That's a big gap.
+[01:12.10 -> 01:17.70] Between the spool and your kitchen, the filament gets melted, pushed through a hot metal nozzle, and stacked into layers.
+[01:17.88 -> 01:20.52] Any of those steps can change what ends up touching your food.
+[01:20.70 -> 01:21.79] Color matters too.
+[01:21.97 -> 01:31.13] A natural, uncolored spool and a sparkly purple one can start from the same base filament, but the pigments and additives in the purple one might never have been checked for food contact.
+[01:31.31 -> 01:34.30] So if a filament claims to be food safe, look for paperwork.
+[01:34.48 -> 01:39.28] Good brands publish a data sheet or compliance statement that names the exact food rule it meets.
+[01:39.46 -> 01:41.81] If you can't find one, treat the claim as marketing.
+[01:42.44 -> 01:43.79] Now the filaments themselves.
+[01:43.97 -> 01:46.03] PLA is the one most people start with.
+[01:46.21 -> 01:51.13] It's made from plants like corn or sugarcane, and its raw resin is used in some food packaging.
+[01:51.31 -> 01:52.51] The weak spot is heat.
+[01:52.69 -> 01:57.46] PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius.
+[01:57.64 -> 01:59.52] So no hot coffee, and no dishwasher.
+[01:59.70 -> 02:02.70] PETG is a cousin of the plastic in water bottles.
+[02:02.88 -> 02:11.96] It handles more heat, up to around a hundred and seventy-five Fahrenheit, about eighty Celsius, before it softens, and some brands sell versions made specifically for food contact.
+[02:12.14 -> 02:15.08] For a lot of kitchen prints, PETG is the safer pick.
+[02:15.26 -> 02:20.05] Polypropylene, or PP, is the plastic in a lot of yogurt cups and food storage tubs.
+[02:20.23 -> 02:24.04] Some makers sell PP filament they rate as food safe and dishwasher safe.
+[02:24.22 -> 02:25.77] The catch is that it's hard to print.
+[02:25.95 -> 02:28.71] It warps badly and barely sticks to a normal print bed.
+[02:28.89 -> 02:30.45] Then there's ABS and ASA.
+[02:30.63 -> 02:35.28] Most guides from printer and filament makers steer you away from them for anything that touches food.
+[02:35.46 -> 02:39.44] And with nylon, TPU and the rest, it comes down to the exact product.
+[02:39.62 -> 02:42.42] A few specific grades come with food-contact paperwork.
+[02:42.60 -> 02:43.49] Most don't.
+[02:44.12 -> 02:46.43] Say you buy a filament with all the right paperwork.
+[02:46.61 -> 02:50.22] You're still not done, because the filament has to go through your printer first.
+[02:50.40 -> 02:54.35] Most printers come with a brass nozzle, and brass is mostly copper and zinc.
+[02:54.53 -> 03:00.64] The kind of brass often used for nozzles also has a little lead mixed in, around three percent, to make it easier to machine.
+[03:00.82 -> 03:04.29] As the nozzle wears, tiny bits of that metal can end up in your print.
+[03:04.47 -> 03:10.46] Prusa, one of the big printer makers, says a standard brass nozzle isn't considered food safe for exactly this reason.
+[03:10.64 -> 03:14.60] Their advice is to switch to a stainless steel nozzle for anything that'll touch food.
+[03:14.78 -> 03:16.51] The rest of the hot end matters too.
+[03:16.69 -> 03:25.48] Old filament can hang around inside it from your last print, so if you were just printing a glittery black spool, push a good amount of the new filament through before you start the food print.
+[03:25.66 -> 03:28.59] Some people keep a separate nozzle just for kitchen prints.
+[03:28.77 -> 03:31.35] It's a cheap swap, and then you know exactly where it's been.
+[03:31.98 -> 03:37.88] If you print on a Bambu Lab machine, you may have seen a filament they launched in June 2026 called PLA Pure.
+[03:38.06 -> 03:40.82] It's made for things that touch food or end up in kids' hands.
+[03:41.00 -> 03:43.11] Bambu says it uses just five ingredients.
+[03:43.29 -> 03:52.31] There's PLA made from corn and sugarcane, a type of acrylic that's also used in children's toys, pigments used in baby tableware, and a wax that's used in food packaging.
+[03:52.49 -> 03:58.55] Bambu says each of those ingredients, pigments included, passes the European Union's rules for plastics that touch food.
+[03:58.73 -> 04:05.57] Bambu points out that most food-contact filaments only get tested as a finished spool, so checking every ingredient goes a step further.
+[04:05.75 -> 04:08.06] It also meets the EU's toy safety standard.
+[04:08.24 -> 04:10.44] Now read the fine print, because Bambu does.
+[04:10.62 -> 04:13.73] They say the certification covers the filament, not your print.
+[04:13.91 -> 04:18.89] Their guide suggests a brand-new nozzle that isn't brass or copper, used only for PLA Pure.
+[04:19.07 -> 04:27.85] They also say not to put their glue on the bed for these prints, to keep the parts under about a hundred and forty Fahrenheit, that's sixty Celsius, and not to use them to hold liquids.
+[04:28.03 -> 04:30.22] So PLA Pure gives you a really good start.
+[04:30.40 -> 04:32.60] You still have to handle the other steps yourself.
+[04:33.23 -> 04:35.47] So you've got the right filament and the right nozzle.
+[04:35.65 -> 04:39.92] The next chapter is the one everybody argues about, and the research there surprised me.
+[04:40.55 -> 04:42.00] You've probably heard this one.
+[04:42.18 -> 04:48.16] A printed part is made of layers, and the tiny grooves between them are supposed to be perfect hiding spots for bacteria.
+[04:48.34 -> 04:51.37] You can wash the surface, but the germs stay tucked in the cracks.
+[04:51.55 -> 04:57.01] It sounds believable, and for years it was the main reason people said never to use printed parts with food.
+[04:57.19 -> 04:58.80] But somebody actually tested it.
+[04:58.98 -> 05:06.25] A 2023 conference paper took parts printed in PLA, PLA plus and PETG, put bacteria on them, and then cleaned them.
+[05:06.43 -> 05:13.73] Warm water around a hundred and twenty Fahrenheit, about fifty Celsius, with ordinary dish soap, cut the bacteria by about ninety percent.
+[05:13.90 -> 05:17.21] And a short soak in diluted bleach after washing worked even better.
+[05:17.39 -> 05:19.76] That's encouraging, but I want to be fair about it.
+[05:19.94 -> 05:25.25] It's one paper, presented at a conference, which is usually checked less strictly than a full journal article.
+[05:25.43 -> 05:27.74] So I'd call it a good sign, not the final word.
+[05:27.92 -> 05:29.81] Two things nobody argues about, though.
+[05:30.00 -> 05:34.46] A part with deep scratches or cracks is harder to clean, so retire it once it gets worn.
+[05:34.64 -> 05:38.45] And scrubbing hard with a gritty sponge makes new scratches, so use a soft one.
+[05:39.08 -> 05:41.24] Here's where a lot of kitchen prints actually fail.
+[05:41.42 -> 05:48.55] Most home dishwashers run somewhere between a hundred and twenty and a hundred and fifty Fahrenheit, that's about fifty to sixty-five Celsius.
+[05:48.73 -> 05:53.79] Sanitize cycles can push past a hundred and seventy Fahrenheit, around seventy-seven Celsius.
+[05:53.96 -> 05:57.78] Now line that up with PLA, which starts softening at about a hundred and forty.
+[05:57.96 -> 06:02.41] One trip through the dishwasher and your nice measuring scoop can come out bent like a potato chip.
+[06:02.59 -> 06:06.60] PETG has more room, but a hot sanitize cycle can still be too much for it.
+[06:06.78 -> 06:11.58] PP is the one that really handles it, which is part of why your food storage tubs are made from it.
+[06:11.76 -> 06:15.59] For most printed kitchen stuff, hand washing in warm water is the safe bet.
+[06:15.77 -> 06:17.58] The same goes for hot food and drinks.
+[06:17.76 -> 06:26.03] Pour boiling water into a PLA cup and you're asking it to sit at two hundred and twelve Fahrenheit, that's a hundred Celsius, way past where it starts to go soft.
+[06:26.21 -> 06:29.99] That's also when anything in the filament is more likely to move into your drink.
+[06:30.62 -> 06:35.18] If you want a printed part to hold liquid, or you just want it easier to clean, you can seal it.
+[06:35.36 -> 06:38.68] Some epoxy coatings are made to be food safe once they're fully cured.
+[06:38.86 -> 06:43.82] You brush on a thin layer, it fills the layer lines, and you end up with a smooth, glassy surface.
+[06:44.00 -> 06:45.31] The key word there is cured.
+[06:45.49 -> 06:50.30] Follow the label's cure time exactly, because epoxy that hasn't fully hardened isn't safe at all.
+[06:50.48 -> 06:53.73] Coatings can also wear or chip over time, so keep an eye on them.
+[06:53.91 -> 06:59.68] Now, a lot of people ask about resin printers, the ones that make super smooth parts out of liquid resin and light.
+[06:59.86 -> 07:01.19] They look like they'd be ideal.
+[07:01.37 -> 07:06.28] But Formlabs, one of the biggest resin printer companies, says no resin is food safe by default.
+[07:06.46 -> 07:10.95] Uncured resin is toxic, and even cured parts can hold leftover resin inside.
+[07:11.13 -> 07:13.64] So for kitchen prints, filament is the better route.
+[07:14.27 -> 07:16.62] Here's a simple way to think about any food print.
+[07:16.80 -> 07:19.97] First, ask how long it touches the food, and what kind of food it is.
+[07:20.15 -> 07:22.72] A cookie cutter touches dry dough for a few seconds.
+[07:22.90 -> 07:23.94] That's low risk.
+[07:24.12 -> 07:26.74] A cup that holds hot coffee all morning is the opposite.
+[07:26.92 -> 07:30.81] Wet, oily, acidic or hot food, and long contact time, all raise the risk.
+[07:30.99 -> 07:32.25] Then go down the list.
+[07:32.43 -> 07:37.02] Use a filament with food-contact paperwork, like PLA Pure or a certified PETG.
+[07:37.20 -> 07:40.18] If it doesn't certify its pigments, stick with a natural color.
+[07:40.36 -> 07:43.97] Print it with a stainless steel nozzle, and purge out the old filament first.
+[07:44.15 -> 07:49.32] Wash it by hand in warm, soapy water, and seal it with a food-safe epoxy if it's going to hold liquid.
+[07:49.50 -> 07:51.69] And think of it as a semi-disposable item.
+[07:51.87 -> 07:54.48] When it gets scratched, cracked or cloudy, print a fresh one.
+[07:54.66 -> 07:56.86] That's one of the nice things about owning a printer.
+[07:57.04 -> 07:59.21] A replacement costs you a few cents of filament.
+[07:59.84 -> 08:01.59] So, back to the question from the start.
+[08:01.77 -> 08:03.87] Can you print a cup you'd drink from every day?
+[08:04.05 -> 08:05.10] You can get close.
+[08:05.28 -> 08:15.04] Pick a PETG or PP filament with food-contact paperwork, print it with a stainless nozzle, seal it with a properly cured food-safe epoxy, keep hot drinks out of it, and wash it by hand.
+[08:15.22 -> 08:19.00] Even then, a regular mug from the store is cheaper and easier to trust.
+[08:19.18 -> 08:21.76] Where printing really shines is the short-contact stuff.
+[08:21.94 -> 08:27.68] Cookie cutters, cake stencils, scoops for dry food, and the clips and holders that live near food without soaking in it.
+[08:27.86 -> 08:29.86] So that birthday cookie cutter from the start?
+[08:30.04 -> 08:37.32] Print it in PLA Pure or a certified PETG, with a stainless nozzle you only use for food, give it a good wash, and go make cookies.
+[08:37.95 -> 08:42.30] Have you printed anything for your kitchen, and did you do anything special to make it food safe?
+[08:42.49 -> 08:43.66] Tell me in the comments.
+[08:43.84 -> 08:48.68] And if you like knowing the science behind the stuff we print, subscribe, because there's a lot more coming.

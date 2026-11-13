@@ -1,0 +1,8915 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "There's",
+   "start": 0.0,
+   "end": 0.305
+  },
+  {
+   "word": "a",
+   "start": 0.332,
+   "end": 0.434
+  },
+  {
+   "word": "washing",
+   "start": 0.443,
+   "end": 0.748
+  },
+  {
+   "word": "machine",
+   "start": 0.774,
+   "end": 1.08
+  },
+  {
+   "word": "that",
+   "start": 1.106,
+   "end": 1.31
+  },
+  {
+   "word": "cleans",
+   "start": 1.328,
+   "end": 1.599
+  },
+  {
+   "word": "clothes",
+   "start": 1.623,
+   "end": 1.928
+  },
+  {
+   "word": "without",
+   "start": 1.955,
+   "end": 2.26
+  },
+  {
+   "word": "a",
+   "start": 2.287,
+   "end": 2.388
+  },
+  {
+   "word": "single",
+   "start": 2.397,
+   "end": 2.669
+  },
+  {
+   "word": "drop",
+   "start": 2.692,
+   "end": 2.896
+  },
+  {
+   "word": "of",
+   "start": 2.913,
+   "end": 3.049
+  },
+  {
+   "word": "water.",
+   "start": 3.061,
+   "end": 3.332
+  },
+  {
+   "word": "It's",
+   "start": 3.536,
+   "end": 3.743
+  },
+  {
+   "word": "real,",
+   "start": 3.761,
+   "end": 4.003
+  },
+  {
+   "word": "it's",
+   "start": 4.024,
+   "end": 4.231
+  },
+  {
+   "word": "running",
+   "start": 4.249,
+   "end": 4.56
+  },
+  {
+   "word": "right",
+   "start": 4.587,
+   "end": 4.828
+  },
+  {
+   "word": "now,",
+   "start": 4.849,
+   "end": 5.057
+  },
+  {
+   "word": "and",
+   "start": 5.075,
+   "end": 5.247
+  },
+  {
+   "word": "the",
+   "start": 5.262,
+   "end": 5.435
+  },
+  {
+   "word": "U.S.",
+   "start": 5.45,
+   "end": 5.657
+  },
+  {
+   "word": "Navy",
+   "start": 5.855,
+   "end": 6.134
+  },
+  {
+   "word": "has",
+   "start": 6.159,
+   "end": 6.391
+  },
+  {
+   "word": "tested",
+   "start": 6.411,
+   "end": 6.784
+  },
+  {
+   "word": "it.",
+   "start": 6.816,
+   "end": 7.049
+  },
+  {
+   "word": "It",
+   "start": 7.249,
+   "end": 7.395
+  },
+  {
+   "word": "fills",
+   "start": 7.408,
+   "end": 7.664
+  },
+  {
+   "word": "the",
+   "start": 7.687,
+   "end": 7.87
+  },
+  {
+   "word": "drum",
+   "start": 7.886,
+   "end": 8.105
+  },
+  {
+   "word": "with",
+   "start": 8.124,
+   "end": 8.344
+  },
+  {
+   "word": "carbon",
+   "start": 8.363,
+   "end": 8.656
+  },
+  {
+   "word": "dioxide,",
+   "start": 8.681,
+   "end": 9.048
+  },
+  {
+   "word": "the",
+   "start": 9.079,
+   "end": 9.262
+  },
+  {
+   "word": "same",
+   "start": 9.278,
+   "end": 9.498
+  },
+  {
+   "word": "gas",
+   "start": 9.517,
+   "end": 9.7
+  },
+  {
+   "word": "you",
+   "start": 9.716,
+   "end": 9.899
+  },
+  {
+   "word": "breathe",
+   "start": 9.915,
+   "end": 10.245
+  },
+  {
+   "word": "out",
+   "start": 10.273,
+   "end": 10.456
+  },
+  {
+   "word": "and",
+   "start": 10.472,
+   "end": 10.655
+  },
+  {
+   "word": "the",
+   "start": 10.671,
+   "end": 10.854
+  },
+  {
+   "word": "fizz",
+   "start": 10.87,
+   "end": 11.09
+  },
+  {
+   "word": "in",
+   "start": 11.109,
+   "end": 11.255
+  },
+  {
+   "word": "a",
+   "start": 11.268,
+   "end": 11.378
+  },
+  {
+   "word": "can",
+   "start": 11.387,
+   "end": 11.57
+  },
+  {
+   "word": "of",
+   "start": 11.586,
+   "end": 11.733
+  },
+  {
+   "word": "soda.",
+   "start": 11.745,
+   "end": 12.002
+  },
+  {
+   "word": "It",
+   "start": 12.204,
+   "end": 12.354
+  },
+  {
+   "word": "squeezes",
+   "start": 12.367,
+   "end": 12.741
+  },
+  {
+   "word": "that",
+   "start": 12.774,
+   "end": 12.998
+  },
+  {
+   "word": "gas",
+   "start": 13.018,
+   "end": 13.205
+  },
+  {
+   "word": "so",
+   "start": 13.221,
+   "end": 13.371
+  },
+  {
+   "word": "hard",
+   "start": 13.384,
+   "end": 13.608
+  },
+  {
+   "word": "it",
+   "start": 13.628,
+   "end": 13.778
+  },
+  {
+   "word": "turns",
+   "start": 13.791,
+   "end": 14.053
+  },
+  {
+   "word": "into",
+   "start": 14.076,
+   "end": 14.3
+  },
+  {
+   "word": "a",
+   "start": 14.32,
+   "end": 14.432
+  },
+  {
+   "word": "liquid,",
+   "start": 14.442,
+   "end": 14.779
+  },
+  {
+   "word": "washes",
+   "start": 14.808,
+   "end": 15.107
+  },
+  {
+   "word": "the",
+   "start": 15.133,
+   "end": 15.321
+  },
+  {
+   "word": "clothes",
+   "start": 15.337,
+   "end": 15.674
+  },
+  {
+   "word": "in",
+   "start": 15.703,
+   "end": 15.853
+  },
+  {
+   "word": "it,",
+   "start": 15.866,
+   "end": 16.053
+  },
+  {
+   "word": "and",
+   "start": 16.069,
+   "end": 16.256
+  },
+  {
+   "word": "then",
+   "start": 16.273,
+   "end": 16.497
+  },
+  {
+   "word": "the",
+   "start": 16.517,
+   "end": 16.704
+  },
+  {
+   "word": "clothes",
+   "start": 16.72,
+   "end": 17.057
+  },
+  {
+   "word": "come",
+   "start": 17.086,
+   "end": 17.311
+  },
+  {
+   "word": "out",
+   "start": 17.33,
+   "end": 17.518
+  },
+  {
+   "word": "dry.",
+   "start": 17.534,
+   "end": 17.758
+  },
+  {
+   "word": "Think",
+   "start": 18.408,
+   "end": 18.645
+  },
+  {
+   "word": "about",
+   "start": 18.666,
+   "end": 18.903
+  },
+  {
+   "word": "your",
+   "start": 18.923,
+   "end": 19.126
+  },
+  {
+   "word": "own",
+   "start": 19.144,
+   "end": 19.313
+  },
+  {
+   "word": "laundry",
+   "start": 19.328,
+   "end": 19.633
+  },
+  {
+   "word": "for",
+   "start": 19.659,
+   "end": 19.829
+  },
+  {
+   "word": "a",
+   "start": 19.843,
+   "end": 19.945
+  },
+  {
+   "word": "second.",
+   "start": 19.954,
+   "end": 20.259
+  },
+  {
+   "word": "A",
+   "start": 20.465,
+   "end": 20.591
+  },
+  {
+   "word": "newer",
+   "start": 20.601,
+   "end": 20.894
+  },
+  {
+   "word": "Energy",
+   "start": 20.92,
+   "end": 21.255
+  },
+  {
+   "word": "Star",
+   "start": 21.284,
+   "end": 21.535
+  },
+  {
+   "word": "washer",
+   "start": 21.557,
+   "end": 21.892
+  },
+  {
+   "word": "uses",
+   "start": 21.921,
+   "end": 22.172
+  },
+  {
+   "word": "about",
+   "start": 22.194,
+   "end": 22.487
+  },
+  {
+   "word": "fourteen",
+   "start": 22.512,
+   "end": 22.931
+  },
+  {
+   "word": "gallons",
+   "start": 22.967,
+   "end": 23.344
+  },
+  {
+   "word": "of",
+   "start": 23.377,
+   "end": 23.544
+  },
+  {
+   "word": "water",
+   "start": 23.559,
+   "end": 23.852
+  },
+  {
+   "word": "a",
+   "start": 23.877,
+   "end": 24.003
+  },
+  {
+   "word": "load.",
+   "start": 24.014,
+   "end": 24.307
+  },
+  {
+   "word": "A",
+   "start": 24.512,
+   "end": 24.634
+  },
+  {
+   "word": "standard",
+   "start": 24.644,
+   "end": 25.05
+  },
+  {
+   "word": "one",
+   "start": 25.085,
+   "end": 25.288
+  },
+  {
+   "word": "uses",
+   "start": 25.305,
+   "end": 25.549
+  },
+  {
+   "word": "about",
+   "start": 25.57,
+   "end": 25.854
+  },
+  {
+   "word": "twenty,",
+   "start": 25.878,
+   "end": 26.243
+  },
+  {
+   "word": "and",
+   "start": 26.275,
+   "end": 26.478
+  },
+  {
+   "word": "an",
+   "start": 26.495,
+   "end": 26.658
+  },
+  {
+   "word": "old",
+   "start": 26.672,
+   "end": 26.874
+  },
+  {
+   "word": "top-loader",
+   "start": 26.892,
+   "end": 27.379
+  },
+  {
+   "word": "from",
+   "start": 27.421,
+   "end": 27.664
+  },
+  {
+   "word": "a",
+   "start": 27.685,
+   "end": 27.807
+  },
+  {
+   "word": "few",
+   "start": 27.818,
+   "end": 28.02
+  },
+  {
+   "word": "decades",
+   "start": 28.038,
+   "end": 28.403
+  },
+  {
+   "word": "back",
+   "start": 28.435,
+   "end": 28.678
+  },
+  {
+   "word": "can",
+   "start": 28.699,
+   "end": 28.902
+  },
+  {
+   "word": "go",
+   "start": 28.92,
+   "end": 29.082
+  },
+  {
+   "word": "past",
+   "start": 29.096,
+   "end": 29.339
+  },
+  {
+   "word": "forty.",
+   "start": 29.36,
+   "end": 29.685
+  },
+  {
+   "word": "Do",
+   "start": 29.893,
+   "end": 30.044
+  },
+  {
+   "word": "a",
+   "start": 30.057,
+   "end": 30.17
+  },
+  {
+   "word": "load",
+   "start": 30.18,
+   "end": 30.406
+  },
+  {
+   "word": "most",
+   "start": 30.426,
+   "end": 30.652
+  },
+  {
+   "word": "days",
+   "start": 30.672,
+   "end": 30.898
+  },
+  {
+   "word": "and",
+   "start": 30.918,
+   "end": 31.106
+  },
+  {
+   "word": "that's",
+   "start": 31.123,
+   "end": 31.424
+  },
+  {
+   "word": "thousands",
+   "start": 31.45,
+   "end": 31.865
+  },
+  {
+   "word": "of",
+   "start": 31.901,
+   "end": 32.052
+  },
+  {
+   "word": "gallons",
+   "start": 32.065,
+   "end": 32.404
+  },
+  {
+   "word": "a",
+   "start": 32.434,
+   "end": 32.547
+  },
+  {
+   "word": "year,",
+   "start": 32.557,
+   "end": 32.821
+  },
+  {
+   "word": "pumped",
+   "start": 32.844,
+   "end": 33.145
+  },
+  {
+   "word": "in,",
+   "start": 33.172,
+   "end": 33.36
+  },
+  {
+   "word": "heated",
+   "start": 33.377,
+   "end": 33.678
+  },
+  {
+   "word": "and",
+   "start": 33.704,
+   "end": 33.893
+  },
+  {
+   "word": "sent",
+   "start": 33.909,
+   "end": 34.136
+  },
+  {
+   "word": "down",
+   "start": 34.155,
+   "end": 34.382
+  },
+  {
+   "word": "the",
+   "start": 34.401,
+   "end": 34.59
+  },
+  {
+   "word": "drain.",
+   "start": 34.606,
+   "end": 34.908
+  },
+  {
+   "word": "People",
+   "start": 35.114,
+   "end": 35.4
+  },
+  {
+   "word": "have",
+   "start": 35.425,
+   "end": 35.639
+  },
+  {
+   "word": "been",
+   "start": 35.658,
+   "end": 35.872
+  },
+  {
+   "word": "trying",
+   "start": 35.891,
+   "end": 36.177
+  },
+  {
+   "word": "to",
+   "start": 36.202,
+   "end": 36.345
+  },
+  {
+   "word": "get",
+   "start": 36.357,
+   "end": 36.536
+  },
+  {
+   "word": "that",
+   "start": 36.551,
+   "end": 36.766
+  },
+  {
+   "word": "number",
+   "start": 36.785,
+   "end": 37.07
+  },
+  {
+   "word": "down",
+   "start": 37.095,
+   "end": 37.31
+  },
+  {
+   "word": "to",
+   "start": 37.328,
+   "end": 37.471
+  },
+  {
+   "word": "zero",
+   "start": 37.484,
+   "end": 37.698
+  },
+  {
+   "word": "for",
+   "start": 37.717,
+   "end": 37.896
+  },
+  {
+   "word": "years.",
+   "start": 37.911,
+   "end": 38.197
+  },
+  {
+   "word": "We'll",
+   "start": 38.402,
+   "end": 38.67
+  },
+  {
+   "word": "look",
+   "start": 38.694,
+   "end": 38.924
+  },
+  {
+   "word": "at",
+   "start": 38.944,
+   "end": 39.097
+  },
+  {
+   "word": "three",
+   "start": 39.11,
+   "end": 39.378
+  },
+  {
+   "word": "very",
+   "start": 39.402,
+   "end": 39.632
+  },
+  {
+   "word": "different",
+   "start": 39.652,
+   "end": 40.073
+  },
+  {
+   "word": "ways",
+   "start": 40.11,
+   "end": 40.34
+  },
+  {
+   "word": "they've",
+   "start": 40.36,
+   "end": 40.705
+  },
+  {
+   "word": "tried",
+   "start": 40.735,
+   "end": 41.003
+  },
+  {
+   "word": "it:",
+   "start": 41.026,
+   "end": 41.218
+  },
+  {
+   "word": "liquid",
+   "start": 41.235,
+   "end": 41.541
+  },
+  {
+   "word": "gas,",
+   "start": 41.568,
+   "end": 41.798
+  },
+  {
+   "word": "plain",
+   "start": 41.818,
+   "end": 42.086
+  },
+  {
+   "word": "air,",
+   "start": 42.11,
+   "end": 42.34
+  },
+  {
+   "word": "and",
+   "start": 42.36,
+   "end": 42.551
+  },
+  {
+   "word": "tiny",
+   "start": 42.568,
+   "end": 42.798
+  },
+  {
+   "word": "plastic",
+   "start": 42.818,
+   "end": 43.163
+  },
+  {
+   "word": "beads.",
+   "start": 43.193,
+   "end": 43.499
+  },
+  {
+   "word": "We'll",
+   "start": 43.706,
+   "end": 43.924
+  },
+  {
+   "word": "see",
+   "start": 43.943,
+   "end": 44.098
+  },
+  {
+   "word": "who",
+   "start": 44.112,
+   "end": 44.267
+  },
+  {
+   "word": "uses",
+   "start": 44.281,
+   "end": 44.467
+  },
+  {
+   "word": "them,",
+   "start": 44.483,
+   "end": 44.701
+  },
+  {
+   "word": "what",
+   "start": 44.72,
+   "end": 44.906
+  },
+  {
+   "word": "they're",
+   "start": 44.923,
+   "end": 45.202
+  },
+  {
+   "word": "good",
+   "start": 45.227,
+   "end": 45.413
+  },
+  {
+   "word": "at,",
+   "start": 45.43,
+   "end": 45.585
+  },
+  {
+   "word": "and",
+   "start": 45.599,
+   "end": 45.754
+  },
+  {
+   "word": "where",
+   "start": 45.768,
+   "end": 45.985
+  },
+  {
+   "word": "they",
+   "start": 46.004,
+   "end": 46.191
+  },
+  {
+   "word": "fall",
+   "start": 46.207,
+   "end": 46.393
+  },
+  {
+   "word": "short.",
+   "start": 46.41,
+   "end": 46.658
+  },
+  {
+   "word": "And",
+   "start": 47.56,
+   "end": 47.737
+  },
+  {
+   "word": "at",
+   "start": 47.753,
+   "end": 47.895
+  },
+  {
+   "word": "the",
+   "start": 47.907,
+   "end": 48.085
+  },
+  {
+   "word": "end",
+   "start": 48.1,
+   "end": 48.278
+  },
+  {
+   "word": "I'll",
+   "start": 48.293,
+   "end": 48.506
+  },
+  {
+   "word": "answer",
+   "start": 48.525,
+   "end": 48.809
+  },
+  {
+   "word": "the",
+   "start": 48.833,
+   "end": 49.011
+  },
+  {
+   "word": "obvious",
+   "start": 49.026,
+   "end": 49.346
+  },
+  {
+   "word": "question.",
+   "start": 49.374,
+   "end": 49.764
+  },
+  {
+   "word": "If",
+   "start": 49.978,
+   "end": 50.121
+  },
+  {
+   "word": "this",
+   "start": 50.134,
+   "end": 50.348
+  },
+  {
+   "word": "works,",
+   "start": 50.367,
+   "end": 50.653
+  },
+  {
+   "word": "why",
+   "start": 50.678,
+   "end": 50.857
+  },
+  {
+   "word": "isn't",
+   "start": 50.872,
+   "end": 51.123
+  },
+  {
+   "word": "one",
+   "start": 51.145,
+   "end": 51.323
+  },
+  {
+   "word": "sitting",
+   "start": 51.339,
+   "end": 51.661
+  },
+  {
+   "word": "in",
+   "start": 51.689,
+   "end": 51.832
+  },
+  {
+   "word": "your",
+   "start": 51.845,
+   "end": 52.059
+  },
+  {
+   "word": "laundry",
+   "start": 52.078,
+   "end": 52.4
+  },
+  {
+   "word": "room?",
+   "start": 52.428,
+   "end": 52.678
+  },
+  {
+   "word": "First,",
+   "start": 53.33,
+   "end": 53.609
+  },
+  {
+   "word": "a",
+   "start": 53.633,
+   "end": 53.738
+  },
+  {
+   "word": "myth",
+   "start": 53.747,
+   "end": 53.956
+  },
+  {
+   "word": "that",
+   "start": 53.974,
+   "end": 54.183
+  },
+  {
+   "word": "trips",
+   "start": 54.201,
+   "end": 54.445
+  },
+  {
+   "word": "a",
+   "start": 54.466,
+   "end": 54.571
+  },
+  {
+   "word": "lot",
+   "start": 54.58,
+   "end": 54.754
+  },
+  {
+   "word": "of",
+   "start": 54.769,
+   "end": 54.909
+  },
+  {
+   "word": "people",
+   "start": 54.921,
+   "end": 55.199
+  },
+  {
+   "word": "up.",
+   "start": 55.224,
+   "end": 55.398
+  },
+  {
+   "word": "You'd",
+   "start": 55.593,
+   "end": 55.837
+  },
+  {
+   "word": "think",
+   "start": 55.858,
+   "end": 56.102
+  },
+  {
+   "word": "dry",
+   "start": 56.124,
+   "end": 56.298
+  },
+  {
+   "word": "cleaning",
+   "start": 56.313,
+   "end": 56.662
+  },
+  {
+   "word": "means",
+   "start": 56.692,
+   "end": 56.936
+  },
+  {
+   "word": "cleaning",
+   "start": 56.958,
+   "end": 57.306
+  },
+  {
+   "word": "without",
+   "start": 57.337,
+   "end": 57.651
+  },
+  {
+   "word": "liquid.",
+   "start": 57.678,
+   "end": 57.992
+  },
+  {
+   "word": "It",
+   "start": 58.199,
+   "end": 58.416
+  },
+  {
+   "word": "doesn't.",
+   "start": 58.435,
+   "end": 58.977
+  },
+  {
+   "word": "Your",
+   "start": 59.204,
+   "end": 59.411
+  },
+  {
+   "word": "suit",
+   "start": 59.429,
+   "end": 59.636
+  },
+  {
+   "word": "goes",
+   "start": 59.654,
+   "end": 59.861
+  },
+  {
+   "word": "into",
+   "start": 59.879,
+   "end": 60.086
+  },
+  {
+   "word": "a",
+   "start": 60.104,
+   "end": 60.208
+  },
+  {
+   "word": "machine",
+   "start": 60.217,
+   "end": 60.527
+  },
+  {
+   "word": "and",
+   "start": 60.554,
+   "end": 60.727
+  },
+  {
+   "word": "gets",
+   "start": 60.742,
+   "end": 60.949
+  },
+  {
+   "word": "soaked",
+   "start": 60.967,
+   "end": 61.242
+  },
+  {
+   "word": "in",
+   "start": 61.267,
+   "end": 61.404
+  },
+  {
+   "word": "liquid.",
+   "start": 61.416,
+   "end": 61.727
+  },
+  {
+   "word": "That",
+   "start": 61.934,
+   "end": 62.184
+  },
+  {
+   "word": "liquid",
+   "start": 62.205,
+   "end": 62.538
+  },
+  {
+   "word": "just",
+   "start": 62.567,
+   "end": 62.816
+  },
+  {
+   "word": "isn't",
+   "start": 62.838,
+   "end": 63.129
+  },
+  {
+   "word": "water.",
+   "start": 63.154,
+   "end": 63.487
+  },
+  {
+   "word": "Back",
+   "start": 63.696,
+   "end": 63.939
+  },
+  {
+   "word": "in",
+   "start": 63.961,
+   "end": 64.123
+  },
+  {
+   "word": "the",
+   "start": 64.137,
+   "end": 64.34
+  },
+  {
+   "word": "1800s,",
+   "start": 64.358,
+   "end": 64.682
+  },
+  {
+   "word": "cleaners",
+   "start": 64.71,
+   "end": 65.116
+  },
+  {
+   "word": "used",
+   "start": 65.152,
+   "end": 65.395
+  },
+  {
+   "word": "things",
+   "start": 65.416,
+   "end": 65.741
+  },
+  {
+   "word": "like",
+   "start": 65.769,
+   "end": 66.013
+  },
+  {
+   "word": "gasoline,",
+   "start": 66.034,
+   "end": 66.48
+  },
+  {
+   "word": "which",
+   "start": 66.519,
+   "end": 66.803
+  },
+  {
+   "word": "could",
+   "start": 66.828,
+   "end": 67.112
+  },
+  {
+   "word": "catch",
+   "start": 67.136,
+   "end": 67.421
+  },
+  {
+   "word": "fire.",
+   "start": 67.445,
+   "end": 67.729
+  },
+  {
+   "word": "By",
+   "start": 67.934,
+   "end": 68.103
+  },
+  {
+   "word": "around",
+   "start": 68.118,
+   "end": 68.457
+  },
+  {
+   "word": "the",
+   "start": 68.486,
+   "end": 68.698
+  },
+  {
+   "word": "1930s",
+   "start": 68.717,
+   "end": 69.013
+  },
+  {
+   "word": "and",
+   "start": 69.039,
+   "end": 69.251
+  },
+  {
+   "word": "'40s,",
+   "start": 69.269,
+   "end": 69.565
+  },
+  {
+   "word": "the",
+   "start": 69.591,
+   "end": 69.803
+  },
+  {
+   "word": "industry",
+   "start": 69.821,
+   "end": 70.245
+  },
+  {
+   "word": "had",
+   "start": 70.282,
+   "end": 70.494
+  },
+  {
+   "word": "mostly",
+   "start": 70.512,
+   "end": 70.851
+  },
+  {
+   "word": "switched",
+   "start": 70.88,
+   "end": 71.304
+  },
+  {
+   "word": "to",
+   "start": 71.341,
+   "end": 71.51
+  },
+  {
+   "word": "a",
+   "start": 71.525,
+   "end": 71.652
+  },
+  {
+   "word": "chemical",
+   "start": 71.663,
+   "end": 72.086
+  },
+  {
+   "word": "called",
+   "start": 72.123,
+   "end": 72.462
+  },
+  {
+   "word": "perchloroethylene,",
+   "start": 72.491,
+   "end": 73.339
+  },
+  {
+   "word": "or",
+   "start": 73.412,
+   "end": 73.582
+  },
+  {
+   "word": "perc",
+   "start": 73.596,
+   "end": 73.85
+  },
+  {
+   "word": "for",
+   "start": 73.873,
+   "end": 74.084
+  },
+  {
+   "word": "short.",
+   "start": 74.103,
+   "end": 74.442
+  },
+  {
+   "word": "Perc",
+   "start": 74.651,
+   "end": 74.868
+  },
+  {
+   "word": "is",
+   "start": 74.887,
+   "end": 75.031
+  },
+  {
+   "word": "great",
+   "start": 75.044,
+   "end": 75.297
+  },
+  {
+   "word": "on",
+   "start": 75.319,
+   "end": 75.463
+  },
+  {
+   "word": "grease",
+   "start": 75.476,
+   "end": 75.765
+  },
+  {
+   "word": "and",
+   "start": 75.79,
+   "end": 75.971
+  },
+  {
+   "word": "it",
+   "start": 75.986,
+   "end": 76.131
+  },
+  {
+   "word": "doesn't",
+   "start": 76.143,
+   "end": 76.468
+  },
+  {
+   "word": "burn,",
+   "start": 76.497,
+   "end": 76.75
+  },
+  {
+   "word": "which",
+   "start": 76.772,
+   "end": 77.025
+  },
+  {
+   "word": "beats",
+   "start": 77.047,
+   "end": 77.299
+  },
+  {
+   "word": "gasoline",
+   "start": 77.321,
+   "end": 77.683
+  },
+  {
+   "word": "by",
+   "start": 77.714,
+   "end": 77.859
+  },
+  {
+   "word": "a",
+   "start": 77.871,
+   "end": 77.98
+  },
+  {
+   "word": "mile.",
+   "start": 77.989,
+   "end": 78.242
+  },
+  {
+   "word": "The",
+   "start": 78.444,
+   "end": 78.604
+  },
+  {
+   "word": "trouble",
+   "start": 78.618,
+   "end": 78.906
+  },
+  {
+   "word": "is",
+   "start": 78.931,
+   "end": 79.059
+  },
+  {
+   "word": "what",
+   "start": 79.07,
+   "end": 79.262
+  },
+  {
+   "word": "it",
+   "start": 79.278,
+   "end": 79.406
+  },
+  {
+   "word": "does",
+   "start": 79.417,
+   "end": 79.609
+  },
+  {
+   "word": "to",
+   "start": 79.626,
+   "end": 79.754
+  },
+  {
+   "word": "people",
+   "start": 79.765,
+   "end": 80.021
+  },
+  {
+   "word": "and",
+   "start": 80.043,
+   "end": 80.203
+  },
+  {
+   "word": "the",
+   "start": 80.217,
+   "end": 80.377
+  },
+  {
+   "word": "air.",
+   "start": 80.39,
+   "end": 80.582
+  },
+  {
+   "word": "California",
+   "start": 80.779,
+   "end": 81.396
+  },
+  {
+   "word": "listed",
+   "start": 81.45,
+   "end": 81.861
+  },
+  {
+   "word": "perc",
+   "start": 81.897,
+   "end": 82.205
+  },
+  {
+   "word": "as",
+   "start": 82.232,
+   "end": 82.438
+  },
+  {
+   "word": "a",
+   "start": 82.456,
+   "end": 82.61
+  },
+  {
+   "word": "toxic",
+   "start": 82.623,
+   "end": 82.983
+  },
+  {
+   "word": "chemical",
+   "start": 83.014,
+   "end": 83.528
+  },
+  {
+   "word": "in",
+   "start": 83.573,
+   "end": 83.779
+  },
+  {
+   "word": "1991",
+   "start": 83.797,
+   "end": 84.105
+  },
+  {
+   "word": "and",
+   "start": 84.132,
+   "end": 84.389
+  },
+  {
+   "word": "phased",
+   "start": 84.411,
+   "end": 84.823
+  },
+  {
+   "word": "it",
+   "start": 84.859,
+   "end": 85.064
+  },
+  {
+   "word": "out",
+   "start": 85.082,
+   "end": 85.339
+  },
+  {
+   "word": "of",
+   "start": 85.361,
+   "end": 85.567
+  },
+  {
+   "word": "dry",
+   "start": 85.585,
+   "end": 85.842
+  },
+  {
+   "word": "cleaning",
+   "start": 85.864,
+   "end": 86.379
+  },
+  {
+   "word": "by",
+   "start": 86.423,
+   "end": 86.629
+  },
+  {
+   "word": "2023.",
+   "start": 86.647,
+   "end": 87.007
+  },
+  {
+   "word": "So",
+   "start": 87.218,
+   "end": 87.366
+  },
+  {
+   "word": "in",
+   "start": 87.379,
+   "end": 87.527
+  },
+  {
+   "word": "dry",
+   "start": 87.54,
+   "end": 87.725
+  },
+  {
+   "word": "cleaning,",
+   "start": 87.741,
+   "end": 88.148
+  },
+  {
+   "word": "\"dry\"",
+   "start": 88.183,
+   "end": 88.442
+  },
+  {
+   "word": "has",
+   "start": 88.465,
+   "end": 88.65
+  },
+  {
+   "word": "always",
+   "start": 88.666,
+   "end": 88.962
+  },
+  {
+   "word": "just",
+   "start": 88.988,
+   "end": 89.21
+  },
+  {
+   "word": "meant",
+   "start": 89.229,
+   "end": 89.488
+  },
+  {
+   "word": "no",
+   "start": 89.51,
+   "end": 89.658
+  },
+  {
+   "word": "water.",
+   "start": 89.671,
+   "end": 89.967
+  },
+  {
+   "word": "That",
+   "start": 90.173,
+   "end": 90.393
+  },
+  {
+   "word": "raises",
+   "start": 90.412,
+   "end": 90.706
+  },
+  {
+   "word": "a",
+   "start": 90.731,
+   "end": 90.841
+  },
+  {
+   "word": "good",
+   "start": 90.851,
+   "end": 91.071
+  },
+  {
+   "word": "question.",
+   "start": 91.09,
+   "end": 91.494
+  },
+  {
+   "word": "If",
+   "start": 91.709,
+   "end": 91.85
+  },
+  {
+   "word": "clothes",
+   "start": 91.862,
+   "end": 92.18
+  },
+  {
+   "word": "can",
+   "start": 92.207,
+   "end": 92.383
+  },
+  {
+   "word": "be",
+   "start": 92.399,
+   "end": 92.54
+  },
+  {
+   "word": "cleaned",
+   "start": 92.552,
+   "end": 92.869
+  },
+  {
+   "word": "in",
+   "start": 92.897,
+   "end": 93.038
+  },
+  {
+   "word": "a",
+   "start": 93.05,
+   "end": 93.156
+  },
+  {
+   "word": "liquid",
+   "start": 93.165,
+   "end": 93.447
+  },
+  {
+   "word": "that",
+   "start": 93.472,
+   "end": 93.683
+  },
+  {
+   "word": "isn't",
+   "start": 93.702,
+   "end": 93.948
+  },
+  {
+   "word": "water,",
+   "start": 93.97,
+   "end": 94.252
+  },
+  {
+   "word": "what",
+   "start": 94.276,
+   "end": 94.488
+  },
+  {
+   "word": "would",
+   "start": 94.506,
+   "end": 94.753
+  },
+  {
+   "word": "the",
+   "start": 94.775,
+   "end": 94.951
+  },
+  {
+   "word": "safest",
+   "start": 94.966,
+   "end": 95.248
+  },
+  {
+   "word": "one",
+   "start": 95.273,
+   "end": 95.449
+  },
+  {
+   "word": "be?",
+   "start": 95.464,
+   "end": 95.641
+  },
+  {
+   "word": "Ideally",
+   "start": 95.836,
+   "end": 96.114
+  },
+  {
+   "word": "something",
+   "start": 96.138,
+   "end": 96.477
+  },
+  {
+   "word": "cheap",
+   "start": 96.507,
+   "end": 96.723
+  },
+  {
+   "word": "that",
+   "start": 96.741,
+   "end": 96.927
+  },
+  {
+   "word": "floats",
+   "start": 96.943,
+   "end": 97.189
+  },
+  {
+   "word": "away",
+   "start": 97.211,
+   "end": 97.396
+  },
+  {
+   "word": "when",
+   "start": 97.412,
+   "end": 97.597
+  },
+  {
+   "word": "you're",
+   "start": 97.613,
+   "end": 97.86
+  },
+  {
+   "word": "done,",
+   "start": 97.882,
+   "end": 98.098
+  },
+  {
+   "word": "and",
+   "start": 98.116,
+   "end": 98.271
+  },
+  {
+   "word": "you're",
+   "start": 98.284,
+   "end": 98.531
+  },
+  {
+   "word": "breathing",
+   "start": 98.552,
+   "end": 98.892
+  },
+  {
+   "word": "a",
+   "start": 98.921,
+   "end": 99.014
+  },
+  {
+   "word": "little",
+   "start": 99.022,
+   "end": 99.269
+  },
+  {
+   "word": "of",
+   "start": 99.29,
+   "end": 99.414
+  },
+  {
+   "word": "it",
+   "start": 99.424,
+   "end": 99.548
+  },
+  {
+   "word": "out",
+   "start": 99.558,
+   "end": 99.713
+  },
+  {
+   "word": "right",
+   "start": 99.726,
+   "end": 99.942
+  },
+  {
+   "word": "now.",
+   "start": 99.961,
+   "end": 100.146
+  },
+  {
+   "word": "Carbon",
+   "start": 100.792,
+   "end": 101.15
+  },
+  {
+   "word": "dioxide",
+   "start": 101.181,
+   "end": 101.584
+  },
+  {
+   "word": "is",
+   "start": 101.619,
+   "end": 101.798
+  },
+  {
+   "word": "normally",
+   "start": 101.814,
+   "end": 102.261
+  },
+  {
+   "word": "a",
+   "start": 102.3,
+   "end": 102.434
+  },
+  {
+   "word": "gas.",
+   "start": 102.446,
+   "end": 102.715
+  },
+  {
+   "word": "You",
+   "start": 102.918,
+   "end": 103.125
+  },
+  {
+   "word": "can't",
+   "start": 103.143,
+   "end": 103.432
+  },
+  {
+   "word": "pour",
+   "start": 103.457,
+   "end": 103.706
+  },
+  {
+   "word": "it.",
+   "start": 103.727,
+   "end": 103.934
+  },
+  {
+   "word": "If",
+   "start": 104.132,
+   "end": 104.294
+  },
+  {
+   "word": "you've",
+   "start": 104.308,
+   "end": 104.632
+  },
+  {
+   "word": "ever",
+   "start": 104.66,
+   "end": 104.903
+  },
+  {
+   "word": "seen",
+   "start": 104.924,
+   "end": 105.167
+  },
+  {
+   "word": "dry",
+   "start": 105.188,
+   "end": 105.391
+  },
+  {
+   "word": "ice,",
+   "start": 105.408,
+   "end": 105.651
+  },
+  {
+   "word": "that's",
+   "start": 105.672,
+   "end": 105.996
+  },
+  {
+   "word": "carbon",
+   "start": 106.025,
+   "end": 106.349
+  },
+  {
+   "word": "dioxide",
+   "start": 106.377,
+   "end": 106.741
+  },
+  {
+   "word": "frozen",
+   "start": 106.773,
+   "end": 107.097
+  },
+  {
+   "word": "solid.",
+   "start": 107.125,
+   "end": 107.449
+  },
+  {
+   "word": "Leave",
+   "start": 107.657,
+   "end": 107.907
+  },
+  {
+   "word": "it",
+   "start": 107.929,
+   "end": 108.072
+  },
+  {
+   "word": "out",
+   "start": 108.085,
+   "end": 108.264
+  },
+  {
+   "word": "on",
+   "start": 108.279,
+   "end": 108.422
+  },
+  {
+   "word": "the",
+   "start": 108.435,
+   "end": 108.614
+  },
+  {
+   "word": "counter",
+   "start": 108.629,
+   "end": 108.951
+  },
+  {
+   "word": "and",
+   "start": 108.979,
+   "end": 109.158
+  },
+  {
+   "word": "it",
+   "start": 109.174,
+   "end": 109.317
+  },
+  {
+   "word": "turns",
+   "start": 109.329,
+   "end": 109.58
+  },
+  {
+   "word": "straight",
+   "start": 109.601,
+   "end": 109.959
+  },
+  {
+   "word": "into",
+   "start": 109.99,
+   "end": 110.205
+  },
+  {
+   "word": "a",
+   "start": 110.224,
+   "end": 110.331
+  },
+  {
+   "word": "gas",
+   "start": 110.34,
+   "end": 110.519
+  },
+  {
+   "word": "without",
+   "start": 110.535,
+   "end": 110.857
+  },
+  {
+   "word": "ever",
+   "start": 110.885,
+   "end": 111.099
+  },
+  {
+   "word": "melting",
+   "start": 111.118,
+   "end": 111.44
+  },
+  {
+   "word": "into",
+   "start": 111.468,
+   "end": 111.683
+  },
+  {
+   "word": "a",
+   "start": 111.701,
+   "end": 111.809
+  },
+  {
+   "word": "puddle.",
+   "start": 111.818,
+   "end": 112.14
+  },
+  {
+   "word": "At",
+   "start": 112.348,
+   "end": 112.515
+  },
+  {
+   "word": "normal",
+   "start": 112.53,
+   "end": 112.864
+  },
+  {
+   "word": "air",
+   "start": 112.893,
+   "end": 113.102
+  },
+  {
+   "word": "pressure,",
+   "start": 113.12,
+   "end": 113.58
+  },
+  {
+   "word": "carbon",
+   "start": 113.62,
+   "end": 113.955
+  },
+  {
+   "word": "dioxide",
+   "start": 113.984,
+   "end": 114.36
+  },
+  {
+   "word": "simply",
+   "start": 114.393,
+   "end": 114.727
+  },
+  {
+   "word": "can't",
+   "start": 114.756,
+   "end": 115.049
+  },
+  {
+   "word": "be",
+   "start": 115.074,
+   "end": 115.241
+  },
+  {
+   "word": "a",
+   "start": 115.256,
+   "end": 115.381
+  },
+  {
+   "word": "liquid.",
+   "start": 115.392,
+   "end": 115.768
+  },
+  {
+   "word": "But",
+   "start": 115.981,
+   "end": 116.163
+  },
+  {
+   "word": "squeeze",
+   "start": 116.179,
+   "end": 116.506
+  },
+  {
+   "word": "it",
+   "start": 116.534,
+   "end": 116.68
+  },
+  {
+   "word": "hard",
+   "start": 116.693,
+   "end": 116.911
+  },
+  {
+   "word": "enough",
+   "start": 116.93,
+   "end": 117.221
+  },
+  {
+   "word": "and",
+   "start": 117.246,
+   "end": 117.428
+  },
+  {
+   "word": "it",
+   "start": 117.444,
+   "end": 117.589
+  },
+  {
+   "word": "turns",
+   "start": 117.602,
+   "end": 117.856
+  },
+  {
+   "word": "into",
+   "start": 117.878,
+   "end": 118.097
+  },
+  {
+   "word": "a",
+   "start": 118.116,
+   "end": 118.225
+  },
+  {
+   "word": "liquid,",
+   "start": 118.234,
+   "end": 118.562
+  },
+  {
+   "word": "even",
+   "start": 118.59,
+   "end": 118.808
+  },
+  {
+   "word": "at",
+   "start": 118.827,
+   "end": 118.973
+  },
+  {
+   "word": "room",
+   "start": 118.985,
+   "end": 119.204
+  },
+  {
+   "word": "temperature.",
+   "start": 119.223,
+   "end": 119.732
+  },
+  {
+   "word": "Machines",
+   "start": 119.956,
+   "end": 120.363
+  },
+  {
+   "word": "from",
+   "start": 120.398,
+   "end": 120.643
+  },
+  {
+   "word": "a",
+   "start": 120.664,
+   "end": 120.786
+  },
+  {
+   "word": "company",
+   "start": 120.797,
+   "end": 121.163
+  },
+  {
+   "word": "called",
+   "start": 121.195,
+   "end": 121.52
+  },
+  {
+   "word": "Tersus",
+   "start": 121.549,
+   "end": 121.874
+  },
+  {
+   "word": "Solutions",
+   "start": 121.903,
+   "end": 122.35
+  },
+  {
+   "word": "do",
+   "start": 122.389,
+   "end": 122.552
+  },
+  {
+   "word": "exactly",
+   "start": 122.566,
+   "end": 122.932
+  },
+  {
+   "word": "that.",
+   "start": 122.964,
+   "end": 123.249
+  },
+  {
+   "word": "You",
+   "start": 123.454,
+   "end": 123.626
+  },
+  {
+   "word": "load",
+   "start": 123.641,
+   "end": 123.848
+  },
+  {
+   "word": "the",
+   "start": 123.866,
+   "end": 124.039
+  },
+  {
+   "word": "clothes",
+   "start": 124.054,
+   "end": 124.364
+  },
+  {
+   "word": "into",
+   "start": 124.391,
+   "end": 124.598
+  },
+  {
+   "word": "a",
+   "start": 124.616,
+   "end": 124.719
+  },
+  {
+   "word": "thick",
+   "start": 124.728,
+   "end": 124.969
+  },
+  {
+   "word": "steel",
+   "start": 124.99,
+   "end": 125.232
+  },
+  {
+   "word": "drum",
+   "start": 125.253,
+   "end": 125.46
+  },
+  {
+   "word": "and",
+   "start": 125.478,
+   "end": 125.65
+  },
+  {
+   "word": "seal",
+   "start": 125.665,
+   "end": 125.872
+  },
+  {
+   "word": "it",
+   "start": 125.89,
+   "end": 126.028
+  },
+  {
+   "word": "shut.",
+   "start": 126.04,
+   "end": 126.281
+  },
+  {
+   "word": "The",
+   "start": 126.482,
+   "end": 126.668
+  },
+  {
+   "word": "machine",
+   "start": 126.685,
+   "end": 127.02
+  },
+  {
+   "word": "pumps",
+   "start": 127.049,
+   "end": 127.31
+  },
+  {
+   "word": "in",
+   "start": 127.333,
+   "end": 127.482
+  },
+  {
+   "word": "carbon",
+   "start": 127.495,
+   "end": 127.793
+  },
+  {
+   "word": "dioxide",
+   "start": 127.819,
+   "end": 128.155
+  },
+  {
+   "word": "and",
+   "start": 128.184,
+   "end": 128.37
+  },
+  {
+   "word": "builds",
+   "start": 128.387,
+   "end": 128.685
+  },
+  {
+   "word": "the",
+   "start": 128.711,
+   "end": 128.897
+  },
+  {
+   "word": "pressure",
+   "start": 128.913,
+   "end": 129.286
+  },
+  {
+   "word": "up",
+   "start": 129.319,
+   "end": 129.468
+  },
+  {
+   "word": "to",
+   "start": 129.481,
+   "end": 129.63
+  },
+  {
+   "word": "around",
+   "start": 129.643,
+   "end": 129.941
+  },
+  {
+   "word": "nine",
+   "start": 129.967,
+   "end": 130.191
+  },
+  {
+   "word": "hundred",
+   "start": 130.21,
+   "end": 130.546
+  },
+  {
+   "word": "and",
+   "start": 130.575,
+   "end": 130.761
+  },
+  {
+   "word": "fifty",
+   "start": 130.778,
+   "end": 131.039
+  },
+  {
+   "word": "pounds",
+   "start": 131.061,
+   "end": 131.36
+  },
+  {
+   "word": "per",
+   "start": 131.386,
+   "end": 131.572
+  },
+  {
+   "word": "square",
+   "start": 131.588,
+   "end": 131.886
+  },
+  {
+   "word": "inch.",
+   "start": 131.912,
+   "end": 132.173
+  },
+  {
+   "word": "A",
+   "start": 132.376,
+   "end": 132.48
+  },
+  {
+   "word": "car",
+   "start": 132.49,
+   "end": 132.664
+  },
+  {
+   "word": "tire",
+   "start": 132.679,
+   "end": 132.888
+  },
+  {
+   "word": "sits",
+   "start": 132.906,
+   "end": 133.115
+  },
+  {
+   "word": "at",
+   "start": 133.133,
+   "end": 133.272
+  },
+  {
+   "word": "about",
+   "start": 133.284,
+   "end": 133.528
+  },
+  {
+   "word": "thirty-five,",
+   "start": 133.549,
+   "end": 134.037
+  },
+  {
+   "word": "so",
+   "start": 134.079,
+   "end": 134.218
+  },
+  {
+   "word": "that's",
+   "start": 134.231,
+   "end": 134.509
+  },
+  {
+   "word": "a",
+   "start": 134.533,
+   "end": 134.638
+  },
+  {
+   "word": "lot.",
+   "start": 134.647,
+   "end": 134.856
+  },
+  {
+   "word": "At",
+   "start": 135.054,
+   "end": 135.207
+  },
+  {
+   "word": "that",
+   "start": 135.221,
+   "end": 135.451
+  },
+  {
+   "word": "pressure",
+   "start": 135.471,
+   "end": 135.854
+  },
+  {
+   "word": "the",
+   "start": 135.887,
+   "end": 136.079
+  },
+  {
+   "word": "gas",
+   "start": 136.095,
+   "end": 136.287
+  },
+  {
+   "word": "becomes",
+   "start": 136.304,
+   "end": 136.649
+  },
+  {
+   "word": "a",
+   "start": 136.679,
+   "end": 136.794
+  },
+  {
+   "word": "liquid,",
+   "start": 136.804,
+   "end": 137.149
+  },
+  {
+   "word": "and",
+   "start": 137.179,
+   "end": 137.37
+  },
+  {
+   "word": "the",
+   "start": 137.387,
+   "end": 137.579
+  },
+  {
+   "word": "drum",
+   "start": 137.595,
+   "end": 137.825
+  },
+  {
+   "word": "gently",
+   "start": 137.845,
+   "end": 138.152
+  },
+  {
+   "word": "tumbles",
+   "start": 138.178,
+   "end": 138.523
+  },
+  {
+   "word": "the",
+   "start": 138.553,
+   "end": 138.745
+  },
+  {
+   "word": "clothes",
+   "start": 138.762,
+   "end": 139.107
+  },
+  {
+   "word": "in",
+   "start": 139.137,
+   "end": 139.29
+  },
+  {
+   "word": "it,",
+   "start": 139.303,
+   "end": 139.495
+  },
+  {
+   "word": "a",
+   "start": 139.512,
+   "end": 139.627
+  },
+  {
+   "word": "lot",
+   "start": 139.637,
+   "end": 139.828
+  },
+  {
+   "word": "like",
+   "start": 139.845,
+   "end": 140.075
+  },
+  {
+   "word": "a",
+   "start": 140.095,
+   "end": 140.21
+  },
+  {
+   "word": "normal",
+   "start": 140.22,
+   "end": 140.526
+  },
+  {
+   "word": "washer.",
+   "start": 140.553,
+   "end": 140.898
+  },
+  {
+   "word": "Liquid",
+   "start": 141.108,
+   "end": 141.436
+  },
+  {
+   "word": "CO2",
+   "start": 141.464,
+   "end": 141.669
+  },
+  {
+   "word": "is",
+   "start": 141.687,
+   "end": 141.85
+  },
+  {
+   "word": "very",
+   "start": 141.865,
+   "end": 142.11
+  },
+  {
+   "word": "thin,",
+   "start": 142.132,
+   "end": 142.418
+  },
+  {
+   "word": "so",
+   "start": 142.443,
+   "end": 142.607
+  },
+  {
+   "word": "it",
+   "start": 142.621,
+   "end": 142.785
+  },
+  {
+   "word": "slips",
+   "start": 142.799,
+   "end": 143.086
+  },
+  {
+   "word": "into",
+   "start": 143.111,
+   "end": 143.356
+  },
+  {
+   "word": "the",
+   "start": 143.378,
+   "end": 143.582
+  },
+  {
+   "word": "tiny",
+   "start": 143.6,
+   "end": 143.846
+  },
+  {
+   "word": "pores",
+   "start": 143.867,
+   "end": 144.154
+  },
+  {
+   "word": "of",
+   "start": 144.179,
+   "end": 144.343
+  },
+  {
+   "word": "technical",
+   "start": 144.357,
+   "end": 144.807
+  },
+  {
+   "word": "fabrics",
+   "start": 144.846,
+   "end": 145.215
+  },
+  {
+   "word": "and",
+   "start": 145.247,
+   "end": 145.452
+  },
+  {
+   "word": "carries",
+   "start": 145.469,
+   "end": 145.838
+  },
+  {
+   "word": "the",
+   "start": 145.87,
+   "end": 146.075
+  },
+  {
+   "word": "grime",
+   "start": 146.092,
+   "end": 146.379
+  },
+  {
+   "word": "out.",
+   "start": 146.404,
+   "end": 146.65
+  },
+  {
+   "word": "It",
+   "start": 146.851,
+   "end": 146.994
+  },
+  {
+   "word": "all",
+   "start": 147.006,
+   "end": 147.185
+  },
+  {
+   "word": "runs",
+   "start": 147.2,
+   "end": 147.415
+  },
+  {
+   "word": "close",
+   "start": 147.433,
+   "end": 147.683
+  },
+  {
+   "word": "to",
+   "start": 147.705,
+   "end": 147.848
+  },
+  {
+   "word": "room",
+   "start": 147.86,
+   "end": 148.074
+  },
+  {
+   "word": "temperature,",
+   "start": 148.093,
+   "end": 148.593
+  },
+  {
+   "word": "so",
+   "start": 148.636,
+   "end": 148.779
+  },
+  {
+   "word": "there's",
+   "start": 148.792,
+   "end": 149.113
+  },
+  {
+   "word": "no",
+   "start": 149.141,
+   "end": 149.284
+  },
+  {
+   "word": "water",
+   "start": 149.296,
+   "end": 149.546
+  },
+  {
+   "word": "to",
+   "start": 149.568,
+   "end": 149.711
+  },
+  {
+   "word": "heat.",
+   "start": 149.723,
+   "end": 149.973
+  },
+  {
+   "word": "When",
+   "start": 150.175,
+   "end": 150.384
+  },
+  {
+   "word": "the",
+   "start": 150.402,
+   "end": 150.576
+  },
+  {
+   "word": "cycle",
+   "start": 150.591,
+   "end": 150.835
+  },
+  {
+   "word": "ends,",
+   "start": 150.856,
+   "end": 151.1
+  },
+  {
+   "word": "the",
+   "start": 151.121,
+   "end": 151.295
+  },
+  {
+   "word": "machine",
+   "start": 151.311,
+   "end": 151.624
+  },
+  {
+   "word": "lets",
+   "start": 151.651,
+   "end": 151.86
+  },
+  {
+   "word": "the",
+   "start": 151.878,
+   "end": 152.052
+  },
+  {
+   "word": "pressure",
+   "start": 152.068,
+   "end": 152.416
+  },
+  {
+   "word": "drop.",
+   "start": 152.446,
+   "end": 152.69
+  },
+  {
+   "word": "The",
+   "start": 152.891,
+   "end": 153.085
+  },
+  {
+   "word": "liquid",
+   "start": 153.102,
+   "end": 153.412
+  },
+  {
+   "word": "turns",
+   "start": 153.439,
+   "end": 153.711
+  },
+  {
+   "word": "back",
+   "start": 153.735,
+   "end": 153.967
+  },
+  {
+   "word": "into",
+   "start": 153.988,
+   "end": 154.221
+  },
+  {
+   "word": "gas",
+   "start": 154.241,
+   "end": 154.435
+  },
+  {
+   "word": "and",
+   "start": 154.452,
+   "end": 154.646
+  },
+  {
+   "word": "leaves",
+   "start": 154.663,
+   "end": 154.973
+  },
+  {
+   "word": "the",
+   "start": 155.0,
+   "end": 155.194
+  },
+  {
+   "word": "fabric,",
+   "start": 155.211,
+   "end": 155.56
+  },
+  {
+   "word": "and",
+   "start": 155.591,
+   "end": 155.785
+  },
+  {
+   "word": "the",
+   "start": 155.802,
+   "end": 155.996
+  },
+  {
+   "word": "clothes",
+   "start": 156.013,
+   "end": 156.362
+  },
+  {
+   "word": "come",
+   "start": 156.392,
+   "end": 156.625
+  },
+  {
+   "word": "out",
+   "start": 156.645,
+   "end": 156.839
+  },
+  {
+   "word": "dry,",
+   "start": 156.856,
+   "end": 157.089
+  },
+  {
+   "word": "with",
+   "start": 157.109,
+   "end": 157.342
+  },
+  {
+   "word": "no",
+   "start": 157.362,
+   "end": 157.518
+  },
+  {
+   "word": "dryer",
+   "start": 157.531,
+   "end": 157.803
+  },
+  {
+   "word": "needed.",
+   "start": 157.826,
+   "end": 158.176
+  },
+  {
+   "word": "A",
+   "start": 158.386,
+   "end": 158.5
+  },
+  {
+   "word": "cycle",
+   "start": 158.51,
+   "end": 158.775
+  },
+  {
+   "word": "takes",
+   "start": 158.798,
+   "end": 159.063
+  },
+  {
+   "word": "about",
+   "start": 159.086,
+   "end": 159.351
+  },
+  {
+   "word": "twenty",
+   "start": 159.374,
+   "end": 159.678
+  },
+  {
+   "word": "to",
+   "start": 159.704,
+   "end": 159.855
+  },
+  {
+   "word": "thirty",
+   "start": 159.869,
+   "end": 160.172
+  },
+  {
+   "word": "minutes.",
+   "start": 160.198,
+   "end": 160.577
+  },
+  {
+   "word": "The",
+   "start": 160.79,
+   "end": 160.959
+  },
+  {
+   "word": "gas",
+   "start": 160.973,
+   "end": 161.142
+  },
+  {
+   "word": "doesn't",
+   "start": 161.157,
+   "end": 161.46
+  },
+  {
+   "word": "go",
+   "start": 161.487,
+   "end": 161.621
+  },
+  {
+   "word": "out",
+   "start": 161.633,
+   "end": 161.802
+  },
+  {
+   "word": "a",
+   "start": 161.816,
+   "end": 161.918
+  },
+  {
+   "word": "vent,",
+   "start": 161.926,
+   "end": 162.163
+  },
+  {
+   "word": "either.",
+   "start": 162.183,
+   "end": 162.487
+  },
+  {
+   "word": "It's",
+   "start": 162.693,
+   "end": 162.897
+  },
+  {
+   "word": "caught,",
+   "start": 162.914,
+   "end": 163.22
+  },
+  {
+   "word": "cleaned",
+   "start": 163.246,
+   "end": 163.552
+  },
+  {
+   "word": "and",
+   "start": 163.578,
+   "end": 163.748
+  },
+  {
+   "word": "used",
+   "start": 163.763,
+   "end": 163.966
+  },
+  {
+   "word": "again.",
+   "start": 163.984,
+   "end": 164.255
+  },
+  {
+   "word": "One",
+   "start": 164.459,
+   "end": 164.65
+  },
+  {
+   "word": "site",
+   "start": 164.667,
+   "end": 164.896
+  },
+  {
+   "word": "in",
+   "start": 164.916,
+   "end": 165.069
+  },
+  {
+   "word": "Europe",
+   "start": 165.082,
+   "end": 165.388
+  },
+  {
+   "word": "says",
+   "start": 165.415,
+   "end": 165.644
+  },
+  {
+   "word": "it",
+   "start": 165.664,
+   "end": 165.817
+  },
+  {
+   "word": "reuses",
+   "start": 165.83,
+   "end": 166.136
+  },
+  {
+   "word": "about",
+   "start": 166.163,
+   "end": 166.43
+  },
+  {
+   "word": "ninety-eight",
+   "start": 166.454,
+   "end": 166.989
+  },
+  {
+   "word": "percent",
+   "start": 167.035,
+   "end": 167.38
+  },
+  {
+   "word": "of",
+   "start": 167.409,
+   "end": 167.562
+  },
+  {
+   "word": "its",
+   "start": 167.576,
+   "end": 167.767
+  },
+  {
+   "word": "CO2",
+   "start": 167.783,
+   "end": 167.975
+  },
+  {
+   "word": "each",
+   "start": 167.991,
+   "end": 168.221
+  },
+  {
+   "word": "time,",
+   "start": 168.241,
+   "end": 168.508
+  },
+  {
+   "word": "though",
+   "start": 168.531,
+   "end": 168.837
+  },
+  {
+   "word": "that's",
+   "start": 168.864,
+   "end": 169.17
+  },
+  {
+   "word": "the",
+   "start": 169.196,
+   "end": 169.387
+  },
+  {
+   "word": "company's",
+   "start": 169.404,
+   "end": 169.825
+  },
+  {
+   "word": "own",
+   "start": 169.861,
+   "end": 170.052
+  },
+  {
+   "word": "number.",
+   "start": 170.069,
+   "end": 170.413
+  },
+  {
+   "word": "So",
+   "start": 170.623,
+   "end": 170.767
+  },
+  {
+   "word": "the",
+   "start": 170.78,
+   "end": 170.96
+  },
+  {
+   "word": "science",
+   "start": 170.975,
+   "end": 171.3
+  },
+  {
+   "word": "checks",
+   "start": 171.328,
+   "end": 171.616
+  },
+  {
+   "word": "out.",
+   "start": 171.641,
+   "end": 171.857
+  },
+  {
+   "word": "The",
+   "start": 172.056,
+   "end": 172.23
+  },
+  {
+   "word": "real",
+   "start": 172.245,
+   "end": 172.454
+  },
+  {
+   "word": "question",
+   "start": 172.472,
+   "end": 172.821
+  },
+  {
+   "word": "is",
+   "start": 172.851,
+   "end": 172.99
+  },
+  {
+   "word": "who's",
+   "start": 173.002,
+   "end": 173.246
+  },
+  {
+   "word": "paying",
+   "start": 173.267,
+   "end": 173.546
+  },
+  {
+   "word": "for",
+   "start": 173.57,
+   "end": 173.744
+  },
+  {
+   "word": "a",
+   "start": 173.76,
+   "end": 173.864
+  },
+  {
+   "word": "machine",
+   "start": 173.873,
+   "end": 174.187
+  },
+  {
+   "word": "like",
+   "start": 174.214,
+   "end": 174.423
+  },
+  {
+   "word": "this.",
+   "start": 174.441,
+   "end": 174.685
+  },
+  {
+   "word": "Mostly",
+   "start": 175.336,
+   "end": 175.644
+  },
+  {
+   "word": "people",
+   "start": 175.671,
+   "end": 175.98
+  },
+  {
+   "word": "with",
+   "start": 176.007,
+   "end": 176.238
+  },
+  {
+   "word": "gear",
+   "start": 176.258,
+   "end": 176.49
+  },
+  {
+   "word": "that's",
+   "start": 176.51,
+   "end": 176.818
+  },
+  {
+   "word": "hard",
+   "start": 176.845,
+   "end": 177.076
+  },
+  {
+   "word": "to",
+   "start": 177.096,
+   "end": 177.251
+  },
+  {
+   "word": "clean",
+   "start": 177.264,
+   "end": 177.534
+  },
+  {
+   "word": "and",
+   "start": 177.558,
+   "end": 177.75
+  },
+  {
+   "word": "expensive",
+   "start": 177.767,
+   "end": 178.191
+  },
+  {
+   "word": "to",
+   "start": 178.228,
+   "end": 178.382
+  },
+  {
+   "word": "replace.",
+   "start": 178.396,
+   "end": 178.781
+  },
+  {
+   "word": "The",
+   "start": 178.995,
+   "end": 179.345
+  },
+  {
+   "word": "U.S.",
+   "start": 179.376,
+   "end": 179.796
+  },
+  {
+   "word": "Navy",
+   "start": 180.013,
+   "end": 180.269
+  },
+  {
+   "word": "tested",
+   "start": 180.291,
+   "end": 180.632
+  },
+  {
+   "word": "it",
+   "start": 180.662,
+   "end": 180.833
+  },
+  {
+   "word": "at",
+   "start": 180.848,
+   "end": 181.018
+  },
+  {
+   "word": "Port",
+   "start": 181.033,
+   "end": 181.289
+  },
+  {
+   "word": "Hueneme",
+   "start": 181.311,
+   "end": 181.695
+  },
+  {
+   "word": "in",
+   "start": 181.729,
+   "end": 181.899
+  },
+  {
+   "word": "California,",
+   "start": 181.914,
+   "end": 182.469
+  },
+  {
+   "word": "in",
+   "start": 182.517,
+   "end": 182.687
+  },
+  {
+   "word": "a",
+   "start": 182.702,
+   "end": 182.83
+  },
+  {
+   "word": "project",
+   "start": 182.841,
+   "end": 183.225
+  },
+  {
+   "word": "funded",
+   "start": 183.259,
+   "end": 183.6
+  },
+  {
+   "word": "by",
+   "start": 183.63,
+   "end": 183.8
+  },
+  {
+   "word": "the",
+   "start": 183.815,
+   "end": 184.028
+  },
+  {
+   "word": "California",
+   "start": 184.047,
+   "end": 184.559
+  },
+  {
+   "word": "Energy",
+   "start": 184.603,
+   "end": 184.945
+  },
+  {
+   "word": "Commission.",
+   "start": 184.974,
+   "end": 185.529
+  },
+  {
+   "word": "They",
+   "start": 185.757,
+   "end": 185.99
+  },
+  {
+   "word": "reported",
+   "start": 186.011,
+   "end": 186.399
+  },
+  {
+   "word": "saving",
+   "start": 186.433,
+   "end": 186.744
+  },
+  {
+   "word": "about",
+   "start": 186.771,
+   "end": 187.043
+  },
+  {
+   "word": "a",
+   "start": 187.067,
+   "end": 187.183
+  },
+  {
+   "word": "hundred",
+   "start": 187.194,
+   "end": 187.543
+  },
+  {
+   "word": "and",
+   "start": 187.574,
+   "end": 187.768
+  },
+  {
+   "word": "seventeen",
+   "start": 187.785,
+   "end": 188.213
+  },
+  {
+   "word": "gallons",
+   "start": 188.25,
+   "end": 188.6
+  },
+  {
+   "word": "of",
+   "start": 188.63,
+   "end": 188.786
+  },
+  {
+   "word": "water",
+   "start": 188.799,
+   "end": 189.071
+  },
+  {
+   "word": "for",
+   "start": 189.095,
+   "end": 189.289
+  },
+  {
+   "word": "every",
+   "start": 189.306,
+   "end": 189.578
+  },
+  {
+   "word": "hundred",
+   "start": 189.602,
+   "end": 189.952
+  },
+  {
+   "word": "and",
+   "start": 189.982,
+   "end": 190.177
+  },
+  {
+   "word": "fifty",
+   "start": 190.194,
+   "end": 190.466
+  },
+  {
+   "word": "pounds",
+   "start": 190.489,
+   "end": 190.8
+  },
+  {
+   "word": "of",
+   "start": 190.827,
+   "end": 190.983
+  },
+  {
+   "word": "laundry.",
+   "start": 190.996,
+   "end": 191.385
+  },
+  {
+   "word": "Firefighters",
+   "start": 191.599,
+   "end": 192.147
+  },
+  {
+   "word": "are",
+   "start": 192.195,
+   "end": 192.391
+  },
+  {
+   "word": "another",
+   "start": 192.408,
+   "end": 192.76
+  },
+  {
+   "word": "good",
+   "start": 192.791,
+   "end": 193.026
+  },
+  {
+   "word": "fit.",
+   "start": 193.047,
+   "end": 193.282
+  },
+  {
+   "word": "Their",
+   "start": 193.482,
+   "end": 193.734
+  },
+  {
+   "word": "turnout",
+   "start": 193.756,
+   "end": 194.08
+  },
+  {
+   "word": "gear,",
+   "start": 194.108,
+   "end": 194.36
+  },
+  {
+   "word": "the",
+   "start": 194.382,
+   "end": 194.562
+  },
+  {
+   "word": "heavy",
+   "start": 194.577,
+   "end": 194.829
+  },
+  {
+   "word": "coat",
+   "start": 194.851,
+   "end": 195.067
+  },
+  {
+   "word": "and",
+   "start": 195.086,
+   "end": 195.266
+  },
+  {
+   "word": "pants",
+   "start": 195.281,
+   "end": 195.533
+  },
+  {
+   "word": "they",
+   "start": 195.555,
+   "end": 195.771
+  },
+  {
+   "word": "wear",
+   "start": 195.79,
+   "end": 196.006
+  },
+  {
+   "word": "into",
+   "start": 196.024,
+   "end": 196.24
+  },
+  {
+   "word": "a",
+   "start": 196.259,
+   "end": 196.367
+  },
+  {
+   "word": "fire,",
+   "start": 196.376,
+   "end": 196.628
+  },
+  {
+   "word": "soaks",
+   "start": 196.65,
+   "end": 196.902
+  },
+  {
+   "word": "up",
+   "start": 196.924,
+   "end": 197.068
+  },
+  {
+   "word": "smoke",
+   "start": 197.08,
+   "end": 197.332
+  },
+  {
+   "word": "and",
+   "start": 197.354,
+   "end": 197.534
+  },
+  {
+   "word": "soot,",
+   "start": 197.55,
+   "end": 197.802
+  },
+  {
+   "word": "and",
+   "start": 197.823,
+   "end": 198.003
+  },
+  {
+   "word": "you",
+   "start": 198.019,
+   "end": 198.199
+  },
+  {
+   "word": "don't",
+   "start": 198.215,
+   "end": 198.466
+  },
+  {
+   "word": "want",
+   "start": 198.488,
+   "end": 198.704
+  },
+  {
+   "word": "that",
+   "start": 198.723,
+   "end": 198.939
+  },
+  {
+   "word": "stuff",
+   "start": 198.958,
+   "end": 199.21
+  },
+  {
+   "word": "sitting",
+   "start": 199.232,
+   "end": 199.555
+  },
+  {
+   "word": "against",
+   "start": 199.584,
+   "end": 199.907
+  },
+  {
+   "word": "your",
+   "start": 199.936,
+   "end": 200.151
+  },
+  {
+   "word": "skin.",
+   "start": 200.17,
+   "end": 200.422
+  },
+  {
+   "word": "A",
+   "start": 200.624,
+   "end": 200.742
+  },
+  {
+   "word": "gear",
+   "start": 200.752,
+   "end": 200.989
+  },
+  {
+   "word": "company",
+   "start": 201.009,
+   "end": 201.363
+  },
+  {
+   "word": "in",
+   "start": 201.394,
+   "end": 201.552
+  },
+  {
+   "word": "California",
+   "start": 201.565,
+   "end": 202.038
+  },
+  {
+   "word": "has",
+   "start": 202.079,
+   "end": 202.276
+  },
+  {
+   "word": "put",
+   "start": 202.293,
+   "end": 202.49
+  },
+  {
+   "word": "in",
+   "start": 202.507,
+   "end": 202.664
+  },
+  {
+   "word": "a",
+   "start": 202.678,
+   "end": 202.796
+  },
+  {
+   "word": "CO2",
+   "start": 202.806,
+   "end": 203.003
+  },
+  {
+   "word": "system",
+   "start": 203.02,
+   "end": 203.335
+  },
+  {
+   "word": "just",
+   "start": 203.362,
+   "end": 203.599
+  },
+  {
+   "word": "for",
+   "start": 203.619,
+   "end": 203.816
+  },
+  {
+   "word": "cleaning",
+   "start": 203.833,
+   "end": 204.227
+  },
+  {
+   "word": "it.",
+   "start": 204.261,
+   "end": 204.458
+  },
+  {
+   "word": "Then",
+   "start": 204.655,
+   "end": 204.861
+  },
+  {
+   "word": "there's",
+   "start": 204.878,
+   "end": 205.187
+  },
+  {
+   "word": "outdoor",
+   "start": 205.213,
+   "end": 205.522
+  },
+  {
+   "word": "clothing.",
+   "start": 205.548,
+   "end": 205.925
+  },
+  {
+   "word": "Patagonia",
+   "start": 206.138,
+   "end": 206.623
+  },
+  {
+   "word": "invested",
+   "start": 206.665,
+   "end": 207.107
+  },
+  {
+   "word": "in",
+   "start": 207.145,
+   "end": 207.321
+  },
+  {
+   "word": "the",
+   "start": 207.337,
+   "end": 207.557
+  },
+  {
+   "word": "company",
+   "start": 207.576,
+   "end": 207.973
+  },
+  {
+   "word": "back",
+   "start": 208.008,
+   "end": 208.273
+  },
+  {
+   "word": "in",
+   "start": 208.296,
+   "end": 208.472
+  },
+  {
+   "word": "2014,",
+   "start": 208.487,
+   "end": 208.796
+  },
+  {
+   "word": "and",
+   "start": 208.823,
+   "end": 209.044
+  },
+  {
+   "word": "today",
+   "start": 209.063,
+   "end": 209.372
+  },
+  {
+   "word": "Tersus",
+   "start": 209.398,
+   "end": 209.751
+  },
+  {
+   "word": "cleans",
+   "start": 209.782,
+   "end": 210.135
+  },
+  {
+   "word": "used",
+   "start": 210.165,
+   "end": 210.43
+  },
+  {
+   "word": "jackets",
+   "start": 210.453,
+   "end": 210.85
+  },
+  {
+   "word": "from",
+   "start": 210.885,
+   "end": 211.149
+  },
+  {
+   "word": "brands",
+   "start": 211.172,
+   "end": 211.525
+  },
+  {
+   "word": "like",
+   "start": 211.556,
+   "end": 211.821
+  },
+  {
+   "word": "Patagonia,",
+   "start": 211.844,
+   "end": 212.373
+  },
+  {
+   "word": "The",
+   "start": 212.419,
+   "end": 212.64
+  },
+  {
+   "word": "North",
+   "start": 212.659,
+   "end": 212.967
+  },
+  {
+   "word": "Face",
+   "start": 212.994,
+   "end": 213.259
+  },
+  {
+   "word": "and",
+   "start": 213.282,
+   "end": 213.503
+  },
+  {
+   "word": "Arc'teryx",
+   "start": 213.522,
+   "end": 214.007
+  },
+  {
+   "word": "so",
+   "start": 214.049,
+   "end": 214.226
+  },
+  {
+   "word": "they",
+   "start": 214.241,
+   "end": 214.506
+  },
+  {
+   "word": "can",
+   "start": 214.529,
+   "end": 214.749
+  },
+  {
+   "word": "be",
+   "start": 214.768,
+   "end": 214.945
+  },
+  {
+   "word": "resold",
+   "start": 214.96,
+   "end": 215.313
+  },
+  {
+   "word": "secondhand.",
+   "start": 215.344,
+   "end": 215.917
+  },
+  {
+   "word": "Waterproof",
+   "start": 216.147,
+   "end": 216.633
+  },
+  {
+   "word": "jackets",
+   "start": 216.675,
+   "end": 217.039
+  },
+  {
+   "word": "don't",
+   "start": 217.071,
+   "end": 217.354
+  },
+  {
+   "word": "love",
+   "start": 217.379,
+   "end": 217.621
+  },
+  {
+   "word": "hot",
+   "start": 217.642,
+   "end": 217.845
+  },
+  {
+   "word": "water",
+   "start": 217.862,
+   "end": 218.146
+  },
+  {
+   "word": "and",
+   "start": 218.17,
+   "end": 218.373
+  },
+  {
+   "word": "a",
+   "start": 218.39,
+   "end": 218.512
+  },
+  {
+   "word": "tumble",
+   "start": 218.522,
+   "end": 218.846
+  },
+  {
+   "word": "dryer,",
+   "start": 218.874,
+   "end": 219.198
+  },
+  {
+   "word": "so",
+   "start": 219.226,
+   "end": 219.388
+  },
+  {
+   "word": "the",
+   "start": 219.402,
+   "end": 219.604
+  },
+  {
+   "word": "gentle",
+   "start": 219.622,
+   "end": 219.945
+  },
+  {
+   "word": "CO2",
+   "start": 219.974,
+   "end": 220.176
+  },
+  {
+   "word": "wash",
+   "start": 220.194,
+   "end": 220.436
+  },
+  {
+   "word": "makes",
+   "start": 220.457,
+   "end": 220.741
+  },
+  {
+   "word": "sense",
+   "start": 220.765,
+   "end": 221.049
+  },
+  {
+   "word": "for",
+   "start": 221.073,
+   "end": 221.276
+  },
+  {
+   "word": "them.",
+   "start": 221.293,
+   "end": 221.576
+  },
+  {
+   "word": "So",
+   "start": 221.781,
+   "end": 221.934
+  },
+  {
+   "word": "waterless",
+   "start": 221.947,
+   "end": 222.366
+  },
+  {
+   "word": "washing",
+   "start": 222.403,
+   "end": 222.746
+  },
+  {
+   "word": "is",
+   "start": 222.776,
+   "end": 222.928
+  },
+  {
+   "word": "real",
+   "start": 222.942,
+   "end": 223.171
+  },
+  {
+   "word": "and",
+   "start": 223.19,
+   "end": 223.381
+  },
+  {
+   "word": "it's",
+   "start": 223.398,
+   "end": 223.627
+  },
+  {
+   "word": "working.",
+   "start": 223.646,
+   "end": 224.028
+  },
+  {
+   "word": "It",
+   "start": 224.241,
+   "end": 224.395
+  },
+  {
+   "word": "just",
+   "start": 224.409,
+   "end": 224.64
+  },
+  {
+   "word": "isn't",
+   "start": 224.66,
+   "end": 224.93
+  },
+  {
+   "word": "in",
+   "start": 224.953,
+   "end": 225.107
+  },
+  {
+   "word": "anyone's",
+   "start": 225.121,
+   "end": 225.506
+  },
+  {
+   "word": "house.",
+   "start": 225.54,
+   "end": 225.848
+  },
+  {
+   "word": "Stick",
+   "start": 226.755,
+   "end": 227.007
+  },
+  {
+   "word": "around,",
+   "start": 227.029,
+   "end": 227.353
+  },
+  {
+   "word": "though,",
+   "start": 227.381,
+   "end": 227.705
+  },
+  {
+   "word": "because",
+   "start": 227.734,
+   "end": 228.058
+  },
+  {
+   "word": "the",
+   "start": 228.086,
+   "end": 228.266
+  },
+  {
+   "word": "next",
+   "start": 228.281,
+   "end": 228.498
+  },
+  {
+   "word": "machine",
+   "start": 228.516,
+   "end": 228.84
+  },
+  {
+   "word": "was",
+   "start": 228.869,
+   "end": 229.049
+  },
+  {
+   "word": "built",
+   "start": 229.064,
+   "end": 229.316
+  },
+  {
+   "word": "for",
+   "start": 229.338,
+   "end": 229.518
+  },
+  {
+   "word": "homes,",
+   "start": 229.534,
+   "end": 229.822
+  },
+  {
+   "word": "and",
+   "start": 229.847,
+   "end": 230.027
+  },
+  {
+   "word": "a",
+   "start": 230.043,
+   "end": 230.151
+  },
+  {
+   "word": "big",
+   "start": 230.16,
+   "end": 230.34
+  },
+  {
+   "word": "electronics",
+   "start": 230.356,
+   "end": 230.824
+  },
+  {
+   "word": "company",
+   "start": 230.865,
+   "end": 231.189
+  },
+  {
+   "word": "sold",
+   "start": 231.217,
+   "end": 231.433
+  },
+  {
+   "word": "it",
+   "start": 231.452,
+   "end": 231.596
+  },
+  {
+   "word": "in",
+   "start": 231.608,
+   "end": 231.752
+  },
+  {
+   "word": "stores",
+   "start": 231.765,
+   "end": 232.053
+  },
+  {
+   "word": "twenty",
+   "start": 232.078,
+   "end": 232.366
+  },
+  {
+   "word": "years",
+   "start": 232.391,
+   "end": 232.643
+  },
+  {
+   "word": "ago.",
+   "start": 232.665,
+   "end": 232.881
+  },
+  {
+   "word": "In",
+   "start": 233.53,
+   "end": 233.725
+  },
+  {
+   "word": "March",
+   "start": 233.742,
+   "end": 234.083
+  },
+  {
+   "word": "2006,",
+   "start": 234.112,
+   "end": 234.453
+  },
+  {
+   "word": "Sanyo",
+   "start": 234.483,
+   "end": 234.824
+  },
+  {
+   "word": "put",
+   "start": 234.853,
+   "end": 235.097
+  },
+  {
+   "word": "a",
+   "start": 235.118,
+   "end": 235.264
+  },
+  {
+   "word": "washer",
+   "start": 235.277,
+   "end": 235.667
+  },
+  {
+   "word": "on",
+   "start": 235.701,
+   "end": 235.895
+  },
+  {
+   "word": "sale",
+   "start": 235.912,
+   "end": 236.204
+  },
+  {
+   "word": "in",
+   "start": 236.23,
+   "end": 236.425
+  },
+  {
+   "word": "Japan",
+   "start": 236.442,
+   "end": 236.783
+  },
+  {
+   "word": "called",
+   "start": 236.812,
+   "end": 237.202
+  },
+  {
+   "word": "the",
+   "start": 237.236,
+   "end": 237.479
+  },
+  {
+   "word": "Aqua.",
+   "start": 237.5,
+   "end": 237.841
+  },
+  {
+   "word": "It",
+   "start": 238.051,
+   "end": 238.198
+  },
+  {
+   "word": "looked",
+   "start": 238.211,
+   "end": 238.506
+  },
+  {
+   "word": "like",
+   "start": 238.532,
+   "end": 238.753
+  },
+  {
+   "word": "a",
+   "start": 238.772,
+   "end": 238.882
+  },
+  {
+   "word": "normal",
+   "start": 238.892,
+   "end": 239.187
+  },
+  {
+   "word": "front-loader,",
+   "start": 239.213,
+   "end": 239.765
+  },
+  {
+   "word": "and",
+   "start": 239.813,
+   "end": 239.998
+  },
+  {
+   "word": "for",
+   "start": 240.014,
+   "end": 240.198
+  },
+  {
+   "word": "most",
+   "start": 240.214,
+   "end": 240.435
+  },
+  {
+   "word": "loads",
+   "start": 240.454,
+   "end": 240.712
+  },
+  {
+   "word": "it",
+   "start": 240.734,
+   "end": 240.882
+  },
+  {
+   "word": "used",
+   "start": 240.895,
+   "end": 241.116
+  },
+  {
+   "word": "water",
+   "start": 241.135,
+   "end": 241.393
+  },
+  {
+   "word": "like",
+   "start": 241.415,
+   "end": 241.636
+  },
+  {
+   "word": "one.",
+   "start": 241.656,
+   "end": 241.877
+  },
+  {
+   "word": "But",
+   "start": 242.076,
+   "end": 242.258
+  },
+  {
+   "word": "it",
+   "start": 242.273,
+   "end": 242.419
+  },
+  {
+   "word": "had",
+   "start": 242.431,
+   "end": 242.613
+  },
+  {
+   "word": "a",
+   "start": 242.629,
+   "end": 242.738
+  },
+  {
+   "word": "second",
+   "start": 242.747,
+   "end": 243.038
+  },
+  {
+   "word": "mode",
+   "start": 243.063,
+   "end": 243.281
+  },
+  {
+   "word": "called",
+   "start": 243.3,
+   "end": 243.591
+  },
+  {
+   "word": "Air",
+   "start": 243.616,
+   "end": 243.798
+  },
+  {
+   "word": "Wash,",
+   "start": 243.814,
+   "end": 244.068
+  },
+  {
+   "word": "and",
+   "start": 244.09,
+   "end": 244.272
+  },
+  {
+   "word": "Sanyo",
+   "start": 244.288,
+   "end": 244.542
+  },
+  {
+   "word": "said",
+   "start": 244.564,
+   "end": 244.782
+  },
+  {
+   "word": "it",
+   "start": 244.801,
+   "end": 244.947
+  },
+  {
+   "word": "was",
+   "start": 244.959,
+   "end": 245.141
+  },
+  {
+   "word": "the",
+   "start": 245.157,
+   "end": 245.338
+  },
+  {
+   "word": "first",
+   "start": 245.354,
+   "end": 245.609
+  },
+  {
+   "word": "home",
+   "start": 245.631,
+   "end": 245.849
+  },
+  {
+   "word": "drum",
+   "start": 245.868,
+   "end": 246.086
+  },
+  {
+   "word": "washer",
+   "start": 246.105,
+   "end": 246.395
+  },
+  {
+   "word": "to",
+   "start": 246.421,
+   "end": 246.566
+  },
+  {
+   "word": "clean",
+   "start": 246.579,
+   "end": 246.833
+  },
+  {
+   "word": "with",
+   "start": 246.855,
+   "end": 247.073
+  },
+  {
+   "word": "air.",
+   "start": 247.092,
+   "end": 247.31
+  },
+  {
+   "word": "The",
+   "start": 247.509,
+   "end": 247.7
+  },
+  {
+   "word": "machine",
+   "start": 247.716,
+   "end": 248.059
+  },
+  {
+   "word": "made",
+   "start": 248.089,
+   "end": 248.318
+  },
+  {
+   "word": "ozone,",
+   "start": 248.337,
+   "end": 248.642
+  },
+  {
+   "word": "which",
+   "start": 248.669,
+   "end": 248.936
+  },
+  {
+   "word": "is",
+   "start": 248.959,
+   "end": 249.111
+  },
+  {
+   "word": "a",
+   "start": 249.125,
+   "end": 249.239
+  },
+  {
+   "word": "form",
+   "start": 249.249,
+   "end": 249.477
+  },
+  {
+   "word": "of",
+   "start": 249.497,
+   "end": 249.65
+  },
+  {
+   "word": "oxygen",
+   "start": 249.663,
+   "end": 249.968
+  },
+  {
+   "word": "with",
+   "start": 249.994,
+   "end": 250.223
+  },
+  {
+   "word": "three",
+   "start": 250.243,
+   "end": 250.51
+  },
+  {
+   "word": "atoms",
+   "start": 250.533,
+   "end": 250.8
+  },
+  {
+   "word": "instead",
+   "start": 250.823,
+   "end": 251.166
+  },
+  {
+   "word": "of",
+   "start": 251.196,
+   "end": 251.348
+  },
+  {
+   "word": "the",
+   "start": 251.361,
+   "end": 251.552
+  },
+  {
+   "word": "usual",
+   "start": 251.568,
+   "end": 251.835
+  },
+  {
+   "word": "two.",
+   "start": 251.858,
+   "end": 252.087
+  },
+  {
+   "word": "You've",
+   "start": 252.287,
+   "end": 252.582
+  },
+  {
+   "word": "probably",
+   "start": 252.608,
+   "end": 252.977
+  },
+  {
+   "word": "smelled",
+   "start": 253.01,
+   "end": 253.342
+  },
+  {
+   "word": "it,",
+   "start": 253.371,
+   "end": 253.556
+  },
+  {
+   "word": "because",
+   "start": 253.572,
+   "end": 253.904
+  },
+  {
+   "word": "that",
+   "start": 253.933,
+   "end": 254.155
+  },
+  {
+   "word": "sharp,",
+   "start": 254.174,
+   "end": 254.469
+  },
+  {
+   "word": "clean",
+   "start": 254.495,
+   "end": 254.754
+  },
+  {
+   "word": "smell",
+   "start": 254.776,
+   "end": 255.035
+  },
+  {
+   "word": "after",
+   "start": 255.057,
+   "end": 255.316
+  },
+  {
+   "word": "a",
+   "start": 255.338,
+   "end": 255.449
+  },
+  {
+   "word": "lightning",
+   "start": 255.458,
+   "end": 255.865
+  },
+  {
+   "word": "storm",
+   "start": 255.9,
+   "end": 256.159
+  },
+  {
+   "word": "is",
+   "start": 256.181,
+   "end": 256.329
+  },
+  {
+   "word": "partly",
+   "start": 256.342,
+   "end": 256.637
+  },
+  {
+   "word": "ozone.",
+   "start": 256.663,
+   "end": 256.958
+  },
+  {
+   "word": "High",
+   "start": 257.164,
+   "end": 257.378
+  },
+  {
+   "word": "up",
+   "start": 257.397,
+   "end": 257.54
+  },
+  {
+   "word": "in",
+   "start": 257.552,
+   "end": 257.695
+  },
+  {
+   "word": "the",
+   "start": 257.708,
+   "end": 257.886
+  },
+  {
+   "word": "sky,",
+   "start": 257.902,
+   "end": 258.116
+  },
+  {
+   "word": "a",
+   "start": 258.135,
+   "end": 258.242
+  },
+  {
+   "word": "layer",
+   "start": 258.251,
+   "end": 258.501
+  },
+  {
+   "word": "of",
+   "start": 258.523,
+   "end": 258.666
+  },
+  {
+   "word": "it",
+   "start": 258.678,
+   "end": 258.821
+  },
+  {
+   "word": "blocks",
+   "start": 258.833,
+   "end": 259.119
+  },
+  {
+   "word": "a",
+   "start": 259.144,
+   "end": 259.251
+  },
+  {
+   "word": "lot",
+   "start": 259.26,
+   "end": 259.439
+  },
+  {
+   "word": "of",
+   "start": 259.455,
+   "end": 259.597
+  },
+  {
+   "word": "the",
+   "start": 259.61,
+   "end": 259.788
+  },
+  {
+   "word": "sun's",
+   "start": 259.804,
+   "end": 260.054
+  },
+  {
+   "word": "ultraviolet",
+   "start": 260.076,
+   "end": 260.54
+  },
+  {
+   "word": "light.",
+   "start": 260.58,
+   "end": 260.866
+  },
+  {
+   "word": "Down",
+   "start": 261.071,
+   "end": 261.274
+  },
+  {
+   "word": "at",
+   "start": 261.292,
+   "end": 261.427
+  },
+  {
+   "word": "ground",
+   "start": 261.439,
+   "end": 261.709
+  },
+  {
+   "word": "level,",
+   "start": 261.733,
+   "end": 262.004
+  },
+  {
+   "word": "though,",
+   "start": 262.027,
+   "end": 262.332
+  },
+  {
+   "word": "it",
+   "start": 262.358,
+   "end": 262.493
+  },
+  {
+   "word": "irritates",
+   "start": 262.505,
+   "end": 262.877
+  },
+  {
+   "word": "your",
+   "start": 262.91,
+   "end": 263.113
+  },
+  {
+   "word": "lungs,",
+   "start": 263.13,
+   "end": 263.401
+  },
+  {
+   "word": "so",
+   "start": 263.424,
+   "end": 263.56
+  },
+  {
+   "word": "it's",
+   "start": 263.572,
+   "end": 263.775
+  },
+  {
+   "word": "not",
+   "start": 263.792,
+   "end": 263.961
+  },
+  {
+   "word": "something",
+   "start": 263.976,
+   "end": 264.348
+  },
+  {
+   "word": "you",
+   "start": 264.381,
+   "end": 264.55
+  },
+  {
+   "word": "want",
+   "start": 264.564,
+   "end": 264.767
+  },
+  {
+   "word": "floating",
+   "start": 264.785,
+   "end": 265.123
+  },
+  {
+   "word": "around",
+   "start": 265.153,
+   "end": 265.423
+  },
+  {
+   "word": "your",
+   "start": 265.447,
+   "end": 265.65
+  },
+  {
+   "word": "laundry",
+   "start": 265.668,
+   "end": 265.972
+  },
+  {
+   "word": "room.",
+   "start": 265.999,
+   "end": 266.235
+  },
+  {
+   "word": "Ozone",
+   "start": 266.436,
+   "end": 266.692
+  },
+  {
+   "word": "reacts",
+   "start": 266.714,
+   "end": 267.007
+  },
+  {
+   "word": "with",
+   "start": 267.033,
+   "end": 267.252
+  },
+  {
+   "word": "a",
+   "start": 267.271,
+   "end": 267.381
+  },
+  {
+   "word": "lot",
+   "start": 267.391,
+   "end": 267.574
+  },
+  {
+   "word": "of",
+   "start": 267.59,
+   "end": 267.736
+  },
+  {
+   "word": "things,",
+   "start": 267.749,
+   "end": 268.078
+  },
+  {
+   "word": "including",
+   "start": 268.107,
+   "end": 268.509
+  },
+  {
+   "word": "germs",
+   "start": 268.544,
+   "end": 268.801
+  },
+  {
+   "word": "and",
+   "start": 268.823,
+   "end": 269.006
+  },
+  {
+   "word": "the",
+   "start": 269.022,
+   "end": 269.205
+  },
+  {
+   "word": "molecules",
+   "start": 269.221,
+   "end": 269.623
+  },
+  {
+   "word": "that",
+   "start": 269.658,
+   "end": 269.878
+  },
+  {
+   "word": "make",
+   "start": 269.897,
+   "end": 270.117
+  },
+  {
+   "word": "clothes",
+   "start": 270.136,
+   "end": 270.465
+  },
+  {
+   "word": "smell.",
+   "start": 270.494,
+   "end": 270.787
+  },
+  {
+   "word": "The",
+   "start": 270.992,
+   "end": 271.175
+  },
+  {
+   "word": "Aqua",
+   "start": 271.191,
+   "end": 271.41
+  },
+  {
+   "word": "sprayed",
+   "start": 271.429,
+   "end": 271.759
+  },
+  {
+   "word": "ozone-filled",
+   "start": 271.787,
+   "end": 272.299
+  },
+  {
+   "word": "air",
+   "start": 272.344,
+   "end": 272.527
+  },
+  {
+   "word": "onto",
+   "start": 272.543,
+   "end": 272.762
+  },
+  {
+   "word": "the",
+   "start": 272.781,
+   "end": 272.964
+  },
+  {
+   "word": "clothes",
+   "start": 272.98,
+   "end": 273.309
+  },
+  {
+   "word": "in",
+   "start": 273.338,
+   "end": 273.484
+  },
+  {
+   "word": "the",
+   "start": 273.497,
+   "end": 273.68
+  },
+  {
+   "word": "drum,",
+   "start": 273.696,
+   "end": 273.952
+  },
+  {
+   "word": "and",
+   "start": 273.974,
+   "end": 274.157
+  },
+  {
+   "word": "in",
+   "start": 274.173,
+   "end": 274.319
+  },
+  {
+   "word": "about",
+   "start": 274.332,
+   "end": 274.588
+  },
+  {
+   "word": "half",
+   "start": 274.61,
+   "end": 274.829
+  },
+  {
+   "word": "an",
+   "start": 274.848,
+   "end": 274.995
+  },
+  {
+   "word": "hour",
+   "start": 275.008,
+   "end": 275.227
+  },
+  {
+   "word": "they",
+   "start": 275.246,
+   "end": 275.466
+  },
+  {
+   "word": "came",
+   "start": 275.485,
+   "end": 275.704
+  },
+  {
+   "word": "out",
+   "start": 275.723,
+   "end": 275.906
+  },
+  {
+   "word": "fresh.",
+   "start": 275.922,
+   "end": 276.215
+  },
+  {
+   "word": "No",
+   "start": 276.42,
+   "end": 276.599
+  },
+  {
+   "word": "water",
+   "start": 276.615,
+   "end": 276.929
+  },
+  {
+   "word": "at",
+   "start": 276.956,
+   "end": 277.135
+  },
+  {
+   "word": "all.",
+   "start": 277.151,
+   "end": 277.42
+  },
+  {
+   "word": "It",
+   "start": 277.623,
+   "end": 277.766
+  },
+  {
+   "word": "had",
+   "start": 277.778,
+   "end": 277.957
+  },
+  {
+   "word": "a",
+   "start": 277.972,
+   "end": 278.079
+  },
+  {
+   "word": "water-saving",
+   "start": 278.088,
+   "end": 278.588
+  },
+  {
+   "word": "trick",
+   "start": 278.631,
+   "end": 278.881
+  },
+  {
+   "word": "for",
+   "start": 278.903,
+   "end": 279.081
+  },
+  {
+   "word": "regular",
+   "start": 279.097,
+   "end": 279.418
+  },
+  {
+   "word": "washes",
+   "start": 279.446,
+   "end": 279.731
+  },
+  {
+   "word": "too.",
+   "start": 279.756,
+   "end": 279.97
+  },
+  {
+   "word": "It",
+   "start": 280.169,
+   "end": 280.315
+  },
+  {
+   "word": "kept",
+   "start": 280.328,
+   "end": 280.548
+  },
+  {
+   "word": "the",
+   "start": 280.567,
+   "end": 280.75
+  },
+  {
+   "word": "final",
+   "start": 280.765,
+   "end": 281.022
+  },
+  {
+   "word": "rinse",
+   "start": 281.044,
+   "end": 281.3
+  },
+  {
+   "word": "water",
+   "start": 281.322,
+   "end": 281.578
+  },
+  {
+   "word": "and",
+   "start": 281.601,
+   "end": 281.783
+  },
+  {
+   "word": "cleaned",
+   "start": 281.799,
+   "end": 282.129
+  },
+  {
+   "word": "it",
+   "start": 282.157,
+   "end": 282.304
+  },
+  {
+   "word": "with",
+   "start": 282.316,
+   "end": 282.536
+  },
+  {
+   "word": "tiny",
+   "start": 282.555,
+   "end": 282.774
+  },
+  {
+   "word": "ozone",
+   "start": 282.794,
+   "end": 283.05
+  },
+  {
+   "word": "bubbles",
+   "start": 283.072,
+   "end": 283.401
+  },
+  {
+   "word": "so",
+   "start": 283.43,
+   "end": 283.576
+  },
+  {
+   "word": "it",
+   "start": 283.589,
+   "end": 283.735
+  },
+  {
+   "word": "could",
+   "start": 283.748,
+   "end": 284.004
+  },
+  {
+   "word": "be",
+   "start": 284.026,
+   "end": 284.173
+  },
+  {
+   "word": "used",
+   "start": 284.185,
+   "end": 284.405
+  },
+  {
+   "word": "again.",
+   "start": 284.424,
+   "end": 284.717
+  },
+  {
+   "word": "Air",
+   "start": 284.922,
+   "end": 285.097
+  },
+  {
+   "word": "can",
+   "start": 285.112,
+   "end": 285.287
+  },
+  {
+   "word": "freshen",
+   "start": 285.302,
+   "end": 285.617
+  },
+  {
+   "word": "a",
+   "start": 285.644,
+   "end": 285.749
+  },
+  {
+   "word": "shirt,",
+   "start": 285.758,
+   "end": 286.038
+  },
+  {
+   "word": "but",
+   "start": 286.062,
+   "end": 286.237
+  },
+  {
+   "word": "it",
+   "start": 286.252,
+   "end": 286.392
+  },
+  {
+   "word": "doesn't",
+   "start": 286.404,
+   "end": 286.719
+  },
+  {
+   "word": "wash",
+   "start": 286.747,
+   "end": 286.956
+  },
+  {
+   "word": "dirt",
+   "start": 286.975,
+   "end": 287.184
+  },
+  {
+   "word": "out",
+   "start": 287.203,
+   "end": 287.378
+  },
+  {
+   "word": "the",
+   "start": 287.393,
+   "end": 287.568
+  },
+  {
+   "word": "way",
+   "start": 287.583,
+   "end": 287.758
+  },
+  {
+   "word": "water",
+   "start": 287.773,
+   "end": 288.018
+  },
+  {
+   "word": "does.",
+   "start": 288.039,
+   "end": 288.284
+  },
+  {
+   "word": "Sanyo",
+   "start": 288.485,
+   "end": 288.751
+  },
+  {
+   "word": "pitched",
+   "start": 288.774,
+   "end": 289.115
+  },
+  {
+   "word": "Air",
+   "start": 289.145,
+   "end": 289.335
+  },
+  {
+   "word": "Wash",
+   "start": 289.351,
+   "end": 289.579
+  },
+  {
+   "word": "for",
+   "start": 289.599,
+   "end": 289.788
+  },
+  {
+   "word": "odors",
+   "start": 289.805,
+   "end": 290.071
+  },
+  {
+   "word": "and",
+   "start": 290.094,
+   "end": 290.283
+  },
+  {
+   "word": "germs,",
+   "start": 290.3,
+   "end": 290.603
+  },
+  {
+   "word": "which",
+   "start": 290.63,
+   "end": 290.895
+  },
+  {
+   "word": "makes",
+   "start": 290.919,
+   "end": 291.184
+  },
+  {
+   "word": "sense",
+   "start": 291.207,
+   "end": 291.473
+  },
+  {
+   "word": "for",
+   "start": 291.496,
+   "end": 291.686
+  },
+  {
+   "word": "things",
+   "start": 291.702,
+   "end": 292.006
+  },
+  {
+   "word": "you'd",
+   "start": 292.032,
+   "end": 292.298
+  },
+  {
+   "word": "rather",
+   "start": 292.321,
+   "end": 292.625
+  },
+  {
+   "word": "not",
+   "start": 292.651,
+   "end": 292.841
+  },
+  {
+   "word": "soak,",
+   "start": 292.857,
+   "end": 293.123
+  },
+  {
+   "word": "like",
+   "start": 293.146,
+   "end": 293.374
+  },
+  {
+   "word": "a",
+   "start": 293.393,
+   "end": 293.507
+  },
+  {
+   "word": "jacket",
+   "start": 293.517,
+   "end": 293.821
+  },
+  {
+   "word": "or",
+   "start": 293.847,
+   "end": 293.999
+  },
+  {
+   "word": "a",
+   "start": 294.012,
+   "end": 294.126
+  },
+  {
+   "word": "pillow.",
+   "start": 294.136,
+   "end": 294.477
+  },
+  {
+   "word": "Sanyo",
+   "start": 294.687,
+   "end": 294.971
+  },
+  {
+   "word": "was",
+   "start": 294.995,
+   "end": 295.198
+  },
+  {
+   "word": "later",
+   "start": 295.216,
+   "end": 295.499
+  },
+  {
+   "word": "bought",
+   "start": 295.524,
+   "end": 295.848
+  },
+  {
+   "word": "by",
+   "start": 295.876,
+   "end": 296.038
+  },
+  {
+   "word": "Panasonic.",
+   "start": 296.052,
+   "end": 296.539
+  },
+  {
+   "word": "Our",
+   "start": 296.761,
+   "end": 296.961
+  },
+  {
+   "word": "last",
+   "start": 296.978,
+   "end": 297.218
+  },
+  {
+   "word": "idea",
+   "start": 297.239,
+   "end": 297.478
+  },
+  {
+   "word": "isn't",
+   "start": 297.499,
+   "end": 297.779
+  },
+  {
+   "word": "completely",
+   "start": 297.803,
+   "end": 298.282
+  },
+  {
+   "word": "waterless,",
+   "start": 298.324,
+   "end": 298.803
+  },
+  {
+   "word": "but",
+   "start": 298.845,
+   "end": 299.045
+  },
+  {
+   "word": "it",
+   "start": 299.062,
+   "end": 299.222
+  },
+  {
+   "word": "gets",
+   "start": 299.236,
+   "end": 299.475
+  },
+  {
+   "word": "surprisingly",
+   "start": 299.496,
+   "end": 300.055
+  },
+  {
+   "word": "close,",
+   "start": 300.104,
+   "end": 300.424
+  },
+  {
+   "word": "and",
+   "start": 300.451,
+   "end": 300.651
+  },
+  {
+   "word": "it",
+   "start": 300.668,
+   "end": 300.828
+  },
+  {
+   "word": "uses",
+   "start": 300.842,
+   "end": 301.082
+  },
+  {
+   "word": "beads.",
+   "start": 301.103,
+   "end": 301.422
+  },
+  {
+   "word": "A",
+   "start": 302.08,
+   "end": 302.193
+  },
+  {
+   "word": "British",
+   "start": 302.202,
+   "end": 302.54
+  },
+  {
+   "word": "company",
+   "start": 302.57,
+   "end": 302.908
+  },
+  {
+   "word": "called",
+   "start": 302.937,
+   "end": 303.238
+  },
+  {
+   "word": "Xeros",
+   "start": 303.264,
+   "end": 303.527
+  },
+  {
+   "word": "grew",
+   "start": 303.549,
+   "end": 303.775
+  },
+  {
+   "word": "out",
+   "start": 303.794,
+   "end": 303.982
+  },
+  {
+   "word": "of",
+   "start": 303.998,
+   "end": 304.149
+  },
+  {
+   "word": "research",
+   "start": 304.162,
+   "end": 304.537
+  },
+  {
+   "word": "at",
+   "start": 304.57,
+   "end": 304.72
+  },
+  {
+   "word": "the",
+   "start": 304.733,
+   "end": 304.921
+  },
+  {
+   "word": "University",
+   "start": 304.937,
+   "end": 305.388
+  },
+  {
+   "word": "of",
+   "start": 305.427,
+   "end": 305.577
+  },
+  {
+   "word": "Leeds.",
+   "start": 305.59,
+   "end": 305.891
+  },
+  {
+   "word": "Its",
+   "start": 306.097,
+   "end": 306.289
+  },
+  {
+   "word": "idea",
+   "start": 306.306,
+   "end": 306.536
+  },
+  {
+   "word": "was",
+   "start": 306.556,
+   "end": 306.748
+  },
+  {
+   "word": "to",
+   "start": 306.764,
+   "end": 306.918
+  },
+  {
+   "word": "replace",
+   "start": 306.931,
+   "end": 307.277
+  },
+  {
+   "word": "most",
+   "start": 307.307,
+   "end": 307.537
+  },
+  {
+   "word": "of",
+   "start": 307.557,
+   "end": 307.711
+  },
+  {
+   "word": "the",
+   "start": 307.724,
+   "end": 307.916
+  },
+  {
+   "word": "water",
+   "start": 307.933,
+   "end": 308.201
+  },
+  {
+   "word": "with",
+   "start": 308.225,
+   "end": 308.455
+  },
+  {
+   "word": "small",
+   "start": 308.475,
+   "end": 308.743
+  },
+  {
+   "word": "plastic",
+   "start": 308.767,
+   "end": 309.112
+  },
+  {
+   "word": "beads.",
+   "start": 309.142,
+   "end": 309.449
+  },
+  {
+   "word": "The",
+   "start": 309.656,
+   "end": 309.831
+  },
+  {
+   "word": "machine",
+   "start": 309.846,
+   "end": 310.16
+  },
+  {
+   "word": "adds",
+   "start": 310.188,
+   "end": 310.398
+  },
+  {
+   "word": "the",
+   "start": 310.416,
+   "end": 310.591
+  },
+  {
+   "word": "beads",
+   "start": 310.606,
+   "end": 310.85
+  },
+  {
+   "word": "to",
+   "start": 310.872,
+   "end": 311.011
+  },
+  {
+   "word": "the",
+   "start": 311.024,
+   "end": 311.198
+  },
+  {
+   "word": "drum",
+   "start": 311.214,
+   "end": 311.423
+  },
+  {
+   "word": "with",
+   "start": 311.442,
+   "end": 311.651
+  },
+  {
+   "word": "just",
+   "start": 311.669,
+   "end": 311.879
+  },
+  {
+   "word": "a",
+   "start": 311.897,
+   "end": 312.002
+  },
+  {
+   "word": "little",
+   "start": 312.011,
+   "end": 312.291
+  },
+  {
+   "word": "water",
+   "start": 312.315,
+   "end": 312.56
+  },
+  {
+   "word": "and",
+   "start": 312.581,
+   "end": 312.756
+  },
+  {
+   "word": "detergent.",
+   "start": 312.771,
+   "end": 313.191
+  },
+  {
+   "word": "As",
+   "start": 313.407,
+   "end": 313.541
+  },
+  {
+   "word": "the",
+   "start": 313.553,
+   "end": 313.721
+  },
+  {
+   "word": "drum",
+   "start": 313.735,
+   "end": 313.937
+  },
+  {
+   "word": "turns,",
+   "start": 313.954,
+   "end": 314.223
+  },
+  {
+   "word": "the",
+   "start": 314.246,
+   "end": 314.414
+  },
+  {
+   "word": "beads",
+   "start": 314.428,
+   "end": 314.663
+  },
+  {
+   "word": "tumble",
+   "start": 314.684,
+   "end": 314.952
+  },
+  {
+   "word": "through",
+   "start": 314.975,
+   "end": 315.277
+  },
+  {
+   "word": "the",
+   "start": 315.304,
+   "end": 315.471
+  },
+  {
+   "word": "clothes",
+   "start": 315.486,
+   "end": 315.788
+  },
+  {
+   "word": "and",
+   "start": 315.814,
+   "end": 315.982
+  },
+  {
+   "word": "pull",
+   "start": 315.997,
+   "end": 316.198
+  },
+  {
+   "word": "dirt",
+   "start": 316.215,
+   "end": 316.417
+  },
+  {
+   "word": "off",
+   "start": 316.434,
+   "end": 316.602
+  },
+  {
+   "word": "them.",
+   "start": 316.617,
+   "end": 316.852
+  },
+  {
+   "word": "The",
+   "start": 317.052,
+   "end": 317.243
+  },
+  {
+   "word": "water",
+   "start": 317.259,
+   "end": 317.527
+  },
+  {
+   "word": "mostly",
+   "start": 317.55,
+   "end": 317.855
+  },
+  {
+   "word": "acts",
+   "start": 317.882,
+   "end": 318.111
+  },
+  {
+   "word": "as",
+   "start": 318.131,
+   "end": 318.284
+  },
+  {
+   "word": "a",
+   "start": 318.297,
+   "end": 318.411
+  },
+  {
+   "word": "lubricant",
+   "start": 318.421,
+   "end": 318.841
+  },
+  {
+   "word": "so",
+   "start": 318.878,
+   "end": 319.031
+  },
+  {
+   "word": "everything",
+   "start": 319.044,
+   "end": 319.502
+  },
+  {
+   "word": "slides",
+   "start": 319.542,
+   "end": 319.847
+  },
+  {
+   "word": "around,",
+   "start": 319.874,
+   "end": 320.217
+  },
+  {
+   "word": "and",
+   "start": 320.247,
+   "end": 320.438
+  },
+  {
+   "word": "the",
+   "start": 320.455,
+   "end": 320.646
+  },
+  {
+   "word": "beads",
+   "start": 320.662,
+   "end": 320.929
+  },
+  {
+   "word": "do",
+   "start": 320.953,
+   "end": 321.105
+  },
+  {
+   "word": "the",
+   "start": 321.119,
+   "end": 321.309
+  },
+  {
+   "word": "scrubbing.",
+   "start": 321.326,
+   "end": 321.784
+  },
+  {
+   "word": "At",
+   "start": 322.004,
+   "end": 322.146
+  },
+  {
+   "word": "the",
+   "start": 322.158,
+   "end": 322.336
+  },
+  {
+   "word": "end,",
+   "start": 322.351,
+   "end": 322.564
+  },
+  {
+   "word": "the",
+   "start": 322.583,
+   "end": 322.76
+  },
+  {
+   "word": "beads",
+   "start": 322.775,
+   "end": 323.024
+  },
+  {
+   "word": "drop",
+   "start": 323.045,
+   "end": 323.258
+  },
+  {
+   "word": "out",
+   "start": 323.277,
+   "end": 323.454
+  },
+  {
+   "word": "through",
+   "start": 323.47,
+   "end": 323.789
+  },
+  {
+   "word": "holes",
+   "start": 323.817,
+   "end": 324.065
+  },
+  {
+   "word": "in",
+   "start": 324.087,
+   "end": 324.229
+  },
+  {
+   "word": "the",
+   "start": 324.241,
+   "end": 324.419
+  },
+  {
+   "word": "drum",
+   "start": 324.434,
+   "end": 324.647
+  },
+  {
+   "word": "into",
+   "start": 324.665,
+   "end": 324.878
+  },
+  {
+   "word": "a",
+   "start": 324.897,
+   "end": 325.003
+  },
+  {
+   "word": "holding",
+   "start": 325.013,
+   "end": 325.332
+  },
+  {
+   "word": "tank",
+   "start": 325.36,
+   "end": 325.573
+  },
+  {
+   "word": "so",
+   "start": 325.591,
+   "end": 325.733
+  },
+  {
+   "word": "they",
+   "start": 325.745,
+   "end": 325.958
+  },
+  {
+   "word": "can",
+   "start": 325.977,
+   "end": 326.154
+  },
+  {
+   "word": "be",
+   "start": 326.17,
+   "end": 326.312
+  },
+  {
+   "word": "used",
+   "start": 326.324,
+   "end": 326.537
+  },
+  {
+   "word": "again.",
+   "start": 326.555,
+   "end": 326.839
+  },
+  {
+   "word": "Xeros",
+   "start": 327.044,
+   "end": 327.331
+  },
+  {
+   "word": "said",
+   "start": 327.356,
+   "end": 327.603
+  },
+  {
+   "word": "this",
+   "start": 327.624,
+   "end": 327.87
+  },
+  {
+   "word": "cut",
+   "start": 327.892,
+   "end": 328.097
+  },
+  {
+   "word": "water",
+   "start": 328.115,
+   "end": 328.402
+  },
+  {
+   "word": "use",
+   "start": 328.427,
+   "end": 328.632
+  },
+  {
+   "word": "by",
+   "start": 328.65,
+   "end": 328.814
+  },
+  {
+   "word": "about",
+   "start": 328.828,
+   "end": 329.116
+  },
+  {
+   "word": "seventy",
+   "start": 329.141,
+   "end": 329.51
+  },
+  {
+   "word": "percent,",
+   "start": 329.542,
+   "end": 329.952
+  },
+  {
+   "word": "and",
+   "start": 329.988,
+   "end": 330.193
+  },
+  {
+   "word": "some",
+   "start": 330.211,
+   "end": 330.457
+  },
+  {
+   "word": "early",
+   "start": 330.479,
+   "end": 330.766
+  },
+  {
+   "word": "reports",
+   "start": 330.791,
+   "end": 331.16
+  },
+  {
+   "word": "claimed",
+   "start": 331.193,
+   "end": 331.562
+  },
+  {
+   "word": "even",
+   "start": 331.594,
+   "end": 331.84
+  },
+  {
+   "word": "more.",
+   "start": 331.862,
+   "end": 332.149
+  },
+  {
+   "word": "The",
+   "start": 332.354,
+   "end": 332.533
+  },
+  {
+   "word": "first",
+   "start": 332.548,
+   "end": 332.798
+  },
+  {
+   "word": "machines",
+   "start": 332.82,
+   "end": 333.177
+  },
+  {
+   "word": "went",
+   "start": 333.208,
+   "end": 333.423
+  },
+  {
+   "word": "to",
+   "start": 333.441,
+   "end": 333.584
+  },
+  {
+   "word": "businesses",
+   "start": 333.597,
+   "end": 334.025
+  },
+  {
+   "word": "like",
+   "start": 334.063,
+   "end": 334.277
+  },
+  {
+   "word": "hotels.",
+   "start": 334.296,
+   "end": 334.617
+  },
+  {
+   "word": "In",
+   "start": 334.825,
+   "end": 335.007
+  },
+  {
+   "word": "2018,",
+   "start": 335.023,
+   "end": 335.341
+  },
+  {
+   "word": "a",
+   "start": 335.368,
+   "end": 335.504
+  },
+  {
+   "word": "Xeros",
+   "start": 335.516,
+   "end": 335.834
+  },
+  {
+   "word": "home",
+   "start": 335.862,
+   "end": 336.135
+  },
+  {
+   "word": "washer",
+   "start": 336.158,
+   "end": 336.522
+  },
+  {
+   "word": "won",
+   "start": 336.553,
+   "end": 336.78
+  },
+  {
+   "word": "a",
+   "start": 336.8,
+   "end": 336.936
+  },
+  {
+   "word": "Best",
+   "start": 336.948,
+   "end": 337.221
+  },
+  {
+   "word": "of",
+   "start": 337.245,
+   "end": 337.426
+  },
+  {
+   "word": "CES",
+   "start": 337.442,
+   "end": 337.669
+  },
+  {
+   "word": "award",
+   "start": 337.689,
+   "end": 338.007
+  },
+  {
+   "word": "at",
+   "start": 338.035,
+   "end": 338.216
+  },
+  {
+   "word": "the",
+   "start": 338.232,
+   "end": 338.459
+  },
+  {
+   "word": "big",
+   "start": 338.479,
+   "end": 338.706
+  },
+  {
+   "word": "tech",
+   "start": 338.726,
+   "end": 338.999
+  },
+  {
+   "word": "show",
+   "start": 339.022,
+   "end": 339.295
+  },
+  {
+   "word": "in",
+   "start": 339.319,
+   "end": 339.5
+  },
+  {
+   "word": "Las",
+   "start": 339.516,
+   "end": 339.743
+  },
+  {
+   "word": "Vegas.",
+   "start": 339.763,
+   "end": 340.126
+  },
+  {
+   "word": "As",
+   "start": 340.338,
+   "end": 340.469
+  },
+  {
+   "word": "far",
+   "start": 340.481,
+   "end": 340.645
+  },
+  {
+   "word": "as",
+   "start": 340.659,
+   "end": 340.79
+  },
+  {
+   "word": "I",
+   "start": 340.802,
+   "end": 340.9
+  },
+  {
+   "word": "could",
+   "start": 340.909,
+   "end": 341.139
+  },
+  {
+   "word": "find,",
+   "start": 341.158,
+   "end": 341.388
+  },
+  {
+   "word": "though,",
+   "start": 341.408,
+   "end": 341.704
+  },
+  {
+   "word": "it",
+   "start": 341.729,
+   "end": 341.861
+  },
+  {
+   "word": "never",
+   "start": 341.872,
+   "end": 342.102
+  },
+  {
+   "word": "became",
+   "start": 342.122,
+   "end": 342.384
+  },
+  {
+   "word": "something",
+   "start": 342.407,
+   "end": 342.768
+  },
+  {
+   "word": "you",
+   "start": 342.799,
+   "end": 342.964
+  },
+  {
+   "word": "can",
+   "start": 342.978,
+   "end": 343.142
+  },
+  {
+   "word": "pick",
+   "start": 343.156,
+   "end": 343.353
+  },
+  {
+   "word": "up",
+   "start": 343.37,
+   "end": 343.501
+  },
+  {
+   "word": "at",
+   "start": 343.513,
+   "end": 343.644
+  },
+  {
+   "word": "a",
+   "start": 343.656,
+   "end": 343.754
+  },
+  {
+   "word": "store.",
+   "start": 343.763,
+   "end": 344.025
+  },
+  {
+   "word": "The",
+   "start": 344.228,
+   "end": 344.421
+  },
+  {
+   "word": "company",
+   "start": 344.438,
+   "end": 344.785
+  },
+  {
+   "word": "changed",
+   "start": 344.815,
+   "end": 345.162
+  },
+  {
+   "word": "direction.",
+   "start": 345.192,
+   "end": 345.655
+  },
+  {
+   "word": "These",
+   "start": 345.875,
+   "end": 346.168
+  },
+  {
+   "word": "days",
+   "start": 346.194,
+   "end": 346.446
+  },
+  {
+   "word": "it",
+   "start": 346.467,
+   "end": 346.635
+  },
+  {
+   "word": "mostly",
+   "start": 346.65,
+   "end": 346.985
+  },
+  {
+   "word": "licenses",
+   "start": 347.014,
+   "end": 347.434
+  },
+  {
+   "word": "its",
+   "start": 347.47,
+   "end": 347.68
+  },
+  {
+   "word": "ideas",
+   "start": 347.698,
+   "end": 347.991
+  },
+  {
+   "word": "to",
+   "start": 348.017,
+   "end": 348.185
+  },
+  {
+   "word": "other",
+   "start": 348.199,
+   "end": 348.493
+  },
+  {
+   "word": "manufacturers,",
+   "start": 348.518,
+   "end": 349.189
+  },
+  {
+   "word": "and",
+   "start": 349.247,
+   "end": 349.457
+  },
+  {
+   "word": "its",
+   "start": 349.475,
+   "end": 349.685
+  },
+  {
+   "word": "best-known",
+   "start": 349.703,
+   "end": 350.206
+  },
+  {
+   "word": "product",
+   "start": 350.25,
+   "end": 350.627
+  },
+  {
+   "word": "is",
+   "start": 350.66,
+   "end": 350.828
+  },
+  {
+   "word": "a",
+   "start": 350.842,
+   "end": 350.968
+  },
+  {
+   "word": "filter",
+   "start": 350.979,
+   "end": 351.315
+  },
+  {
+   "word": "called",
+   "start": 351.344,
+   "end": 351.679
+  },
+  {
+   "word": "XFiltra.",
+   "start": 351.708,
+   "end": 352.128
+  },
+  {
+   "word": "It",
+   "start": 352.344,
+   "end": 352.493
+  },
+  {
+   "word": "catches",
+   "start": 352.506,
+   "end": 352.84
+  },
+  {
+   "word": "the",
+   "start": 352.87,
+   "end": 353.055
+  },
+  {
+   "word": "tiny",
+   "start": 353.072,
+   "end": 353.295
+  },
+  {
+   "word": "plastic",
+   "start": 353.314,
+   "end": 353.649
+  },
+  {
+   "word": "fibers",
+   "start": 353.678,
+   "end": 353.976
+  },
+  {
+   "word": "that",
+   "start": 354.001,
+   "end": 354.225
+  },
+  {
+   "word": "shed",
+   "start": 354.244,
+   "end": 354.467
+  },
+  {
+   "word": "from",
+   "start": 354.487,
+   "end": 354.71
+  },
+  {
+   "word": "clothes",
+   "start": 354.729,
+   "end": 355.064
+  },
+  {
+   "word": "in",
+   "start": 355.093,
+   "end": 355.242
+  },
+  {
+   "word": "the",
+   "start": 355.255,
+   "end": 355.441
+  },
+  {
+   "word": "wash,",
+   "start": 355.457,
+   "end": 355.717
+  },
+  {
+   "word": "and",
+   "start": 355.74,
+   "end": 355.926
+  },
+  {
+   "word": "the",
+   "start": 355.942,
+   "end": 356.128
+  },
+  {
+   "word": "company",
+   "start": 356.144,
+   "end": 356.479
+  },
+  {
+   "word": "says",
+   "start": 356.508,
+   "end": 356.731
+  },
+  {
+   "word": "it",
+   "start": 356.75,
+   "end": 356.899
+  },
+  {
+   "word": "traps",
+   "start": 356.912,
+   "end": 357.172
+  },
+  {
+   "word": "more",
+   "start": 357.195,
+   "end": 357.418
+  },
+  {
+   "word": "than",
+   "start": 357.438,
+   "end": 357.661
+  },
+  {
+   "word": "ninety",
+   "start": 357.68,
+   "end": 357.978
+  },
+  {
+   "word": "percent",
+   "start": 358.004,
+   "end": 358.338
+  },
+  {
+   "word": "of",
+   "start": 358.367,
+   "end": 358.516
+  },
+  {
+   "word": "them.",
+   "start": 358.529,
+   "end": 358.789
+  },
+  {
+   "word": "That's",
+   "start": 358.992,
+   "end": 359.297
+  },
+  {
+   "word": "a",
+   "start": 359.324,
+   "end": 359.438
+  },
+  {
+   "word": "different",
+   "start": 359.448,
+   "end": 359.868
+  },
+  {
+   "word": "problem,",
+   "start": 359.904,
+   "end": 360.286
+  },
+  {
+   "word": "but",
+   "start": 360.319,
+   "end": 360.51
+  },
+  {
+   "word": "a",
+   "start": 360.527,
+   "end": 360.641
+  },
+  {
+   "word": "real",
+   "start": 360.651,
+   "end": 360.88
+  },
+  {
+   "word": "one,",
+   "start": 360.9,
+   "end": 361.129
+  },
+  {
+   "word": "since",
+   "start": 361.149,
+   "end": 361.416
+  },
+  {
+   "word": "those",
+   "start": 361.439,
+   "end": 361.706
+  },
+  {
+   "word": "fibers",
+   "start": 361.729,
+   "end": 362.035
+  },
+  {
+   "word": "end",
+   "start": 362.061,
+   "end": 362.252
+  },
+  {
+   "word": "up",
+   "start": 362.269,
+   "end": 362.421
+  },
+  {
+   "word": "in",
+   "start": 362.435,
+   "end": 362.587
+  },
+  {
+   "word": "rivers",
+   "start": 362.601,
+   "end": 362.906
+  },
+  {
+   "word": "and",
+   "start": 362.932,
+   "end": 363.123
+  },
+  {
+   "word": "oceans.",
+   "start": 363.14,
+   "end": 363.483
+  },
+  {
+   "word": "So",
+   "start": 363.693,
+   "end": 363.837
+  },
+  {
+   "word": "that's",
+   "start": 363.849,
+   "end": 364.137
+  },
+  {
+   "word": "three",
+   "start": 364.162,
+   "end": 364.414
+  },
+  {
+   "word": "ideas,",
+   "start": 364.436,
+   "end": 364.724
+  },
+  {
+   "word": "and",
+   "start": 364.749,
+   "end": 364.928
+  },
+  {
+   "word": "every",
+   "start": 364.944,
+   "end": 365.196
+  },
+  {
+   "word": "one",
+   "start": 365.218,
+   "end": 365.398
+  },
+  {
+   "word": "of",
+   "start": 365.413,
+   "end": 365.557
+  },
+  {
+   "word": "them",
+   "start": 365.57,
+   "end": 365.785
+  },
+  {
+   "word": "works.",
+   "start": 365.804,
+   "end": 366.092
+  },
+  {
+   "word": "Which",
+   "start": 366.297,
+   "end": 366.516
+  },
+  {
+   "word": "makes",
+   "start": 366.535,
+   "end": 366.753
+  },
+  {
+   "word": "you",
+   "start": 366.773,
+   "end": 366.929
+  },
+  {
+   "word": "wonder",
+   "start": 366.942,
+   "end": 367.192
+  },
+  {
+   "word": "what's",
+   "start": 367.214,
+   "end": 367.464
+  },
+  {
+   "word": "holding",
+   "start": 367.486,
+   "end": 367.767
+  },
+  {
+   "word": "them",
+   "start": 367.791,
+   "end": 367.979
+  },
+  {
+   "word": "back.",
+   "start": 367.995,
+   "end": 368.214
+  },
+  {
+   "word": "For",
+   "start": 368.863,
+   "end": 369.065
+  },
+  {
+   "word": "liquid",
+   "start": 369.082,
+   "end": 369.405
+  },
+  {
+   "word": "CO2,",
+   "start": 369.433,
+   "end": 369.675
+  },
+  {
+   "word": "the",
+   "start": 369.696,
+   "end": 369.898
+  },
+  {
+   "word": "big",
+   "start": 369.915,
+   "end": 370.117
+  },
+  {
+   "word": "hurdle",
+   "start": 370.135,
+   "end": 370.457
+  },
+  {
+   "word": "is",
+   "start": 370.485,
+   "end": 370.647
+  },
+  {
+   "word": "pressure.",
+   "start": 370.661,
+   "end": 371.104
+  },
+  {
+   "word": "A",
+   "start": 371.323,
+   "end": 371.441
+  },
+  {
+   "word": "drum",
+   "start": 371.451,
+   "end": 371.686
+  },
+  {
+   "word": "that",
+   "start": 371.706,
+   "end": 371.941
+  },
+  {
+   "word": "holds",
+   "start": 371.962,
+   "end": 372.236
+  },
+  {
+   "word": "nine",
+   "start": 372.26,
+   "end": 372.495
+  },
+  {
+   "word": "hundred",
+   "start": 372.515,
+   "end": 372.868
+  },
+  {
+   "word": "fifty",
+   "start": 372.899,
+   "end": 373.173
+  },
+  {
+   "word": "psi",
+   "start": 373.197,
+   "end": 373.393
+  },
+  {
+   "word": "has",
+   "start": 373.41,
+   "end": 373.606
+  },
+  {
+   "word": "to",
+   "start": 373.623,
+   "end": 373.779
+  },
+  {
+   "word": "be",
+   "start": 373.793,
+   "end": 373.95
+  },
+  {
+   "word": "built",
+   "start": 373.963,
+   "end": 374.238
+  },
+  {
+   "word": "like",
+   "start": 374.262,
+   "end": 374.497
+  },
+  {
+   "word": "a",
+   "start": 374.517,
+   "end": 374.635
+  },
+  {
+   "word": "pressure",
+   "start": 374.645,
+   "end": 375.037
+  },
+  {
+   "word": "tank,",
+   "start": 375.071,
+   "end": 375.345
+  },
+  {
+   "word": "with",
+   "start": 375.369,
+   "end": 375.604
+  },
+  {
+   "word": "thick",
+   "start": 375.624,
+   "end": 375.899
+  },
+  {
+   "word": "steel,",
+   "start": 375.922,
+   "end": 376.236
+  },
+  {
+   "word": "strong",
+   "start": 376.263,
+   "end": 376.577
+  },
+  {
+   "word": "seals",
+   "start": 376.604,
+   "end": 376.878
+  },
+  {
+   "word": "and",
+   "start": 376.902,
+   "end": 377.098
+  },
+  {
+   "word": "safety",
+   "start": 377.115,
+   "end": 377.428
+  },
+  {
+   "word": "systems",
+   "start": 377.456,
+   "end": 377.808
+  },
+  {
+   "word": "in",
+   "start": 377.839,
+   "end": 377.996
+  },
+  {
+   "word": "case",
+   "start": 378.009,
+   "end": 378.244
+  },
+  {
+   "word": "something",
+   "start": 378.265,
+   "end": 378.696
+  },
+  {
+   "word": "fails.",
+   "start": 378.733,
+   "end": 379.047
+  },
+  {
+   "word": "That's",
+   "start": 379.254,
+   "end": 379.548
+  },
+  {
+   "word": "heavy",
+   "start": 379.574,
+   "end": 379.831
+  },
+  {
+   "word": "and",
+   "start": 379.854,
+   "end": 380.037
+  },
+  {
+   "word": "it's",
+   "start": 380.053,
+   "end": 380.274
+  },
+  {
+   "word": "expensive.",
+   "start": 380.293,
+   "end": 380.735
+  },
+  {
+   "word": "NIOSH,",
+   "start": 380.953,
+   "end": 381.458
+  },
+  {
+   "word": "the",
+   "start": 381.502,
+   "end": 381.817
+  },
+  {
+   "word": "U.S.",
+   "start": 381.845,
+   "end": 382.223
+  },
+  {
+   "word": "workplace",
+   "start": 382.436,
+   "end": 382.889
+  },
+  {
+   "word": "safety",
+   "start": 382.928,
+   "end": 383.258
+  },
+  {
+   "word": "agency,",
+   "start": 383.286,
+   "end": 383.657
+  },
+  {
+   "word": "lists",
+   "start": 383.689,
+   "end": 383.977
+  },
+  {
+   "word": "the",
+   "start": 384.002,
+   "end": 384.208
+  },
+  {
+   "word": "downsides",
+   "start": 384.226,
+   "end": 384.679
+  },
+  {
+   "word": "plainly.",
+   "start": 384.718,
+   "end": 385.13
+  },
+  {
+   "word": "There",
+   "start": 385.346,
+   "end": 385.603
+  },
+  {
+   "word": "are",
+   "start": 385.626,
+   "end": 385.809
+  },
+  {
+   "word": "safety",
+   "start": 385.825,
+   "end": 386.119
+  },
+  {
+   "word": "hazards,",
+   "start": 386.145,
+   "end": 386.512
+  },
+  {
+   "word": "the",
+   "start": 386.544,
+   "end": 386.728
+  },
+  {
+   "word": "machines",
+   "start": 386.744,
+   "end": 387.111
+  },
+  {
+   "word": "cost",
+   "start": 387.143,
+   "end": 387.364
+  },
+  {
+   "word": "a",
+   "start": 387.383,
+   "end": 387.493
+  },
+  {
+   "word": "lot,",
+   "start": 387.503,
+   "end": 387.723
+  },
+  {
+   "word": "dirt",
+   "start": 387.742,
+   "end": 387.963
+  },
+  {
+   "word": "can",
+   "start": 387.982,
+   "end": 388.166
+  },
+  {
+   "word": "settle",
+   "start": 388.182,
+   "end": 388.476
+  },
+  {
+   "word": "back",
+   "start": 388.501,
+   "end": 388.722
+  },
+  {
+   "word": "onto",
+   "start": 388.741,
+   "end": 388.961
+  },
+  {
+   "word": "the",
+   "start": 388.98,
+   "end": 389.164
+  },
+  {
+   "word": "clothes,",
+   "start": 389.18,
+   "end": 389.547
+  },
+  {
+   "word": "and",
+   "start": 389.579,
+   "end": 389.763
+  },
+  {
+   "word": "it",
+   "start": 389.779,
+   "end": 389.926
+  },
+  {
+   "word": "has",
+   "start": 389.939,
+   "end": 390.123
+  },
+  {
+   "word": "trouble",
+   "start": 390.139,
+   "end": 390.469
+  },
+  {
+   "word": "with",
+   "start": 390.498,
+   "end": 390.718
+  },
+  {
+   "word": "protein",
+   "start": 390.738,
+   "end": 391.068
+  },
+  {
+   "word": "stains",
+   "start": 391.097,
+   "end": 391.391
+  },
+  {
+   "word": "like",
+   "start": 391.417,
+   "end": 391.637
+  },
+  {
+   "word": "blood",
+   "start": 391.656,
+   "end": 391.913
+  },
+  {
+   "word": "and",
+   "start": 391.936,
+   "end": 392.12
+  },
+  {
+   "word": "sweat.",
+   "start": 392.135,
+   "end": 392.429
+  },
+  {
+   "word": "Carbon",
+   "start": 392.635,
+   "end": 392.962
+  },
+  {
+   "word": "dioxide",
+   "start": 392.99,
+   "end": 393.358
+  },
+  {
+   "word": "is",
+   "start": 393.39,
+   "end": 393.554
+  },
+  {
+   "word": "also",
+   "start": 393.568,
+   "end": 393.813
+  },
+  {
+   "word": "a",
+   "start": 393.834,
+   "end": 393.957
+  },
+  {
+   "word": "greenhouse",
+   "start": 393.968,
+   "end": 394.458
+  },
+  {
+   "word": "gas,",
+   "start": 394.501,
+   "end": 394.746
+  },
+  {
+   "word": "but",
+   "start": 394.767,
+   "end": 394.972
+  },
+  {
+   "word": "these",
+   "start": 394.989,
+   "end": 395.275
+  },
+  {
+   "word": "machines",
+   "start": 395.3,
+   "end": 395.709
+  },
+  {
+   "word": "recapture",
+   "start": 395.744,
+   "end": 396.194
+  },
+  {
+   "word": "most",
+   "start": 396.233,
+   "end": 396.478
+  },
+  {
+   "word": "of",
+   "start": 396.5,
+   "end": 396.663
+  },
+  {
+   "word": "it,",
+   "start": 396.677,
+   "end": 396.882
+  },
+  {
+   "word": "so",
+   "start": 396.899,
+   "end": 397.063
+  },
+  {
+   "word": "very",
+   "start": 397.077,
+   "end": 397.322
+  },
+  {
+   "word": "little",
+   "start": 397.344,
+   "end": 397.671
+  },
+  {
+   "word": "gets",
+   "start": 397.699,
+   "end": 397.944
+  },
+  {
+   "word": "out.",
+   "start": 397.965,
+   "end": 398.211
+  },
+  {
+   "word": "Air",
+   "start": 398.412,
+   "end": 398.61
+  },
+  {
+   "word": "washing",
+   "start": 398.627,
+   "end": 398.983
+  },
+  {
+   "word": "has",
+   "start": 399.014,
+   "end": 399.212
+  },
+  {
+   "word": "a",
+   "start": 399.229,
+   "end": 399.348
+  },
+  {
+   "word": "simpler",
+   "start": 399.359,
+   "end": 399.715
+  },
+  {
+   "word": "catch.",
+   "start": 399.746,
+   "end": 400.062
+  },
+  {
+   "word": "It",
+   "start": 400.27,
+   "end": 400.41
+  },
+  {
+   "word": "freshens",
+   "start": 400.423,
+   "end": 400.774
+  },
+  {
+   "word": "clothes",
+   "start": 400.804,
+   "end": 401.12
+  },
+  {
+   "word": "but",
+   "start": 401.148,
+   "end": 401.323
+  },
+  {
+   "word": "doesn't",
+   "start": 401.338,
+   "end": 401.654
+  },
+  {
+   "word": "scrub",
+   "start": 401.682,
+   "end": 401.928
+  },
+  {
+   "word": "them.",
+   "start": 401.949,
+   "end": 402.195
+  },
+  {
+   "word": "And",
+   "start": 402.396,
+   "end": 402.581
+  },
+  {
+   "word": "the",
+   "start": 402.598,
+   "end": 402.783
+  },
+  {
+   "word": "beads",
+   "start": 402.799,
+   "end": 403.059
+  },
+  {
+   "word": "still",
+   "start": 403.081,
+   "end": 403.341
+  },
+  {
+   "word": "need",
+   "start": 403.363,
+   "end": 403.586
+  },
+  {
+   "word": "some",
+   "start": 403.605,
+   "end": 403.828
+  },
+  {
+   "word": "water,",
+   "start": 403.847,
+   "end": 404.144
+  },
+  {
+   "word": "plus",
+   "start": 404.169,
+   "end": 404.392
+  },
+  {
+   "word": "a",
+   "start": 404.411,
+   "end": 404.522
+  },
+  {
+   "word": "system",
+   "start": 404.532,
+   "end": 404.829
+  },
+  {
+   "word": "to",
+   "start": 404.855,
+   "end": 405.003
+  },
+  {
+   "word": "collect",
+   "start": 405.016,
+   "end": 405.35
+  },
+  {
+   "word": "them,",
+   "start": 405.379,
+   "end": 405.638
+  },
+  {
+   "word": "and",
+   "start": 405.661,
+   "end": 405.846
+  },
+  {
+   "word": "some",
+   "start": 405.862,
+   "end": 406.085
+  },
+  {
+   "word": "critics",
+   "start": 406.104,
+   "end": 406.438
+  },
+  {
+   "word": "asked",
+   "start": 406.467,
+   "end": 406.726
+  },
+  {
+   "word": "whether",
+   "start": 406.749,
+   "end": 407.083
+  },
+  {
+   "word": "making",
+   "start": 407.112,
+   "end": 407.408
+  },
+  {
+   "word": "all",
+   "start": 407.434,
+   "end": 407.62
+  },
+  {
+   "word": "that",
+   "start": 407.636,
+   "end": 407.858
+  },
+  {
+   "word": "plastic",
+   "start": 407.877,
+   "end": 408.211
+  },
+  {
+   "word": "was",
+   "start": 408.24,
+   "end": 408.426
+  },
+  {
+   "word": "worth",
+   "start": 408.442,
+   "end": 408.701
+  },
+  {
+   "word": "the",
+   "start": 408.724,
+   "end": 408.909
+  },
+  {
+   "word": "water",
+   "start": 408.925,
+   "end": 409.185
+  },
+  {
+   "word": "saved.",
+   "start": 409.208,
+   "end": 409.504
+  },
+  {
+   "word": "Meanwhile,",
+   "start": 409.71,
+   "end": 410.19
+  },
+  {
+   "word": "regular",
+   "start": 410.232,
+   "end": 410.593
+  },
+  {
+   "word": "washers",
+   "start": 410.624,
+   "end": 410.984
+  },
+  {
+   "word": "kept",
+   "start": 411.016,
+   "end": 411.256
+  },
+  {
+   "word": "getting",
+   "start": 411.277,
+   "end": 411.637
+  },
+  {
+   "word": "better.",
+   "start": 411.668,
+   "end": 412.029
+  },
+  {
+   "word": "A",
+   "start": 412.24,
+   "end": 412.362
+  },
+  {
+   "word": "modern",
+   "start": 412.373,
+   "end": 412.699
+  },
+  {
+   "word": "Energy",
+   "start": 412.728,
+   "end": 413.054
+  },
+  {
+   "word": "Star",
+   "start": 413.082,
+   "end": 413.327
+  },
+  {
+   "word": "washer",
+   "start": 413.348,
+   "end": 413.675
+  },
+  {
+   "word": "uses",
+   "start": 413.703,
+   "end": 413.948
+  },
+  {
+   "word": "about",
+   "start": 413.969,
+   "end": 414.254
+  },
+  {
+   "word": "fourteen",
+   "start": 414.279,
+   "end": 414.687
+  },
+  {
+   "word": "gallons",
+   "start": 414.723,
+   "end": 415.09
+  },
+  {
+   "word": "a",
+   "start": 415.122,
+   "end": 415.244
+  },
+  {
+   "word": "load,",
+   "start": 415.254,
+   "end": 415.54
+  },
+  {
+   "word": "compared",
+   "start": 415.565,
+   "end": 415.973
+  },
+  {
+   "word": "with",
+   "start": 416.008,
+   "end": 416.253
+  },
+  {
+   "word": "about",
+   "start": 416.274,
+   "end": 416.56
+  },
+  {
+   "word": "twenty",
+   "start": 416.584,
+   "end": 416.911
+  },
+  {
+   "word": "for",
+   "start": 416.939,
+   "end": 417.143
+  },
+  {
+   "word": "a",
+   "start": 417.161,
+   "end": 417.283
+  },
+  {
+   "word": "standard",
+   "start": 417.294,
+   "end": 417.702
+  },
+  {
+   "word": "one.",
+   "start": 417.737,
+   "end": 417.982
+  },
+  {
+   "word": "That",
+   "start": 418.183,
+   "end": 418.478
+  },
+  {
+   "word": "isn't",
+   "start": 418.503,
+   "end": 418.847
+  },
+  {
+   "word": "zero.",
+   "start": 418.877,
+   "end": 419.221
+  },
+  {
+   "word": "But",
+   "start": 419.431,
+   "end": 419.613
+  },
+  {
+   "word": "it's",
+   "start": 419.629,
+   "end": 419.847
+  },
+  {
+   "word": "cheap,",
+   "start": 419.866,
+   "end": 420.156
+  },
+  {
+   "word": "it",
+   "start": 420.182,
+   "end": 420.327
+  },
+  {
+   "word": "hooks",
+   "start": 420.34,
+   "end": 420.594
+  },
+  {
+   "word": "up",
+   "start": 420.616,
+   "end": 420.762
+  },
+  {
+   "word": "to",
+   "start": 420.774,
+   "end": 420.92
+  },
+  {
+   "word": "plumbing",
+   "start": 420.933,
+   "end": 421.296
+  },
+  {
+   "word": "you",
+   "start": 421.328,
+   "end": 421.509
+  },
+  {
+   "word": "already",
+   "start": 421.525,
+   "end": 421.852
+  },
+  {
+   "word": "have,",
+   "start": 421.881,
+   "end": 422.135
+  },
+  {
+   "word": "and",
+   "start": 422.157,
+   "end": 422.339
+  },
+  {
+   "word": "it",
+   "start": 422.355,
+   "end": 422.5
+  },
+  {
+   "word": "handles",
+   "start": 422.513,
+   "end": 422.84
+  },
+  {
+   "word": "grass",
+   "start": 422.869,
+   "end": 423.123
+  },
+  {
+   "word": "stains",
+   "start": 423.145,
+   "end": 423.436
+  },
+  {
+   "word": "and",
+   "start": 423.461,
+   "end": 423.643
+  },
+  {
+   "word": "a",
+   "start": 423.659,
+   "end": 423.768
+  },
+  {
+   "word": "muddy",
+   "start": 423.777,
+   "end": 424.032
+  },
+  {
+   "word": "dog",
+   "start": 424.054,
+   "end": 424.236
+  },
+  {
+   "word": "towel",
+   "start": 424.252,
+   "end": 424.506
+  },
+  {
+   "word": "without",
+   "start": 424.528,
+   "end": 424.855
+  },
+  {
+   "word": "any",
+   "start": 424.884,
+   "end": 425.066
+  },
+  {
+   "word": "fuss.",
+   "start": 425.081,
+   "end": 425.336
+  },
+  {
+   "word": "You",
+   "start": 425.988,
+   "end": 426.169
+  },
+  {
+   "word": "can't",
+   "start": 426.185,
+   "end": 426.438
+  },
+  {
+   "word": "buy",
+   "start": 426.46,
+   "end": 426.641
+  },
+  {
+   "word": "a",
+   "start": 426.657,
+   "end": 426.765
+  },
+  {
+   "word": "CO2",
+   "start": 426.775,
+   "end": 426.955
+  },
+  {
+   "word": "washer",
+   "start": 426.971,
+   "end": 427.261
+  },
+  {
+   "word": "for",
+   "start": 427.286,
+   "end": 427.467
+  },
+  {
+   "word": "your",
+   "start": 427.482,
+   "end": 427.7
+  },
+  {
+   "word": "house.",
+   "start": 427.718,
+   "end": 428.008
+  },
+  {
+   "word": "You",
+   "start": 428.213,
+   "end": 428.383
+  },
+  {
+   "word": "can",
+   "start": 428.398,
+   "end": 428.568
+  },
+  {
+   "word": "borrow",
+   "start": 428.583,
+   "end": 428.854
+  },
+  {
+   "word": "the",
+   "start": 428.878,
+   "end": 429.048
+  },
+  {
+   "word": "ideas,",
+   "start": 429.063,
+   "end": 429.335
+  },
+  {
+   "word": "though.",
+   "start": 429.358,
+   "end": 429.664
+  },
+  {
+   "word": "Pick",
+   "start": 429.871,
+   "end": 430.115
+  },
+  {
+   "word": "cold",
+   "start": 430.136,
+   "end": 430.38
+  },
+  {
+   "word": "water",
+   "start": 430.402,
+   "end": 430.686
+  },
+  {
+   "word": "when",
+   "start": 430.711,
+   "end": 430.955
+  },
+  {
+   "word": "you",
+   "start": 430.977,
+   "end": 431.18
+  },
+  {
+   "word": "can,",
+   "start": 431.198,
+   "end": 431.442
+  },
+  {
+   "word": "since",
+   "start": 431.463,
+   "end": 431.748
+  },
+  {
+   "word": "most",
+   "start": 431.773,
+   "end": 432.017
+  },
+  {
+   "word": "of",
+   "start": 432.038,
+   "end": 432.201
+  },
+  {
+   "word": "the",
+   "start": 432.215,
+   "end": 432.418
+  },
+  {
+   "word": "energy",
+   "start": 432.436,
+   "end": 432.761
+  },
+  {
+   "word": "a",
+   "start": 432.79,
+   "end": 432.912
+  },
+  {
+   "word": "washer",
+   "start": 432.922,
+   "end": 433.248
+  },
+  {
+   "word": "uses",
+   "start": 433.276,
+   "end": 433.52
+  },
+  {
+   "word": "goes",
+   "start": 433.542,
+   "end": 433.786
+  },
+  {
+   "word": "into",
+   "start": 433.807,
+   "end": 434.051
+  },
+  {
+   "word": "heating",
+   "start": 434.072,
+   "end": 434.438
+  },
+  {
+   "word": "water.",
+   "start": 434.47,
+   "end": 434.796
+  },
+  {
+   "word": "If",
+   "start": 435.004,
+   "end": 435.157
+  },
+  {
+   "word": "something",
+   "start": 435.17,
+   "end": 435.59
+  },
+  {
+   "word": "only",
+   "start": 435.627,
+   "end": 435.856
+  },
+  {
+   "word": "smells",
+   "start": 435.876,
+   "end": 436.181
+  },
+  {
+   "word": "a",
+   "start": 436.208,
+   "end": 436.323
+  },
+  {
+   "word": "bit",
+   "start": 436.332,
+   "end": 436.523
+  },
+  {
+   "word": "stale,",
+   "start": 436.54,
+   "end": 436.846
+  },
+  {
+   "word": "hang",
+   "start": 436.872,
+   "end": 437.101
+  },
+  {
+   "word": "it",
+   "start": 437.121,
+   "end": 437.274
+  },
+  {
+   "word": "outside",
+   "start": 437.287,
+   "end": 437.631
+  },
+  {
+   "word": "in",
+   "start": 437.661,
+   "end": 437.814
+  },
+  {
+   "word": "fresh",
+   "start": 437.827,
+   "end": 438.094
+  },
+  {
+   "word": "air",
+   "start": 438.118,
+   "end": 438.309
+  },
+  {
+   "word": "for",
+   "start": 438.325,
+   "end": 438.516
+  },
+  {
+   "word": "a",
+   "start": 438.533,
+   "end": 438.647
+  },
+  {
+   "word": "few",
+   "start": 438.657,
+   "end": 438.848
+  },
+  {
+   "word": "hours.",
+   "start": 438.865,
+   "end": 439.17
+  },
+  {
+   "word": "That's",
+   "start": 439.377,
+   "end": 439.701
+  },
+  {
+   "word": "basically",
+   "start": 439.73,
+   "end": 440.175
+  },
+  {
+   "word": "a",
+   "start": 440.214,
+   "end": 440.336
+  },
+  {
+   "word": "homemade",
+   "start": 440.346,
+   "end": 440.752
+  },
+  {
+   "word": "air",
+   "start": 440.787,
+   "end": 440.99
+  },
+  {
+   "word": "wash,",
+   "start": 441.007,
+   "end": 441.291
+  },
+  {
+   "word": "minus",
+   "start": 441.316,
+   "end": 441.6
+  },
+  {
+   "word": "the",
+   "start": 441.624,
+   "end": 441.827
+  },
+  {
+   "word": "ozone.",
+   "start": 441.845,
+   "end": 442.169
+  },
+  {
+   "word": "When",
+   "start": 442.377,
+   "end": 442.603
+  },
+  {
+   "word": "it's",
+   "start": 442.622,
+   "end": 442.848
+  },
+  {
+   "word": "time",
+   "start": 442.868,
+   "end": 443.094
+  },
+  {
+   "word": "for",
+   "start": 443.113,
+   "end": 443.302
+  },
+  {
+   "word": "a",
+   "start": 443.318,
+   "end": 443.431
+  },
+  {
+   "word": "new",
+   "start": 443.441,
+   "end": 443.629
+  },
+  {
+   "word": "washer,",
+   "start": 443.645,
+   "end": 443.984
+  },
+  {
+   "word": "look",
+   "start": 444.013,
+   "end": 444.239
+  },
+  {
+   "word": "for",
+   "start": 444.259,
+   "end": 444.447
+  },
+  {
+   "word": "the",
+   "start": 444.463,
+   "end": 444.652
+  },
+  {
+   "word": "Energy",
+   "start": 444.668,
+   "end": 444.969
+  },
+  {
+   "word": "Star",
+   "start": 444.995,
+   "end": 445.221
+  },
+  {
+   "word": "label",
+   "start": 445.241,
+   "end": 445.504
+  },
+  {
+   "word": "and",
+   "start": 445.527,
+   "end": 445.715
+  },
+  {
+   "word": "check",
+   "start": 445.732,
+   "end": 445.995
+  },
+  {
+   "word": "its",
+   "start": 446.018,
+   "end": 446.206
+  },
+  {
+   "word": "water",
+   "start": 446.223,
+   "end": 446.486
+  },
+  {
+   "word": "rating,",
+   "start": 446.509,
+   "end": 446.848
+  },
+  {
+   "word": "because",
+   "start": 446.877,
+   "end": 447.216
+  },
+  {
+   "word": "some",
+   "start": 447.245,
+   "end": 447.471
+  },
+  {
+   "word": "models",
+   "start": 447.491,
+   "end": 447.792
+  },
+  {
+   "word": "get",
+   "start": 447.818,
+   "end": 448.006
+  },
+  {
+   "word": "down",
+   "start": 448.023,
+   "end": 448.249
+  },
+  {
+   "word": "to",
+   "start": 448.268,
+   "end": 448.419
+  },
+  {
+   "word": "about",
+   "start": 448.432,
+   "end": 448.695
+  },
+  {
+   "word": "seven",
+   "start": 448.718,
+   "end": 448.982
+  },
+  {
+   "word": "gallons",
+   "start": 449.005,
+   "end": 449.343
+  },
+  {
+   "word": "a",
+   "start": 449.373,
+   "end": 449.486
+  },
+  {
+   "word": "load.",
+   "start": 449.496,
+   "end": 449.759
+  },
+  {
+   "word": "And",
+   "start": 449.962,
+   "end": 450.148
+  },
+  {
+   "word": "if",
+   "start": 450.164,
+   "end": 450.313
+  },
+  {
+   "word": "you",
+   "start": 450.326,
+   "end": 450.513
+  },
+  {
+   "word": "buy",
+   "start": 450.529,
+   "end": 450.715
+  },
+  {
+   "word": "a",
+   "start": 450.731,
+   "end": 450.843
+  },
+  {
+   "word": "used",
+   "start": 450.853,
+   "end": 451.076
+  },
+  {
+   "word": "jacket",
+   "start": 451.096,
+   "end": 451.394
+  },
+  {
+   "word": "from",
+   "start": 451.42,
+   "end": 451.643
+  },
+  {
+   "word": "one",
+   "start": 451.663,
+   "end": 451.849
+  },
+  {
+   "word": "of",
+   "start": 451.865,
+   "end": 452.014
+  },
+  {
+   "word": "the",
+   "start": 452.027,
+   "end": 452.213
+  },
+  {
+   "word": "big",
+   "start": 452.23,
+   "end": 452.416
+  },
+  {
+   "word": "outdoor",
+   "start": 452.432,
+   "end": 452.767
+  },
+  {
+   "word": "brands'",
+   "start": 452.796,
+   "end": 453.132
+  },
+  {
+   "word": "resale",
+   "start": 453.161,
+   "end": 453.459
+  },
+  {
+   "word": "programs,",
+   "start": 453.485,
+   "end": 453.895
+  },
+  {
+   "word": "there's",
+   "start": 453.93,
+   "end": 454.265
+  },
+  {
+   "word": "a",
+   "start": 454.295,
+   "end": 454.406
+  },
+  {
+   "word": "chance",
+   "start": 454.416,
+   "end": 454.714
+  },
+  {
+   "word": "it",
+   "start": 454.74,
+   "end": 454.889
+  },
+  {
+   "word": "was",
+   "start": 454.902,
+   "end": 455.088
+  },
+  {
+   "word": "already",
+   "start": 455.104,
+   "end": 455.44
+  },
+  {
+   "word": "cleaned",
+   "start": 455.469,
+   "end": 455.804
+  },
+  {
+   "word": "in",
+   "start": 455.833,
+   "end": 455.982
+  },
+  {
+   "word": "liquid",
+   "start": 455.995,
+   "end": 456.293
+  },
+  {
+   "word": "CO2",
+   "start": 456.319,
+   "end": 456.506
+  },
+  {
+   "word": "before",
+   "start": 456.522,
+   "end": 456.82
+  },
+  {
+   "word": "it",
+   "start": 456.846,
+   "end": 456.995
+  },
+  {
+   "word": "reached",
+   "start": 457.008,
+   "end": 457.343
+  },
+  {
+   "word": "you.",
+   "start": 457.372,
+   "end": 457.596
+  },
+  {
+   "word": "So,",
+   "start": 458.245,
+   "end": 458.409
+  },
+  {
+   "word": "back",
+   "start": 458.423,
+   "end": 458.619
+  },
+  {
+   "word": "to",
+   "start": 458.636,
+   "end": 458.767
+  },
+  {
+   "word": "the",
+   "start": 458.779,
+   "end": 458.942
+  },
+  {
+   "word": "question",
+   "start": 458.956,
+   "end": 459.284
+  },
+  {
+   "word": "from",
+   "start": 459.312,
+   "end": 459.508
+  },
+  {
+   "word": "the",
+   "start": 459.526,
+   "end": 459.689
+  },
+  {
+   "word": "start.",
+   "start": 459.703,
+   "end": 459.965
+  },
+  {
+   "word": "Why",
+   "start": 460.168,
+   "end": 460.349
+  },
+  {
+   "word": "isn't",
+   "start": 460.365,
+   "end": 460.618
+  },
+  {
+   "word": "a",
+   "start": 460.64,
+   "end": 460.748
+  },
+  {
+   "word": "waterless",
+   "start": 460.758,
+   "end": 461.155
+  },
+  {
+   "word": "washer",
+   "start": 461.19,
+   "end": 461.479
+  },
+  {
+   "word": "in",
+   "start": 461.504,
+   "end": 461.649
+  },
+  {
+   "word": "your",
+   "start": 461.661,
+   "end": 461.878
+  },
+  {
+   "word": "laundry",
+   "start": 461.897,
+   "end": 462.223
+  },
+  {
+   "word": "room?",
+   "start": 462.251,
+   "end": 462.504
+  },
+  {
+   "word": "The",
+   "start": 462.706,
+   "end": 462.908
+  },
+  {
+   "word": "best",
+   "start": 462.926,
+   "end": 463.168
+  },
+  {
+   "word": "one",
+   "start": 463.189,
+   "end": 463.391
+  },
+  {
+   "word": "we",
+   "start": 463.409,
+   "end": 463.57
+  },
+  {
+   "word": "have,",
+   "start": 463.584,
+   "end": 463.867
+  },
+  {
+   "word": "liquid",
+   "start": 463.892,
+   "end": 464.215
+  },
+  {
+   "word": "CO2,",
+   "start": 464.243,
+   "end": 464.486
+  },
+  {
+   "word": "needs",
+   "start": 464.507,
+   "end": 464.79
+  },
+  {
+   "word": "a",
+   "start": 464.814,
+   "end": 464.935
+  },
+  {
+   "word": "steel",
+   "start": 464.946,
+   "end": 465.229
+  },
+  {
+   "word": "drum",
+   "start": 465.253,
+   "end": 465.496
+  },
+  {
+   "word": "rated",
+   "start": 465.517,
+   "end": 465.8
+  },
+  {
+   "word": "for",
+   "start": 465.824,
+   "end": 466.026
+  },
+  {
+   "word": "about",
+   "start": 466.044,
+   "end": 466.327
+  },
+  {
+   "word": "nine",
+   "start": 466.351,
+   "end": 466.594
+  },
+  {
+   "word": "hundred",
+   "start": 466.615,
+   "end": 466.978
+  },
+  {
+   "word": "fifty",
+   "start": 467.01,
+   "end": 467.293
+  },
+  {
+   "word": "psi.",
+   "start": 467.317,
+   "end": 467.56
+  },
+  {
+   "word": "That's",
+   "start": 467.761,
+   "end": 468.065
+  },
+  {
+   "word": "fine",
+   "start": 468.091,
+   "end": 468.319
+  },
+  {
+   "word": "for",
+   "start": 468.339,
+   "end": 468.529
+  },
+  {
+   "word": "the",
+   "start": 468.545,
+   "end": 468.735
+  },
+  {
+   "word": "Navy",
+   "start": 468.752,
+   "end": 468.979
+  },
+  {
+   "word": "or",
+   "start": 468.999,
+   "end": 469.151
+  },
+  {
+   "word": "a",
+   "start": 469.164,
+   "end": 469.278
+  },
+  {
+   "word": "big",
+   "start": 469.288,
+   "end": 469.478
+  },
+  {
+   "word": "resale",
+   "start": 469.495,
+   "end": 469.798
+  },
+  {
+   "word": "warehouse.",
+   "start": 469.825,
+   "end": 470.28
+  },
+  {
+   "word": "For",
+   "start": 470.5,
+   "end": 470.673
+  },
+  {
+   "word": "a",
+   "start": 470.688,
+   "end": 470.792
+  },
+  {
+   "word": "house,",
+   "start": 470.801,
+   "end": 471.078
+  },
+  {
+   "word": "it's",
+   "start": 471.102,
+   "end": 471.31
+  },
+  {
+   "word": "too",
+   "start": 471.328,
+   "end": 471.501
+  },
+  {
+   "word": "heavy",
+   "start": 471.516,
+   "end": 471.758
+  },
+  {
+   "word": "and",
+   "start": 471.779,
+   "end": 471.952
+  },
+  {
+   "word": "too",
+   "start": 471.967,
+   "end": 472.141
+  },
+  {
+   "word": "costly,",
+   "start": 472.156,
+   "end": 472.467
+  },
+  {
+   "word": "at",
+   "start": 472.494,
+   "end": 472.633
+  },
+  {
+   "word": "least",
+   "start": 472.645,
+   "end": 472.887
+  },
+  {
+   "word": "for",
+   "start": 472.908,
+   "end": 473.081
+  },
+  {
+   "word": "now.",
+   "start": 473.096,
+   "end": 473.304
+  },
+  {
+   "word": "Air",
+   "start": 473.502,
+   "end": 473.681
+  },
+  {
+   "word": "can",
+   "start": 473.697,
+   "end": 473.876
+  },
+  {
+   "word": "freshen",
+   "start": 473.892,
+   "end": 474.214
+  },
+  {
+   "word": "clothes",
+   "start": 474.242,
+   "end": 474.565
+  },
+  {
+   "word": "but",
+   "start": 474.593,
+   "end": 474.772
+  },
+  {
+   "word": "can't",
+   "start": 474.787,
+   "end": 475.038
+  },
+  {
+   "word": "really",
+   "start": 475.06,
+   "end": 475.347
+  },
+  {
+   "word": "wash",
+   "start": 475.372,
+   "end": 475.587
+  },
+  {
+   "word": "them,",
+   "start": 475.605,
+   "end": 475.856
+  },
+  {
+   "word": "and",
+   "start": 475.878,
+   "end": 476.057
+  },
+  {
+   "word": "beads",
+   "start": 476.073,
+   "end": 476.324
+  },
+  {
+   "word": "still",
+   "start": 476.346,
+   "end": 476.596
+  },
+  {
+   "word": "need",
+   "start": 476.618,
+   "end": 476.833
+  },
+  {
+   "word": "a",
+   "start": 476.852,
+   "end": 476.959
+  },
+  {
+   "word": "little",
+   "start": 476.969,
+   "end": 477.255
+  },
+  {
+   "word": "water.",
+   "start": 477.28,
+   "end": 477.567
+  },
+  {
+   "word": "So",
+   "start": 477.772,
+   "end": 477.926
+  },
+  {
+   "word": "for",
+   "start": 477.939,
+   "end": 478.131
+  },
+  {
+   "word": "everyday",
+   "start": 478.148,
+   "end": 478.532
+  },
+  {
+   "word": "messes,",
+   "start": 478.566,
+   "end": 478.912
+  },
+  {
+   "word": "water",
+   "start": 478.942,
+   "end": 479.211
+  },
+  {
+   "word": "is",
+   "start": 479.234,
+   "end": 479.388
+  },
+  {
+   "word": "still",
+   "start": 479.401,
+   "end": 479.67
+  },
+  {
+   "word": "the",
+   "start": 479.694,
+   "end": 479.886
+  },
+  {
+   "word": "best",
+   "start": 479.902,
+   "end": 480.133
+  },
+  {
+   "word": "all-around",
+   "start": 480.153,
+   "end": 480.614
+  },
+  {
+   "word": "cleaner.",
+   "start": 480.654,
+   "end": 481.039
+  },
+  {
+   "word": "What's",
+   "start": 481.252,
+   "end": 481.565
+  },
+  {
+   "word": "interesting",
+   "start": 481.593,
+   "end": 482.102
+  },
+  {
+   "word": "is",
+   "start": 482.146,
+   "end": 482.303
+  },
+  {
+   "word": "where",
+   "start": 482.316,
+   "end": 482.591
+  },
+  {
+   "word": "waterless",
+   "start": 482.615,
+   "end": 483.045
+  },
+  {
+   "word": "washing",
+   "start": 483.083,
+   "end": 483.435
+  },
+  {
+   "word": "has",
+   "start": 483.466,
+   "end": 483.662
+  },
+  {
+   "word": "found",
+   "start": 483.679,
+   "end": 483.953
+  },
+  {
+   "word": "its",
+   "start": 483.977,
+   "end": 484.173
+  },
+  {
+   "word": "place:",
+   "start": 484.19,
+   "end": 484.503
+  },
+  {
+   "word": "on",
+   "start": 484.531,
+   "end": 484.687
+  },
+  {
+   "word": "gear",
+   "start": 484.701,
+   "end": 484.936
+  },
+  {
+   "word": "that's",
+   "start": 484.956,
+   "end": 485.27
+  },
+  {
+   "word": "expensive,",
+   "start": 485.297,
+   "end": 485.767
+  },
+  {
+   "word": "delicate",
+   "start": 485.808,
+   "end": 486.2
+  },
+  {
+   "word": "or",
+   "start": 486.234,
+   "end": 486.39
+  },
+  {
+   "word": "dangerous",
+   "start": 486.404,
+   "end": 486.835
+  },
+  {
+   "word": "to",
+   "start": 486.872,
+   "end": 487.029
+  },
+  {
+   "word": "clean",
+   "start": 487.043,
+   "end": 487.317
+  },
+  {
+   "word": "the",
+   "start": 487.341,
+   "end": 487.537
+  },
+  {
+   "word": "old",
+   "start": 487.554,
+   "end": 487.749
+  },
+  {
+   "word": "way.",
+   "start": 487.767,
+   "end": 488.002
+  },
+  {
+   "word": "New",
+   "start": 488.202,
+   "end": 488.385
+  },
+  {
+   "word": "tech",
+   "start": 488.401,
+   "end": 488.62
+  },
+  {
+   "word": "often",
+   "start": 488.639,
+   "end": 488.895
+  },
+  {
+   "word": "starts",
+   "start": 488.917,
+   "end": 489.209
+  },
+  {
+   "word": "like",
+   "start": 489.235,
+   "end": 489.454
+  },
+  {
+   "word": "that.",
+   "start": 489.473,
+   "end": 489.729
+  },
+  {
+   "word": "It",
+   "start": 489.931,
+   "end": 490.068
+  },
+  {
+   "word": "shows",
+   "start": 490.08,
+   "end": 490.319
+  },
+  {
+   "word": "up",
+   "start": 490.34,
+   "end": 490.476
+  },
+  {
+   "word": "first",
+   "start": 490.488,
+   "end": 490.727
+  },
+  {
+   "word": "where",
+   "start": 490.748,
+   "end": 490.987
+  },
+  {
+   "word": "it's",
+   "start": 491.008,
+   "end": 491.213
+  },
+  {
+   "word": "worth",
+   "start": 491.231,
+   "end": 491.47
+  },
+  {
+   "word": "the",
+   "start": 491.491,
+   "end": 491.662
+  },
+  {
+   "word": "price,",
+   "start": 491.677,
+   "end": 491.95
+  },
+  {
+   "word": "and",
+   "start": 491.974,
+   "end": 492.145
+  },
+  {
+   "word": "sometimes",
+   "start": 492.16,
+   "end": 492.535
+  },
+  {
+   "word": "it",
+   "start": 492.568,
+   "end": 492.705
+  },
+  {
+   "word": "gets",
+   "start": 492.717,
+   "end": 492.922
+  },
+  {
+   "word": "cheaper",
+   "start": 492.94,
+   "end": 493.247
+  },
+  {
+   "word": "later.",
+   "start": 493.274,
+   "end": 493.547
+  },
+  {
+   "word": "Would",
+   "start": 494.201,
+   "end": 494.456
+  },
+  {
+   "word": "you",
+   "start": 494.479,
+   "end": 494.661
+  },
+  {
+   "word": "put",
+   "start": 494.677,
+   "end": 494.859
+  },
+  {
+   "word": "a",
+   "start": 494.875,
+   "end": 494.985
+  },
+  {
+   "word": "pressurized",
+   "start": 494.994,
+   "end": 495.469
+  },
+  {
+   "word": "CO2",
+   "start": 495.51,
+   "end": 495.692
+  },
+  {
+   "word": "washer",
+   "start": 495.708,
+   "end": 496.0
+  },
+  {
+   "word": "in",
+   "start": 496.026,
+   "end": 496.171
+  },
+  {
+   "word": "your",
+   "start": 496.184,
+   "end": 496.403
+  },
+  {
+   "word": "house",
+   "start": 496.422,
+   "end": 496.678
+  },
+  {
+   "word": "if",
+   "start": 496.7,
+   "end": 496.846
+  },
+  {
+   "word": "it",
+   "start": 496.858,
+   "end": 497.004
+  },
+  {
+   "word": "cost",
+   "start": 497.017,
+   "end": 497.236
+  },
+  {
+   "word": "the",
+   "start": 497.255,
+   "end": 497.438
+  },
+  {
+   "word": "same",
+   "start": 497.453,
+   "end": 497.672
+  },
+  {
+   "word": "as",
+   "start": 497.691,
+   "end": 497.837
+  },
+  {
+   "word": "a",
+   "start": 497.85,
+   "end": 497.96
+  },
+  {
+   "word": "regular",
+   "start": 497.969,
+   "end": 498.297
+  },
+  {
+   "word": "one?",
+   "start": 498.326,
+   "end": 498.545
+  },
+  {
+   "word": "Tell",
+   "start": 498.744,
+   "end": 498.96
+  },
+  {
+   "word": "me",
+   "start": 498.978,
+   "end": 499.122
+  },
+  {
+   "word": "in",
+   "start": 499.135,
+   "end": 499.278
+  },
+  {
+   "word": "the",
+   "start": 499.291,
+   "end": 499.471
+  },
+  {
+   "word": "comments.",
+   "start": 499.486,
+   "end": 499.882
+  },
+  {
+   "word": "And",
+   "start": 500.096,
+   "end": 500.28
+  },
+  {
+   "word": "if",
+   "start": 500.296,
+   "end": 500.442
+  },
+  {
+   "word": "you",
+   "start": 500.455,
+   "end": 500.639
+  },
+  {
+   "word": "like",
+   "start": 500.655,
+   "end": 500.875
+  },
+  {
+   "word": "finding",
+   "start": 500.894,
+   "end": 501.225
+  },
+  {
+   "word": "out",
+   "start": 501.253,
+   "end": 501.437
+  },
+  {
+   "word": "how",
+   "start": 501.453,
+   "end": 501.637
+  },
+  {
+   "word": "everyday",
+   "start": 501.653,
+   "end": 502.02
+  },
+  {
+   "word": "stuff",
+   "start": 502.052,
+   "end": 502.309
+  },
+  {
+   "word": "really",
+   "start": 502.331,
+   "end": 502.625
+  },
+  {
+   "word": "works,",
+   "start": 502.65,
+   "end": 502.944
+  },
+  {
+   "word": "subscribe,",
+   "start": 502.97,
+   "end": 503.41
+  },
+  {
+   "word": "because",
+   "start": 503.449,
+   "end": 503.779
+  },
+  {
+   "word": "there's",
+   "start": 503.808,
+   "end": 504.138
+  },
+  {
+   "word": "plenty",
+   "start": 504.167,
+   "end": 504.461
+  },
+  {
+   "word": "more",
+   "start": 504.486,
+   "end": 504.707
+  },
+  {
+   "word": "coming.",
+   "start": 504.726,
+   "end": 505.056
+  }
+ ]
+}

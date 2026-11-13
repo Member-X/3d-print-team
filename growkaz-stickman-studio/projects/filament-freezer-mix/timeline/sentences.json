@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.615,
+  "text": "A part that's fine in July can crack on a cold morning."
+ },
+ {
+  "i": 1,
+  "start": 2.795,
+  "end": 4.133,
+  "text": "Here's a quick screening check."
+ },
+ {
+  "i": 2,
+  "start": 4.313,
+  "end": 6.526,
+  "text": "Cold can make printed plastics more brittle."
+ },
+ {
+  "i": 3,
+  "start": 6.706,
+  "end": 10.312,
+  "text": "Standard PLA has little give, so I'd watch it when the part takes a knock."
+ },
+ {
+  "i": 4,
+  "start": 10.492,
+  "end": 13.207,
+  "text": "Water can also seep into gaps and hollow parts."
+ },
+ {
+  "i": 5,
+  "start": 13.387,
+  "end": 16.558,
+  "text": "If it's trapped and freezes, it expands and may crack the print."
+ },
+ {
+  "i": 6,
+  "start": 16.738,
+  "end": 18.626,
+  "text": "Give planters clear drain holes."
+ },
+ {
+  "i": 7,
+  "start": 18.806,
+  "end": 23.152,
+  "text": "Thicker walls or sealant can reduce leaks, but they don't guarantee protection from freezing."
+ },
+ {
+  "i": 8,
+  "start": 23.332,
+  "end": 26.228,
+  "text": "Check your spool's cold-test data if the maker publishes any."
+ },
+ {
+  "i": 9,
+  "start": 26.408,
+  "end": 28.008,
+  "text": "Then print matching samples."
+ },
+ {
+  "i": 10,
+  "start": 28.188,
+  "end": 34.023,
+  "text": "Keep one at room temperature, and freeze the other overnight, near zero degrees Fahrenheit, minus eighteen Celsius."
+ },
+ {
+  "i": 11,
+  "start": 34.203,
+  "end": 38.895,
+  "text": "Wearing safety glasses, give both a similar light knock while the cold one's still cold."
+ },
+ {
+  "i": 12,
+  "start": 39.075,
+  "end": 42.138,
+  "text": "This can reveal problems, but it won't prove winter durability."
+ },
+ {
+  "i": 13,
+  "start": 42.318,
+  "end": 44.61,
+  "text": "Better yet, leave one outside for a winter."
+ },
+ {
+  "i": 14,
+  "start": 44.79,
+  "end": 48.163,
+  "text": "PETG and ASA are worth testing for outdoor parts."
+ },
+ {
+  "i": 15,
+  "start": 48.343,
+  "end": 51.418,
+  "text": "Blends differ, and TPU can stiffen in deep cold."
+ },
+ {
+  "i": 16,
+  "start": 51.598,
+  "end": 57.331,
+  "text": "The full video also covers how cold shrinks parts and loosens screws, plus a cheat sheet for common jobs."
+ },
+ {
+  "i": 17,
+  "start": 57.511,
+  "end": 59.594,
+  "text": "Like, share and subscribe for more."
+ }
+]

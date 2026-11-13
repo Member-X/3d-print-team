@@ -1,0 +1,17 @@
+[00:00.00 -> 00:02.47] Why does the top of your dome look like a contour map?
+[00:02.65 -> 00:06.77] Those rings are stair steps, and one slicer setting makes them much smaller.
+[00:06.95 -> 00:08.12] Every layer is flat.
+[00:08.30 -> 00:10.14] On steep sides, the steps are tiny.
+[00:10.32 -> 00:15.11] But near the top, the surface is almost flat, so each layer leaves a wide ledge you can see.
+[00:15.29 -> 00:20.67] Dropping everything to thin layers makes the steps smaller, but it can take two to two and a half times as long.
+[00:20.85 -> 00:22.78] Adaptive layer height is the middle option.
+[00:22.96 -> 00:27.34] It uses thick layers on steep sides, and thin layers only where the surface gets shallow.
+[00:27.52 -> 00:33.09] In PrusaSlicer, Bambu Studio and OrcaSlicer, select your model and open the variable layer height tool.
+[00:33.27 -> 00:36.30] Press Adaptive, then press Smooth so the changes blend in.
+[00:36.48 -> 00:39.29] In Cura, turn on Use Adaptive Layers.
+[00:39.47 -> 00:41.74] Then check the preview colored by layer height.
+[00:41.92 -> 00:45.13] It won't do much on boxes, brackets or anything with straight walls.
+[00:45.31 -> 00:48.43] It's made for curves, like a dome, a helmet or a figure's head.
+[00:48.61 -> 00:53.00] The full video covers the settings, a catch with tree supports, and a quick test print.
+[00:53.18 -> 00:54.07] It's on my channel.
+[00:54.25 -> 00:56.36] Like, share and subscribe for more.

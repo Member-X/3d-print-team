@@ -1,0 +1,252 @@
+{
+ "title": "Veterans Day vs Memorial Day Which Is Which Short",
+ "duration": 57.446,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 6.692,
+   "line": "America's Veterans Day, Memorial Day and Armed Forces Day are easy to mix up. Here's which is which, in under a minute.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 6.692,
+   "end": 12.236,
+   "line": "Veterans Day is November eleventh. It honors everyone who served, so it's the day to thank a veteran.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 12.236,
+   "end": 17.35,
+   "line": "Memorial Day is the last Monday in May. It remembers the service members who died while serving.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 17.35,
+   "end": 22.253,
+   "line": "Armed Forces Day is the third Saturday in May. It salutes the people serving right now.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 22.253,
+   "end": 30.338,
+   "line": "Veterans Day began as Armistice Day, marking the moment fighting on the Western Front stopped, at eleven a.m. on November eleventh, nineteen eighteen.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 30.338,
+   "end": 32.862,
+   "line": "It got its current name in nineteen fifty-four.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 32.862,
+   "end": 38.486,
+   "line": "A law passed in nineteen sixty-eight moved it to a Monday in October, starting in nineteen seventy-one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 38.486,
+   "end": 42.691,
+   "line": "Veterans' groups and many others pushed back, because the date itself carried the meaning.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 42.691,
+   "end": 48.349,
+   "line": "A law signed in nineteen seventy-five put it back on November eleventh, starting in nineteen seventy-eight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 48.349,
+   "end": 53.955,
+   "line": "The full video covers where each day came from, who counts as a veteran, and how Remembrance Day works abroad.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 53.955,
+   "end": 57.446,
+   "line": "It's on my channel. Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 22.253,
+   "mood": "calm",
+   "intensity": 0.45
+  },
+  {
+   "start": 22.253,
+   "end": 48.349,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 48.349,
+   "end": 57.446,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

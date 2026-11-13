@@ -1,0 +1,434 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 5.597,
+  "text": "Right now, while you watch this, a robot somewhere is picking your next package off a shelf.",
+  "end": 6.36
+ },
+ {
+  "i": 1,
+  "start": 6.36,
+  "speechStart": 6.51,
+  "speechEnd": 9.43,
+  "text": "Another is pulling weeds with a laser.",
+  "end": 9.501
+ },
+ {
+  "i": 2,
+  "start": 9.501,
+  "speechStart": 9.651,
+  "speechEnd": 12.453,
+  "text": "And another is reading a mammogram.",
+  "end": 13.249
+ },
+ {
+  "i": 3,
+  "start": 13.249,
+  "speechStart": 13.399,
+  "speechEnd": 15.351,
+  "text": "This isn't the future.",
+  "end": 15.434
+ },
+ {
+  "i": 4,
+  "start": 15.434,
+  "speechStart": 15.584,
+  "speechEnd": 17.367,
+  "text": "It's already happening.",
+  "end": 17.913
+ },
+ {
+  "i": 5,
+  "start": 17.913,
+  "speechStart": 18.063,
+  "speechEnd": 23.74,
+  "text": "We picture robots as clunky metal people, but the real ones look nothing like that.",
+  "end": 23.802
+ },
+ {
+  "i": 6,
+  "start": 23.802,
+  "speechStart": 23.952,
+  "speechEnd": 27.592,
+  "text": "They're quiet and specialized, and they're spreading fast.",
+  "end": 28.353
+ },
+ {
+  "i": 7,
+  "start": 28.353,
+  "speechStart": 28.503,
+  "speechEnd": 33.4,
+  "text": "So let's count down seven jobs machines already do every single day.",
+  "end": 33.459
+ },
+ {
+  "i": 8,
+  "start": 33.459,
+  "speechStart": 33.609,
+  "speechEnd": 35.656,
+  "text": "Then the strangest thing of all:",
+  "end": 35.532
+ },
+ {
+  "i": 9,
+  "start": 35.532,
+  "speechStart": 35.682,
+  "speechEnd": 37.946,
+  "text": "the \"easy\" job they still can't do.",
+  "end": 38.447
+ },
+ {
+  "i": 10,
+  "start": 38.447,
+  "speechStart": 38.597,
+  "speechEnd": 40.708,
+  "text": "Number seven: delivery.",
+  "end": 40.809
+ },
+ {
+  "i": 11,
+  "start": 40.809,
+  "speechStart": 40.959,
+  "speechEnd": 47.054,
+  "text": "On some college campuses, little six-wheeled robots roll down sidewalks carrying lunch.",
+  "end": 47.123
+ },
+ {
+  "i": 12,
+  "start": 47.123,
+  "speechStart": 47.273,
+  "speechEnd": 51.275,
+  "text": "One company, Starship, has made millions of these trips.",
+  "end": 51.344
+ },
+ {
+  "i": 13,
+  "start": 51.344,
+  "speechStart": 51.494,
+  "speechEnd": 53.854,
+  "text": "No driver, no tip jar.",
+  "end": 53.925
+ },
+ {
+  "i": 14,
+  "start": 53.925,
+  "speechStart": 54.075,
+  "speechEnd": 60.643,
+  "text": "Just a cooler on wheels that waits at the crosswalk like everyone else. Number six:",
+  "end": 60.535
+ },
+ {
+  "i": 15,
+  "start": 60.535,
+  "speechStart": 60.685,
+  "speechEnd": 61.407,
+  "text": "frying.",
+  "end": 61.5
+ },
+ {
+  "i": 16,
+  "start": 61.5,
+  "speechStart": 61.65,
+  "speechEnd": 66.497,
+  "text": "In some fast-food kitchens, a robot arm called Flippy drops the fries",
+  "end": 66.38
+ },
+ {
+  "i": 17,
+  "start": 66.38,
+  "speechStart": 66.53,
+  "speechEnd": 68.521,
+  "text": "and pulls them out on time.",
+  "end": 69.284
+ },
+ {
+  "i": 18,
+  "start": 69.284,
+  "speechStart": 69.434,
+  "speechEnd": 74.187,
+  "text": "It doesn't get burned, and it never gets bored. Number five:",
+  "end": 74.076
+ },
+ {
+  "i": 19,
+  "start": 74.076,
+  "speechStart": 74.226,
+  "speechEnd": 76.013,
+  "text": "sorting your recycling.",
+  "end": 76.109
+ },
+ {
+  "i": 20,
+  "start": 76.109,
+  "speechStart": 76.259,
+  "speechEnd": 81.928,
+  "text": "On fast conveyor belts, camera-guided arms spot bottles, cans and cardboard.",
+  "end": 82.021
+ },
+ {
+  "i": 21,
+  "start": 82.021,
+  "speechStart": 82.171,
+  "speechEnd": 88.53,
+  "text": "They grab dozens of items a minute, for hours, without a break. Number four:",
+  "end": 88.425
+ },
+ {
+  "i": 22,
+  "start": 88.425,
+  "speechStart": 88.575,
+  "speechEnd": 89.317,
+  "text": "farming.",
+  "end": 89.411
+ },
+ {
+  "i": 23,
+  "start": 89.411,
+  "speechStart": 89.561,
+  "speechEnd": 92.861,
+  "text": "Some tractors now use cameras to spot each weed",
+  "end": 92.739
+ },
+ {
+  "i": 24,
+  "start": 92.739,
+  "speechStart": 92.889,
+  "speechEnd": 96.064,
+  "text": "and spray only the weed, not the whole field.",
+  "end": 96.131
+ },
+ {
+  "i": 25,
+  "start": 96.131,
+  "speechStart": 96.281,
+  "speechEnd": 100.681,
+  "text": "Other machines skip the chemicals and zap weeds with lasers.",
+  "end": 101.456
+ },
+ {
+  "i": 26,
+  "start": 101.456,
+  "speechStart": 101.606,
+  "speechEnd": 103.548,
+  "text": "Less spray, less waste.",
+  "end": 104.073
+ },
+ {
+  "i": 27,
+  "start": 104.073,
+  "speechStart": 104.223,
+  "speechEnd": 106.449,
+  "text": "Number three: warehouses.",
+  "end": 106.562
+ },
+ {
+  "i": 28,
+  "start": 106.562,
+  "speechStart": 106.712,
+  "speechEnd": 110.665,
+  "text": "Amazon says it now runs more than a million robots.",
+  "end": 110.741
+ },
+ {
+  "i": 29,
+  "start": 110.741,
+  "speechStart": 110.891,
+  "speechEnd": 117.135,
+  "text": "They lift whole shelves and carry them to human workers, so people walk less and pack more.",
+  "end": 117.647
+ },
+ {
+  "i": 30,
+  "start": 117.647,
+  "speechStart": 117.797,
+  "speechEnd": 119.745,
+  "text": "Number two: surgery.",
+  "end": 119.842
+ },
+ {
+  "i": 31,
+  "start": 119.842,
+  "speechStart": 119.992,
+  "speechEnd": 125.063,
+  "text": "In 2022, a robot called STAR stitched together a pig's intestine.",
+  "end": 125.157
+ },
+ {
+  "i": 32,
+  "start": 125.157,
+  "speechStart": 125.307,
+  "speechEnd": 128.006,
+  "text": "It used a camera to plan its own moves,",
+  "end": 127.892
+ },
+ {
+  "i": 33,
+  "start": 127.892,
+  "speechStart": 128.042,
+  "speechEnd": 132.256,
+  "text": "the first robot to do this kind of keyhole surgery on its own.",
+  "end": 133.013
+ },
+ {
+  "i": 34,
+  "start": 133.013,
+  "speechStart": 133.163,
+  "speechEnd": 136.404,
+  "text": "It was an experiment, not a hospital routine.",
+  "end": 136.483
+ },
+ {
+  "i": 35,
+  "start": 136.483,
+  "speechStart": 136.633,
+  "speechEnd": 141.256,
+  "text": "But the stitches came out more even than many human surgeons manage.",
+  "end": 141.777
+ },
+ {
+  "i": 36,
+  "start": 141.777,
+  "speechStart": 141.927,
+  "speechEnd": 144.442,
+  "text": "And number one: reading scans.",
+  "end": 144.518
+ },
+ {
+  "i": 37,
+  "start": 144.518,
+  "speechStart": 144.668,
+  "speechEnd": 149.476,
+  "text": "In a large trial in Sweden, AI helped check breast cancer screenings.",
+  "end": 149.568
+ },
+ {
+  "i": 38,
+  "start": 149.568,
+  "speechStart": 149.718,
+  "speechEnd": 153.681,
+  "text": "Doctors working with it found about 20 percent more cancers,",
+  "end": 153.576
+ },
+ {
+  "i": 39,
+  "start": 153.576,
+  "speechStart": 153.726,
+  "speechEnd": 156.977,
+  "text": "and they had nearly half as much reading to do.",
+  "end": 157.73
+ },
+ {
+  "i": 40,
+  "start": 157.73,
+  "speechStart": 157.88,
+  "speechEnd": 160.597,
+  "text": "The AI didn't replace the doctors.",
+  "end": 160.681
+ },
+ {
+  "i": 41,
+  "start": 160.681,
+  "speechStart": 160.831,
+  "speechEnd": 162.409,
+  "text": "It worked with them.",
+  "end": 162.925
+ },
+ {
+  "i": 42,
+  "start": 162.925,
+  "speechStart": 163.075,
+  "speechEnd": 164.92,
+  "text": "So here's the twist.",
+  "end": 165.698
+ },
+ {
+  "i": 43,
+  "start": 165.698,
+  "speechStart": 165.848,
+  "speechEnd": 168.813,
+  "text": "The things we think are hard, like math, chess",
+  "end": 168.693
+ },
+ {
+  "i": 44,
+  "start": 168.693,
+  "speechStart": 168.843,
+  "speechEnd": 173.075,
+  "text": "and spotting patterns in scans, turned out to be easy for machines.",
+  "end": 173.152
+ },
+ {
+  "i": 45,
+  "start": 173.152,
+  "speechStart": 173.302,
+  "speechEnd": 175.248,
+  "text": "The things a toddler can do,",
+  "end": 175.12
+ },
+ {
+  "i": 46,
+  "start": 175.12,
+  "speechStart": 175.27,
+  "speechEnd": 180.525,
+  "text": "like folding a towel or walking across a messy room, are still incredibly hard.",
+  "end": 181.286
+ },
+ {
+  "i": 47,
+  "start": 181.286,
+  "speechStart": 181.436,
+  "speechEnd": 184.08,
+  "text": "Scientists even have a name for it:",
+  "end": 183.955
+ },
+ {
+  "i": 48,
+  "start": 183.955,
+  "speechStart": 184.105,
+  "speechEnd": 185.358,
+  "text": "Moravec's paradox.",
+  "end": 185.888
+ },
+ {
+  "i": 49,
+  "start": 185.888,
+  "speechStart": 186.038,
+  "speechEnd": 189.358,
+  "text": "Robots aren't taking over whole jobs overnight.",
+  "end": 189.447
+ },
+ {
+  "i": 50,
+  "start": 189.447,
+  "speechStart": 189.597,
+  "speechEnd": 192.691,
+  "text": "They're taking over tasks, one at a time.",
+  "end": 193.456
+ },
+ {
+  "i": 51,
+  "start": 193.456,
+  "speechStart": 193.606,
+  "speechEnd": 197.086,
+  "text": "The question is which part of your job is next.",
+  "end": 197.85
+ },
+ {
+  "i": 52,
+  "start": 197.85,
+  "speechStart": 198.0,
+  "speechEnd": 201.729,
+  "text": "Tell me in the comments what you'd hand to a robot tomorrow.",
+  "end": 201.805
+ },
+ {
+  "i": 53,
+  "start": 201.805,
+  "speechStart": 201.955,
+  "speechEnd": 205.885,
+  "text": "And subscribe, because the machines are just getting started.",
+  "end": 207.385
+ }
+]

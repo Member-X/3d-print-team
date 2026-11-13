@@ -1,0 +1,1527 @@
+{
+ "title": "7 Filaments, One Printer: Which Plastic Wins",
+ "duration": 187.2,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0,
+   "end": 1.102,
+   "line": "You print a perfect part",
+   "scene": "Workshop: printer finishes a phone mount, YOU lifts it proudly",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s002",
+   "start": 1.102,
+   "end": 4.093,
+   "line": "and leave it on your car's dashboard one summer afternoon.",
+   "scene": "Car interior: YOU sets mount on the sunny dashboard and leaves",
+   "set": "car",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "s003",
+   "start": 4.093,
+   "end": 6.282,
+   "line": "When you come back, it's bent like a banana.",
+   "scene": "Dashboard close: mount droops like a banana, thermometer climbs",
+   "set": "car",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -30
+   },
+   "notes": ""
+  },
+  {
+   "id": "s004",
+   "start": 6.282,
+   "end": 8.489,
+   "line": "The printer was fine, and so was the file.",
+   "scene": "YOU scratches head between the printer (check) and the file (check)",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s005",
+   "start": 8.489,
+   "end": 10.643,
+   "line": "You just picked the wrong plastic.",
+   "scene": "Close-up YOU, embarrassed, spool with a question mark",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s006",
+   "start": 10.643,
+   "end": 15.435,
+   "line": "Your printer can only be as good as the filament you feed it, and every filament gives something up.",
+   "scene": "Spool feeds filament into a printer, strand glides through",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s007",
+   "start": 15.435,
+   "end": 17.235,
+   "line": "Some are strong but fussy to print.",
+   "scene": "Scale: STRONG outweighs FUSSY",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s008",
+   "start": 17.235,
+   "end": 19.259,
+   "line": "Others are easy but can't take much heat.",
+   "scene": "Scale: EASY vs a melting HEAT side",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s009",
+   "start": 19.259,
+   "end": 23.837,
+   "line": "Let's go through seven of the most common ones, what each is good at, and what it's quietly bad at.",
+   "scene": "Seven spools roll into a line, each gets a name tag",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s010",
+   "start": 23.837,
+   "end": 27.322,
+   "line": "Then I'll tell you the mistake a lot of people make when they choose.",
+   "scene": "Title card: WHICH FILAMENT?",
+   "set": "title",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s011",
+   "start": 27.322,
+   "end": 29.033,
+   "line": "Most people start with PLA.",
+   "scene": "Chapter 1: PLA",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s012",
+   "start": 29.033,
+   "end": 31.311,
+   "line": "It's made from plants like corn or sugarcane,",
+   "scene": "Corn stalk and sugarcane turn into a green spool",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s013",
+   "start": 31.311,
+   "end": 34.697,
+   "line": "prints at low temperatures, barely warps, and holds crisp detail.",
+   "scene": "Printer prints a crisp dragon figurine, LOW TEMP / NO WARP tags",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s014",
+   "start": 34.697,
+   "end": 36.087,
+   "line": "Heat is its weak spot.",
+   "scene": "Sun beats on a sweating PLA spool",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "whip",
+    "dur": 0.3,
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 1.3
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s015",
+   "start": 36.087,
+   "end": 41.094,
+   "line": "PLA starts to soften around a hundred and forty Fahrenheit, about sixty degrees Celsius, and a",
+   "scene": "Big thermometer climbs to 60°C / 140°F, soft zone glows",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s016",
+   "start": 41.094,
+   "end": 43.755,
+   "line": "closed car can get that hot on a summer day.",
+   "scene": "Car parked in the sun, heat waves rising",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   },
+   "notes": ""
+  },
+  {
+   "id": "s017",
+   "start": 43.755,
+   "end": 48.81,
+   "line": "Use it for figurines, prototypes, décor and cosplay, and keep it away from anywhere hot.",
+   "scene": "Uses grid: figurine, prototype, decor, cosplay helmet; crossed-out sun",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s018",
+   "start": 48.81,
+   "end": 51.993,
+   "line": "PETG is a cousin of the plastic in water bottles.",
+   "scene": "Chapter 2: PETG, water bottle beside the spool",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s019",
+   "start": 51.993,
+   "end": 57.004,
+   "line": "It's tougher than PLA, bends a little before it breaks, doesn't mind water, and handles more heat.",
+   "scene": "Bracket bends under a weight and springs back; water drops roll off",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s020",
+   "start": 57.004,
+   "end": 58.966,
+   "line": "It does string like melted cheese, though.",
+   "scene": "Print with stringy cheese strands between two towers",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s021",
+   "start": 58.966,
+   "end": 63.597,
+   "line": "And on some print beds it sticks so well that it can tear off a piece of the surface when you remove it.",
+   "scene": "YOU pries a part off the bed, a chunk of the surface tears off",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "glitch",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s022",
+   "start": 63.597,
+   "end": 68.963,
+   "line": "Reach for it when you need brackets, planters, containers, or anything that's going to get knocked around.",
+   "scene": "Uses: bracket, planter, container; a box gets kicked and survives",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.2,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s023",
+   "start": 68.963,
+   "end": 72.236,
+   "line": "ABS comes from the same plastic family as LEGO bricks.",
+   "scene": "Chapter 3: ABS, toy brick beside the spool",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s024",
+   "start": 72.236,
+   "end": 77.778,
+   "line": "It's tough and handles real heat, up to around two hundred and twelve Fahrenheit, or a hundred degrees Celsius.",
+   "scene": "Thermometer climbs to 100°C / 212°F",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 4,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s025",
+   "start": 77.778,
+   "end": 79.555,
+   "line": "The trouble starts while it cools.",
+   "scene": "Fresh print cools, cold-air swirls",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "wind",
+     "gain": -22,
+     "dur": 1.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s026",
+   "start": 79.555,
+   "end": 81.782,
+   "line": "It shrinks, so the corners curl up off the bed,",
+   "scene": "Big print corners curl up off the bed",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s027",
+   "start": 81.782,
+   "end": 86.033,
+   "line": "and it gives off fumes while it prints, so you'll want an enclosure and good ventilation.",
+   "scene": "Fumes rise from the printer; an enclosure drops over it, fan vents out the window",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s028",
+   "start": 86.033,
+   "end": 90.543,
+   "line": "People use it for car interior parts, tool housings and electronics cases.",
+   "scene": "Uses: car interior part, tool housing, electronics case",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s029",
+   "start": 90.543,
+   "end": 93.332,
+   "line": "ASA is basically ABS made for the outdoors.",
+   "scene": "Chapter 4: ASA, sun icon",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s030",
+   "start": 93.332,
+   "end": 95.055,
+   "line": "It warps and smells about the same,",
+   "scene": "ABS and ASA side by side with the same warp and fume icons",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s031",
+   "start": 95.055,
+   "end": 99.363,
+   "line": "but sunlight doesn't break it down, so it won't fade and crack after a summer outside.",
+   "scene": "Sun beats on two parts: ABS fades and cracks, ASA stays bright",
+   "set": "garden",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s032",
+   "start": 99.363,
+   "end": 103.806,
+   "line": "That makes it a good pick for garden fixtures, mailbox parts and car trim.",
+   "scene": "Garden: hose holder, mailbox, a car with trim",
+   "set": "garden",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s033",
+   "start": 103.806,
+   "end": 105.493,
+   "line": "TPU is the rubbery one.",
+   "scene": "Chapter 5: TPU, the spool bounces",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s034",
+   "start": 105.493,
+   "end": 108.277,
+   "line": "You can squish it and stretch it, and it springs right back.",
+   "scene": "Hands squish and stretch a TPU block, it springs back",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s035",
+   "start": 108.277,
+   "end": 109.615,
+   "line": "You have to print it slowly,",
+   "scene": "Printer crawls slowly, a snail rides along",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s036",
+   "start": 109.615,
+   "end": 112.863,
+   "line": "and in some printers the soft strand buckles on its way to the nozzle,",
+   "scene": "Diagram: soft strand buckles in the feed tube on its way to the nozzle",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "glitch",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s037",
+   "start": 112.863,
+   "end": 115.718,
+   "line": "kind of like trying to push a wet noodle through a straw.",
+   "scene": "YOU tries to push a wet noodle through a straw; it folds",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s038",
+   "start": 115.718,
+   "end": 120.066,
+   "line": "It's what you'd use for phone cases, gaskets, bumpers, and even little tires.",
+   "scene": "Uses: phone case, gasket, bumper, a little tire bouncing",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.9,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s039",
+   "start": 120.066,
+   "end": 121.586,
+   "line": "Nylon is a workhorse.",
+   "scene": "Chapter 6: NYLON, gear icon",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s040",
+   "start": 121.586,
+   "end": 124.376,
+   "line": "It's very tough and slippery, and it stands up to wear.",
+   "scene": "Two gears mesh smoothly, slick and tough",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "tick",
+     "gain": -20,
+     "dur": 2.6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s041",
+   "start": 124.376,
+   "end": 127.739,
+   "line": "Its weak spot is a strange one: it pulls water out of the air.",
+   "scene": "Spool pulls water droplets out of the air",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s042",
+   "start": 127.739,
+   "end": 131.571,
+   "line": "Print from a damp spool and you'll hear it pop and hiss, and the part comes out weak,",
+   "scene": "Nozzle pops and hisses with steam; the printed part snaps",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "glitch",
+     "gain": -16
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s043",
+   "start": 131.571,
+   "end": 133.004,
+   "line": "so dry it before you print.",
+   "scene": "Spool goes into a filament dryer, timer counts",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s044",
+   "start": 133.004,
+   "end": 136.244,
+   "line": "It's a great fit for gears, hinges, clips and tools.",
+   "scene": "Uses: gears, hinges, clips, tools",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.1,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s045",
+   "start": 136.244,
+   "end": 138.118,
+   "line": "Last up, carbon fiber blends.",
+   "scene": "Chapter 7: CARBON FIBER",
+   "set": "chapter",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s046",
+   "start": 138.118,
+   "end": 140.995,
+   "line": "These are regular plastics with tiny chopped fibers mixed in,",
+   "scene": "Magnifier over the strand: tiny chopped fibers inside",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s047",
+   "start": 140.995,
+   "end": 144.012,
+   "line": "which makes them stiff and light, with a nice matte finish.",
+   "scene": "Stiff light part balanced against a feather, matte finish",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s048",
+   "start": 144.012,
+   "end": 145.698,
+   "line": "Those fibers are abrasive, though.",
+   "scene": "Fibers turn into sandpaper grit",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 1
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s049",
+   "start": 145.698,
+   "end": 149.651,
+   "line": "Over time they wear down a standard brass nozzle, so you'll need a hardened one.",
+   "scene": "Brass nozzle wears away; a hardened steel nozzle swaps in",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 1.6
+    },
+    {
+     "at": 2.8,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s050",
+   "start": 149.651,
+   "end": 152.967,
+   "line": "You'll see them in drone frames, jigs and stiff brackets.",
+   "scene": "Uses: drone frame, jig, stiff bracket",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s051",
+   "start": 152.967,
+   "end": 154.363,
+   "line": "So which one's the best?",
+   "scene": "All seven spools, a trophy floats above with a question mark",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -14,
+     "dur": 1.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s052",
+   "start": 154.363,
+   "end": 157.73,
+   "line": "A lot of people go looking for the strongest filament they can find.",
+   "scene": "YOU searches with a magnifying glass for STRONGEST",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 1.2,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s053",
+   "start": 157.73,
+   "end": 161.43,
+   "line": "But a really strong part can still fail in a hot car if it's the wrong plastic,",
+   "scene": "A strong part still sags on a hot dashboard",
+   "set": "street",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "slowmo",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s054",
+   "start": 161.43,
+   "end": 164.89,
+   "line": "and the toughest filament won't help you if your printer can't print it.",
+   "scene": "A tough spool next to a printer that shakes its head: CAN'T PRINT",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "buzz",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s055",
+   "start": 164.89,
+   "end": 171.142,
+   "line": "A better way to pick is to look at each filament's weak spot, and choose one where that weakness won't matter for your part.",
+   "scene": "Each spool shows its weak-spot tag; the matching one lights up for the part",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "shimmer",
+     "gain": -14
+    },
+    {
+     "at": 4.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s056",
+   "start": 171.142,
+   "end": 174.646,
+   "line": "Next time you start a print, think about where the part is going to live.",
+   "scene": "YOU holds a part, thought bubble WHERE WILL IT LIVE?",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s057",
+   "start": 174.646,
+   "end": 177.05,
+   "line": "Will it sit in the sun, get wet, or take a beating?",
+   "scene": "Three panels: sun, rain, hammer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s058",
+   "start": 177.05,
+   "end": 178.991,
+   "line": "That tells you which filament to grab.",
+   "scene": "Arrow points from the panels to the matching spool",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s059",
+   "start": 178.991,
+   "end": 182.004,
+   "line": "Has a filament ever saved a print for you, or ruined one?",
+   "scene": "YOU turns to the viewer, comment bubbles pop up",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "s060",
+   "start": 182.004,
+   "end": 187.2,
+   "line": "Tell me in the comments, and subscribe if you want more of the science behind the stuff we make.",
+   "scene": "End card: subscribe bell doodle, spools wave",
+   "set": "title",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 10.6,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 10.6,
+   "end": 27.3,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 27.3,
+   "end": 153,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 153,
+   "end": 171.1,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 171.1,
+   "end": 187.2,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

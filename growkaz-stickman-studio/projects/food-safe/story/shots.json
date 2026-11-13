@@ -1,0 +1,3537 @@
+{
+ "title": "Which 3D Printing Filaments Are Actually Food Safe?",
+ "duration": 528.856,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0,
+   "end": 2.261,
+   "line": "You print a cookie cutter for your kid's birthday.",
+   "scene": "Printer prints a star cookie cutter; you thinks B-DAY",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -24,
+     "dur": 2.2
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a02",
+   "start": 2.261,
+   "end": 6.994,
+   "line": "It comes off the bed looking perfect, and you're about to press it into the dough when a thought stops you.",
+   "scene": "You lowers cutter toward dough, then freezes",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 3.6,
+     "name": "freeze",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a03",
+   "start": 6.994,
+   "end": 9.218,
+   "line": "Is this thing actually safe to touch food?",
+   "scene": "Big cutter: SAFE TO TOUCH FOOD?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a04",
+   "start": 9.218,
+   "end": 12.526,
+   "line": "The spool said PLA, and you've heard PLA is made from corn.",
+   "scene": "PLA spool, corn: MADE FROM CORN",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "a05",
+   "start": 12.526,
+   "end": 14.542,
+   "line": "Surely that's fine?",
+   "scene": "You shrugs: FINE...?",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "a06",
+   "start": 14.542,
+   "end": 19.134,
+   "line": "The answer turns out to depend on three things, and the filament is only one of them.",
+   "scene": "Three boxes, first is FILAMENT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.55,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b01",
+   "start": 19.134,
+   "end": 24.331,
+   "line": "A lot of people print stuff for the kitchen: cookie cutters, measuring scoops, cup holders, even mugs.",
+   "scene": "Printed kitchen items pop on the counter",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 24.331,
+   "end": 26.608,
+   "line": "And there's a lot of confusing advice out there.",
+   "scene": "Arrows everywhere: CONFUSING ADVICE",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 26.608,
+   "end": 28.536,
+   "line": "One forum says everything is fine.",
+   "scene": "Forum post: Everything is fine!",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 28.536,
+   "end": 31.472,
+   "line": "The next says layer lines are full of germs and you'll get sick.",
+   "scene": "Second post: Layer lines = GERMS!",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 31.472,
+   "end": 33.267,
+   "line": "So in this video, we'll sort it out.",
+   "scene": "You with magnifier: SORT IT OUT",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 33.267,
+   "end": 42.749,
+   "line": "You'll find out what \"food safe\" really means on a spool, which filaments hold up and which ones don't, the hidden metal problem inside your printer, and whether layer lines really trap germs.",
+   "scene": "Checklist of four questions ticks in",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 5.4,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 7.4,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 42.749,
+   "end": 45.499,
+   "line": "That last one has some actual research behind it now.",
+   "scene": "Lab flask + RESEARCH sheet",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 45.499,
+   "end": 47.723,
+   "line": "And at the end I'll answer the big question.",
+   "scene": "You and a giant question mark",
+   "set": "stage",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -20,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 47.723,
+   "end": 50.784,
+   "line": "Can you print a cup you'd drink from every single day?",
+   "scene": "Steaming cup: EVERY SINGLE DAY?",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "c01",
+   "start": 50.784,
+   "end": 52.106,
+   "line": "Let's start with a myth.",
+   "scene": "Chapter 1 card",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c02",
+   "start": 52.106,
+   "end": 54.889,
+   "line": "You might see a spool online that says \"FDA approved.",
+   "scene": "Spool with FDA APPROVED sticker",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c03",
+   "start": 54.889,
+   "end": 57.285,
+   "line": "The FDA doesn't actually approve filament.",
+   "scene": "APPROVED gets crossed out",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c04",
+   "start": 57.285,
+   "end": 62.322,
+   "line": "In the U.S., the rules for plastics that touch food live in a part of federal law called Title 21.",
+   "scene": "TITLE 21 law book; rules for plastics that touch food",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c05",
+   "start": 62.322,
+   "end": 68.836,
+   "line": "A company can test its filament and say it complies with those rules, but that's the company's own claim, and it covers the raw material.",
+   "scene": "Factory to spool: COMPLIES, own claim, raw material only",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 5.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c06",
+   "start": 68.836,
+   "end": 71.978,
+   "line": "It doesn't cover the part you print. That's a big gap.",
+   "scene": "Spool check vs printed part ?, BIG GAP",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c07",
+   "start": 71.978,
+   "end": 77.764,
+   "line": "Between the spool and your kitchen, the filament gets melted, pushed through a hot metal nozzle, and stacked into layers.",
+   "scene": "Spool to MELTED, PUSHED, STACKED",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c08",
+   "start": 77.764,
+   "end": 80.581,
+   "line": "Any of those steps can change what ends up touching your food.",
+   "scene": "Plate of cookies with question marks",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c09",
+   "start": 80.581,
+   "end": 81.85,
+   "line": "Color matters too.",
+   "scene": "Colour swatches: COLOR MATTERS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c10",
+   "start": 81.85,
+   "end": 86.7,
+   "line": "A natural, uncolored spool and a sparkly purple one can start from the same base filament, but the",
+   "scene": "Natural spool vs sparkly purple, SAME BASE",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c11",
+   "start": 86.7,
+   "end": 91.191,
+   "line": "pigments and additives in the purple one might never have been checked for food contact.",
+   "scene": "Purple spool: PIGMENTS, ADDITIVES, CHECKED FOR FOOD?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c12",
+   "start": 91.191,
+   "end": 94.364,
+   "line": "So if a filament claims to be food safe, look for paperwork.",
+   "scene": "Spool FOOD SAFE? with PAPERWORK",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c13",
+   "start": 94.364,
+   "end": 99.342,
+   "line": "Good brands publish a data sheet or compliance statement that names the exact food rule it meets.",
+   "scene": "Data sheet, magnifier on the named rule",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c14",
+   "start": 99.342,
+   "end": 102.322,
+   "line": "If you can't find one, treat the claim as marketing.",
+   "scene": "Megaphone hype, MARKETING stamp",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d01",
+   "start": 102.322,
+   "end": 103.852,
+   "line": "Now the filaments themselves.",
+   "scene": "Chapter 2 card",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d02",
+   "start": 103.852,
+   "end": 106.094,
+   "line": "PLA is the one most people start with.",
+   "scene": "PLA spool pops up beside you",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "d03",
+   "start": 106.094,
+   "end": 111.188,
+   "line": "It's made from plants like corn or sugarcane, and its raw resin is used in some food packaging.",
+   "scene": "Corn + sugarcane to PLA, packaging box",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 111.188,
+   "end": 112.571,
+   "line": "The weak spot is heat.",
+   "scene": "Thermometer: WEAK SPOT HEAT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -20,
+     "dur": 1.2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d05",
+   "start": 112.571,
+   "end": 117.524,
+   "line": "PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius.",
+   "scene": "Thermo to 140F/60C; PLA cup droops",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.4
+    },
+    {
+     "at": 2.6,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d06",
+   "start": 117.524,
+   "end": 119.578,
+   "line": "So no hot coffee, and no dishwasher.",
+   "scene": "No hot coffee, no dishwasher",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 119.578,
+   "end": 122.76,
+   "line": "PETG is a cousin of the plastic in water bottles.",
+   "scene": "Water bottle to PETG spool",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 122.76,
+   "end": 129.019,
+   "line": "It handles more heat, up to around a hundred and seventy-five Fahrenheit, about eighty Celsius, before it softens, and some",
+   "scene": "Thermo PETG 175F/80C vs PLA 140F",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.4
+    },
+    {
+     "at": 2.7,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 129.019,
+   "end": 132.024,
+   "line": "brands sell versions made specifically for food contact.",
+   "scene": "PETG: FOOD-CONTACT VERSIONS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 132.024,
+   "end": 135.142,
+   "line": "For a lot of kitchen prints, PETG is the safer pick.",
+   "scene": "PETG kitchen items: THE SAFER PICK",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 135.142,
+   "end": 140.113,
+   "line": "Polypropylene, or PP, is the plastic in a lot of yogurt cups and food storage tubs.",
+   "scene": "Yogurt cup + food tub to PP spool",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d12",
+   "start": 140.113,
+   "end": 144.096,
+   "line": "Some makers sell PP filament they rate as food safe and dishwasher safe.",
+   "scene": "PP tags: food safe, dishwasher safe, makers rating",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d13",
+   "start": 144.096,
+   "end": 148.766,
+   "line": "The catch is that it's hard to print. It warps badly and barely sticks to a normal print bed.",
+   "scene": "PP print warps on the bed: HARD TO PRINT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.8,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d14",
+   "start": 148.766,
+   "end": 150.51,
+   "line": "Then there's ABS and ASA.",
+   "scene": "ABS and ASA spools",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d15",
+   "start": 150.51,
+   "end": 155.336,
+   "line": "Most guides from printer and filament makers steer you away from them for anything that touches food.",
+   "scene": "NOT FOR FOOD sign next to them",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d16",
+   "start": 155.336,
+   "end": 159.499,
+   "line": "And with nylon, TPU and the rest, it comes down to the exact product.",
+   "scene": "Nylon, TPU, ... : depends on exact product",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d17",
+   "start": 159.499,
+   "end": 162.479,
+   "line": "A few specific grades come with food-contact paperwork.",
+   "scene": "A few spools get paperwork checks",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 0.85,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.1,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "d18",
+   "start": 162.479,
+   "end": 164.002,
+   "line": "Most don't.",
+   "scene": "Most spools crossed: MOST DONT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e01",
+   "start": 164.002,
+   "end": 166.489,
+   "line": "Say you buy a filament with all the right paperwork.",
+   "scene": "Chapter 3 card: nozzle",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e02",
+   "start": 166.489,
+   "end": 170.279,
+   "line": "You're still not done, because the filament has to go through your printer first.",
+   "scene": "Spool with paperwork travels into the printer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e03",
+   "start": 170.279,
+   "end": 174.41,
+   "line": "Most printers come with a brass nozzle, and brass is mostly copper and zinc.",
+   "scene": "Brass nozzle: copper + zinc",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e04",
+   "start": 174.41,
+   "end": 180.701,
+   "line": "The kind of brass often used for nozzles also has a little lead mixed in, around three percent, to make it easier to machine.",
+   "scene": "Magnifier: lead in the brass ~3%",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "stinger",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e05",
+   "start": 180.701,
+   "end": 184.347,
+   "line": "As the nozzle wears, tiny bits of that metal can end up in your print.",
+   "scene": "Nozzle wears, metal specks fall into print",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e06",
+   "start": 184.347,
+   "end": 190.519,
+   "line": "Prusa, one of the big printer makers, says a standard brass nozzle isn't considered food safe for exactly this reason.",
+   "scene": "Prusa says sheet",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e07",
+   "start": 190.519,
+   "end": 194.657,
+   "line": "Their advice is to switch to a stainless steel nozzle for anything that'll touch food.",
+   "scene": "Brass out, stainless in",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e08",
+   "start": 194.657,
+   "end": 196.575,
+   "line": "The rest of the hot end matters too.",
+   "scene": "Big print head: rest of the hot end",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e09",
+   "start": 196.575,
+   "end": 205.54,
+   "line": "Old filament can hang around inside it from your last print, so if you were just printing a glittery black spool, push a good amount of the new filament through before you start the food print.",
+   "scene": "Black glitter filament purges out, natural flows",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "blip",
+     "gain": -16
+    },
+    {
+     "at": 5,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "e10",
+   "start": 205.54,
+   "end": 208.65,
+   "line": "Some people keep a separate nozzle just for kitchen prints.",
+   "scene": "You with a KITCHEN nozzle box",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "e11",
+   "start": 208.65,
+   "end": 211.857,
+   "line": "It's a cheap swap, and then you know exactly where it's been.",
+   "scene": "Stainless nozzle, CHEAP tag",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f01",
+   "start": 211.857,
+   "end": 217.935,
+   "line": "If you print on a Bambu Lab machine, you may have seen a filament they launched in June 2026 called PLA Pure.",
+   "scene": "Chapter 4 card: PLA Pure",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f02",
+   "start": 217.935,
+   "end": 220.877,
+   "line": "It's made for things that touch food or end up in kids' hands.",
+   "scene": "PLA Pure: FOOD + KIDS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f03",
+   "start": 220.877,
+   "end": 223.172,
+   "line": "Bambu says it uses just five ingredients.",
+   "scene": "Big 5 INGREDIENTS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f04",
+   "start": 223.172,
+   "end": 232.374,
+   "line": "There's PLA made from corn and sugarcane, a type of acrylic that's also used in children's toys, pigments used in baby tableware, and a wax that's used in food packaging.",
+   "scene": "Four ingredient icons pop in on their words",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 5.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 7.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f05",
+   "start": 232.374,
+   "end": 238.614,
+   "line": "Bambu says each of those ingredients, pigments included, passes the European Union's rules for plastics that touch food.",
+   "scene": "Each ingredient checked; EU FOOD CONTACT stamp",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.1,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1.7,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f06",
+   "start": 238.614,
+   "end": 245.635,
+   "line": "Bambu points out that most food-contact filaments only get tested as a finished spool, so checking every ingredient goes a step further.",
+   "scene": "Most: finished spool test vs PLA Pure: every ingredient",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f07",
+   "start": 245.635,
+   "end": 248.118,
+   "line": "It also meets the EU's toy safety standard.",
+   "scene": "Toy block: EU TOY SAFETY stamp",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f08",
+   "start": 248.118,
+   "end": 250.502,
+   "line": "Now read the fine print, because Bambu does.",
+   "scene": "Magnifier over the fine print",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f09",
+   "start": 250.502,
+   "end": 253.794,
+   "line": "They say the certification covers the filament, not your print.",
+   "scene": "Certification covers filament, print ?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f10",
+   "start": 253.794,
+   "end": 258.948,
+   "line": "Their guide suggests a brand-new nozzle that isn't brass or copper, used only for PLA Pure.",
+   "scene": "Brass crossed; brand new stainless, PLA PURE ONLY",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f11",
+   "start": 258.948,
+   "end": 267.906,
+   "line": "They also say not to put their glue on the bed for these prints, to keep the parts under about a hundred and forty Fahrenheit, that's sixty Celsius, and not to use them to hold liquids.",
+   "scene": "NO GLUE / UNDER 140F / NO LIQUIDS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 4.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 8,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f12",
+   "start": 267.906,
+   "end": 270.28,
+   "line": "So PLA Pure gives you a really good start.",
+   "scene": "Spool on a start line: A REALLY GOOD START",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whistle",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "f13",
+   "start": 270.28,
+   "end": 273.112,
+   "line": "You still have to handle the other steps yourself.",
+   "scene": "Clipboard: YOUR STEPS still to do",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g01",
+   "start": 273.112,
+   "end": 275.531,
+   "line": "So you've got the right filament and the right nozzle.",
+   "scene": "Filament check, nozzle check",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "g02",
+   "start": 275.531,
+   "end": 280.427,
+   "line": "The next chapter is the one everybody argues about, and the research there surprised me.",
+   "scene": "Boxing ring: germ vs sponge",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -16
+    },
+    {
+     "at": 1,
+     "name": "cheer",
+     "gain": -26,
+     "dur": 2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h01",
+   "start": 280.427,
+   "end": 282.061,
+   "line": "You've probably heard this one.",
+   "scene": "Chapter 5 card: layer lines",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h02",
+   "start": 282.061,
+   "end": 288.22,
+   "line": "A printed part is made of layers, and the tiny grooves between them are supposed to be perfect hiding spots for bacteria.",
+   "scene": "Magnified grooves with germs hiding",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.1,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h03",
+   "start": 288.22,
+   "end": 291.428,
+   "line": "You can wash the surface, but the germs stay tucked in the cracks.",
+   "scene": "Sponge wipes, germs stay in grooves",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h04",
+   "start": 291.428,
+   "end": 297.069,
+   "line": "It sounds believable, and for years it was the main reason people said never to use printed parts with food.",
+   "scene": "Old rule sign: NEVER USE PRINTS WITH FOOD",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h05",
+   "start": 297.069,
+   "end": 298.864,
+   "line": "But somebody actually tested it.",
+   "scene": "Lab flask: TESTED stamp",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h06",
+   "start": 298.864,
+   "end": 306.314,
+   "line": "A 2023 conference paper took parts printed in PLA, PLA plus and PETG, put bacteria on them, and then cleaned them.",
+   "scene": "Lab bench PLA, PLA+, PETG samples with bacteria",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h07",
+   "start": 306.314,
+   "end": 313.785,
+   "line": "Warm water around a hundred and twenty Fahrenheit, about fifty Celsius, with ordinary dish soap, cut the bacteria by about ninety percent.",
+   "scene": "Warm water + soap, bar drops ~90%",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -16
+    },
+    {
+     "at": 5.6,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 6.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h08",
+   "start": 313.785,
+   "end": 317.274,
+   "line": "And a short soak in diluted bleach after washing worked even better.",
+   "scene": "Bleach: even better",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h09",
+   "start": 317.274,
+   "end": 319.823,
+   "line": "That's encouraging, but I want to be fair about it.",
+   "scene": "Balance scale: BE FAIR",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h10",
+   "start": 319.823,
+   "end": 325.31,
+   "line": "It's one paper, presented at a conference, which is usually checked less strictly than a full journal article.",
+   "scene": "ONE PAPER, conference vs journal",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h11",
+   "start": 325.31,
+   "end": 327.797,
+   "line": "So I'd call it a good sign, not the final word.",
+   "scene": "GOOD SIGN check, FINAL WORD crossed",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 1.9,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h12",
+   "start": 327.797,
+   "end": 329.875,
+   "line": "Two things nobody argues about, though.",
+   "scene": "TWO THINGS nobody argues about",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h13",
+   "start": 329.875,
+   "end": 334.517,
+   "line": "A part with deep scratches or cracks is harder to clean, so retire it once it gets worn.",
+   "scene": "Scratched scoop goes in trash",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.8,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 3.5,
+     "name": "impact",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "h14",
+   "start": 334.517,
+   "end": 338.965,
+   "line": "And scrubbing hard with a gritty sponge makes new scratches, so use a soft one.",
+   "scene": "Gritty sponge crossed, soft sponge check",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 3.2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i01",
+   "start": 338.965,
+   "end": 341.298,
+   "line": "Here's where a lot of kitchen prints actually fail.",
+   "scene": "Chapter 6 card: dishwasher",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i02",
+   "start": 341.298,
+   "end": 348.614,
+   "line": "Most home dishwashers run somewhere between a hundred and twenty and a hundred and fifty Fahrenheit, that's about fifty to sixty-five Celsius.",
+   "scene": "Open dishwasher, thermo 120-150F",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 5
+    },
+    {
+     "at": 0.8,
+     "name": "riser",
+     "gain": -20,
+     "dur": 3
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i03",
+   "start": 348.614,
+   "end": 353.845,
+   "line": "Sanitize cycles can push past a hundred and seventy Fahrenheit, around seventy-seven Celsius.",
+   "scene": "Sanitize 170F/77C",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.4
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i04",
+   "start": 353.845,
+   "end": 357.843,
+   "line": "Now line that up with PLA, which starts softening at about a hundred and forty.",
+   "scene": "PLA 140F line inside dishwasher range",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i05",
+   "start": 357.843,
+   "end": 362.466,
+   "line": "One trip through the dishwasher and your nice measuring scoop can come out bent like a potato chip.",
+   "scene": "Scoop into dishwasher, comes out warped",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "hum",
+     "gain": -20,
+     "dur": 1.2
+    },
+    {
+     "at": 2.6,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i06",
+   "start": 362.466,
+   "end": 366.663,
+   "line": "PETG has more room, but a hot sanitize cycle can still be too much for it.",
+   "scene": "PETG more room; sanitize still too hot?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i07",
+   "start": 366.663,
+   "end": 371.636,
+   "line": "PP is the one that really handles it, which is part of why your food storage tubs are made from it.",
+   "scene": "PP tub happy in the dishwasher",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i08",
+   "start": 371.636,
+   "end": 375.648,
+   "line": "For most printed kitchen stuff, hand washing in warm water is the safe bet.",
+   "scene": "You hand washing at the sink",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "rain",
+     "gain": -26,
+     "dur": 4
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "i09",
+   "start": 375.648,
+   "end": 377.637,
+   "line": "The same goes for hot food and drinks.",
+   "scene": "Hot food & drinks steaming",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i10",
+   "start": 377.637,
+   "end": 386.09,
+   "line": "Pour boiling water into a PLA cup and you're asking it to sit at two hundred and twelve Fahrenheit, that's a hundred Celsius, way past where it starts to go soft.",
+   "scene": "Kettle pours boiling water into PLA cup; it sags",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "rain",
+     "gain": -24,
+     "dur": 1.5
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 3,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "i11",
+   "start": 386.09,
+   "end": 390.504,
+   "line": "That's also when anything in the filament is more likely to move into your drink.",
+   "scene": "Bits move from cup into drink",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j01",
+   "start": 390.504,
+   "end": 395.235,
+   "line": "If you want a printed part to hold liquid, or you just want it easier to clean, you can seal it.",
+   "scene": "Chapter 7 card: coatings & resin",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j02",
+   "start": 395.235,
+   "end": 398.735,
+   "line": "Some epoxy coatings are made to be food safe once they're fully cured.",
+   "scene": "Epoxy can: some food safe once fully cured",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j03",
+   "start": 398.735,
+   "end": 403.876,
+   "line": "You brush on a thin layer, it fills the layer lines, and you end up with a smooth, glassy surface.",
+   "scene": "Brush spreads glossy coat over grooves",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -18
+    },
+    {
+     "at": 4.4,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j04",
+   "start": 403.876,
+   "end": 405.366,
+   "line": "The key word there is cured.",
+   "scene": "CURED, the key word",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j05",
+   "start": 405.366,
+   "end": 410.359,
+   "line": "Follow the label's cure time exactly, because epoxy that hasn't fully hardened isn't safe at all.",
+   "scene": "Cure-time calendar; warning",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 1,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 1.5,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "stinger",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j06",
+   "start": 410.359,
+   "end": 413.794,
+   "line": "Coatings can also wear or chip over time, so keep an eye on them.",
+   "scene": "Coating chips, magnifier",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "kick",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j07",
+   "start": 413.794,
+   "end": 419.74,
+   "line": "Now, a lot of people ask about resin printers, the ones that make super smooth parts out of liquid resin and light.",
+   "scene": "Resin printer glowing",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -22,
+     "dur": 5
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j08",
+   "start": 419.74,
+   "end": 421.252,
+   "line": "They look like they'd be ideal.",
+   "scene": "Smooth resin part: IDEAL?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j09",
+   "start": 421.252,
+   "end": 426.338,
+   "line": "But Formlabs, one of the biggest resin printer companies, says no resin is food safe by default.",
+   "scene": "Formlabs says: no resin food safe by default",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j10",
+   "start": 426.338,
+   "end": 431.007,
+   "line": "Uncured resin is toxic, and even cured parts can hold leftover resin inside.",
+   "scene": "UNCURED = TOXIC, leftover resin inside",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -18
+    },
+    {
+     "at": 3.4,
+     "name": "blip",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "j11",
+   "start": 431.007,
+   "end": 434.154,
+   "line": "So for kitchen prints, filament is the better route.",
+   "scene": "Resin crossed, filament checked",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k01",
+   "start": 434.154,
+   "end": 436.682,
+   "line": "Here's a simple way to think about any food print.",
+   "scene": "Chapter 8 card: checklist",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 436.682,
+   "end": 440.033,
+   "line": "First, ask how long it touches the food, and what kind of food it is.",
+   "scene": "HOW LONG? WHAT FOOD?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "clock",
+     "gain": -22,
+     "dur": 3
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 440.033,
+   "end": 442.778,
+   "line": "A cookie cutter touches dry dough for a few seconds.",
+   "scene": "Cutter presses dry dough, stopwatch",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 442.778,
+   "end": 443.999,
+   "line": "That's low risk.",
+   "scene": "Risk slider to LOW",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 443.999,
+   "end": 446.798,
+   "line": "A cup that holds hot coffee all morning is the opposite.",
+   "scene": "Hot coffee in a PLA cup all morning",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "clock",
+     "gain": -22,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "k06",
+   "start": 446.798,
+   "end": 450.869,
+   "line": "Wet, oily, acidic or hot food, and long contact time, all raise the risk.",
+   "scene": "WET OILY ACIDIC HOT LONG push slider to HIGH",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k07",
+   "start": 450.869,
+   "end": 457.08,
+   "line": "Then go down the list. Use a filament with food-contact paperwork, like PLA Pure or a certified PETG.",
+   "scene": "Checklist: paperwork (PLA Pure, certified PETG)",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k08",
+   "start": 457.08,
+   "end": 464.03,
+   "line": "If it doesn't certify its pigments, stick with a natural color. Print it with a stainless steel nozzle, and purge out the old filament first.",
+   "scene": "Checklist: natural color, stainless, purge",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 4.8,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 6.4,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k09",
+   "start": 464.03,
+   "end": 469.384,
+   "line": "Wash it by hand in warm, soapy water, and seal it with a food-safe epoxy if it's going to hold liquid.",
+   "scene": "Checklist: hand wash, seal for liquids",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "tick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k10",
+   "start": 469.384,
+   "end": 471.751,
+   "line": "And think of it as a semi-disposable item.",
+   "scene": "SEMI-DISPOSABLE",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k11",
+   "start": 471.751,
+   "end": 474.539,
+   "line": "When it gets scratched, cracked or cloudy, print a fresh one.",
+   "scene": "Scratched cutter, print a fresh one",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k12",
+   "start": 474.539,
+   "end": 476.924,
+   "line": "That's one of the nice things about owning a printer.",
+   "scene": "You happy by the printer",
+   "set": "workshop",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hum",
+     "gain": -26,
+     "dur": 2
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "k13",
+   "start": 476.924,
+   "end": 479.724,
+   "line": "A replacement costs you a few cents of filament.",
+   "scene": "Fresh cutter, $0.05 tag",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "counter",
+     "gain": -20,
+     "dur": 0.6
+    },
+    {
+     "at": 1,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l01",
+   "start": 479.724,
+   "end": 481.647,
+   "line": "So, back to the question from the start.",
+   "scene": "BACK TO THE BIG QUESTION",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 1.6
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l02",
+   "start": 481.647,
+   "end": 483.926,
+   "line": "Can you print a cup you'd drink from every day?",
+   "scene": "Cup: AN EVERYDAY CUP?",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l03",
+   "start": 483.926,
+   "end": 485.159,
+   "line": "You can get close.",
+   "scene": "Meter nearly full: YOU CAN GET CLOSE",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "powerup",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l04",
+   "start": 485.159,
+   "end": 495.102,
+   "line": "Pick a PETG or PP filament with food-contact paperwork, print it with a stainless nozzle, seal it with a properly cured food-safe epoxy, keep hot drinks out of it, and wash it by hand.",
+   "scene": "Cup builds up with tags",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 5.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 7,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 8.6,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l05",
+   "start": 495.102,
+   "end": 499.061,
+   "line": "Even then, a regular mug from the store is cheaper and easier to trust.",
+   "scene": "Printed cup vs store mug $2",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.8,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l06",
+   "start": 499.061,
+   "end": 501.82,
+   "line": "Where printing really shines is the short-contact stuff.",
+   "scene": "SHORT CONTACT stopwatch",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "l07",
+   "start": 501.82,
+   "end": 507.743,
+   "line": "Cookie cutters, cake stencils, scoops for dry food, and the clips and holders that live near food without soaking in it.",
+   "scene": "Cookie cutters, stencils, scoops, clips on the counter",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 3.8,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l08",
+   "start": 507.743,
+   "end": 509.924,
+   "line": "So that birthday cookie cutter from the start?",
+   "scene": "You with the birthday cutter again",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "l09",
+   "start": 509.924,
+   "end": 517.829,
+   "line": "Print it in PLA Pure or a certified PETG, with a stainless nozzle you only use for food, give it a good wash, and go make cookies.",
+   "scene": "Cutter stamps stars into dough; tags; cookies",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 2.3,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 3.6,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 4.9,
+     "name": "kick",
+     "gain": -16
+    },
+    {
+     "at": 7,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "m01",
+   "start": 517.829,
+   "end": 522.365,
+   "line": "Have you printed anything for your kitchen, and did you do anything special to make it food safe?",
+   "scene": "You hands a cookie to a friend",
+   "set": "kitchen",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   },
+   "notes": ""
+  },
+  {
+   "id": "m02",
+   "start": 522.365,
+   "end": 523.717,
+   "line": "Tell me in the comments.",
+   "scene": "TELL ME IN THE COMMENTS",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "m03",
+   "start": 523.717,
+   "end": 528.856,
+   "line": "And if you like knowing the science behind the stuff we print, subscribe, because there's a lot more coming.",
+   "scene": "Subscribe bell",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 19.134,
+   "mood": "mystery",
+   "intensity": 0.38
+  },
+  {
+   "start": 19.134,
+   "end": 50.784,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 50.784,
+   "end": 102.322,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 102.322,
+   "end": 164.002,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 164.002,
+   "end": 211.857,
+   "mood": "tension",
+   "intensity": 0.38
+  },
+  {
+   "start": 211.857,
+   "end": 273.112,
+   "mood": "hopeful",
+   "intensity": 0.42
+  },
+  {
+   "start": 273.112,
+   "end": 338.965,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 338.965,
+   "end": 390.504,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 390.504,
+   "end": 434.154,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 434.154,
+   "end": 479.724,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 479.724,
+   "end": 528.856,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

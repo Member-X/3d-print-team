@@ -1,0 +1,200 @@
+1
+00:00:00,000 --> 00:00:04,033
+You print a perfect part and leave it on your car's dashboard one summer afternoon.
+
+2
+00:00:04,213 --> 00:00:06,222
+When you come back, it's bent like a banana.
+
+3
+00:00:06,402 --> 00:00:08,429
+The printer was fine, and so was the file.
+
+4
+00:00:08,609 --> 00:00:10,133
+You just picked the wrong plastic.
+
+5
+00:00:10,763 --> 00:00:15,375
+Your printer can only be as good as the filament you feed it, and every filament gives something up.
+
+6
+00:00:15,555 --> 00:00:17,175
+Some are strong but fussy to print.
+
+7
+00:00:17,355 --> 00:00:19,199
+Others are easy but can't take much heat.
+
+8
+00:00:19,379 --> 00:00:23,777
+Let's go through seven of the most common ones, what each is good at, and what it's quietly bad at.
+
+9
+00:00:23,957 --> 00:00:26,812
+Then I'll tell you the mistake a lot of people make when they choose.
+
+10
+00:00:27,442 --> 00:00:28,973
+Most people start with PLA.
+
+11
+00:00:29,153 --> 00:00:34,637
+It's made from plants like corn or sugarcane, prints at low temperatures, barely warps, and holds crisp detail.
+
+12
+00:00:34,817 --> 00:00:36,027
+Heat is its weak spot.
+
+13
+00:00:36,207 --> 00:00:43,695
+PLA starts to soften around a hundred and forty Fahrenheit, about sixty degrees Celsius, and a closed car can get that hot on a summer day.
+
+14
+00:00:43,875 --> 00:00:48,300
+Use it for figurines, prototypes, décor and cosplay, and keep it away from anywhere hot.
+
+15
+00:00:48,930 --> 00:00:51,933
+PETG is a cousin of the plastic in water bottles.
+
+16
+00:00:52,113 --> 00:00:56,944
+It's tougher than PLA, bends a little before it breaks, doesn't mind water, and handles more heat.
+
+17
+00:00:57,124 --> 00:00:58,906
+It does string like melted cheese, though.
+
+18
+00:00:59,086 --> 00:01:03,537
+And on some print beds it sticks so well that it can tear off a piece of the surface when you remove it.
+
+19
+00:01:03,717 --> 00:01:08,453
+Reach for it when you need brackets, planters, containers, or anything that's going to get knocked around.
+
+20
+00:01:09,083 --> 00:01:12,176
+ABS comes from the same plastic family as LEGO bricks.
+
+21
+00:01:12,356 --> 00:01:17,718
+It's tough and handles real heat, up to around two hundred and twelve Fahrenheit, or a hundred degrees Celsius.
+
+22
+00:01:17,898 --> 00:01:19,495
+The trouble starts while it cools.
+
+23
+00:01:19,675 --> 00:01:25,973
+It shrinks, so the corners curl up off the bed, and it gives off fumes while it prints, so you'll want an enclosure and good ventilation.
+
+24
+00:01:26,153 --> 00:01:30,033
+People use it for car interior parts, tool housings and electronics cases.
+
+25
+00:01:30,663 --> 00:01:33,272
+ASA is basically ABS made for the outdoors.
+
+26
+00:01:33,452 --> 00:01:39,303
+It warps and smells about the same, but sunlight doesn't break it down, so it won't fade and crack after a summer outside.
+
+27
+00:01:39,483 --> 00:01:43,296
+That makes it a good pick for garden fixtures, mailbox parts and car trim.
+
+28
+00:01:43,926 --> 00:01:45,433
+TPU is the rubbery one.
+
+29
+00:01:45,613 --> 00:01:48,217
+You can squish it and stretch it, and it springs right back.
+
+30
+00:01:48,397 --> 00:01:55,658
+You have to print it slowly, and in some printers the soft strand buckles on its way to the nozzle, kind of like trying to push a wet noodle through a straw.
+
+31
+00:01:55,838 --> 00:01:59,556
+It's what you'd use for phone cases, gaskets, bumpers, and even little tires.
+
+32
+00:02:00,186 --> 00:02:01,526
+Nylon is a workhorse.
+
+33
+00:02:01,706 --> 00:02:04,316
+It's very tough and slippery, and it stands up to wear.
+
+34
+00:02:04,496 --> 00:02:07,679
+Its weak spot is a strange one: it pulls water out of the air.
+
+35
+00:02:07,859 --> 00:02:12,944
+Print from a damp spool and you'll hear it pop and hiss, and the part comes out weak, so dry it before you print.
+
+36
+00:02:13,124 --> 00:02:15,734
+It's a great fit for gears, hinges, clips and tools.
+
+37
+00:02:16,364 --> 00:02:18,058
+Last up, carbon fiber blends.
+
+38
+00:02:18,238 --> 00:02:23,952
+These are regular plastics with tiny chopped fibers mixed in, which makes them stiff and light, with a nice matte finish.
+
+39
+00:02:24,132 --> 00:02:25,638
+Those fibers are abrasive, though.
+
+40
+00:02:25,818 --> 00:02:29,591
+Over time they wear down a standard brass nozzle, so you'll need a hardened one.
+
+41
+00:02:29,771 --> 00:02:32,457
+You'll see them in drone frames, jigs and stiff brackets.
+
+42
+00:02:33,087 --> 00:02:34,303
+So which one's the best?
+
+43
+00:02:34,483 --> 00:02:37,670
+A lot of people go looking for the strongest filament they can find.
+
+44
+00:02:37,850 --> 00:02:44,830
+But a really strong part can still fail in a hot car if it's the wrong plastic, and the toughest filament won't help you if your printer can't print it.
+
+45
+00:02:45,010 --> 00:02:50,632
+A better way to pick is to look at each filament's weak spot, and choose one where that weakness won't matter for your part.
+
+46
+00:02:51,262 --> 00:02:54,586
+Next time you start a print, think about where the part is going to live.
+
+47
+00:02:54,766 --> 00:02:56,990
+Will it sit in the sun, get wet, or take a beating?
+
+48
+00:02:57,170 --> 00:02:58,931
+That tells you which filament to grab.
+
+49
+00:02:59,111 --> 00:03:01,944
+Has a filament ever saved a print for you, or ruined one?
+
+50
+00:03:02,124 --> 00:03:06,468
+Tell me in the comments, and subscribe if you want more of the science behind the stuff we make.
+

@@ -1,0 +1,935 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.127
+  },
+  {
+   "word": "PLA",
+   "start": 0.138,
+   "end": 0.349
+  },
+  {
+   "word": "phone",
+   "start": 0.367,
+   "end": 0.662
+  },
+  {
+   "word": "mount",
+   "start": 0.688,
+   "end": 0.984
+  },
+  {
+   "word": "can",
+   "start": 1.009,
+   "end": 1.22
+  },
+  {
+   "word": "droop",
+   "start": 1.239,
+   "end": 1.534
+  },
+  {
+   "word": "like",
+   "start": 1.56,
+   "end": 1.813
+  },
+  {
+   "word": "a",
+   "start": 1.835,
+   "end": 1.962
+  },
+  {
+   "word": "candle",
+   "start": 1.973,
+   "end": 2.31
+  },
+  {
+   "word": "in",
+   "start": 2.34,
+   "end": 2.508
+  },
+  {
+   "word": "a",
+   "start": 2.523,
+   "end": 2.65
+  },
+  {
+   "word": "parked",
+   "start": 2.661,
+   "end": 2.998
+  },
+  {
+   "word": "car.",
+   "start": 3.028,
+   "end": 3.281
+  },
+  {
+   "word": "So",
+   "start": 3.483,
+   "end": 3.632
+  },
+  {
+   "word": "pick",
+   "start": 3.645,
+   "end": 3.868
+  },
+  {
+   "word": "your",
+   "start": 3.887,
+   "end": 4.11
+  },
+  {
+   "word": "filament",
+   "start": 4.13,
+   "end": 4.501
+  },
+  {
+   "word": "by",
+   "start": 4.534,
+   "end": 4.683
+  },
+  {
+   "word": "the",
+   "start": 4.695,
+   "end": 4.881
+  },
+  {
+   "word": "job.",
+   "start": 4.898,
+   "end": 5.121
+  },
+  {
+   "word": "For",
+   "start": 5.32,
+   "end": 5.56
+  },
+  {
+   "word": "desk",
+   "start": 5.581,
+   "end": 5.87
+  },
+  {
+   "word": "toys,",
+   "start": 5.895,
+   "end": 6.231
+  },
+  {
+   "word": "shelf",
+   "start": 6.26,
+   "end": 6.597
+  },
+  {
+   "word": "ornaments",
+   "start": 6.626,
+   "end": 7.155
+  },
+  {
+   "word": "and",
+   "start": 7.2,
+   "end": 7.441
+  },
+  {
+   "word": "display",
+   "start": 7.462,
+   "end": 7.894
+  },
+  {
+   "word": "pieces,",
+   "start": 7.932,
+   "end": 8.364
+  },
+  {
+   "word": "PLA",
+   "start": 8.402,
+   "end": 8.642
+  },
+  {
+   "word": "is",
+   "start": 8.663,
+   "end": 8.855
+  },
+  {
+   "word": "hard",
+   "start": 8.872,
+   "end": 9.16
+  },
+  {
+   "word": "to",
+   "start": 9.185,
+   "end": 9.378
+  },
+  {
+   "word": "beat.",
+   "start": 9.394,
+   "end": 9.731
+  },
+  {
+   "word": "It",
+   "start": 9.94,
+   "end": 10.104
+  },
+  {
+   "word": "softens",
+   "start": 10.118,
+   "end": 10.487
+  },
+  {
+   "word": "around",
+   "start": 10.519,
+   "end": 10.846
+  },
+  {
+   "word": "a",
+   "start": 10.875,
+   "end": 10.998
+  },
+  {
+   "word": "hundred",
+   "start": 11.008,
+   "end": 11.377
+  },
+  {
+   "word": "and",
+   "start": 11.409,
+   "end": 11.614
+  },
+  {
+   "word": "forty",
+   "start": 11.631,
+   "end": 11.918
+  },
+  {
+   "word": "Fahrenheit,",
+   "start": 11.943,
+   "end": 12.475
+  },
+  {
+   "word": "about",
+   "start": 12.522,
+   "end": 12.808
+  },
+  {
+   "word": "sixty",
+   "start": 12.833,
+   "end": 13.12
+  },
+  {
+   "word": "Celsius,",
+   "start": 13.145,
+   "end": 13.554
+  },
+  {
+   "word": "so",
+   "start": 13.59,
+   "end": 13.754
+  },
+  {
+   "word": "keep",
+   "start": 13.768,
+   "end": 14.014
+  },
+  {
+   "word": "it",
+   "start": 14.035,
+   "end": 14.199
+  },
+  {
+   "word": "out",
+   "start": 14.213,
+   "end": 14.418
+  },
+  {
+   "word": "of",
+   "start": 14.436,
+   "end": 14.6
+  },
+  {
+   "word": "hot",
+   "start": 14.614,
+   "end": 14.819
+  },
+  {
+   "word": "places.",
+   "start": 14.836,
+   "end": 15.205
+  },
+  {
+   "word": "Cars",
+   "start": 15.417,
+   "end": 15.658
+  },
+  {
+   "word": "can",
+   "start": 15.679,
+   "end": 15.88
+  },
+  {
+   "word": "get",
+   "start": 15.898,
+   "end": 16.099
+  },
+  {
+   "word": "extremely",
+   "start": 16.116,
+   "end": 16.558
+  },
+  {
+   "word": "hot",
+   "start": 16.597,
+   "end": 16.798
+  },
+  {
+   "word": "in",
+   "start": 16.815,
+   "end": 16.976
+  },
+  {
+   "word": "summer.",
+   "start": 16.99,
+   "end": 17.352
+  },
+  {
+   "word": "For",
+   "start": 17.563,
+   "end": 17.785
+  },
+  {
+   "word": "a",
+   "start": 17.804,
+   "end": 17.937
+  },
+  {
+   "word": "part",
+   "start": 17.949,
+   "end": 18.215
+  },
+  {
+   "word": "inside",
+   "start": 18.238,
+   "end": 18.593
+  },
+  {
+   "word": "one,",
+   "start": 18.623,
+   "end": 18.889
+  },
+  {
+   "word": "start",
+   "start": 18.913,
+   "end": 19.223
+  },
+  {
+   "word": "with",
+   "start": 19.25,
+   "end": 19.516
+  },
+  {
+   "word": "ASA,",
+   "start": 19.539,
+   "end": 19.805
+  },
+  {
+   "word": "then",
+   "start": 19.828,
+   "end": 20.094
+  },
+  {
+   "word": "check",
+   "start": 20.117,
+   "end": 20.428
+  },
+  {
+   "word": "its",
+   "start": 20.455,
+   "end": 20.677
+  },
+  {
+   "word": "heat",
+   "start": 20.696,
+   "end": 20.962
+  },
+  {
+   "word": "rating",
+   "start": 20.985,
+   "end": 21.34
+  },
+  {
+   "word": "and",
+   "start": 21.371,
+   "end": 21.592
+  },
+  {
+   "word": "the",
+   "start": 21.612,
+   "end": 21.833
+  },
+  {
+   "word": "load.",
+   "start": 21.853,
+   "end": 22.163
+  },
+  {
+   "word": "ASA",
+   "start": 22.37,
+   "end": 22.646
+  },
+  {
+   "word": "is",
+   "start": 22.67,
+   "end": 22.89
+  },
+  {
+   "word": "my",
+   "start": 22.909,
+   "end": 23.13
+  },
+  {
+   "word": "outdoor",
+   "start": 23.149,
+   "end": 23.645
+  },
+  {
+   "word": "pick",
+   "start": 23.688,
+   "end": 24.019
+  },
+  {
+   "word": "too.",
+   "start": 24.048,
+   "end": 24.378
+  },
+  {
+   "word": "In",
+   "start": 24.587,
+   "end": 24.75
+  },
+  {
+   "word": "the",
+   "start": 24.764,
+   "end": 24.968
+  },
+  {
+   "word": "cold,",
+   "start": 24.985,
+   "end": 25.271
+  },
+  {
+   "word": "most",
+   "start": 25.295,
+   "end": 25.54
+  },
+  {
+   "word": "filaments",
+   "start": 25.561,
+   "end": 26.009
+  },
+  {
+   "word": "get",
+   "start": 26.048,
+   "end": 26.252
+  },
+  {
+   "word": "more",
+   "start": 26.269,
+   "end": 26.514
+  },
+  {
+   "word": "brittle,",
+   "start": 26.535,
+   "end": 26.942
+  },
+  {
+   "word": "and",
+   "start": 26.978,
+   "end": 27.181
+  },
+  {
+   "word": "PLA",
+   "start": 27.199,
+   "end": 27.403
+  },
+  {
+   "word": "is",
+   "start": 27.421,
+   "end": 27.583
+  },
+  {
+   "word": "the",
+   "start": 27.598,
+   "end": 27.801
+  },
+  {
+   "word": "one",
+   "start": 27.819,
+   "end": 28.023
+  },
+  {
+   "word": "I'd",
+   "start": 28.04,
+   "end": 28.244
+  },
+  {
+   "word": "watch,",
+   "start": 28.262,
+   "end": 28.588
+  },
+  {
+   "word": "because",
+   "start": 28.616,
+   "end": 28.983
+  },
+  {
+   "word": "it",
+   "start": 29.014,
+   "end": 29.177
+  },
+  {
+   "word": "has",
+   "start": 29.192,
+   "end": 29.395
+  },
+  {
+   "word": "little",
+   "start": 29.413,
+   "end": 29.739
+  },
+  {
+   "word": "give.",
+   "start": 29.767,
+   "end": 30.052
+  },
+  {
+   "word": "Test",
+   "start": 30.257,
+   "end": 30.472
+  },
+  {
+   "word": "a",
+   "start": 30.49,
+   "end": 30.598
+  },
+  {
+   "word": "part",
+   "start": 30.607,
+   "end": 30.822
+  },
+  {
+   "word": "in",
+   "start": 30.84,
+   "end": 30.983
+  },
+  {
+   "word": "the",
+   "start": 30.996,
+   "end": 31.175
+  },
+  {
+   "word": "freezer",
+   "start": 31.19,
+   "end": 31.512
+  },
+  {
+   "word": "if",
+   "start": 31.54,
+   "end": 31.683
+  },
+  {
+   "word": "it",
+   "start": 31.696,
+   "end": 31.839
+  },
+  {
+   "word": "matters.",
+   "start": 31.851,
+   "end": 32.209
+  },
+  {
+   "word": "For",
+   "start": 32.42,
+   "end": 32.642
+  },
+  {
+   "word": "parts",
+   "start": 32.661,
+   "end": 32.972
+  },
+  {
+   "word": "that",
+   "start": 32.999,
+   "end": 33.265
+  },
+  {
+   "word": "get",
+   "start": 33.288,
+   "end": 33.51
+  },
+  {
+   "word": "knocked",
+   "start": 33.529,
+   "end": 33.929
+  },
+  {
+   "word": "around,",
+   "start": 33.964,
+   "end": 34.363
+  },
+  {
+   "word": "PETG",
+   "start": 34.398,
+   "end": 34.664
+  },
+  {
+   "word": "is",
+   "start": 34.687,
+   "end": 34.865
+  },
+  {
+   "word": "tougher",
+   "start": 34.88,
+   "end": 35.279
+  },
+  {
+   "word": "than",
+   "start": 35.314,
+   "end": 35.58
+  },
+  {
+   "word": "PLA.",
+   "start": 35.604,
+   "end": 35.87
+  },
+  {
+   "word": "For",
+   "start": 36.073,
+   "end": 36.309
+  },
+  {
+   "word": "anything",
+   "start": 36.329,
+   "end": 36.8
+  },
+  {
+   "word": "that",
+   "start": 36.841,
+   "end": 37.124
+  },
+  {
+   "word": "has",
+   "start": 37.149,
+   "end": 37.384
+  },
+  {
+   "word": "to",
+   "start": 37.405,
+   "end": 37.593
+  },
+  {
+   "word": "squish",
+   "start": 37.61,
+   "end": 37.986
+  },
+  {
+   "word": "or",
+   "start": 38.019,
+   "end": 38.208
+  },
+  {
+   "word": "bend,",
+   "start": 38.224,
+   "end": 38.554
+  },
+  {
+   "word": "use",
+   "start": 38.583,
+   "end": 38.818
+  },
+  {
+   "word": "TPU.",
+   "start": 38.839,
+   "end": 39.121
+  },
+  {
+   "word": "PLA",
+   "start": 39.326,
+   "end": 39.557
+  },
+  {
+   "word": "and",
+   "start": 39.577,
+   "end": 39.807
+  },
+  {
+   "word": "PETG",
+   "start": 39.828,
+   "end": 40.104
+  },
+  {
+   "word": "don't",
+   "start": 40.128,
+   "end": 40.451
+  },
+  {
+   "word": "need",
+   "start": 40.479,
+   "end": 40.756
+  },
+  {
+   "word": "an",
+   "start": 40.78,
+   "end": 40.965
+  },
+  {
+   "word": "enclosure,",
+   "start": 40.981,
+   "end": 41.535
+  },
+  {
+   "word": "but",
+   "start": 41.583,
+   "end": 41.813
+  },
+  {
+   "word": "ventilation",
+   "start": 41.834,
+   "end": 42.433
+  },
+  {
+   "word": "still",
+   "start": 42.485,
+   "end": 42.808
+  },
+  {
+   "word": "matters.",
+   "start": 42.837,
+   "end": 43.298
+  },
+  {
+   "word": "For",
+   "start": 43.518,
+   "end": 43.783
+  },
+  {
+   "word": "ABS,",
+   "start": 43.806,
+   "end": 44.125
+  },
+  {
+   "word": "ASA",
+   "start": 44.153,
+   "end": 44.418
+  },
+  {
+   "word": "and",
+   "start": 44.441,
+   "end": 44.706
+  },
+  {
+   "word": "nylon,",
+   "start": 44.729,
+   "end": 45.154
+  },
+  {
+   "word": "check",
+   "start": 45.191,
+   "end": 45.562
+  },
+  {
+   "word": "your",
+   "start": 45.595,
+   "end": 45.913
+  },
+  {
+   "word": "printer's",
+   "start": 45.941,
+   "end": 46.525
+  },
+  {
+   "word": "requirements",
+   "start": 46.575,
+   "end": 47.318
+  },
+  {
+   "word": "and",
+   "start": 47.383,
+   "end": 47.648
+  },
+  {
+   "word": "your",
+   "start": 47.671,
+   "end": 47.99
+  },
+  {
+   "word": "ventilation",
+   "start": 48.018,
+   "end": 48.708
+  },
+  {
+   "word": "first.",
+   "start": 48.768,
+   "end": 49.192
+  },
+  {
+   "word": "The",
+   "start": 49.409,
+   "end": 49.592
+  },
+  {
+   "word": "full",
+   "start": 49.608,
+   "end": 49.827
+  },
+  {
+   "word": "video",
+   "start": 49.846,
+   "end": 50.102
+  },
+  {
+   "word": "has",
+   "start": 50.125,
+   "end": 50.307
+  },
+  {
+   "word": "the",
+   "start": 50.323,
+   "end": 50.506
+  },
+  {
+   "word": "cheat",
+   "start": 50.522,
+   "end": 50.778
+  },
+  {
+   "word": "sheet,",
+   "start": 50.8,
+   "end": 51.093
+  },
+  {
+   "word": "a",
+   "start": 51.118,
+   "end": 51.228
+  },
+  {
+   "word": "freezer",
+   "start": 51.238,
+   "end": 51.567
+  },
+  {
+   "word": "test",
+   "start": 51.595,
+   "end": 51.815
+  },
+  {
+   "word": "for",
+   "start": 51.834,
+   "end": 52.017
+  },
+  {
+   "word": "cold",
+   "start": 52.033,
+   "end": 52.252
+  },
+  {
+   "word": "weather,",
+   "start": 52.271,
+   "end": 52.637
+  },
+  {
+   "word": "and",
+   "start": 52.669,
+   "end": 52.852
+  },
+  {
+   "word": "the",
+   "start": 52.867,
+   "end": 53.05
+  },
+  {
+   "word": "two",
+   "start": 53.066,
+   "end": 53.249
+  },
+  {
+   "word": "spools",
+   "start": 53.265,
+   "end": 53.558
+  },
+  {
+   "word": "I'd",
+   "start": 53.583,
+   "end": 53.766
+  },
+  {
+   "word": "keep",
+   "start": 53.782,
+   "end": 54.001
+  },
+  {
+   "word": "on",
+   "start": 54.02,
+   "end": 54.167
+  },
+  {
+   "word": "the",
+   "start": 54.179,
+   "end": 54.362
+  },
+  {
+   "word": "shelf.",
+   "start": 54.378,
+   "end": 54.671
+  },
+  {
+   "word": "It's",
+   "start": 54.876,
+   "end": 55.083
+  },
+  {
+   "word": "on",
+   "start": 55.1,
+   "end": 55.238
+  },
+  {
+   "word": "my",
+   "start": 55.25,
+   "end": 55.388
+  },
+  {
+   "word": "channel.",
+   "start": 55.4,
+   "end": 55.744
+  },
+  {
+   "word": "Like,",
+   "start": 55.954,
+   "end": 56.248
+  },
+  {
+   "word": "share",
+   "start": 56.274,
+   "end": 56.568
+  },
+  {
+   "word": "and",
+   "start": 56.594,
+   "end": 56.804
+  },
+  {
+   "word": "subscribe",
+   "start": 56.822,
+   "end": 57.285
+  },
+  {
+   "word": "for",
+   "start": 57.325,
+   "end": 57.535
+  },
+  {
+   "word": "more.",
+   "start": 57.553,
+   "end": 57.847
+  }
+ ]
+}

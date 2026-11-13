@@ -1,0 +1,104 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.47,
+  "text": "Why does the top of your dome look like a contour map?"
+ },
+ {
+  "i": 1,
+  "start": 2.65,
+  "end": 6.766,
+  "text": "Those rings are stair steps, and one slicer setting makes them much smaller."
+ },
+ {
+  "i": 2,
+  "start": 6.946,
+  "end": 8.117,
+  "text": "Every layer is flat."
+ },
+ {
+  "i": 3,
+  "start": 8.297,
+  "end": 10.137,
+  "text": "On steep sides, the steps are tiny."
+ },
+ {
+  "i": 4,
+  "start": 10.317,
+  "end": 15.109,
+  "text": "But near the top, the surface is almost flat, so each layer leaves a wide ledge you can see."
+ },
+ {
+  "i": 5,
+  "start": 15.289,
+  "end": 20.67,
+  "text": "Dropping everything to thin layers makes the steps smaller, but it can take two to two and a half times as long."
+ },
+ {
+  "i": 6,
+  "start": 20.85,
+  "end": 22.779,
+  "text": "Adaptive layer height is the middle option."
+ },
+ {
+  "i": 7,
+  "start": 22.959,
+  "end": 27.342,
+  "text": "It uses thick layers on steep sides, and thin layers only where the surface gets shallow."
+ },
+ {
+  "i": 8,
+  "start": 27.522,
+  "end": 33.095,
+  "text": "In PrusaSlicer, Bambu Studio and OrcaSlicer, select your model and open the variable layer height tool."
+ },
+ {
+  "i": 9,
+  "start": 33.275,
+  "end": 36.296,
+  "text": "Press Adaptive, then press Smooth so the changes blend in."
+ },
+ {
+  "i": 10,
+  "start": 36.476,
+  "end": 39.294,
+  "text": "In Cura, turn on Use Adaptive Layers."
+ },
+ {
+  "i": 11,
+  "start": 39.474,
+  "end": 41.739,
+  "text": "Then check the preview colored by layer height."
+ },
+ {
+  "i": 12,
+  "start": 41.919,
+  "end": 45.128,
+  "text": "It won't do much on boxes, brackets or anything with straight walls."
+ },
+ {
+  "i": 13,
+  "start": 45.308,
+  "end": 48.43,
+  "text": "It's made for curves, like a dome, a helmet or a figure's head."
+ },
+ {
+  "i": 14,
+  "start": 48.61,
+  "end": 53.0,
+  "text": "The full video covers the settings, a catch with tree supports, and a quick test print."
+ },
+ {
+  "i": 15,
+  "start": 53.18,
+  "end": 54.07,
+  "text": "It's on my channel."
+ },
+ {
+  "i": 16,
+  "start": 54.25,
+  "end": 56.358,
+  "text": "Like, share and subscribe for more."
+ }
+]

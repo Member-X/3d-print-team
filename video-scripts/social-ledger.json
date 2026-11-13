@@ -1,0 +1,175 @@
+{
+ "3d-printed-food": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:58:16"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:18"
+  }
+ },
+ "7-filaments-one-printer": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:58:36"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  },
+  "youtube": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "7-print-fails": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:58:58"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:18"
+  }
+ },
+ "adaptive-layer-height": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:59:20"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T17:57:15"
+  }
+ },
+ "alcohol-plate-cleaning": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:59:37"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "bed-surfaces": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:59:54"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "food-safe-filaments": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T18:00:14"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "nozzle-sizes": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T18:00:40"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "tpu-plate-safety": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T11:31:10"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "tree-vs-normal-supports": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T18:01:03"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "veterans-day-vs-memorial-day": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T17:19:27"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T21:04:39"
+  }
+ },
+ "walls-vs-infill": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T18:01:32"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "waterless-washer": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-11T18:01:59"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-11T11:15:19"
+  }
+ },
+ "which-filament-by-job": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-12T17:51:15"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-12T18:41:55"
+  }
+ }
+}

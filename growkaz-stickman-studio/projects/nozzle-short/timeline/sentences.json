@@ -1,0 +1,62 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.784,
+  "text": "Your 3D printer's nozzle might be the easiest upgrade you've never tried."
+ },
+ {
+  "i": 1,
+  "start": 4.414,
+  "end": 6.203,
+  "text": "Most printers ship with a point four."
+ },
+ {
+  "i": 2,
+  "start": 6.383,
+  "end": 11.521,
+  "text": "Go up to a point six, and each line carries about twice as much filament, so big prints finish sooner."
+ },
+ {
+  "i": 3,
+  "start": 11.701,
+  "end": 16.93,
+  "text": "With the same wall count, parts often come out stronger too, just because there's more filament in the walls."
+ },
+ {
+  "i": 4,
+  "start": 17.56,
+  "end": 18.729,
+  "text": "The tradeoff is weight."
+ },
+ {
+  "i": 5,
+  "start": 18.909,
+  "end": 24.344,
+  "text": "On one print I sliced, the point six used forty-seven percent more filament to save about an hour and a half."
+ },
+ {
+  "i": 6,
+  "start": 24.974,
+  "end": 30.359,
+  "text": "Go down to a point two, and you get tiny text and sharp miniatures, but prints can take several times longer."
+ },
+ {
+  "i": 7,
+  "start": 30.989,
+  "end": 33.074,
+  "text": "Running carbon fiber or glow filament?"
+ },
+ {
+  "i": 8,
+  "start": 33.254,
+  "end": 35.382,
+  "text": "Use hardened steel, and never a point two."
+ },
+ {
+  "i": 9,
+  "start": 35.562,
+  "end": 37.232,
+  "text": "The full breakdown is on my channel."
+ }
+]

@@ -1,0 +1,60 @@
+A concave edges found: 2
+A foot edges found: 1
+A top outline edges found: 7
+A top outline fillet OK
+A done: bodies=1 vol=3955.90 mm3 label=R84.0 H4.5
+B concave edges found: 2
+B foot edges found: 1
+B top outline edges found: 7
+B top outline fillet OK
+B done: bodies=2 vol=4122.44 mm3 label=R85.5 H4.5
+C concave edges found: 2
+C foot edges found: 1
+C top outline edges found: 7
+C top outline fillet OK
+C done: bodies=3 vol=4298.02 mm3 label=R87.0 H4.5
+D concave edges found: 2
+D foot edges found: 1
+D top outline edges found: 7
+D top outline fillet OK
+D done: bodies=4 vol=4470.79 mm3 label=R88.5 H4.5
+E concave edges found: 2
+E foot edges found: 1
+E top outline edges found: 7
+E top outline fillet OK
+E done: bodies=5 vol=4649.17 mm3 label=R90.0 H4.5
+F concave edges found: 2
+F foot edges found: 1
+F top outline edges found: 7
+F top outline fillet OK
+F done: bodies=6 vol=3994.39 mm3 label=R85.5 H3.0
+G concave edges found: 2
+G foot edges found: 1
+G top outline edges found: 7
+G top outline fillet OK
+G done: bodies=7 vol=4079.46 mm3 label=R85.5 H4.0
+H concave edges found: 2
+H foot edges found: 1
+H top outline edges found: 7
+H top outline fillet OK
+H done: bodies=8 vol=4168.85 mm3 label=R85.5 H5.0
+I concave edges found: 2
+I foot edges found: 1
+I top outline edges found: 7
+I top outline fillet OK
+I done: bodies=9 vol=4263.14 mm3 label=R85.5 H6.0
+HoleStrip holes cut: 32, bodies=10
+HoleStrip done: vol=2439.83 mm3
+print-pose bbox mm: x -110.12..110.12 y -88.61..88.61 z -0.03..9.02
+body A vol 3955.9 mm3 faces 43
+body B vol 4122.5 mm3 faces 66
+body C vol 4298.1 mm3 faces 49
+body D vol 4470.8 mm3 faces 54
+body E vol 4649.2 mm3 faces 43
+body F vol 3994.4 mm3 faces 41
+body G vol 4079.5 mm3 faces 55
+body H vol 4168.9 mm3 faces 43
+body I vol 4263.2 mm3 faces 35
+body HoleStrip vol 2439.8 mm3 faces 225
+bodies 10
+exported

@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #FFF6EA; }
+  #stage { position: absolute; inset: 0; }
+  #lot { position: absolute; inset: 0; }
+  .t { position: absolute; font-family: 'Segoe UI', 'Segoe UI Variable Display', sans-serif; font-weight: 800; color: #22304F;
+       white-space: nowrap; transform-origin: center; opacity: 0; }
+  .pill { background: #FFD25A; border-radius: 40px; padding: 10px 34px; font-size: 54px; box-shadow: 0 6px 0 #E0A92E; }
+  .pill::before { content: ''; position: absolute; left: -26px; top: 50%; margin-top: -18px; border: 18px solid transparent; border-right: 26px solid #FFD25A; border-left: 0; }
+  .tick { font-size: 34px; font-weight: 700; color: #5A6785; }
+</style></head>
+<body><div id="stage">
+  <div id="lot"></div>
+  <div class="t" id="title" style="left:0;width:1380px;text-align:right;top:62px;font-size:84px" data-in="0" data-a="down">The weak spot: <span style="color:#FF8A3D">HEAT</span></div>
+  <div class="t" id="pla" style="left:1050px;top:250px;font-size:120px;color:#FF6B5B;transform-origin:left" data-in="60" data-out="258" data-a="pop">PLA</div>
+  <div class="t pill" id="p140" style="left:560px" data-y="140" data-in="150" data-out="258" data-a="right">140°F / 60°C</div>
+  <div class="t" id="soft" style="left:580px;font-size:40px;font-weight:600" data-y="140" data-dy="74" data-in="172" data-out="258" data-a="fade">starts to go soft</div>
+  <div class="t" id="petg" style="left:1050px;top:250px;font-size:120px;color:#4D9DFF" data-in="262" data-a="pop">PETG</div>
+  <div class="t" id="cousin" style="left:1050px;top:420px;font-size:46px;font-weight:600;line-height:1.25" data-in="292" data-out="351" data-a="fade">a cousin of the plastic<br>in water bottles</div>
+  <div class="t pill" id="p175" style="left:560px;background:#BFE0FF;box-shadow:0 6px 0 #7FB6EE" data-y="175" data-in="420" data-a="right">175°F / 80°C</div>
+  <div class="t" id="ghost" style="left:620px;font-size:34px;color:#FF6B5B" data-y="140" data-in="422" data-a="fade">PLA</div>
+  <div class="t" id="food" style="left:860px;top:868px;font-size:52px;color:#1F8F55" data-in="500" data-a="right">Some brands: made for food contact</div>
+</div>
+<script src="vendor/lottie.min.js"></script>
+<script src="anim.js"></script>
+<script>
+  const anim = lottie.loadAnimation({ container: document.getElementById('lot'), renderer: 'svg', loop: false, autoplay: false, animationData: window.ANIM });
+  // tick labels
+  for (const f of [100, 140, 180, 212]) {
+    const d = document.createElement('div'); d.className = 't tick'; d.textContent = f + '°';
+    d.style.left = '250px'; d.dataset.y = f; d.dataset.in = 55 + (212 - f) / 8; d.dataset.a = 'fade'; d.style.textAlign = 'right'; d.style.width = '80px';
+    document.getElementById('stage').appendChild(d);
+  }
+  const els = [...document.querySelectorAll('.t')];
+  for (const e of els) if (e.dataset.y) { e.style.top = (window.TY[e.dataset.y] - e.offsetHeight / 2 + (+e.dataset.dy || 0)) + 'px'; }
+  const clamp = (x) => Math.max(0, Math.min(1, x));
+  const back = (x) => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+  window.setFrame = (f) => {
+    anim.goToAndStop(f, true);
+    for (const e of els) {
+      const pi = clamp((f - +e.dataset.in) / 10), po = e.dataset.out ? clamp((f - +e.dataset.out) / 7) : 0;
+      const v = pi * (1 - po), a = e.dataset.a; let tf = '';
+      if (a === 'pop') tf = `scale(${Math.max(0, back(pi)) * (1 - po)})`;
+      if (a === 'down') tf = `translateY(${(1 - back(pi)) * -60}px)`;
+      if (a === 'right') tf = `translateX(${(1 - back(pi)) * 80}px)`;
+      e.style.opacity = v; e.style.transform = tf;
+    }
+  };
+  window.READY = true;
+</script></body></html>

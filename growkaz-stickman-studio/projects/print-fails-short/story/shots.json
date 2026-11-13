@@ -1,0 +1,505 @@
+{
+ "title": "7 Print Fails in 50 Seconds",
+ "duration": 50.6,
+ "shots": [
+  {
+   "id": "k01",
+   "start": 0,
+   "end": 2.379,
+   "line": "Every failed print leaves clues about what went wrong.",
+   "scene": "Hook: spaghetti nest on the printer, magnifier, WHY DID IT FAIL?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k02",
+   "start": 2.379,
+   "end": 5.342,
+   "line": "Here are seven of them and what each one means, fast.",
+   "scene": "Seven fail icons pop into a grid: 7 FAILS, FAST",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k03",
+   "start": 5.342,
+   "end": 7.935,
+   "line": "Faint ripples right after a sharp corner are ghosting.",
+   "scene": "#7 GHOSTING: ripple wall",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k04",
+   "start": 7.935,
+   "end": 12.073,
+   "line": "The printer is shaking, so slow down the outer walls and tighten your belts.",
+   "scene": "Printer shakes; belt tightens",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "buzz",
+     "gain": -20,
+     "dur": 1
+    },
+    {
+     "at": 2.6,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 2.9,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k05",
+   "start": 12.073,
+   "end": 14.738,
+   "line": "When the bottom edge bulges out, that's elephant foot.",
+   "scene": "#6 ELEPHANT FOOT: base flares, elephant foot stomps",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "kick",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k06",
+   "start": 14.738,
+   "end": 17.925,
+   "line": "Raise your Z offset a tiny bit for the first layer.",
+   "scene": "Nozzle lifts: Z OFFSET",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 2,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k07",
+   "start": 17.925,
+   "end": 19.9,
+   "line": "Thin hairs between parts are stringing.",
+   "scene": "#5 STRINGING: cobweb towers",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k08",
+   "start": 19.9,
+   "end": 23.906,
+   "line": "Lower the nozzle temperature a little, and dry your filament if it's wet.",
+   "scene": "Thermometer drops, spool into a dryer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -18
+    },
+    {
+     "at": 3,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k09",
+   "start": 23.906,
+   "end": 26.041,
+   "line": "Thin, gappy walls mean under-extrusion.",
+   "scene": "#4 UNDER-EXTRUSION: gappy tower",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k10",
+   "start": 26.041,
+   "end": 29.214,
+   "line": "Check for a tangled spool or a partly clogged nozzle.",
+   "scene": "Tangled spool, then a clogged nozzle",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "glitch",
+     "gain": -18
+    },
+    {
+     "at": 2,
+     "name": "hit",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k11",
+   "start": 29.214,
+   "end": 32.171,
+   "line": "If the print suddenly steps sideways, that's layer shift.",
+   "scene": "#3 LAYER SHIFT: tower jogs sideways",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k12",
+   "start": 32.171,
+   "end": 35.277,
+   "line": "A motor skipped, so check your belts and slow down.",
+   "scene": "Motor SKIP!, then a belt pluck",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "glitch",
+     "gain": -14
+    },
+    {
+     "at": 1.8,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k13",
+   "start": 35.277,
+   "end": 37.353,
+   "line": "Corners peeling off the bed is warping.",
+   "scene": "#2 WARPING: corners curl",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k14",
+   "start": 37.353,
+   "end": 40.014,
+   "line": "Wash the bed with dish soap and add a brim.",
+   "scene": "Sponge washes the bed, brim ring",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 1.9,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k15",
+   "start": 40.014,
+   "end": 41.989,
+   "line": "And the big bird's nest is spaghetti.",
+   "scene": "#1 SPAGHETTI: the nest",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k16",
+   "start": 41.989,
+   "end": 45.169,
+   "line": "The part came loose, so always watch the first layer.",
+   "scene": "Part tips over; stopwatch on the first layer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "clock",
+     "gain": -20,
+     "dur": 1.5
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k17",
+   "start": 45.169,
+   "end": 48.009,
+   "line": "Most of these come back to a clean bed and dry filament.",
+   "scene": "Fails drop into BED & FIRST LAYER and WET FILAMENT",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1.7,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "k18",
+   "start": 48.009,
+   "end": 50.6,
+   "line": "The full breakdown is on my channel.",
+   "scene": "End: FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 45.169,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 45.169,
+   "end": 50.6,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

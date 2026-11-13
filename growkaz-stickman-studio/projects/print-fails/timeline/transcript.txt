@@ -1,0 +1,143 @@
+[00:00.00 -> 00:01.48] You start a print before bed.
+[00:01.66 -> 00:03.07] In the morning, there's no part.
+[00:03.25 -> 00:07.58] There's a big tangle of plastic on the bed, and the nozzle is still drawing loops in the air.
+[00:07.76 -> 00:11.24] Almost everyone who owns a printer has woken up to this at least once.
+[00:11.42 -> 00:13.58] The good news is that a failed print isn't random.
+[00:13.76 -> 00:17.57] Every one leaves clues, and once you can read them, you'll know exactly what to change.
+[00:18.20 -> 00:20.87] We're counting down seven of the most common print fails.
+[00:21.05 -> 00:25.38] For each one, you'll see what it looks like, what's going on inside the printer, and how to fix it.
+[00:25.55 -> 00:27.58] Some fixes are one setting in the slicer.
+[00:27.76 -> 00:29.05] Some are a two-minute clean.
+[00:29.23 -> 00:31.42] Seven fails sounds like a lot to remember.
+[00:31.60 -> 00:37.02] By the end, though, you'll see that most of them come back to just two causes, and two simple habits that prevent them.
+[00:37.65 -> 00:40.22] Number seven is ghosting, sometimes called ringing.
+[00:40.40 -> 00:46.62] Look closely at a flat wall right after a sharp corner or a raised letter, and you'll see faint ripples, like an echo of the shape.
+[00:46.80 -> 00:48.82] A lot of people blame the filament for this.
+[00:49.00 -> 00:50.55] It's really the printer shaking.
+[00:50.73 -> 00:57.17] Every time the print head changes direction fast, the frame wobbles for a moment, and the nozzle draws that wobble right into the wall.
+[00:57.35 -> 00:59.01] So the fixes are all about the machine.
+[00:59.19 -> 01:04.99] Slow down the outer walls, or lower the acceleration in your slicer, which is how hard the head speeds up and stops.
+[01:05.17 -> 01:06.68] Tighten loose belts and screws.
+[01:06.86 -> 01:09.94] Put the printer on a heavy, solid table instead of a wobbly one.
+[01:10.12 -> 01:13.02] Many newer printers also have a vibration check built in.
+[01:13.20 -> 01:19.04] They shake themselves on purpose, measure how the frame responds, and then adjust their moves to cancel most of the ripple.
+[01:19.22 -> 01:21.88] If yours has it, run it again after you move the printer.
+[01:22.06 -> 01:23.85] Ghosting is mostly a looks problem.
+[01:24.03 -> 01:26.47] The next one can stop your parts from fitting together.
+[01:27.10 -> 01:28.65] Number six is elephant foot.
+[01:28.83 -> 01:34.34] The bottom few layers bulge out wider than the rest of the part, like it's standing in a little puddle of plastic.
+[01:34.52 -> 01:37.55] Say you print a box and a lid that are supposed to snap together.
+[01:37.73 -> 01:43.30] Everything measures right, except the bottom edge is a fraction of a millimeter too wide, and the lid won't go on.
+[01:43.47 -> 01:44.88] Two things usually cause it.
+[01:45.06 -> 01:54.66] Either the nozzle sits too close to the bed on the first layer, so that layer gets squished and spreads out, or the bed is hot enough to keep the bottom layers soft while the rest of the print presses down on them.
+[01:54.84 -> 01:57.73] To fix it, raise the nozzle a tiny bit for the first layer.
+[01:57.92 -> 01:59.89] That setting is usually called Z offset.
+[02:00.07 -> 02:02.47] You can also drop the bed temperature a few degrees.
+[02:02.65 -> 02:08.34] Most slicers have an elephant foot setting too, which shrinks the very bottom layer slightly to make up for the bulge.
+[02:08.52 -> 02:12.58] And if you design your own parts, a small bevel on the bottom edge hides it completely.
+[02:13.21 -> 02:14.47] Number five is stringing.
+[02:14.66 -> 02:18.97] Thin hairs stretch between the separate parts of your print, like a spider moved in overnight.
+[02:19.15 -> 02:23.49] It happens during travel moves, when the nozzle hops across an open gap without printing.
+[02:23.67 -> 02:28.02] Melted plastic keeps oozing out of the tip, and the nozzle drags it along into a string.
+[02:28.20 -> 02:29.82] PETG is famous for this.
+[02:30.00 -> 02:31.14] Start with temperature.
+[02:31.32 -> 02:33.55] Hotter plastic is runnier, so it oozes more.
+[02:33.73 -> 02:37.91] Try lowering the nozzle about ten degrees Fahrenheit, that's around five Celsius.
+[02:38.09 -> 02:39.99] Better yet, print a temperature tower.
+[02:40.17 -> 02:45.90] It's a small test tower that steps the temperature down every few layers, so you can see which level comes out cleanest.
+[02:46.08 -> 02:47.35] Then look at retraction.
+[02:47.53 -> 02:52.29] That's when the printer pulls the filament back a little before a travel move, so less plastic leaks out.
+[02:52.47 -> 02:54.45] A bit more distance or speed often helps.
+[02:54.63 -> 03:00.54] If stringing suddenly got worse on a spool that used to print fine, the filament has probably soaked up water from the air.
+[03:00.72 -> 03:02.69] You might even hear little pops at the nozzle.
+[03:02.87 -> 03:04.04] That's the water boiling.
+[03:04.22 -> 03:05.93] Drying the spool usually fixes it.
+[03:06.11 -> 03:11.97] For PLA, that's around a hundred and twenty Fahrenheit, about fifty Celsius, for a few hours in a filament dryer.
+[03:12.15 -> 03:16.31] For strings that are already there, a quick pass with a heat gun shrinks most of them away.
+[03:16.94 -> 03:18.49] Number four is under-extrusion.
+[03:18.67 -> 03:20.43] Picture a print that starts out great.
+[03:20.61 -> 03:26.66] Then, about halfway up, the walls start looking thin and see-through, there are gaps between the lines, and the top layer has holes in it.
+[03:26.84 -> 03:31.07] The printer thinks it's pushing out the right amount of plastic, and less is actually coming out.
+[03:31.25 -> 03:32.61] Start with the simple stuff.
+[03:32.79 -> 03:33.93] Go look at the spool.
+[03:34.11 -> 03:38.23] If the filament is tangled or snagging on its way in, the extruder can't pull it through.
+[03:38.41 -> 03:40.80] That alone explains a lot of halfway-up failures.
+[03:40.98 -> 03:41.94] Next, listen.
+[03:42.12 -> 03:48.23] A clicking sound from the extruder means its gear is slipping on the filament, usually because something further down is blocked.
+[03:48.41 -> 03:49.96] That points to a partial clog.
+[03:50.13 -> 03:51.76] A cold pull clears most of them.
+[03:51.94 -> 03:57.48] You heat the nozzle, push filament in, let it cool partway, then pull it out, and the gunk comes out stuck to the tip.
+[03:57.66 -> 04:00.76] If that doesn't work, nozzles are cheap, so just swap in a new one.
+[04:00.94 -> 04:02.08] And watch your speed.
+[04:02.26 -> 04:05.03] The hot end can only melt so much plastic per second.
+[04:05.21 -> 04:08.65] Print faster than that and it falls behind, even with a perfect nozzle.
+[04:08.83 -> 04:11.00] Wet filament can cause under-extrusion too.
+[04:11.19 -> 04:13.62] Keep that in mind, because it comes back at the end.
+[04:14.25 -> 04:15.35] That's four down.
+[04:15.53 -> 04:20.90] The last three are the ones that can wreck a whole print, and number one is the one almost everybody has run into.
+[04:21.53 -> 04:23.02] Number three is layer shift.
+[04:23.20 -> 04:27.49] Partway up, the whole print suddenly steps sideways, like a stack of books somebody bumped.
+[04:27.67 -> 04:31.08] Everything below the shift looks fine, and everything above it looks fine.
+[04:31.26 -> 04:32.74] It's just in the wrong place.
+[04:32.92 -> 04:34.19] One of the motors skipped.
+[04:34.37 -> 04:39.54] Most printers know where the nozzle is by counting motor steps, and they can't tell when a step gets lost.
+[04:39.72 -> 04:42.80] So the printer keeps going, totally confident, in the wrong spot.
+[04:42.98 -> 04:44.48] There are a few usual reasons.
+[04:44.65 -> 04:46.26] A belt has gotten loose and slips.
+[04:46.44 -> 04:48.78] A tiny screw on a motor pulley has worked loose.
+[04:48.96 -> 04:51.24] You're printing faster than the motors can handle.
+[04:51.42 -> 04:55.14] Or the nozzle crashed into something, often a corner of the part that curled up.
+[04:55.32 -> 04:59.41] To check, turn the printer off and slowly push the print head by hand in each direction.
+[04:59.59 -> 05:01.66] It should glide smoothly with no tight spots.
+[05:01.84 -> 05:03.72] Then pluck each belt like a guitar string.
+[05:03.90 -> 05:06.36] It should feel firm and give a little twang, not flop.
+[05:06.54 -> 05:10.41] Tighten what's loose, bring the speed down a notch, and keep an eye out for curled corners.
+[05:10.59 -> 05:12.84] Those curled corners are where number two starts.
+[05:13.47 -> 05:14.71] Number two is warping.
+[05:14.89 -> 05:20.43] The corners of your part lift off the bed while it's still printing, and the bottom ends up curved like a potato chip.
+[05:20.61 -> 05:22.08] Plastic shrinks as it cools.
+[05:22.26 -> 05:26.33] Each new layer cools and pulls inward, and that pull adds up across the whole part.
+[05:26.51 -> 05:31.17] Big flat parts get it worst, and the corners give first because that's where the pull is strongest.
+[05:31.35 -> 05:32.67] Material matters a lot.
+[05:32.85 -> 05:37.10] PLA shrinks fairly little, so it mostly warps on big parts or a dirty bed.
+[05:37.28 -> 05:40.72] ABS and ASA shrink a lot more, and they're the classic warpers.
+[05:40.90 -> 05:42.42] Nylon is right up there with them.
+[05:42.60 -> 05:43.83] Start with a clean bed.
+[05:44.01 -> 05:50.80] The oil from your fingers is enough to make plastic let go, so wash the plate with dish soap and water now and then, and try not to touch it.
+[05:50.98 -> 05:53.68] Make sure the bed is at the right temperature for your plastic.
+[05:53.86 -> 05:58.40] For PLA, that's usually around a hundred and forty Fahrenheit, about sixty Celsius.
+[05:58.58 -> 05:59.54] Then add a brim.
+[05:59.72 -> 06:06.14] It's a thin ring of plastic printed around the bottom of the part that gives the corners more to hold on to, and it peels off afterward.
+[06:06.32 -> 06:07.70] Watch out for drafts, too.
+[06:07.88 -> 06:11.97] An air conditioner or a fan blowing across the printer can be enough to start a curl.
+[06:12.15 -> 06:17.60] For ABS and ASA, an enclosure keeps the air around the print warm, so it cools slowly and evenly.
+[06:18.23 -> 06:20.50] And number one is the bird's nest from the start.
+[06:20.68 -> 06:25.45] Spaghetti happens when the part comes loose from the bed or tips over, and the printer has no idea.
+[06:25.63 -> 06:30.83] It just keeps going, laying plastic onto thin air, layer after layer, until it's a big tangled mess.
+[06:31.01 -> 06:35.33] Sometimes the mess even wraps around the hot end, and that's a much bigger cleanup job.
+[06:35.51 -> 06:37.22] Most of the time it starts with grip.
+[06:37.40 -> 06:42.07] The first layer didn't stick well, the part warped a little, and the nozzle eventually knocked it loose.
+[06:42.25 -> 06:46.84] Tall, skinny parts are at extra risk, because they have a small footprint and a lot of leverage.
+[06:47.02 -> 06:48.37] A brim helps those a lot.
+[06:48.55 -> 06:51.52] The other common cause is an overhang that needed supports.
+[06:51.70 -> 06:58.54] If part of your model sticks out over empty air at a steep angle, the printer has nothing to build on, and that section turns into noodles.
+[06:58.72 -> 07:03.28] A good rule of thumb is that anything leaning out more than about forty-five degrees needs support.
+[07:03.46 -> 07:05.25] Watch the first layer of every print.
+[07:05.43 -> 07:08.75] It only takes a minute, and it catches most spaghetti before it starts.
+[07:08.93 -> 07:13.42] Some printers now have a camera that watches the print for you and pauses when it spots a mess.
+[07:13.60 -> 07:14.98] If yours has that, turn it on.
+[07:15.16 -> 07:16.59] It saves a lot of filament.
+[07:17.22 -> 07:18.79] Back to the question from the start.
+[07:18.97 -> 07:20.91] Line all seven up and the pattern shows.
+[07:21.09 -> 07:24.92] Spaghetti, warping and elephant foot all start at the bed and the first layer.
+[07:25.10 -> 07:29.58] Layer shift often starts with a corner that curled up from warping, so that's the bed again.
+[07:29.76 -> 07:33.12] Stringing and under-extrusion both get a lot worse with wet filament.
+[07:33.30 -> 07:36.90] That leaves ghosting as the odd one out, since that's just the printer shaking.
+[07:37.08 -> 07:39.94] So the two habits that prevent most of these are kind of boring.
+[07:40.12 -> 07:42.50] Keep your bed clean and your first layer dialed in.
+[07:42.68 -> 07:46.81] And keep your filament dry, in a sealed box with a bag of desiccant, or in a dryer.
+[07:47.44 -> 07:50.40] Next time a print fails, don't throw it in the trash right away.
+[07:50.58 -> 07:51.84] Pick it up and look at it.
+[07:52.02 -> 07:54.33] It's probably telling you exactly what to change.
+[07:54.51 -> 07:56.23] Which of these seven gets you the most?
+[07:56.40 -> 07:59.92] Let me know in the comments, and subscribe if you want more fixes like these.

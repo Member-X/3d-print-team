@@ -1,0 +1,775 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.217
+  },
+  {
+   "word": "washing",
+   "start": 0.236,
+   "end": 0.561
+  },
+  {
+   "word": "machine",
+   "start": 0.589,
+   "end": 0.915
+  },
+  {
+   "word": "cleans",
+   "start": 0.943,
+   "end": 1.232
+  },
+  {
+   "word": "clothes",
+   "start": 1.257,
+   "end": 1.582
+  },
+  {
+   "word": "without",
+   "start": 1.611,
+   "end": 1.936
+  },
+  {
+   "word": "any",
+   "start": 1.964,
+   "end": 2.145
+  },
+  {
+   "word": "water.",
+   "start": 2.161,
+   "end": 2.45
+  },
+  {
+   "word": "It",
+   "start": 2.655,
+   "end": 2.831
+  },
+  {
+   "word": "uses",
+   "start": 2.846,
+   "end": 3.109
+  },
+  {
+   "word": "carbon",
+   "start": 3.132,
+   "end": 3.484
+  },
+  {
+   "word": "dioxide,",
+   "start": 3.514,
+   "end": 3.953
+  },
+  {
+   "word": "the",
+   "start": 3.991,
+   "end": 4.211
+  },
+  {
+   "word": "same",
+   "start": 4.23,
+   "end": 4.494
+  },
+  {
+   "word": "gas",
+   "start": 4.516,
+   "end": 4.736
+  },
+  {
+   "word": "that",
+   "start": 4.755,
+   "end": 5.019
+  },
+  {
+   "word": "makes",
+   "start": 5.041,
+   "end": 5.349
+  },
+  {
+   "word": "soda",
+   "start": 5.376,
+   "end": 5.639
+  },
+  {
+   "word": "fizz.",
+   "start": 5.662,
+   "end": 5.969
+  },
+  {
+   "word": "Squeeze",
+   "start": 6.626,
+   "end": 6.964
+  },
+  {
+   "word": "that",
+   "start": 6.993,
+   "end": 7.218
+  },
+  {
+   "word": "gas",
+   "start": 7.238,
+   "end": 7.425
+  },
+  {
+   "word": "to",
+   "start": 7.441,
+   "end": 7.592
+  },
+  {
+   "word": "about",
+   "start": 7.605,
+   "end": 7.867
+  },
+  {
+   "word": "nine",
+   "start": 7.89,
+   "end": 8.115
+  },
+  {
+   "word": "hundred",
+   "start": 8.135,
+   "end": 8.472
+  },
+  {
+   "word": "and",
+   "start": 8.502,
+   "end": 8.689
+  },
+  {
+   "word": "fifty",
+   "start": 8.705,
+   "end": 8.968
+  },
+  {
+   "word": "pounds",
+   "start": 8.991,
+   "end": 9.291
+  },
+  {
+   "word": "per",
+   "start": 9.317,
+   "end": 9.505
+  },
+  {
+   "word": "square",
+   "start": 9.521,
+   "end": 9.821
+  },
+  {
+   "word": "inch",
+   "start": 9.847,
+   "end": 10.072
+  },
+  {
+   "word": "and",
+   "start": 10.092,
+   "end": 10.279
+  },
+  {
+   "word": "it",
+   "start": 10.296,
+   "end": 10.446
+  },
+  {
+   "word": "turns",
+   "start": 10.459,
+   "end": 10.721
+  },
+  {
+   "word": "into",
+   "start": 10.744,
+   "end": 10.969
+  },
+  {
+   "word": "a",
+   "start": 10.989,
+   "end": 11.101
+  },
+  {
+   "word": "liquid.",
+   "start": 11.111,
+   "end": 11.449
+  },
+  {
+   "word": "That's",
+   "start": 11.658,
+   "end": 11.943
+  },
+  {
+   "word": "about",
+   "start": 11.968,
+   "end": 12.217
+  },
+  {
+   "word": "twenty-seven",
+   "start": 12.239,
+   "end": 12.738
+  },
+  {
+   "word": "times",
+   "start": 12.782,
+   "end": 13.031
+  },
+  {
+   "word": "the",
+   "start": 13.053,
+   "end": 13.231
+  },
+  {
+   "word": "pressure",
+   "start": 13.246,
+   "end": 13.603
+  },
+  {
+   "word": "in",
+   "start": 13.634,
+   "end": 13.776
+  },
+  {
+   "word": "a",
+   "start": 13.789,
+   "end": 13.896
+  },
+  {
+   "word": "car",
+   "start": 13.905,
+   "end": 14.083
+  },
+  {
+   "word": "tire.",
+   "start": 14.099,
+   "end": 14.348
+  },
+  {
+   "word": "The",
+   "start": 14.55,
+   "end": 14.747
+  },
+  {
+   "word": "liquid",
+   "start": 14.765,
+   "end": 15.08
+  },
+  {
+   "word": "washes",
+   "start": 15.108,
+   "end": 15.424
+  },
+  {
+   "word": "the",
+   "start": 15.451,
+   "end": 15.649
+  },
+  {
+   "word": "clothes.",
+   "start": 15.666,
+   "end": 16.061
+  },
+  {
+   "word": "Then",
+   "start": 16.275,
+   "end": 16.491
+  },
+  {
+   "word": "the",
+   "start": 16.51,
+   "end": 16.69
+  },
+  {
+   "word": "pressure",
+   "start": 16.705,
+   "end": 17.065
+  },
+  {
+   "word": "drops,",
+   "start": 17.096,
+   "end": 17.384
+  },
+  {
+   "word": "it",
+   "start": 17.409,
+   "end": 17.553
+  },
+  {
+   "word": "turns",
+   "start": 17.566,
+   "end": 17.818
+  },
+  {
+   "word": "back",
+   "start": 17.84,
+   "end": 18.056
+  },
+  {
+   "word": "into",
+   "start": 18.074,
+   "end": 18.29
+  },
+  {
+   "word": "gas,",
+   "start": 18.309,
+   "end": 18.525
+  },
+  {
+   "word": "and",
+   "start": 18.544,
+   "end": 18.724
+  },
+  {
+   "word": "the",
+   "start": 18.739,
+   "end": 18.919
+  },
+  {
+   "word": "clothes",
+   "start": 18.935,
+   "end": 19.259
+  },
+  {
+   "word": "come",
+   "start": 19.287,
+   "end": 19.503
+  },
+  {
+   "word": "out",
+   "start": 19.522,
+   "end": 19.702
+  },
+  {
+   "word": "dry.",
+   "start": 19.717,
+   "end": 19.933
+  },
+  {
+   "word": "The",
+   "start": 20.582,
+   "end": 20.933
+  },
+  {
+   "word": "U.S.",
+   "start": 20.963,
+   "end": 21.384
+  },
+  {
+   "word": "Navy",
+   "start": 21.601,
+   "end": 21.88
+  },
+  {
+   "word": "has",
+   "start": 21.904,
+   "end": 22.137
+  },
+  {
+   "word": "tested",
+   "start": 22.157,
+   "end": 22.529
+  },
+  {
+   "word": "it.",
+   "start": 22.561,
+   "end": 22.794
+  },
+  {
+   "word": "Smoky",
+   "start": 22.994,
+   "end": 23.27
+  },
+  {
+   "word": "firefighter",
+   "start": 23.294,
+   "end": 23.807
+  },
+  {
+   "word": "gear",
+   "start": 23.851,
+   "end": 24.088
+  },
+  {
+   "word": "gets",
+   "start": 24.109,
+   "end": 24.345
+  },
+  {
+   "word": "cleaned",
+   "start": 24.366,
+   "end": 24.721
+  },
+  {
+   "word": "this",
+   "start": 24.752,
+   "end": 24.988
+  },
+  {
+   "word": "way,",
+   "start": 25.009,
+   "end": 25.246
+  },
+  {
+   "word": "and",
+   "start": 25.266,
+   "end": 25.463
+  },
+  {
+   "word": "so",
+   "start": 25.48,
+   "end": 25.638
+  },
+  {
+   "word": "do",
+   "start": 25.652,
+   "end": 25.81
+  },
+  {
+   "word": "used",
+   "start": 25.823,
+   "end": 26.06
+  },
+  {
+   "word": "outdoor",
+   "start": 26.081,
+   "end": 26.436
+  },
+  {
+   "word": "jackets",
+   "start": 26.467,
+   "end": 26.821
+  },
+  {
+   "word": "before",
+   "start": 26.852,
+   "end": 27.168
+  },
+  {
+   "word": "they're",
+   "start": 27.195,
+   "end": 27.55
+  },
+  {
+   "word": "resold.",
+   "start": 27.581,
+   "end": 27.936
+  },
+  {
+   "word": "Sanyo",
+   "start": 28.597,
+   "end": 28.853
+  },
+  {
+   "word": "once",
+   "start": 28.875,
+   "end": 29.095
+  },
+  {
+   "word": "sold",
+   "start": 29.114,
+   "end": 29.334
+  },
+  {
+   "word": "a",
+   "start": 29.353,
+   "end": 29.463
+  },
+  {
+   "word": "home",
+   "start": 29.472,
+   "end": 29.692
+  },
+  {
+   "word": "washer",
+   "start": 29.711,
+   "end": 30.004
+  },
+  {
+   "word": "that",
+   "start": 30.029,
+   "end": 30.249
+  },
+  {
+   "word": "freshened",
+   "start": 30.268,
+   "end": 30.67
+  },
+  {
+   "word": "clothes",
+   "start": 30.705,
+   "end": 31.035
+  },
+  {
+   "word": "with",
+   "start": 31.063,
+   "end": 31.283
+  },
+  {
+   "word": "ozone",
+   "start": 31.302,
+   "end": 31.558
+  },
+  {
+   "word": "and",
+   "start": 31.58,
+   "end": 31.763
+  },
+  {
+   "word": "air.",
+   "start": 31.779,
+   "end": 31.999
+  },
+  {
+   "word": "And",
+   "start": 32.198,
+   "end": 32.389
+  },
+  {
+   "word": "a",
+   "start": 32.406,
+   "end": 32.52
+  },
+  {
+   "word": "company",
+   "start": 32.53,
+   "end": 32.874
+  },
+  {
+   "word": "called",
+   "start": 32.904,
+   "end": 33.209
+  },
+  {
+   "word": "Xeros",
+   "start": 33.236,
+   "end": 33.503
+  },
+  {
+   "word": "swapped",
+   "start": 33.527,
+   "end": 33.87
+  },
+  {
+   "word": "most",
+   "start": 33.9,
+   "end": 34.129
+  },
+  {
+   "word": "of",
+   "start": 34.149,
+   "end": 34.302
+  },
+  {
+   "word": "the",
+   "start": 34.315,
+   "end": 34.506
+  },
+  {
+   "word": "water",
+   "start": 34.523,
+   "end": 34.79
+  },
+  {
+   "word": "for",
+   "start": 34.814,
+   "end": 35.004
+  },
+  {
+   "word": "little",
+   "start": 35.021,
+   "end": 35.327
+  },
+  {
+   "word": "plastic",
+   "start": 35.353,
+   "end": 35.697
+  },
+  {
+   "word": "beads.",
+   "start": 35.727,
+   "end": 36.032
+  },
+  {
+   "word": "So",
+   "start": 36.689,
+   "end": 36.82
+  },
+  {
+   "word": "why",
+   "start": 36.832,
+   "end": 36.996
+  },
+  {
+   "word": "don't",
+   "start": 37.011,
+   "end": 37.241
+  },
+  {
+   "word": "you",
+   "start": 37.261,
+   "end": 37.425
+  },
+  {
+   "word": "have",
+   "start": 37.439,
+   "end": 37.636
+  },
+  {
+   "word": "one?",
+   "start": 37.654,
+   "end": 37.851
+  },
+  {
+   "word": "That",
+   "start": 38.048,
+   "end": 38.272
+  },
+  {
+   "word": "steel",
+   "start": 38.291,
+   "end": 38.552
+  },
+  {
+   "word": "pressure",
+   "start": 38.574,
+   "end": 38.947
+  },
+  {
+   "word": "drum",
+   "start": 38.979,
+   "end": 39.203
+  },
+  {
+   "word": "is",
+   "start": 39.222,
+   "end": 39.371
+  },
+  {
+   "word": "heavy",
+   "start": 39.384,
+   "end": 39.645
+  },
+  {
+   "word": "and",
+   "start": 39.668,
+   "end": 39.854
+  },
+  {
+   "word": "expensive.",
+   "start": 39.87,
+   "end": 40.317
+  },
+  {
+   "word": "For",
+   "start": 40.536,
+   "end": 40.742
+  },
+  {
+   "word": "now,",
+   "start": 40.76,
+   "end": 41.008
+  },
+  {
+   "word": "a",
+   "start": 41.03,
+   "end": 41.154
+  },
+  {
+   "word": "regular",
+   "start": 41.164,
+   "end": 41.536
+  },
+  {
+   "word": "washer",
+   "start": 41.568,
+   "end": 41.899
+  },
+  {
+   "word": "at",
+   "start": 41.927,
+   "end": 42.093
+  },
+  {
+   "word": "about",
+   "start": 42.107,
+   "end": 42.396
+  },
+  {
+   "word": "fourteen",
+   "start": 42.421,
+   "end": 42.834
+  },
+  {
+   "word": "gallons",
+   "start": 42.87,
+   "end": 43.242
+  },
+  {
+   "word": "a",
+   "start": 43.274,
+   "end": 43.398
+  },
+  {
+   "word": "load",
+   "start": 43.409,
+   "end": 43.656
+  },
+  {
+   "word": "is",
+   "start": 43.678,
+   "end": 43.843
+  },
+  {
+   "word": "still",
+   "start": 43.857,
+   "end": 44.147
+  },
+  {
+   "word": "the",
+   "start": 44.172,
+   "end": 44.378
+  },
+  {
+   "word": "practical",
+   "start": 44.396,
+   "end": 44.85
+  },
+  {
+   "word": "pick.",
+   "start": 44.89,
+   "end": 45.179
+  },
+  {
+   "word": "The",
+   "start": 45.384,
+   "end": 45.558
+  },
+  {
+   "word": "full",
+   "start": 45.573,
+   "end": 45.782
+  },
+  {
+   "word": "story",
+   "start": 45.801,
+   "end": 46.045
+  },
+  {
+   "word": "is",
+   "start": 46.066,
+   "end": 46.205
+  },
+  {
+   "word": "on",
+   "start": 46.217,
+   "end": 46.357
+  },
+  {
+   "word": "my",
+   "start": 46.369,
+   "end": 46.508
+  },
+  {
+   "word": "channel.",
+   "start": 46.52,
+   "end": 46.869
+  }
+ ]
+}

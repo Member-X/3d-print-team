@@ -1,0 +1,30 @@
+{
+ "title": "Don't Let TPU Wreck Your Build Plate",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "sketch",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.srt",
+ "duration": 29.839,
+ "captions": true,
+ "bars": 0,
+ "fadeIn": 0.5,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": true,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "y": 1330,
+  "size": 84,
+  "max": 3,
+  "color": "#ffffff",
+  "hi": "#ffd23f"
+ }
+}

@@ -1,0 +1,30 @@
+Rendering frames 0-1130 (47.1 s) with 6 worker(s)…
+  48/1130 frames  7.46 fps  elapsed 0m06s  eta 2m25s
+  96/1130 frames  9.46 fps  elapsed 0m10s  eta 1m49s
+  144/1130 frames  10.39 fps  elapsed 0m14s  eta 1m35s
+  192/1130 frames  10.32 fps  elapsed 0m19s  eta 1m31s
+  240/1130 frames  10.45 fps  elapsed 0m23s  eta 1m25s
+  288/1130 frames  10.78 fps  elapsed 0m27s  eta 1m18s
+  336/1130 frames  10.99 fps  elapsed 0m31s  eta 1m12s
+  384/1130 frames  11.16 fps  elapsed 0m34s  eta 1m07s
+  432/1130 frames  11.27 fps  elapsed 0m38s  eta 1m02s
+  480/1130 frames  11.31 fps  elapsed 0m42s  eta 0m57s
+  528/1130 frames  11.33 fps  elapsed 0m47s  eta 0m53s
+  576/1130 frames  11.38 fps  elapsed 0m51s  eta 0m49s
+  624/1130 frames  11.40 fps  elapsed 0m55s  eta 0m44s
+  672/1130 frames  11.44 fps  elapsed 0m59s  eta 0m40s
+  720/1130 frames  11.50 fps  elapsed 1m03s  eta 0m36s
+  768/1130 frames  11.57 fps  elapsed 1m06s  eta 0m31s
+  816/1130 frames  11.62 fps  elapsed 1m10s  eta 0m27s
+  864/1130 frames  11.66 fps  elapsed 1m14s  eta 0m23s
+  912/1130 frames  11.71 fps  elapsed 1m18s  eta 0m19s
+  960/1130 frames  11.74 fps  elapsed 1m22s  eta 0m14s
+  1008/1130 frames  11.75 fps  elapsed 1m26s  eta 0m10s
+  1056/1130 frames  11.80 fps  elapsed 1m29s  eta 0m06s
+  1104/1130 frames  11.75 fps  elapsed 1m34s  eta 0m02s
+
+Done: H:\ClaudeStuff\3d-print-team\growkaz-stickman-studio\projects\waterless-washer-short\build\video_silent.mp4  (1m40s)
+generating music: 3 section(s) — wonder@0.5, playful@0.5, hopeful@0.55
+sfx: 22 cue(s), ambience on 0 shot(s)
+wrote projects/waterless-washer-short\build\mix.wav  (47.1s, target -14 LUFS)
+FINAL VIDEO: projects/waterless-washer-short\out\The_Washer_That_Uses_No_Water.mp4

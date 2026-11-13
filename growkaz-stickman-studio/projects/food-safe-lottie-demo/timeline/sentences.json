@@ -1,0 +1,818 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.201,
+  "text": "You print a cookie cutter for your kid's birthday."
+ },
+ {
+  "i": 1,
+  "start": 2.381,
+  "end": 6.934,
+  "text": "It comes off the bed looking perfect, and you're about to press it into the dough when a thought stops you."
+ },
+ {
+  "i": 2,
+  "start": 7.114,
+  "end": 9.158,
+  "text": "Is this thing actually safe to touch food?"
+ },
+ {
+  "i": 3,
+  "start": 9.338,
+  "end": 12.466,
+  "text": "The spool said PLA, and you've heard PLA is made from corn."
+ },
+ {
+  "i": 4,
+  "start": 12.646,
+  "end": 13.782,
+  "text": "Surely that's fine?"
+ },
+ {
+  "i": 5,
+  "start": 14.662,
+  "end": 18.624,
+  "text": "The answer turns out to depend on three things, and the filament is only one of them."
+ },
+ {
+  "i": 6,
+  "start": 19.254,
+  "end": 24.271,
+  "text": "A lot of people print stuff for the kitchen: cookie cutters, measuring scoops, cup holders, even mugs."
+ },
+ {
+  "i": 7,
+  "start": 24.451,
+  "end": 26.548,
+  "text": "And there's a lot of confusing advice out there."
+ },
+ {
+  "i": 8,
+  "start": 26.728,
+  "end": 28.476,
+  "text": "One forum says everything is fine."
+ },
+ {
+  "i": 9,
+  "start": 28.656,
+  "end": 31.412,
+  "text": "The next says layer lines are full of germs and you'll get sick."
+ },
+ {
+  "i": 10,
+  "start": 31.592,
+  "end": 33.207,
+  "text": "So in this video, we'll sort it out."
+ },
+ {
+  "i": 11,
+  "start": 33.387,
+  "end": 42.689,
+  "text": "You'll find out what \"food safe\" really means on a spool, which filaments hold up and which ones don't, the hidden metal problem inside your printer, and whether layer lines really trap germs."
+ },
+ {
+  "i": 12,
+  "start": 42.869,
+  "end": 45.439,
+  "text": "That last one has some actual research behind it now."
+ },
+ {
+  "i": 13,
+  "start": 45.619,
+  "end": 47.663,
+  "text": "And at the end I'll answer the big question."
+ },
+ {
+  "i": 14,
+  "start": 47.843,
+  "end": 50.274,
+  "text": "Can you print a cup you'd drink from every single day?"
+ },
+ {
+  "i": 15,
+  "start": 50.904,
+  "end": 52.046,
+  "text": "Let's start with a myth."
+ },
+ {
+  "i": 16,
+  "start": 52.226,
+  "end": 54.829,
+  "text": "You might see a spool online that says \"FDA approved."
+ },
+ {
+  "i": 17,
+  "start": 55.009,
+  "end": 57.225,
+  "text": "The FDA doesn't actually approve filament."
+ },
+ {
+  "i": 18,
+  "start": 57.405,
+  "end": 62.262,
+  "text": "In the U.S., the rules for plastics that touch food live in a part of federal law called Title 21."
+ },
+ {
+  "i": 19,
+  "start": 62.442,
+  "end": 68.776,
+  "text": "A company can test its filament and say it complies with those rules, but that's the company's own claim, and it covers the raw material."
+ },
+ {
+  "i": 20,
+  "start": 68.956,
+  "end": 70.633,
+  "text": "It doesn't cover the part you print."
+ },
+ {
+  "i": 21,
+  "start": 70.813,
+  "end": 71.918,
+  "text": "That's a big gap."
+ },
+ {
+  "i": 22,
+  "start": 72.098,
+  "end": 77.704,
+  "text": "Between the spool and your kitchen, the filament gets melted, pushed through a hot metal nozzle, and stacked into layers."
+ },
+ {
+  "i": 23,
+  "start": 77.884,
+  "end": 80.521,
+  "text": "Any of those steps can change what ends up touching your food."
+ },
+ {
+  "i": 24,
+  "start": 80.701,
+  "end": 81.79,
+  "text": "Color matters too."
+ },
+ {
+  "i": 25,
+  "start": 81.97,
+  "end": 91.131,
+  "text": "A natural, uncolored spool and a sparkly purple one can start from the same base filament, but the pigments and additives in the purple one might never have been checked for food contact."
+ },
+ {
+  "i": 26,
+  "start": 91.311,
+  "end": 94.304,
+  "text": "So if a filament claims to be food safe, look for paperwork."
+ },
+ {
+  "i": 27,
+  "start": 94.484,
+  "end": 99.282,
+  "text": "Good brands publish a data sheet or compliance statement that names the exact food rule it meets."
+ },
+ {
+  "i": 28,
+  "start": 99.462,
+  "end": 101.812,
+  "text": "If you can't find one, treat the claim as marketing."
+ },
+ {
+  "i": 29,
+  "start": 102.442,
+  "end": 103.792,
+  "text": "Now the filaments themselves."
+ },
+ {
+  "i": 30,
+  "start": 103.972,
+  "end": 106.034,
+  "text": "PLA is the one most people start with."
+ },
+ {
+  "i": 31,
+  "start": 106.214,
+  "end": 111.128,
+  "text": "It's made from plants like corn or sugarcane, and its raw resin is used in some food packaging."
+ },
+ {
+  "i": 32,
+  "start": 111.308,
+  "end": 112.511,
+  "text": "The weak spot is heat."
+ },
+ {
+  "i": 33,
+  "start": 112.691,
+  "end": 117.464,
+  "text": "PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius."
+ },
+ {
+  "i": 34,
+  "start": 117.644,
+  "end": 119.518,
+  "text": "So no hot coffee, and no dishwasher."
+ },
+ {
+  "i": 35,
+  "start": 119.698,
+  "end": 122.7,
+  "text": "PETG is a cousin of the plastic in water bottles."
+ },
+ {
+  "i": 36,
+  "start": 122.88,
+  "end": 131.964,
+  "text": "It handles more heat, up to around a hundred and seventy-five Fahrenheit, about eighty Celsius, before it softens, and some brands sell versions made specifically for food contact."
+ },
+ {
+  "i": 37,
+  "start": 132.144,
+  "end": 135.082,
+  "text": "For a lot of kitchen prints, PETG is the safer pick."
+ },
+ {
+  "i": 38,
+  "start": 135.262,
+  "end": 140.053,
+  "text": "Polypropylene, or PP, is the plastic in a lot of yogurt cups and food storage tubs."
+ },
+ {
+  "i": 39,
+  "start": 140.233,
+  "end": 144.036,
+  "text": "Some makers sell PP filament they rate as food safe and dishwasher safe."
+ },
+ {
+  "i": 40,
+  "start": 144.216,
+  "end": 145.766,
+  "text": "The catch is that it's hard to print."
+ },
+ {
+  "i": 41,
+  "start": 145.946,
+  "end": 148.706,
+  "text": "It warps badly and barely sticks to a normal print bed."
+ },
+ {
+  "i": 42,
+  "start": 148.886,
+  "end": 150.45,
+  "text": "Then there's ABS and ASA."
+ },
+ {
+  "i": 43,
+  "start": 150.63,
+  "end": 155.276,
+  "text": "Most guides from printer and filament makers steer you away from them for anything that touches food."
+ },
+ {
+  "i": 44,
+  "start": 155.456,
+  "end": 159.439,
+  "text": "And with nylon, TPU and the rest, it comes down to the exact product."
+ },
+ {
+  "i": 45,
+  "start": 159.619,
+  "end": 162.419,
+  "text": "A few specific grades come with food-contact paperwork."
+ },
+ {
+  "i": 46,
+  "start": 162.599,
+  "end": 163.492,
+  "text": "Most don't."
+ },
+ {
+  "i": 47,
+  "start": 164.122,
+  "end": 166.429,
+  "text": "Say you buy a filament with all the right paperwork."
+ },
+ {
+  "i": 48,
+  "start": 166.609,
+  "end": 170.219,
+  "text": "You're still not done, because the filament has to go through your printer first."
+ },
+ {
+  "i": 49,
+  "start": 170.399,
+  "end": 174.35,
+  "text": "Most printers come with a brass nozzle, and brass is mostly copper and zinc."
+ },
+ {
+  "i": 50,
+  "start": 174.53,
+  "end": 180.641,
+  "text": "The kind of brass often used for nozzles also has a little lead mixed in, around three percent, to make it easier to machine."
+ },
+ {
+  "i": 51,
+  "start": 180.821,
+  "end": 184.287,
+  "text": "As the nozzle wears, tiny bits of that metal can end up in your print."
+ },
+ {
+  "i": 52,
+  "start": 184.467,
+  "end": 190.459,
+  "text": "Prusa, one of the big printer makers, says a standard brass nozzle isn't considered food safe for exactly this reason."
+ },
+ {
+  "i": 53,
+  "start": 190.639,
+  "end": 194.597,
+  "text": "Their advice is to switch to a stainless steel nozzle for anything that'll touch food."
+ },
+ {
+  "i": 54,
+  "start": 194.777,
+  "end": 196.515,
+  "text": "The rest of the hot end matters too."
+ },
+ {
+  "i": 55,
+  "start": 196.695,
+  "end": 205.48,
+  "text": "Old filament can hang around inside it from your last print, so if you were just printing a glittery black spool, push a good amount of the new filament through before you start the food print."
+ },
+ {
+  "i": 56,
+  "start": 205.66,
+  "end": 208.59,
+  "text": "Some people keep a separate nozzle just for kitchen prints."
+ },
+ {
+  "i": 57,
+  "start": 208.77,
+  "end": 211.347,
+  "text": "It's a cheap swap, and then you know exactly where it's been."
+ },
+ {
+  "i": 58,
+  "start": 211.977,
+  "end": 217.875,
+  "text": "If you print on a Bambu Lab machine, you may have seen a filament they launched in June 2026 called PLA Pure."
+ },
+ {
+  "i": 59,
+  "start": 218.055,
+  "end": 220.817,
+  "text": "It's made for things that touch food or end up in kids' hands."
+ },
+ {
+  "i": 60,
+  "start": 220.997,
+  "end": 223.112,
+  "text": "Bambu says it uses just five ingredients."
+ },
+ {
+  "i": 61,
+  "start": 223.292,
+  "end": 232.314,
+  "text": "There's PLA made from corn and sugarcane, a type of acrylic that's also used in children's toys, pigments used in baby tableware, and a wax that's used in food packaging."
+ },
+ {
+  "i": 62,
+  "start": 232.494,
+  "end": 238.554,
+  "text": "Bambu says each of those ingredients, pigments included, passes the European Union's rules for plastics that touch food."
+ },
+ {
+  "i": 63,
+  "start": 238.734,
+  "end": 245.575,
+  "text": "Bambu points out that most food-contact filaments only get tested as a finished spool, so checking every ingredient goes a step further."
+ },
+ {
+  "i": 64,
+  "start": 245.755,
+  "end": 248.058,
+  "text": "It also meets the EU's toy safety standard."
+ },
+ {
+  "i": 65,
+  "start": 248.238,
+  "end": 250.442,
+  "text": "Now read the fine print, because Bambu does."
+ },
+ {
+  "i": 66,
+  "start": 250.622,
+  "end": 253.734,
+  "text": "They say the certification covers the filament, not your print."
+ },
+ {
+  "i": 67,
+  "start": 253.914,
+  "end": 258.888,
+  "text": "Their guide suggests a brand-new nozzle that isn't brass or copper, used only for PLA Pure."
+ },
+ {
+  "i": 68,
+  "start": 259.068,
+  "end": 267.846,
+  "text": "They also say not to put their glue on the bed for these prints, to keep the parts under about a hundred and forty Fahrenheit, that's sixty Celsius, and not to use them to hold liquids."
+ },
+ {
+  "i": 69,
+  "start": 268.026,
+  "end": 270.22,
+  "text": "So PLA Pure gives you a really good start."
+ },
+ {
+  "i": 70,
+  "start": 270.4,
+  "end": 272.602,
+  "text": "You still have to handle the other steps yourself."
+ },
+ {
+  "i": 71,
+  "start": 273.232,
+  "end": 275.471,
+  "text": "So you've got the right filament and the right nozzle."
+ },
+ {
+  "i": 72,
+  "start": 275.651,
+  "end": 279.917,
+  "text": "The next chapter is the one everybody argues about, and the research there surprised me."
+ },
+ {
+  "i": 73,
+  "start": 280.547,
+  "end": 282.001,
+  "text": "You've probably heard this one."
+ },
+ {
+  "i": 74,
+  "start": 282.181,
+  "end": 288.16,
+  "text": "A printed part is made of layers, and the tiny grooves between them are supposed to be perfect hiding spots for bacteria."
+ },
+ {
+  "i": 75,
+  "start": 288.34,
+  "end": 291.368,
+  "text": "You can wash the surface, but the germs stay tucked in the cracks."
+ },
+ {
+  "i": 76,
+  "start": 291.548,
+  "end": 297.009,
+  "text": "It sounds believable, and for years it was the main reason people said never to use printed parts with food."
+ },
+ {
+  "i": 77,
+  "start": 297.189,
+  "end": 298.804,
+  "text": "But somebody actually tested it."
+ },
+ {
+  "i": 78,
+  "start": 298.984,
+  "end": 306.254,
+  "text": "A 2023 conference paper took parts printed in PLA, PLA plus and PETG, put bacteria on them, and then cleaned them."
+ },
+ {
+  "i": 79,
+  "start": 306.434,
+  "end": 313.725,
+  "text": "Warm water around a hundred and twenty Fahrenheit, about fifty Celsius, with ordinary dish soap, cut the bacteria by about ninety percent."
+ },
+ {
+  "i": 80,
+  "start": 313.905,
+  "end": 317.214,
+  "text": "And a short soak in diluted bleach after washing worked even better."
+ },
+ {
+  "i": 81,
+  "start": 317.394,
+  "end": 319.763,
+  "text": "That's encouraging, but I want to be fair about it."
+ },
+ {
+  "i": 82,
+  "start": 319.943,
+  "end": 325.25,
+  "text": "It's one paper, presented at a conference, which is usually checked less strictly than a full journal article."
+ },
+ {
+  "i": 83,
+  "start": 325.43,
+  "end": 327.737,
+  "text": "So I'd call it a good sign, not the final word."
+ },
+ {
+  "i": 84,
+  "start": 327.917,
+  "end": 329.815,
+  "text": "Two things nobody argues about, though."
+ },
+ {
+  "i": 85,
+  "start": 329.995,
+  "end": 334.457,
+  "text": "A part with deep scratches or cracks is harder to clean, so retire it once it gets worn."
+ },
+ {
+  "i": 86,
+  "start": 334.637,
+  "end": 338.455,
+  "text": "And scrubbing hard with a gritty sponge makes new scratches, so use a soft one."
+ },
+ {
+  "i": 87,
+  "start": 339.085,
+  "end": 341.238,
+  "text": "Here's where a lot of kitchen prints actually fail."
+ },
+ {
+  "i": 88,
+  "start": 341.418,
+  "end": 348.554,
+  "text": "Most home dishwashers run somewhere between a hundred and twenty and a hundred and fifty Fahrenheit, that's about fifty to sixty-five Celsius."
+ },
+ {
+  "i": 89,
+  "start": 348.734,
+  "end": 353.785,
+  "text": "Sanitize cycles can push past a hundred and seventy Fahrenheit, around seventy-seven Celsius."
+ },
+ {
+  "i": 90,
+  "start": 353.965,
+  "end": 357.783,
+  "text": "Now line that up with PLA, which starts softening at about a hundred and forty."
+ },
+ {
+  "i": 91,
+  "start": 357.963,
+  "end": 362.406,
+  "text": "One trip through the dishwasher and your nice measuring scoop can come out bent like a potato chip."
+ },
+ {
+  "i": 92,
+  "start": 362.586,
+  "end": 366.603,
+  "text": "PETG has more room, but a hot sanitize cycle can still be too much for it."
+ },
+ {
+  "i": 93,
+  "start": 366.783,
+  "end": 371.576,
+  "text": "PP is the one that really handles it, which is part of why your food storage tubs are made from it."
+ },
+ {
+  "i": 94,
+  "start": 371.756,
+  "end": 375.588,
+  "text": "For most printed kitchen stuff, hand washing in warm water is the safe bet."
+ },
+ {
+  "i": 95,
+  "start": 375.768,
+  "end": 377.577,
+  "text": "The same goes for hot food and drinks."
+ },
+ {
+  "i": 96,
+  "start": 377.757,
+  "end": 386.03,
+  "text": "Pour boiling water into a PLA cup and you're asking it to sit at two hundred and twelve Fahrenheit, that's a hundred Celsius, way past where it starts to go soft."
+ },
+ {
+  "i": 97,
+  "start": 386.21,
+  "end": 389.994,
+  "text": "That's also when anything in the filament is more likely to move into your drink."
+ },
+ {
+  "i": 98,
+  "start": 390.624,
+  "end": 395.175,
+  "text": "If you want a printed part to hold liquid, or you just want it easier to clean, you can seal it."
+ },
+ {
+  "i": 99,
+  "start": 395.355,
+  "end": 398.675,
+  "text": "Some epoxy coatings are made to be food safe once they're fully cured."
+ },
+ {
+  "i": 100,
+  "start": 398.855,
+  "end": 403.816,
+  "text": "You brush on a thin layer, it fills the layer lines, and you end up with a smooth, glassy surface."
+ },
+ {
+  "i": 101,
+  "start": 403.996,
+  "end": 405.306,
+  "text": "The key word there is cured."
+ },
+ {
+  "i": 102,
+  "start": 405.486,
+  "end": 410.299,
+  "text": "Follow the label's cure time exactly, because epoxy that hasn't fully hardened isn't safe at all."
+ },
+ {
+  "i": 103,
+  "start": 410.479,
+  "end": 413.734,
+  "text": "Coatings can also wear or chip over time, so keep an eye on them."
+ },
+ {
+  "i": 104,
+  "start": 413.914,
+  "end": 419.68,
+  "text": "Now, a lot of people ask about resin printers, the ones that make super smooth parts out of liquid resin and light."
+ },
+ {
+  "i": 105,
+  "start": 419.86,
+  "end": 421.192,
+  "text": "They look like they'd be ideal."
+ },
+ {
+  "i": 106,
+  "start": 421.372,
+  "end": 426.278,
+  "text": "But Formlabs, one of the biggest resin printer companies, says no resin is food safe by default."
+ },
+ {
+  "i": 107,
+  "start": 426.458,
+  "end": 430.947,
+  "text": "Uncured resin is toxic, and even cured parts can hold leftover resin inside."
+ },
+ {
+  "i": 108,
+  "start": 431.127,
+  "end": 433.644,
+  "text": "So for kitchen prints, filament is the better route."
+ },
+ {
+  "i": 109,
+  "start": 434.274,
+  "end": 436.622,
+  "text": "Here's a simple way to think about any food print."
+ },
+ {
+  "i": 110,
+  "start": 436.802,
+  "end": 439.973,
+  "text": "First, ask how long it touches the food, and what kind of food it is."
+ },
+ {
+  "i": 111,
+  "start": 440.153,
+  "end": 442.718,
+  "text": "A cookie cutter touches dry dough for a few seconds."
+ },
+ {
+  "i": 112,
+  "start": 442.898,
+  "end": 443.939,
+  "text": "That's low risk."
+ },
+ {
+  "i": 113,
+  "start": 444.119,
+  "end": 446.738,
+  "text": "A cup that holds hot coffee all morning is the opposite."
+ },
+ {
+  "i": 114,
+  "start": 446.918,
+  "end": 450.809,
+  "text": "Wet, oily, acidic or hot food, and long contact time, all raise the risk."
+ },
+ {
+  "i": 115,
+  "start": 450.989,
+  "end": 452.247,
+  "text": "Then go down the list."
+ },
+ {
+  "i": 116,
+  "start": 452.427,
+  "end": 457.02,
+  "text": "Use a filament with food-contact paperwork, like PLA Pure or a certified PETG."
+ },
+ {
+  "i": 117,
+  "start": 457.2,
+  "end": 460.178,
+  "text": "If it doesn't certify its pigments, stick with a natural color."
+ },
+ {
+  "i": 118,
+  "start": 460.358,
+  "end": 463.97,
+  "text": "Print it with a stainless steel nozzle, and purge out the old filament first."
+ },
+ {
+  "i": 119,
+  "start": 464.15,
+  "end": 469.324,
+  "text": "Wash it by hand in warm, soapy water, and seal it with a food-safe epoxy if it's going to hold liquid."
+ },
+ {
+  "i": 120,
+  "start": 469.504,
+  "end": 471.691,
+  "text": "And think of it as a semi-disposable item."
+ },
+ {
+  "i": 121,
+  "start": 471.871,
+  "end": 474.479,
+  "text": "When it gets scratched, cracked or cloudy, print a fresh one."
+ },
+ {
+  "i": 122,
+  "start": 474.659,
+  "end": 476.864,
+  "text": "That's one of the nice things about owning a printer."
+ },
+ {
+  "i": 123,
+  "start": 477.044,
+  "end": 479.214,
+  "text": "A replacement costs you a few cents of filament."
+ },
+ {
+  "i": 124,
+  "start": 479.844,
+  "end": 481.587,
+  "text": "So, back to the question from the start."
+ },
+ {
+  "i": 125,
+  "start": 481.767,
+  "end": 483.866,
+  "text": "Can you print a cup you'd drink from every day?"
+ },
+ {
+  "i": 126,
+  "start": 484.046,
+  "end": 485.099,
+  "text": "You can get close."
+ },
+ {
+  "i": 127,
+  "start": 485.279,
+  "end": 495.042,
+  "text": "Pick a PETG or PP filament with food-contact paperwork, print it with a stainless nozzle, seal it with a properly cured food-safe epoxy, keep hot drinks out of it, and wash it by hand."
+ },
+ {
+  "i": 128,
+  "start": 495.222,
+  "end": 499.001,
+  "text": "Even then, a regular mug from the store is cheaper and easier to trust."
+ },
+ {
+  "i": 129,
+  "start": 499.181,
+  "end": 501.76,
+  "text": "Where printing really shines is the short-contact stuff."
+ },
+ {
+  "i": 130,
+  "start": 501.94,
+  "end": 507.683,
+  "text": "Cookie cutters, cake stencils, scoops for dry food, and the clips and holders that live near food without soaking in it."
+ },
+ {
+  "i": 131,
+  "start": 507.863,
+  "end": 509.864,
+  "text": "So that birthday cookie cutter from the start?"
+ },
+ {
+  "i": 132,
+  "start": 510.044,
+  "end": 517.319,
+  "text": "Print it in PLA Pure or a certified PETG, with a stainless nozzle you only use for food, give it a good wash, and go make cookies."
+ },
+ {
+  "i": 133,
+  "start": 517.949,
+  "end": 522.305,
+  "text": "Have you printed anything for your kitchen, and did you do anything special to make it food safe?"
+ },
+ {
+  "i": 134,
+  "start": 522.485,
+  "end": 523.657,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 135,
+  "start": 523.837,
+  "end": 528.676,
+  "text": "And if you like knowing the science behind the stuff we print, subscribe, because there's a lot more coming."
+ }
+]

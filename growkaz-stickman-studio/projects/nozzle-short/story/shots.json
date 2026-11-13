@@ -1,0 +1,277 @@
+{
+ "title": "Which 3D Printer Nozzle Should You Use?",
+ "duration": 37.412,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 4.294,
+   "line": "Your 3D printer's nozzle might be the easiest upgrade you've never tried.",
+   "scene": "Big nozzle: WRONG NOZZLE?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "kick",
+     "gain": -14
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 4.294,
+   "end": 6.263,
+   "line": "Most printers ship with a point four.",
+   "scene": "Most ship with a 0.4",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 6.263,
+   "end": 11.581,
+   "line": "Go up to a point six, and each line carries about twice as much filament, so big prints finish sooner.",
+   "scene": "0.4 vs 0.6 line: 2x filament",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 11.581,
+   "end": 17.44,
+   "line": "With the same wall count, parts often come out stronger too, just because there's more filament in the walls.",
+   "scene": "Hook holds: often stronger",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 17.44,
+   "end": 18.789,
+   "line": "The tradeoff is weight.",
+   "scene": "THE TRADEOFF coin",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -18
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 18.789,
+   "end": 24.854,
+   "line": "On one print I sliced, the point six used forty-seven percent more filament to save about an hour and a half.",
+   "scene": "Slicer cards 120.54 g / 7h31m vs 177.41 g / 6h02m",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 24.854,
+   "end": 30.869,
+   "line": "Go down to a point two, and you get tiny text and sharp miniatures, but prints can take several times longer.",
+   "scene": "0.2 sharp mini, several times longer",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 4.4,
+     "name": "clock",
+     "gain": -20,
+     "dur": 1.2
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 30.869,
+   "end": 33.134,
+   "line": "Running carbon fiber or glow filament?",
+   "scene": "Carbon fiber? Glow?",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 33.134,
+   "end": 35.442,
+   "line": "Use hardened steel, and never a point two.",
+   "scene": "Hardened steel yes, 0.2 never",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "ding",
+     "gain": -14
+    },
+    {
+     "at": 1,
+     "name": "buzz",
+     "gain": -22,
+     "dur": 0.4
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 35.442,
+   "end": 37.412,
+   "line": "The full breakdown is on my channel.",
+   "scene": "FULL VIDEO ON MY CHANNEL",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 17.44,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 17.44,
+   "end": 24.854,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 24.854,
+   "end": 37.412,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

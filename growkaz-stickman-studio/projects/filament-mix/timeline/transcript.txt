@@ -1,0 +1,168 @@
+[00:00.00 -> 00:01.43] PLA for everything?
+[00:01.61 -> 00:03.22] Not if it lives in a parked car.
+[00:03.40 -> 00:07.56] A PLA phone mount left in the sun can droop like a candle before you get back.
+[00:07.74 -> 00:08.76] The print was fine.
+[00:08.94 -> 00:10.59] The filament didn't match the job.
+[00:11.46 -> 00:15.76] So let's choose the other way around, starting with the job and working back to the filament.
+[00:15.94 -> 00:18.90] Almost every filament question comes down to five things.
+[00:19.08 -> 00:20.52] How hot will the part get?
+[00:20.70 -> 00:21.72] Does it need to bend?
+[00:21.90 -> 00:23.01] Will it live outside?
+[00:23.19 -> 00:24.49] How hard is it to print?
+[00:24.67 -> 00:25.86] And does food touch it?
+[00:26.04 -> 00:28.42] Answer those, and the pick mostly makes itself.
+[00:28.60 -> 00:31.41] We'll go through the common jobs one at a time and give each a pick.
+[00:31.59 -> 00:35.62] At the end, I'll tell you the two spools I'd keep on the shelf if that was all I could have.
+[00:36.50 -> 00:37.43] One note first.
+[00:37.61 -> 00:44.44] Heat numbers vary from brand to brand and test to test, so I'll give rough ranges, and the data sheet for your spool has the details.
+[00:44.62 -> 00:48.61] If the part carries a load, also think about how heavy it is and for how long.
+[00:48.79 -> 00:50.49] Let's start with the easy default.
+[00:50.67 -> 00:55.59] For figurines, desk toys, prototypes, cosplay and display pieces, PLA is the pick.
+[00:55.77 -> 01:01.11] It's made from plants like corn and sugarcane, it prints at low temperatures, and it barely warps.
+[01:01.29 -> 01:05.62] That makes it the friendliest filament for a new printer, and it holds fine detail well.
+[01:05.80 -> 01:08.96] PLA also tends to be one of the cheapest spools you can buy.
+[01:09.14 -> 01:10.47] The catch is heat.
+[01:10.66 -> 01:15.49] PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius.
+[01:15.67 -> 01:18.66] A closed car or a sunny windowsill can get there in summer.
+[01:18.83 -> 01:22.69] If the part is staying on a shelf or a desk, PLA is hard to beat.
+[01:22.87 -> 01:24.94] If it's going somewhere hot, keep watching.
+[01:25.12 -> 01:26.23] Now the hot places.
+[01:26.41 -> 01:30.34] Think of a car, a garage in July, or a part that sits near a warm motor.
+[01:30.52 -> 01:32.37] PETG is the first step up.
+[01:32.55 -> 01:42.18] Depending on the brand and the test, it handles roughly a hundred and fifty to a hundred and seventy-five Fahrenheit, about sixty-five to eighty Celsius, so it copes with a warm car where PLA gives up.
+[01:42.36 -> 01:49.70] ABS and ASA go higher, roughly a hundred and eighty-five to two hundred and twelve Fahrenheit, that's about eighty-five to a hundred Celsius.
+[01:49.88 -> 01:51.38] So the ladder runs like this.
+[01:51.56 -> 01:58.40] PLA at the bottom, PETG a notch above, and ABS or ASA at the top of the common ones.
+[01:58.58 -> 02:02.05] These are rough heat-resistance guides, not safe working temperatures.
+[02:02.23 -> 02:05.99] Data sheets use different tests, so compare the same test and load.
+[02:06.17 -> 02:10.25] A part under load can sag well before it looks soft, so leave yourself margin.
+[02:10.43 -> 02:16.79] Sunlit car surfaces can exceed PETG's useful range, and cars can get extremely hot in summer, depending on where you live.
+[02:16.97 -> 02:22.08] ASA gives more heat margin, but check the mounting spot, the load and your exact filament.
+[02:22.26 -> 02:27.01] Pick the lowest rung that clears your part's worst day, because the higher rungs are harder to print.
+[02:27.19 -> 02:32.99] For anything hotter, like a part touching an engine, check the maker's rating, because it may need a specialty material.
+[02:33.17 -> 02:34.94] Outdoors is a different test.
+[02:35.12 -> 02:38.50] Sun, rain and temperature swings all work on a part at once.
+[02:38.68 -> 02:40.12] ASA is the pick here.
+[02:40.30 -> 02:46.51] It's in the same family as ABS, but it's made to stand up to sunlight, so it holds its color and shape better outside.
+[02:46.69 -> 02:50.95] That makes it a good fit for things like garden stakes, planter hooks and outdoor brackets.
+[02:51.13 -> 02:55.47] PETG can work for shaded or covered spots, since it handles water and some heat.
+[02:55.65 -> 03:02.54] PLA outdoors in a sunny place is the one to avoid, because the heat can soften it, and long sun exposure can wear it down over time.
+[03:02.72 -> 03:04.79] Cold is the other half of outdoors.
+[03:04.97 -> 03:10.76] Most filaments get more brittle as the temperature drops, and PLA is the one to watch, because it has little give to start with.
+[03:10.94 -> 03:14.91] A PLA part that survives a bump in July may crack in a freeze.
+[03:15.09 -> 03:18.09] Water can also soak into layer lines and hollow parts.
+[03:18.27 -> 03:21.16] If it freezes, it expands, and that may crack the part.
+[03:21.34 -> 03:27.45] So planters and anything that holds water need extra thought, like thicker walls, a sealed finish, or a drain hole.
+[03:27.63 -> 03:34.57] Parts shrink a little in the cold, too, and metal screws and inserts move differently from plastic, so tight fits can loosen or bind.
+[03:34.75 -> 03:41.81] Blends differ, but PETG and ASA are generally a safer bet than PLA in the cold, and ASA is still my outdoor pick.
+[03:41.99 -> 03:48.20] TPU usually stays flexible, though it stiffens a bit when it gets very cold, so it suits outdoor rubbery parts.
+[03:48.38 -> 03:52.23] Most filament makers don't publish a cold rating, so don't count on finding one.
+[03:52.41 -> 03:59.45] Print a test part, leave it in the freezer overnight, which is about zero degrees Fahrenheit, minus eighteen Celsius, then give it a knock.
+[03:59.63 -> 04:01.97] Better yet, leave one outside for a winter.
+[04:02.16 -> 04:05.62] If a part has to take a knock, ask whether it should bend or snap.
+[04:05.80 -> 04:09.46] PLA is stiff but brittle, so it can snap without much warning.
+[04:09.64 -> 04:10.85] PETG is tougher.
+[04:11.03 -> 04:16.70] It flexes a little before it breaks, which suits brackets, planters, tool holders and anything that gets bumped.
+[04:16.88 -> 04:18.03] It does have habits.
+[04:18.21 -> 04:19.93] It strings more than PLA.
+[04:20.11 -> 04:26.86] It can also bond so well to a smooth plate that it pulls up a piece of the surface, so a thin layer of glue stick as a release layer is worth using.
+[04:27.04 -> 04:30.29] My build plate video and my print fails video cover both.
+[04:30.47 -> 04:36.68] For parts that rub and wear, like gears, hinges and clips, nylon is the usual choice, because it's tough and slippery.
+[04:36.86 -> 04:38.30] Nylon has a weak spot, though.
+[04:38.48 -> 04:42.37] It pulls water out of the air, so a damp spool prints weak and noisy.
+[04:42.55 -> 04:45.11] Dry it as the maker recommends, and store it sealed.
+[04:45.29 -> 04:49.59] A printed nylon part can also soak up moisture later, which can change how it fits.
+[04:49.77 -> 04:51.33] Sometimes the job is bending.
+[04:51.51 -> 04:54.85] Phone cases, gaskets, bumpers, little tires, feet for a speaker.
+[04:55.03 -> 04:57.16] That's TPU, the rubbery one.
+[04:57.34 -> 05:00.26] You can squish it and stretch it, and it springs right back.
+[05:00.44 -> 05:06.16] Hardness is often rated in Shore A, where lower numbers are softer, and harder grades may use Shore D.
+[05:06.34 -> 05:08.01] The softer ones are harder to print.
+[05:08.19 -> 05:10.07] TPU likes slow speeds.
+[05:10.25 -> 05:17.10] It also does better on a direct drive printer, where the extruder sits right above the hot end, than on one that pushes filament down a long tube.
+[05:17.28 -> 05:22.86] TPU can also bond hard to some plates, and I covered that in another video, which is linked in the description.
+[05:23.04 -> 05:27.61] Next comes the part that can save you real money: what your own printer can actually handle.
+[05:27.79 -> 05:32.68] For parts that need to be stiff, like drone frames, jigs and braces, there are carbon fiber blends.
+[05:32.86 -> 05:37.65] They're a regular filament, such as nylon or PETG, with tiny chopped fibers mixed in.
+[05:37.83 -> 05:44.07] The fibers can add stiffness, but some blends lose toughness or layer strength, so check the data sheet for parts that take knocks.
+[05:44.25 -> 05:49.03] The fibers also wear down a standard brass nozzle over time, so use a hardened steel one.
+[05:49.21 -> 05:52.24] My nozzle video goes through that, and it's linked in the description.
+[05:52.42 -> 05:55.93] Some printers ship with a hardened nozzle and some don't, so check yours.
+[05:56.11 -> 06:01.95] Carbon fiber and nylon spools also tend to cost more, so test a small part before you buy a big spool.
+[06:02.13 -> 06:05.49] A filament can be perfect for the job and still be wrong for your printer.
+[06:05.67 -> 06:07.43] PLA is the easiest.
+[06:07.61 -> 06:09.75] It barely warps and prints on almost anything.
+[06:09.94 -> 06:13.23] PETG is easy too, but it strings and likes a clean plate.
+[06:13.41 -> 06:16.26] TPU sits in the middle, because you have to slow down.
+[06:16.44 -> 06:19.29] ABS and ASA are the warpers.
+[06:19.46 -> 06:21.81] They shrink as they cool, so corners curl.
+[06:21.99 -> 06:29.12] An enclosure keeps the air warm and helps with that, and because they give off stronger fumes, an enclosure with good ventilation is the usual advice.
+[06:29.30 -> 06:32.22] PLA and PETG are fine on an open printer.
+[06:32.40 -> 06:35.78] Good ventilation is worth having when you 3D print with any material.
+[06:35.96 -> 06:40.06] Nylon is often the hardest of the common ones, because it needs to be dry and hot.
+[06:40.25 -> 06:44.05] Some nylons print in the open, so check your exact filament and printer.
+[06:44.23 -> 06:48.57] For ABS, ASA and nylon, check your printer's requirements first.
+[06:48.75 -> 06:52.83] An enclosure alone isn't enough, and some open printers shouldn't be enclosed.
+[06:53.01 -> 06:57.59] That's not a loss for most people, because PLA and PETG cover many everyday jobs.
+[06:57.77 -> 07:00.43] And if you're new, start with PLA and PETG.
+[07:00.61 -> 07:01.58] What about food?
+[07:01.76 -> 07:05.29] I went deep on this in the food safe video, so this is the short version.
+[07:05.47 -> 07:07.85] A food-safe spool is only part of the answer.
+[07:08.03 -> 07:13.65] The nozzle, the layer lines and the heat all matter too, and PLA's heat limit rules out the dishwasher.
+[07:13.83 -> 07:22.74] For a short-contact job like a cookie cutter, that video's checklist applies: a filament with food-contact paperwork, a stainless steel nozzle, a clean print, and hand washing.
+[07:22.92 -> 07:32.34] Bambu's PLA Pure is made for food contact, and Bambu says it has been tested for it, though it doesn't certify your finished cutter, and like other PLA it isn't dishwasher safe.
+[07:32.52 -> 07:35.90] Bambu also advises against bed glue for food-contact prints.
+[07:36.08 -> 07:38.47] That lowers the risk, but it isn't a guarantee.
+[07:38.65 -> 07:44.67] Some PP grades are made for dishwasher use, but check the maker's guidance for your exact filament, and it's hard to print.
+[07:44.85 -> 07:46.51] That video is linked in the description.
+[07:46.69 -> 07:49.68] Once you've picked a type, the spool itself tells you a lot.
+[07:49.86 -> 07:55.57] Look for the printing temperature range, the recommended bed temperature, and any note about drying or an enclosure.
+[07:55.75 -> 07:58.96] Flexible filaments list a hardness, often Shore A.
+[07:59.14 -> 08:02.04] Many makers also publish a data sheet with heat ratings.
+[08:02.22 -> 08:07.15] Check which test they used and what load they applied, because that number beats any rule of thumb I can give you.
+[08:07.33 -> 08:10.95] Two spools of the same type can behave differently from different brands.
+[08:11.13 -> 08:15.24] So when a job really matters, check the data sheet for the exact one in your hand.
+[08:15.42 -> 08:18.04] Before the test, three mistakes I see a lot.
+[08:18.22 -> 08:23.59] The first is shopping for the strongest filament, when the job really needed one that survives the heat or the sun.
+[08:23.77 -> 08:26.03] Strength won't save a part that's gone soft.
+[08:26.21 -> 08:31.20] The second is buying something exotic before you've printed a few spools of PLA and PETG.
+[08:31.38 -> 08:35.40] Starting there helps you learn your printer before you tackle more demanding materials.
+[08:35.58 -> 08:39.57] The third is choosing by how the part prints instead of where it will live.
+[08:39.75 -> 08:45.87] If a part will live in a hot car or out in the garden, pick for that place, then make sure your printer can produce it reliably.
+[08:46.05 -> 08:48.85] Let's run the five questions on six real jobs.
+[08:49.03 -> 08:56.61] A phone mount for the car: cars can get extremely hot in summer, and it gets knocked around, so start with ASA, then check the heat and the load.
+[08:56.79 -> 08:59.95] A desk organizer: cool and still, so PLA.
+[09:00.13 -> 09:06.74] A hose holder on the garden wall: sun and rain, so ASA if your printer can do it, or PETG in a shaded spot.
+[09:06.92 -> 09:11.12] A set of rubber feet for a speaker: it has to squish, so TPU.
+[09:11.30 -> 09:17.92] A small gear or hinge that rubs all day: that's wear, so nylon, printed dry, and check the fit afterward.
+[09:18.10 -> 09:25.59] A light-duty shelf bracket: PETG, but check the load and the direction of the layers, and don't trust a printed part with anything heavy or dangerous.
+[09:25.77 -> 09:28.97] Each one took a few seconds, and I never started with the filament.
+[09:29.15 -> 09:31.26] If you're not sure, test before you commit.
+[09:31.44 -> 09:36.46] Print matching small parts in PLA and PETG, with the same shape and the same layer direction.
+[09:36.64 -> 09:40.17] Use separate pieces for each test, so one doesn't spoil the next.
+[09:40.35 -> 09:43.96] Leave one of each in a sunny window for an afternoon and see if either sags.
+[09:44.13 -> 09:48.08] Bend another until it flexes or snaps, and wear safety glasses for that.
+[09:48.25 -> 09:50.32] Soak a third overnight and measure it again.
+[09:50.50 -> 09:51.97] It takes almost no filament.
+[09:52.15 -> 09:56.66] These checks can reveal problems, but they don't prove a part will last, so write down what you see.
+[09:56.84 -> 09:57.84] Here's the cheat sheet.
+[09:58.02 -> 10:01.17] Display pieces and prototypes: PLA.
+[10:01.35 -> 10:06.64] Inside a car: ASA, because of the heat, if your printer can handle it, then check the load.
+[10:06.82 -> 10:09.03] A warm garage: PETG.
+[10:09.21 -> 10:13.41] Outdoors in sun or cold: ASA, tested where it lives.
+[10:13.59 -> 10:15.89] Things that get bumped: PETG.
+[10:16.07 -> 10:19.14] Gears and moving parts: nylon, printed dry.
+[10:19.32 -> 10:21.30] Rubbery parts: TPU.
+[10:21.48 -> 10:24.74] Stiff parts: a carbon fiber blend, with a hardened nozzle.
+[10:24.92 -> 10:27.26] Kitchen: follow the food safe checklist.
+[10:27.44 -> 10:29.12] So back to the question I promised.
+[10:29.30 -> 10:33.36] If I could only keep two spools on the shelf, I'd pick PLA and PETG.
+[10:33.54 -> 10:39.76] PLA covers the shelf and the desk, and PETG covers plenty of everyday parts that get warm, wet or bumped.
+[10:39.94 -> 10:43.33] That's my own take, and it assumes your printer handles PETG.
+[10:43.51 -> 10:50.37] Add ASA when something has to live outside, TPU when something has to bend, and the rest when a job asks for it.
+[10:50.55 -> 10:55.99] One more thing worth knowing is that filament soaks up water from the air, and some soak up more than others.
+[10:56.17 -> 10:58.27] I'll cover that properly in an upcoming video.
+[10:58.45 -> 11:00.99] What's the oddest job you've ever picked a filament for?
+[11:01.17 -> 11:02.25] Tell me in the comments.
+[11:02.43 -> 11:04.32] If this helped you choose, give it a like.
+[11:04.50 -> 11:08.72] Share it with someone who's about to buy a spool, and subscribe for more facts worth repeating.

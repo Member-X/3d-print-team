@@ -1,0 +1,902 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.704,
+  "text": "You pull the supports off a print you're proud of, and the underside looks like it went through a cheese grater."
+ },
+ {
+  "i": 1,
+  "start": 4.884,
+  "end": 7.87,
+  "text": "Torn strings, rough patches, little stubs you can't get off."
+ },
+ {
+  "i": 2,
+  "start": 8.05,
+  "end": 10.137,
+  "text": "But the same model can come off almost clean."
+ },
+ {
+  "i": 3,
+  "start": 10.317,
+  "end": 13.986,
+  "text": "The difference is usually a couple of settings and which kind of support you picked."
+ },
+ {
+  "i": 4,
+  "start": 14.616,
+  "end": 21.257,
+  "text": "In this video we'll cover why overhangs need help at all, how normal and tree supports are built, and when each one is the better pick."
+ },
+ {
+  "i": 5,
+  "start": 21.437,
+  "end": 25.593,
+  "text": "Then we'll get into the gap and interface settings that decide how clean the underside comes out."
+ },
+ {
+  "i": 6,
+  "start": 25.773,
+  "end": 30.588,
+  "text": "There's also a quick test print you can run, and some tricks to need fewer supports in the first place."
+ },
+ {
+  "i": 7,
+  "start": 30.768,
+  "end": 32.34,
+  "text": "And keep one question in mind."
+ },
+ {
+  "i": 8,
+  "start": 33.22,
+  "end": 37.394,
+  "text": "Why do some supports peel off like a sticker, while others weld themselves to the part?"
+ },
+ {
+  "i": 9,
+  "start": 37.574,
+  "end": 38.804,
+  "text": "We'll answer it at the end."
+ },
+ {
+  "i": 10,
+  "start": 39.434,
+  "end": 41.199,
+  "text": "Every layer has to sit on something."
+ },
+ {
+  "i": 11,
+  "start": 41.379,
+  "end": 48.084,
+  "text": "When part of a layer sticks out past the one below it, that's an overhang, and the filament there is being laid down partly on thin air."
+ },
+ {
+  "i": 12,
+  "start": 48.714,
+  "end": 49.893,
+  "text": "A little lean is fine."
+ },
+ {
+  "i": 13,
+  "start": 50.073,
+  "end": 56.111,
+  "text": "The usual rule of thumb is that most printers handle overhangs up to about forty-five degrees from straight up without help."
+ },
+ {
+  "i": 14,
+  "start": 56.291,
+  "end": 59.993,
+  "text": "At that angle, each new line still rests about halfway on the line underneath it."
+ },
+ {
+  "i": 15,
+  "start": 60.173,
+  "end": 64.169,
+  "text": "Past that, the lines start to droop and curl, and the underside gets ugly fast."
+ },
+ {
+  "i": 16,
+  "start": 64.349,
+  "end": 68.879,
+  "text": "Your slicer may use a slightly different angle, but forty-five is the classic starting point."
+ },
+ {
+  "i": 17,
+  "start": 69.509,
+  "end": 70.764,
+  "text": "Bridges are the exception."
+ },
+ {
+  "i": 18,
+  "start": 70.944,
+  "end": 79.395,
+  "text": "A short, flat span between two posts can often print in mid-air, because the filament is anchored at both ends, and the fan cools it fast enough to stay in a straight line."
+ },
+ {
+  "i": 19,
+  "start": 79.575,
+  "end": 83.818,
+  "text": "A long bridge, or an overhang with nothing on the other side, needs something underneath it."
+ },
+ {
+  "i": 20,
+  "start": 83.998,
+  "end": 85.414,
+  "text": "That's what supports are for."
+ },
+ {
+  "i": 21,
+  "start": 86.044,
+  "end": 87.885,
+  "text": "Normal supports are the classic kind."
+ },
+ {
+  "i": 22,
+  "start": 88.065,
+  "end": 94.408,
+  "text": "The slicer looks at every overhang and fills the space straight down, usually to the plate, with a pattern of thin walls or lines."
+ },
+ {
+  "i": 23,
+  "start": 94.588,
+  "end": 97.959,
+  "text": "It's simple and very even, like a block of scaffolding under a balcony."
+ },
+ {
+  "i": 24,
+  "start": 98.589,
+  "end": 100.142,
+  "text": "Tree supports work differently."
+ },
+ {
+  "i": 25,
+  "start": 100.322,
+  "end": 108.406,
+  "text": "They start from a few spots on the plate and grow upward like branches holding up a canopy, splitting and leaning so the tips only touch the part where it really needs holding up."
+ },
+ {
+  "i": 26,
+  "start": 108.586,
+  "end": 112.451,
+  "text": "Less of the part touches support, and the whole thing usually uses less filament."
+ },
+ {
+  "i": 27,
+  "start": 113.081,
+  "end": 115.248,
+  "text": "Different slicers name these a little differently."
+ },
+ {
+  "i": 28,
+  "start": 115.428,
+  "end": 121.811,
+  "text": "In Bambu Studio and Orca Slicer, you'll find normal and tree under the Support settings, each with an auto or manual option."
+ },
+ {
+  "i": 29,
+  "start": 121.991,
+  "end": 126.65,
+  "text": "Prusa Slicer calls its tree version organic supports, and its normal ones snug or grid."
+ },
+ {
+  "i": 30,
+  "start": 126.83,
+  "end": 128.355,
+  "text": "Cura calls it tree support."
+ },
+ {
+  "i": 31,
+  "start": 128.535,
+  "end": 130.267,
+  "text": "They're all doing roughly the same job."
+ },
+ {
+  "i": 32,
+  "start": 130.447,
+  "end": 138.519,
+  "text": "And if you use Creality Print, Elegoo Slicer or Anycubic Slicer Next, those are built on Orca Slicer, so the setting names in this video will usually match."
+ },
+ {
+  "i": 33,
+  "start": 139.149,
+  "end": 141.756,
+  "text": "You'll hear people say tree supports are always better."
+ },
+ {
+  "i": 34,
+  "start": 141.936,
+  "end": 143.146,
+  "text": "That's not quite true."
+ },
+ {
+  "i": 35,
+  "start": 143.326,
+  "end": 144.446,
+  "text": "Each one has a job."
+ },
+ {
+  "i": 36,
+  "start": 145.076,
+  "end": 147.37,
+  "text": "Tree supports shine on rounded, organic shapes."
+ },
+ {
+  "i": 37,
+  "start": 147.55,
+  "end": 150.277,
+  "text": "Figures, animals, arms sticking out, chins and noses."
+ },
+ {
+  "i": 38,
+  "start": 150.457,
+  "end": 154.677,
+  "text": "They reach in from the side, touch only small spots, and they usually leave fewer marks."
+ },
+ {
+  "i": 39,
+  "start": 154.857,
+  "end": 158.149,
+  "text": "They also tend to come off in one big piece, which is a nice feeling."
+ },
+ {
+  "i": 40,
+  "start": 158.779,
+  "end": 161.298,
+  "text": "Normal supports are better for big, flat overhangs."
+ },
+ {
+  "i": 41,
+  "start": 161.478,
+  "end": 165.033,
+  "text": "Think the underside of a shelf, a lid, or a wide flat roof on a box."
+ },
+ {
+  "i": 42,
+  "start": 165.213,
+  "end": 170.963,
+  "text": "A flat surface wants even support across the whole area, and that's exactly what a block of normal support gives it."
+ },
+ {
+  "i": 43,
+  "start": 171.143,
+  "end": 175.487,
+  "text": "Tree tips spread across a big flat area can leave it a little wavy between the touch points."
+ },
+ {
+  "i": 44,
+  "start": 176.117,
+  "end": 179.059,
+  "text": "Trees can take longer to slice, though they often print faster."
+ },
+ {
+  "i": 45,
+  "start": 179.239,
+  "end": 182.503,
+  "text": "So a decent rule of thumb is trees for shapes, normal for flats."
+ },
+ {
+  "i": 46,
+  "start": 182.683,
+  "end": 184.145,
+  "text": "It's a rule of thumb, not a law."
+ },
+ {
+  "i": 47,
+  "start": 184.325,
+  "end": 194.641,
+  "text": "Bambu Studio and Orca Slicer also offer tree styles called slim, strong, hybrid and organic, and hybrid mixes the two, with branches for small spots and a solid block under big flat areas."
+ },
+ {
+  "i": 48,
+  "start": 195.271,
+  "end": 199.129,
+  "text": "And for a clean underside, the next setting often matters even more than the style."
+ },
+ {
+  "i": 49,
+  "start": 199.759,
+  "end": 204.33,
+  "text": "Between the top of the support and the bottom of your part, the slicer leaves a tiny gap on purpose."
+ },
+ {
+  "i": 50,
+  "start": 204.51,
+  "end": 207.693,
+  "text": "In Bambu Studio and Orca Slicer it's called Top Zee distance."
+ },
+ {
+  "i": 51,
+  "start": 207.873,
+  "end": 212.517,
+  "text": "Prusa Slicer calls it Top contact Zee distance, and in Cura it's Support Top Distance."
+ },
+ {
+  "i": 52,
+  "start": 213.147,
+  "end": 214.455,
+  "text": "That gap is a tradeoff."
+ },
+ {
+  "i": 53,
+  "start": 214.635,
+  "end": 218.393,
+  "text": "If it's too small, the part sits right on the support and the two fuse together."
+ },
+ {
+  "i": 54,
+  "start": 218.573,
+  "end": 223.941,
+  "text": "You'll get a nice flat underside, but you'll have to fight to get the support off, and it can tear the surface when it goes."
+ },
+ {
+  "i": 55,
+  "start": 224.121,
+  "end": 229.973,
+  "text": "If it's too big, the support comes off easily, but the bottom of the part sags into the gap and comes out rough and droopy."
+ },
+ {
+  "i": 56,
+  "start": 230.603,
+  "end": 234.243,
+  "text": "A good starting point is somewhere between half a layer and one full layer height."
+ },
+ {
+  "i": 57,
+  "start": 234.423,
+  "end": 238.553,
+  "text": "Most slicer profiles already land in that range, so start with what yours uses."
+ },
+ {
+  "i": 58,
+  "start": 238.733,
+  "end": 241.219,
+  "text": "If the supports are welded on, open the gap a little."
+ },
+ {
+  "i": 59,
+  "start": 241.399,
+  "end": 243.426,
+  "text": "If the underside is saggy, close it a little."
+ },
+ {
+  "i": 60,
+  "start": 243.606,
+  "end": 244.948,
+  "text": "Change it in small steps."
+ },
+ {
+  "i": 61,
+  "start": 245.578,
+  "end": 249.106,
+  "text": "There's a side gap too, usually called something like the X Y distance."
+ },
+ {
+  "i": 62,
+  "start": 249.286,
+  "end": 253.397,
+  "text": "It keeps the support from touching the walls of the part, so you don't get scars up the sides."
+ },
+ {
+  "i": 63,
+  "start": 254.027,
+  "end": 255.534,
+  "text": "Two more dials are worth knowing."
+ },
+ {
+  "i": 64,
+  "start": 255.714,
+  "end": 260.295,
+  "text": "The threshold angle decides how steep an overhang has to be before support appears at all."
+ },
+ {
+  "i": 65,
+  "start": 260.475,
+  "end": 263.047,
+  "text": "And density decides how tightly packed the support is."
+ },
+ {
+  "i": 66,
+  "start": 263.227,
+  "end": 265.996,
+  "text": "Denser support holds better, but it's harder to pull off."
+ },
+ {
+  "i": 67,
+  "start": 266.626,
+  "end": 269.031,
+  "text": "The top of the support matters as much as the gap."
+ },
+ {
+  "i": 68,
+  "start": 269.211,
+  "end": 275.599,
+  "text": "The main body of a support is a sparse pattern of lines, so a part sitting right on it would rest on a few ridges with gaps in between."
+ },
+ {
+  "i": 69,
+  "start": 275.779,
+  "end": 277.196,
+  "text": "Interface layers fix that."
+ },
+ {
+  "i": 70,
+  "start": 277.376,
+  "end": 282.993,
+  "text": "They're a few denser layers printed right at the top of the support, so your part sits on something closer to a flat sheet."
+ },
+ {
+  "i": 71,
+  "start": 283.623,
+  "end": 285.898,
+  "text": "Most profiles already print a couple of these."
+ },
+ {
+  "i": 72,
+  "start": 286.078,
+  "end": 290.957,
+  "text": "In Bambu Studio, Orca Slicer and Prusa Slicer, the setting is called top interface layers."
+ },
+ {
+  "i": 73,
+  "start": 291.137,
+  "end": 293.414,
+  "text": "In Cura, it's Enable Support Interface."
+ },
+ {
+  "i": 74,
+  "start": 293.594,
+  "end": 295.419,
+  "text": "If yours is set to zero, turn it up."
+ },
+ {
+  "i": 75,
+  "start": 296.049,
+  "end": 303.859,
+  "text": "If your printer can print two filaments, with a filament changer like an A-M-S or an M-M-U, or with a second nozzle or tool head, there's a bigger upgrade."
+ },
+ {
+  "i": 76,
+  "start": 304.039,
+  "end": 306.933,
+  "text": "P-L-A and P-E-T-G don't stick to each other very well."
+ },
+ {
+  "i": 77,
+  "start": 307.113,
+  "end": 313.099,
+  "text": "So you can print a P-L-A part with just the interface layers in P-E-T-G, and the support pops off much more cleanly."
+ },
+ {
+  "i": 78,
+  "start": 313.279,
+  "end": 316.577,
+  "text": "It works the other way round too, P-L-A under a P-E-T-G part."
+ },
+ {
+  "i": 79,
+  "start": 316.757,
+  "end": 322.452,
+  "text": "And when you do this, you can close the top gap all the way to zero, because the two filaments already don't want to stick."
+ },
+ {
+  "i": 80,
+  "start": 322.632,
+  "end": 324.594,
+  "text": "That gives you the flattest underside of all."
+ },
+ {
+  "i": 81,
+  "start": 324.774,
+  "end": 327.343,
+  "text": "Just keep regular filament for the rest of the support."
+ },
+ {
+  "i": 82,
+  "start": 327.523,
+  "end": 334.969,
+  "text": "On a single-nozzle filament changer, every swap also purges a little filament and adds time, so expect a slower print and some extra waste."
+ },
+ {
+  "i": 83,
+  "start": 335.149,
+  "end": 338.623,
+  "text": "Printers with a second nozzle or tool head swap with much less waste."
+ },
+ {
+  "i": 84,
+  "start": 339.253,
+  "end": 346.455,
+  "text": "Bambu actually sells a whole family of filaments made for exactly this, and they're meant to go only in the interface layers, not the whole support."
+ },
+ {
+  "i": 85,
+  "start": 346.635,
+  "end": 349.224,
+  "text": "Support for P-L-A is made for P-L-A parts."
+ },
+ {
+  "i": 86,
+  "start": 349.404,
+  "end": 352.877,
+  "text": "Support for P-L-A slash P-E-T-G works under either of those two."
+ },
+ {
+  "i": 87,
+  "start": 353.057,
+  "end": 355.323,
+  "text": "Support for A-B-S is for A-B-S parts."
+ },
+ {
+  "i": 88,
+  "start": 355.503,
+  "end": 360.132,
+  "text": "And Support for P-A slash P-E-T is for the tougher engineering filaments, like nylon."
+ },
+ {
+  "i": 89,
+  "start": 360.312,
+  "end": 364.92,
+  "text": "They're all designed to sit right against the part with that zero gap, and then snap away cleanly."
+ },
+ {
+  "i": 90,
+  "start": 365.1,
+  "end": 370.726,
+  "text": "Other brands make them too, like Snapmaker's Breakaway Support for P-L-A and Polymaker's PolySupport."
+ },
+ {
+  "i": 91,
+  "start": 370.906,
+  "end": 375.288,
+  "text": "And for A-B-S, a classic option is HIPS, which dissolves in limonene instead of water."
+ },
+ {
+  "i": 92,
+  "start": 375.918,
+  "end": 377.857,
+  "text": "The top option is dissolvable support."
+ },
+ {
+  "i": 93,
+  "start": 378.037,
+  "end": 379.539,
+  "text": "P-V-A dissolves in water."
+ },
+ {
+  "i": 94,
+  "start": 379.719,
+  "end": 387.74,
+  "text": "Soak the part in warm water, not hot, around a hundred and twenty-two Fahrenheit, that's fifty Celsius, at most for a P-L-A part, and give it a few hours."
+ },
+ {
+  "i": 95,
+  "start": 387.92,
+  "end": 394.16,
+  "text": "You need a printer that can switch filaments, and P-V-A soaks up moisture fast, so keep it sealed and dry it before you use it."
+ },
+ {
+  "i": 96,
+  "start": 394.34,
+  "end": 398.894,
+  "text": "B-V-O-H is a similar dissolvable option that many people find easier to work with."
+ },
+ {
+  "i": 97,
+  "start": 399.524,
+  "end": 401.811,
+  "text": "Here's an easy way to find your own best settings."
+ },
+ {
+  "i": 98,
+  "start": 401.991,
+  "end": 407.898,
+  "text": "Make a small test shape, like a short post with a flat shelf sticking out to one side, so the shelf needs support underneath."
+ },
+ {
+  "i": 99,
+  "start": 408.528,
+  "end": 409.509,
+  "text": "Print it twice."
+ },
+ {
+  "i": 100,
+  "start": 409.689,
+  "end": 413.036,
+  "text": "Leave everything else the same, and change only one thing, the top gap."
+ },
+ {
+  "i": 101,
+  "start": 413.216,
+  "end": 417.353,
+  "text": "Use your profile's normal gap on one copy, and a slightly bigger gap on the other."
+ },
+ {
+  "i": 102,
+  "start": 417.983,
+  "end": 419.924,
+  "text": "When they're done, let them cool all the way."
+ },
+ {
+  "i": 103,
+  "start": 420.104,
+  "end": 422.135,
+  "text": "Then pull the supports and look at two things."
+ },
+ {
+  "i": 104,
+  "start": 422.315,
+  "end": 424.098,
+  "text": "How hard was it to get the support off?"
+ },
+ {
+  "i": 105,
+  "start": 424.278,
+  "end": 426.615,
+  "text": "And how does the underside of the shelf look and feel?"
+ },
+ {
+  "i": 106,
+  "start": 427.245,
+  "end": 430.966,
+  "text": "Whichever one hits the sweet spot is your new starting point for that filament."
+ },
+ {
+  "i": 107,
+  "start": 431.146,
+  "end": 436.833,
+  "text": "Write it down, because a different filament, or even a different brand of the same filament, can want a slightly different gap."
+ },
+ {
+  "i": 108,
+  "start": 437.463,
+  "end": 440.404,
+  "text": "For reference, here's what I use most often in Bambu Studio."
+ },
+ {
+  "i": 109,
+  "start": 440.584,
+  "end": 443.062,
+  "text": "Top Zee distance at zero point three millimeters."
+ },
+ {
+  "i": 110,
+  "start": 443.242,
+  "end": 450.677,
+  "text": "On a standard zero point two millimeter layer, that's a bit more than one layer, so the supports come off easily, and the underside still comes out decent."
+ },
+ {
+  "i": 111,
+  "start": 450.857,
+  "end": 453.178,
+  "text": "Bottom Zee distance at zero point one six."
+ },
+ {
+  "i": 112,
+  "start": 453.358,
+  "end": 456.792,
+  "text": "That's the gap where a support lands on top of the model instead of the plate."
+ },
+ {
+  "i": 113,
+  "start": 456.972,
+  "end": 458.496,
+  "text": "Three top interface layers."
+ },
+ {
+  "i": 114,
+  "start": 458.676,
+  "end": 465.143,
+  "text": "And the interface pattern set to rectilinear, which is just straight, parallel lines, so the part sits on a nice even surface."
+ },
+ {
+  "i": 115,
+  "start": 465.323,
+  "end": 468.906,
+  "text": "Use that as a starting point, and let your own test prints tune it from there."
+ },
+ {
+  "i": 116,
+  "start": 469.536,
+  "end": 472.244,
+  "text": "The cleanest underside is one that never needed support."
+ },
+ {
+  "i": 117,
+  "start": 472.424,
+  "end": 477.589,
+  "text": "Before you slice, turn the part on the plate and see if a different side down gets rid of most of the overhangs."
+ },
+ {
+  "i": 118,
+  "start": 477.769,
+  "end": 482.226,
+  "text": "Sometimes splitting a model into two pieces and gluing them is cleaner than supporting it whole."
+ },
+ {
+  "i": 119,
+  "start": 482.406,
+  "end": 486.502,
+  "text": "Just remember from the walls video that turning a part also changes how strong it is."
+ },
+ {
+  "i": 120,
+  "start": 487.132,
+  "end": 488.905,
+  "text": "Next, look at where the supports start."
+ },
+ {
+  "i": 121,
+  "start": 489.085,
+  "end": 494.95,
+  "text": "Supports can grow off the plate or off the model itself, and supports that sit on top of the part leave marks there too."
+ },
+ {
+  "i": 122,
+  "start": 495.13,
+  "end": 501.439,
+  "text": "If you only want them coming from the plate, Bambu Studio, Orca Slicer and Prusa Slicer have a box called on build plate only."
+ },
+ {
+  "i": 123,
+  "start": 501.619,
+  "end": 504.333,
+  "text": "In Cura, set support placement to touching build plate."
+ },
+ {
+  "i": 124,
+  "start": 504.963,
+  "end": 508.432,
+  "text": "You can also tell the slicer exactly where you do and don't want support."
+ },
+ {
+  "i": 125,
+  "start": 508.612,
+  "end": 515.845,
+  "text": "Bambu Studio, Orca Slicer and Prusa Slicer let you paint support on or off right on the model, and Cura lets you drop in support blockers."
+ },
+ {
+  "i": 126,
+  "start": 516.025,
+  "end": 520.187,
+  "text": "That's handy when the slicer wants to support a small detail that would print fine on its own."
+ },
+ {
+  "i": 127,
+  "start": 520.817,
+  "end": 521.901,
+  "text": "Cooling helps too."
+ },
+ {
+  "i": 128,
+  "start": 522.081,
+  "end": 525.154,
+  "text": "Overhangs come out better with the part cooling fan running strong."
+ },
+ {
+  "i": 129,
+  "start": 525.334,
+  "end": 532.473,
+  "text": "P-L-A loves lots of fan, while P-E-T-G, A-B-S and A-S-A need less, so their overhangs and supports take a bit more care."
+ },
+ {
+  "i": 130,
+  "start": 532.653,
+  "end": 535.983,
+  "text": "P-E-T-G is the tricky one, because it loves to stick to itself."
+ },
+ {
+  "i": 131,
+  "start": 536.163,
+  "end": 539.213,
+  "text": "Give it a slightly bigger gap, or use P-L-A for the interface."
+ },
+ {
+  "i": 132,
+  "start": 539.843,
+  "end": 541.669,
+  "text": "When it's time to remove them, be patient."
+ },
+ {
+  "i": 133,
+  "start": 541.849,
+  "end": 547.293,
+  "text": "Let the print cool to room temperature first, because warm filament is softer and tends to tear instead of snap."
+ },
+ {
+  "i": 134,
+  "start": 547.923,
+  "end": 549.295,
+  "text": "Start at an edge and work in."
+ },
+ {
+  "i": 135,
+  "start": 549.475,
+  "end": 553.611,
+  "text": "Use flush cutters to snip the big pieces and needle-nose pliers to grip and twist."
+ },
+ {
+  "i": 136,
+  "start": 553.791,
+  "end": 557.78,
+  "text": "With tree supports, you can often wiggle the trunk and pull the whole tree off at once."
+ },
+ {
+  "i": 137,
+  "start": 557.96,
+  "end": 562.184,
+  "text": "Pull the support away from the surface, not along it, so you don't drag a scrape across the part."
+ },
+ {
+  "i": 138,
+  "start": 562.364,
+  "end": 566.528,
+  "text": "Cut away from your fingers, and wear safety glasses, because little pieces can flick off."
+ },
+ {
+  "i": 139,
+  "start": 567.158,
+  "end": 571.435,
+  "text": "Whatever's left can usually be cleaned up with a sharp deburring tool or a little sanding."
+ },
+ {
+  "i": 140,
+  "start": 571.615,
+  "end": 573.182,
+  "text": "Push the blade away from your hand."
+ },
+ {
+  "i": 141,
+  "start": 573.812,
+  "end": 577.171,
+  "text": "So why do some supports peel off like a sticker while others weld on?"
+ },
+ {
+  "i": 142,
+  "start": 577.351,
+  "end": 581.519,
+  "text": "It mostly comes down to what's happening in that tiny space between the support and the part."
+ },
+ {
+  "i": 143,
+  "start": 581.699,
+  "end": 587.542,
+  "text": "Get the gap right, give the part a smooth interface to sit on, and if you can, use a filament there that doesn't want to stick."
+ },
+ {
+  "i": 144,
+  "start": 587.722,
+  "end": 592.79,
+  "text": "Then pick tree or normal to match the shape, and turn the part so it needs less support in the first place."
+ },
+ {
+  "i": 145,
+  "start": 593.42,
+  "end": 597.72,
+  "text": "Next time a print comes off rough underneath, start with the gap before you blame the printer."
+ },
+ {
+  "i": 146,
+  "start": 597.9,
+  "end": 599.476,
+  "text": "Are you team tree or team normal?"
+ },
+ {
+  "i": 147,
+  "start": 599.656,
+  "end": 600.828,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 148,
+  "start": 601.008,
+  "end": 603.878,
+  "text": "If this helped, give it a like and share it with a friend who prints."
+ },
+ {
+  "i": 149,
+  "start": 604.058,
+  "end": 607.377,
+  "text": "And subscribe for more of the simple science behind the stuff we print."
+ }
+]

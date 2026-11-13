@@ -1,0 +1,665 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Is",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "word": "that",
+   "start": 0.189,
+   "end": 0.449
+  },
+  {
+   "word": "3D",
+   "start": 0.472,
+   "end": 0.645
+  },
+  {
+   "word": "printed",
+   "start": 0.66,
+   "end": 1.051
+  },
+  {
+   "word": "cookie",
+   "start": 1.085,
+   "end": 1.432
+  },
+  {
+   "word": "cutter",
+   "start": 1.462,
+   "end": 1.809
+  },
+  {
+   "word": "actually",
+   "start": 1.84,
+   "end": 2.274
+  },
+  {
+   "word": "safe",
+   "start": 2.311,
+   "end": 2.572
+  },
+  {
+   "word": "to",
+   "start": 2.594,
+   "end": 2.768
+  },
+  {
+   "word": "use?",
+   "start": 2.783,
+   "end": 3.043
+  },
+  {
+   "word": "The",
+   "start": 3.246,
+   "end": 3.431
+  },
+  {
+   "word": "filament",
+   "start": 3.447,
+   "end": 3.816
+  },
+  {
+   "word": "is",
+   "start": 3.848,
+   "end": 3.996
+  },
+  {
+   "word": "only",
+   "start": 4.009,
+   "end": 4.23
+  },
+  {
+   "word": "part",
+   "start": 4.25,
+   "end": 4.471
+  },
+  {
+   "word": "of",
+   "start": 4.49,
+   "end": 4.638
+  },
+  {
+   "word": "the",
+   "start": 4.651,
+   "end": 4.836
+  },
+  {
+   "word": "answer.",
+   "start": 4.852,
+   "end": 5.184
+  },
+  {
+   "word": "No",
+   "start": 5.843,
+   "end": 6.033
+  },
+  {
+   "word": "spool",
+   "start": 6.05,
+   "end": 6.383
+  },
+  {
+   "word": "is",
+   "start": 6.412,
+   "end": 6.603
+  },
+  {
+   "word": "\"FDA",
+   "start": 6.619,
+   "end": 6.905
+  },
+  {
+   "word": "approved.",
+   "start": 6.93,
+   "end": 7.453
+  },
+  {
+   "word": "Those",
+   "start": 7.679,
+   "end": 7.931
+  },
+  {
+   "word": "claims",
+   "start": 7.952,
+   "end": 8.24
+  },
+  {
+   "word": "cover",
+   "start": 8.265,
+   "end": 8.516
+  },
+  {
+   "word": "the",
+   "start": 8.538,
+   "end": 8.718
+  },
+  {
+   "word": "raw",
+   "start": 8.734,
+   "end": 8.913
+  },
+  {
+   "word": "plastic,",
+   "start": 8.929,
+   "end": 9.288
+  },
+  {
+   "word": "not",
+   "start": 9.319,
+   "end": 9.499
+  },
+  {
+   "word": "the",
+   "start": 9.515,
+   "end": 9.694
+  },
+  {
+   "word": "part",
+   "start": 9.71,
+   "end": 9.926
+  },
+  {
+   "word": "you",
+   "start": 9.944,
+   "end": 10.124
+  },
+  {
+   "word": "print.",
+   "start": 10.14,
+   "end": 10.427
+  },
+  {
+   "word": "PLA",
+   "start": 11.082,
+   "end": 11.29
+  },
+  {
+   "word": "softens",
+   "start": 11.308,
+   "end": 11.683
+  },
+  {
+   "word": "around",
+   "start": 11.716,
+   "end": 12.049
+  },
+  {
+   "word": "a",
+   "start": 12.078,
+   "end": 12.203
+  },
+  {
+   "word": "hundred",
+   "start": 12.214,
+   "end": 12.588
+  },
+  {
+   "word": "and",
+   "start": 12.621,
+   "end": 12.829
+  },
+  {
+   "word": "forty",
+   "start": 12.847,
+   "end": 13.139
+  },
+  {
+   "word": "Fahrenheit,",
+   "start": 13.164,
+   "end": 13.706
+  },
+  {
+   "word": "about",
+   "start": 13.753,
+   "end": 14.044
+  },
+  {
+   "word": "sixty",
+   "start": 14.07,
+   "end": 14.361
+  },
+  {
+   "word": "Celsius,",
+   "start": 14.386,
+   "end": 14.803
+  },
+  {
+   "word": "so",
+   "start": 14.839,
+   "end": 15.006
+  },
+  {
+   "word": "keep",
+   "start": 15.02,
+   "end": 15.27
+  },
+  {
+   "word": "it",
+   "start": 15.292,
+   "end": 15.458
+  },
+  {
+   "word": "out",
+   "start": 15.473,
+   "end": 15.681
+  },
+  {
+   "word": "of",
+   "start": 15.699,
+   "end": 15.866
+  },
+  {
+   "word": "the",
+   "start": 15.88,
+   "end": 16.088
+  },
+  {
+   "word": "dishwasher.",
+   "start": 16.107,
+   "end": 16.648
+  },
+  {
+   "word": "PETG",
+   "start": 16.875,
+   "end": 17.195
+  },
+  {
+   "word": "takes",
+   "start": 17.223,
+   "end": 17.597
+  },
+  {
+   "word": "more",
+   "start": 17.629,
+   "end": 17.949
+  },
+  {
+   "word": "heat.",
+   "start": 17.977,
+   "end": 18.351
+  },
+  {
+   "word": "PP",
+   "start": 18.563,
+   "end": 18.716
+  },
+  {
+   "word": "handles",
+   "start": 18.729,
+   "end": 19.073
+  },
+  {
+   "word": "the",
+   "start": 19.103,
+   "end": 19.294
+  },
+  {
+   "word": "dishwasher,",
+   "start": 19.311,
+   "end": 19.807
+  },
+  {
+   "word": "but",
+   "start": 19.851,
+   "end": 20.042
+  },
+  {
+   "word": "it's",
+   "start": 20.058,
+   "end": 20.287
+  },
+  {
+   "word": "hard",
+   "start": 20.307,
+   "end": 20.537
+  },
+  {
+   "word": "to",
+   "start": 20.557,
+   "end": 20.709
+  },
+  {
+   "word": "print.",
+   "start": 20.723,
+   "end": 21.028
+  },
+  {
+   "word": "Most",
+   "start": 21.685,
+   "end": 21.885
+  },
+  {
+   "word": "brass",
+   "start": 21.903,
+   "end": 22.137
+  },
+  {
+   "word": "nozzles",
+   "start": 22.157,
+   "end": 22.458
+  },
+  {
+   "word": "have",
+   "start": 22.484,
+   "end": 22.685
+  },
+  {
+   "word": "a",
+   "start": 22.702,
+   "end": 22.802
+  },
+  {
+   "word": "little",
+   "start": 22.811,
+   "end": 23.078
+  },
+  {
+   "word": "lead",
+   "start": 23.102,
+   "end": 23.302
+  },
+  {
+   "word": "in",
+   "start": 23.319,
+   "end": 23.453
+  },
+  {
+   "word": "them.",
+   "start": 23.465,
+   "end": 23.699
+  },
+  {
+   "word": "For",
+   "start": 23.899,
+   "end": 24.083
+  },
+  {
+   "word": "food",
+   "start": 24.099,
+   "end": 24.319
+  },
+  {
+   "word": "prints,",
+   "start": 24.338,
+   "end": 24.669
+  },
+  {
+   "word": "switch",
+   "start": 24.698,
+   "end": 24.992
+  },
+  {
+   "word": "to",
+   "start": 25.017,
+   "end": 25.164
+  },
+  {
+   "word": "stainless",
+   "start": 25.177,
+   "end": 25.581
+  },
+  {
+   "word": "steel.",
+   "start": 25.616,
+   "end": 25.91
+  },
+  {
+   "word": "Bambu's",
+   "start": 26.566,
+   "end": 26.971
+  },
+  {
+   "word": "PLA",
+   "start": 27.006,
+   "end": 27.231
+  },
+  {
+   "word": "Pure",
+   "start": 27.251,
+   "end": 27.521
+  },
+  {
+   "word": "checks",
+   "start": 27.544,
+   "end": 27.904
+  },
+  {
+   "word": "every",
+   "start": 27.936,
+   "end": 28.251
+  },
+  {
+   "word": "ingredient",
+   "start": 28.278,
+   "end": 28.818
+  },
+  {
+   "word": "against",
+   "start": 28.865,
+   "end": 29.27
+  },
+  {
+   "word": "EU",
+   "start": 29.305,
+   "end": 29.485
+  },
+  {
+   "word": "food",
+   "start": 29.501,
+   "end": 29.771
+  },
+  {
+   "word": "rules.",
+   "start": 29.795,
+   "end": 30.155
+  },
+  {
+   "word": "Even",
+   "start": 30.366,
+   "end": 30.592
+  },
+  {
+   "word": "Bambu",
+   "start": 30.612,
+   "end": 30.875
+  },
+  {
+   "word": "says",
+   "start": 30.898,
+   "end": 31.125
+  },
+  {
+   "word": "that",
+   "start": 31.144,
+   "end": 31.37
+  },
+  {
+   "word": "covers",
+   "start": 31.39,
+   "end": 31.691
+  },
+  {
+   "word": "the",
+   "start": 31.718,
+   "end": 31.906
+  },
+  {
+   "word": "filament,",
+   "start": 31.922,
+   "end": 32.337
+  },
+  {
+   "word": "not",
+   "start": 32.373,
+   "end": 32.561
+  },
+  {
+   "word": "your",
+   "start": 32.578,
+   "end": 32.804
+  },
+  {
+   "word": "print.",
+   "start": 32.823,
+   "end": 33.125
+  },
+  {
+   "word": "And",
+   "start": 33.781,
+   "end": 33.989
+  },
+  {
+   "word": "one",
+   "start": 34.007,
+   "end": 34.215
+  },
+  {
+   "word": "study",
+   "start": 34.233,
+   "end": 34.525
+  },
+  {
+   "word": "found",
+   "start": 34.55,
+   "end": 34.842
+  },
+  {
+   "word": "warm,",
+   "start": 34.867,
+   "end": 35.158
+  },
+  {
+   "word": "soapy",
+   "start": 35.184,
+   "end": 35.475
+  },
+  {
+   "word": "water",
+   "start": 35.5,
+   "end": 35.792
+  },
+  {
+   "word": "cut",
+   "start": 35.817,
+   "end": 36.025
+  },
+  {
+   "word": "bacteria",
+   "start": 36.043,
+   "end": 36.46
+  },
+  {
+   "word": "on",
+   "start": 36.496,
+   "end": 36.662
+  },
+  {
+   "word": "prints",
+   "start": 36.677,
+   "end": 37.01
+  },
+  {
+   "word": "by",
+   "start": 37.039,
+   "end": 37.205
+  },
+  {
+   "word": "about",
+   "start": 37.22,
+   "end": 37.511
+  },
+  {
+   "word": "ninety",
+   "start": 37.537,
+   "end": 37.87
+  },
+  {
+   "word": "percent.",
+   "start": 37.899,
+   "end": 38.315
+  },
+  {
+   "word": "So",
+   "start": 38.981,
+   "end": 39.141
+  },
+  {
+   "word": "stick",
+   "start": 39.155,
+   "end": 39.436
+  },
+  {
+   "word": "to",
+   "start": 39.46,
+   "end": 39.62
+  },
+  {
+   "word": "short,",
+   "start": 39.634,
+   "end": 39.955
+  },
+  {
+   "word": "dry",
+   "start": 39.983,
+   "end": 40.183
+  },
+  {
+   "word": "contact,",
+   "start": 40.2,
+   "end": 40.601
+  },
+  {
+   "word": "like",
+   "start": 40.636,
+   "end": 40.876
+  },
+  {
+   "word": "cookie",
+   "start": 40.897,
+   "end": 41.218
+  },
+  {
+   "word": "cutters.",
+   "start": 41.246,
+   "end": 41.646
+  },
+  {
+   "word": "The",
+   "start": 41.861,
+   "end": 42.036
+  },
+  {
+   "word": "full",
+   "start": 42.051,
+   "end": 42.261
+  },
+  {
+   "word": "breakdown",
+   "start": 42.279,
+   "end": 42.664
+  },
+  {
+   "word": "is",
+   "start": 42.697,
+   "end": 42.837
+  },
+  {
+   "word": "on",
+   "start": 42.849,
+   "end": 42.989
+  },
+  {
+   "word": "my",
+   "start": 43.001,
+   "end": 43.141
+  },
+  {
+   "word": "channel.",
+   "start": 43.153,
+   "end": 43.503
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Check",
+   "start": 0.0,
+   "end": 0.37
+  },
+  {
+   "word": "your",
+   "start": 0.403,
+   "end": 0.72
+  },
+  {
+   "word": "printer",
+   "start": 0.748,
+   "end": 1.224
+  },
+  {
+   "word": "before",
+   "start": 1.266,
+   "end": 1.689
+  },
+  {
+   "word": "you",
+   "start": 1.726,
+   "end": 1.99
+  },
+  {
+   "word": "buy",
+   "start": 2.013,
+   "end": 2.278
+  },
+  {
+   "word": "ASA",
+   "start": 2.301,
+   "end": 2.566
+  },
+  {
+   "word": "or",
+   "start": 2.589,
+   "end": 2.8
+  },
+  {
+   "word": "ABS.",
+   "start": 2.819,
+   "end": 3.136
+  },
+  {
+   "word": "It",
+   "start": 3.344,
+   "end": 3.495
+  },
+  {
+   "word": "can",
+   "start": 3.508,
+   "end": 3.697
+  },
+  {
+   "word": "save",
+   "start": 3.714,
+   "end": 3.94
+  },
+  {
+   "word": "you",
+   "start": 3.96,
+   "end": 4.149
+  },
+  {
+   "word": "from",
+   "start": 4.165,
+   "end": 4.392
+  },
+  {
+   "word": "a",
+   "start": 4.412,
+   "end": 4.525
+  },
+  {
+   "word": "wasted",
+   "start": 4.535,
+   "end": 4.837
+  },
+  {
+   "word": "spool.",
+   "start": 4.863,
+   "end": 5.166
+  },
+  {
+   "word": "ABS",
+   "start": 5.372,
+   "end": 5.718
+  },
+  {
+   "word": "and",
+   "start": 5.749,
+   "end": 6.095
+  },
+  {
+   "word": "ASA",
+   "start": 6.125,
+   "end": 6.472
+  },
+  {
+   "word": "shrink",
+   "start": 6.502,
+   "end": 7.056
+  },
+  {
+   "word": "as",
+   "start": 7.104,
+   "end": 7.381
+  },
+  {
+   "word": "they",
+   "start": 7.406,
+   "end": 7.821
+  },
+  {
+   "word": "cool,",
+   "start": 7.857,
+   "end": 8.342
+  },
+  {
+   "word": "so",
+   "start": 8.385,
+   "end": 8.662
+  },
+  {
+   "word": "corners",
+   "start": 8.686,
+   "end": 9.31
+  },
+  {
+   "word": "curl.",
+   "start": 9.364,
+   "end": 9.849
+  },
+  {
+   "word": "An",
+   "start": 10.071,
+   "end": 10.217
+  },
+  {
+   "word": "enclosure",
+   "start": 10.229,
+   "end": 10.63
+  },
+  {
+   "word": "keeps",
+   "start": 10.665,
+   "end": 10.92
+  },
+  {
+   "word": "the",
+   "start": 10.942,
+   "end": 11.124
+  },
+  {
+   "word": "air",
+   "start": 11.14,
+   "end": 11.322
+  },
+  {
+   "word": "warm,",
+   "start": 11.338,
+   "end": 11.593
+  },
+  {
+   "word": "which",
+   "start": 11.615,
+   "end": 11.87
+  },
+  {
+   "word": "helps",
+   "start": 11.892,
+   "end": 12.147
+  },
+  {
+   "word": "with",
+   "start": 12.169,
+   "end": 12.388
+  },
+  {
+   "word": "that.",
+   "start": 12.407,
+   "end": 12.662
+  },
+  {
+   "word": "They",
+   "start": 12.864,
+   "end": 13.12
+  },
+  {
+   "word": "also",
+   "start": 13.143,
+   "end": 13.399
+  },
+  {
+   "word": "release",
+   "start": 13.422,
+   "end": 13.806
+  },
+  {
+   "word": "potentially",
+   "start": 13.84,
+   "end": 14.395
+  },
+  {
+   "word": "harmful",
+   "start": 14.444,
+   "end": 14.828
+  },
+  {
+   "word": "emissions,",
+   "start": 14.862,
+   "end": 15.375
+  },
+  {
+   "word": "so",
+   "start": 15.419,
+   "end": 15.59
+  },
+  {
+   "word": "good",
+   "start": 15.605,
+   "end": 15.862
+  },
+  {
+   "word": "ventilation",
+   "start": 15.884,
+   "end": 16.44
+  },
+  {
+   "word": "matters,",
+   "start": 16.488,
+   "end": 16.915
+  },
+  {
+   "word": "ideally",
+   "start": 16.953,
+   "end": 17.337
+  },
+  {
+   "word": "with",
+   "start": 17.371,
+   "end": 17.627
+  },
+  {
+   "word": "exhaust",
+   "start": 17.65,
+   "end": 18.034
+  },
+  {
+   "word": "to",
+   "start": 18.068,
+   "end": 18.239
+  },
+  {
+   "word": "the",
+   "start": 18.254,
+   "end": 18.467
+  },
+  {
+   "word": "outdoors.",
+   "start": 18.486,
+   "end": 18.956
+  },
+  {
+   "word": "But",
+   "start": 19.177,
+   "end": 19.373
+  },
+  {
+   "word": "an",
+   "start": 19.39,
+   "end": 19.547
+  },
+  {
+   "word": "enclosure",
+   "start": 19.56,
+   "end": 19.991
+  },
+  {
+   "word": "alone",
+   "start": 20.028,
+   "end": 20.303
+  },
+  {
+   "word": "isn't",
+   "start": 20.326,
+   "end": 20.601
+  },
+  {
+   "word": "enough,",
+   "start": 20.624,
+   "end": 20.977
+  },
+  {
+   "word": "and",
+   "start": 21.008,
+   "end": 21.203
+  },
+  {
+   "word": "some",
+   "start": 21.22,
+   "end": 21.456
+  },
+  {
+   "word": "open",
+   "start": 21.476,
+   "end": 21.711
+  },
+  {
+   "word": "printers",
+   "start": 21.731,
+   "end": 22.123
+  },
+  {
+   "word": "shouldn't",
+   "start": 22.157,
+   "end": 22.588
+  },
+  {
+   "word": "be",
+   "start": 22.625,
+   "end": 22.782
+  },
+  {
+   "word": "enclosed.",
+   "start": 22.796,
+   "end": 23.227
+  },
+  {
+   "word": "So",
+   "start": 23.444,
+   "end": 23.614
+  },
+  {
+   "word": "look",
+   "start": 23.629,
+   "end": 23.885
+  },
+  {
+   "word": "up",
+   "start": 23.907,
+   "end": 24.078
+  },
+  {
+   "word": "your",
+   "start": 24.092,
+   "end": 24.348
+  },
+  {
+   "word": "printer",
+   "start": 24.37,
+   "end": 24.754
+  },
+  {
+   "word": "maker's",
+   "start": 24.787,
+   "end": 25.171
+  },
+  {
+   "word": "guidance",
+   "start": 25.204,
+   "end": 25.63
+  },
+  {
+   "word": "for",
+   "start": 25.667,
+   "end": 25.88
+  },
+  {
+   "word": "ABS",
+   "start": 25.899,
+   "end": 26.112
+  },
+  {
+   "word": "and",
+   "start": 26.13,
+   "end": 26.343
+  },
+  {
+   "word": "ASA,",
+   "start": 26.362,
+   "end": 26.617
+  },
+  {
+   "word": "including",
+   "start": 26.64,
+   "end": 27.108
+  },
+  {
+   "word": "supported",
+   "start": 27.149,
+   "end": 27.618
+  },
+  {
+   "word": "filaments",
+   "start": 27.659,
+   "end": 28.127
+  },
+  {
+   "word": "and",
+   "start": 28.168,
+   "end": 28.381
+  },
+  {
+   "word": "nozzle",
+   "start": 28.4,
+   "end": 28.74
+  },
+  {
+   "word": "and",
+   "start": 28.77,
+   "end": 28.983
+  },
+  {
+   "word": "bed",
+   "start": 29.002,
+   "end": 29.215
+  },
+  {
+   "word": "limits.",
+   "start": 29.233,
+   "end": 29.617
+  },
+  {
+   "word": "Some",
+   "start": 29.83,
+   "end": 30.063
+  },
+  {
+   "word": "nylons",
+   "start": 30.083,
+   "end": 30.394
+  },
+  {
+   "word": "print",
+   "start": 30.421,
+   "end": 30.694
+  },
+  {
+   "word": "in",
+   "start": 30.717,
+   "end": 30.873
+  },
+  {
+   "word": "the",
+   "start": 30.886,
+   "end": 31.081
+  },
+  {
+   "word": "open,",
+   "start": 31.097,
+   "end": 31.369
+  },
+  {
+   "word": "so",
+   "start": 31.393,
+   "end": 31.549
+  },
+  {
+   "word": "check",
+   "start": 31.562,
+   "end": 31.834
+  },
+  {
+   "word": "your",
+   "start": 31.858,
+   "end": 32.091
+  },
+  {
+   "word": "exact",
+   "start": 32.111,
+   "end": 32.383
+  },
+  {
+   "word": "filament",
+   "start": 32.407,
+   "end": 32.796
+  },
+  {
+   "word": "too.",
+   "start": 32.83,
+   "end": 33.063
+  },
+  {
+   "word": "PLA",
+   "start": 33.263,
+   "end": 33.522
+  },
+  {
+   "word": "and",
+   "start": 33.545,
+   "end": 33.804
+  },
+  {
+   "word": "PETG",
+   "start": 33.827,
+   "end": 34.138
+  },
+  {
+   "word": "don't",
+   "start": 34.165,
+   "end": 34.528
+  },
+  {
+   "word": "need",
+   "start": 34.559,
+   "end": 34.87
+  },
+  {
+   "word": "an",
+   "start": 34.897,
+   "end": 35.105
+  },
+  {
+   "word": "enclosure.",
+   "start": 35.123,
+   "end": 35.745
+  },
+  {
+   "word": "If",
+   "start": 35.979,
+   "end": 36.133
+  },
+  {
+   "word": "you're",
+   "start": 36.146,
+   "end": 36.455
+  },
+  {
+   "word": "new,",
+   "start": 36.481,
+   "end": 36.712
+  },
+  {
+   "word": "start",
+   "start": 36.732,
+   "end": 37.002
+  },
+  {
+   "word": "with",
+   "start": 37.025,
+   "end": 37.257
+  },
+  {
+   "word": "those",
+   "start": 37.277,
+   "end": 37.546
+  },
+  {
+   "word": "two",
+   "start": 37.57,
+   "end": 37.762
+  },
+  {
+   "word": "and",
+   "start": 37.779,
+   "end": 37.971
+  },
+  {
+   "word": "learn",
+   "start": 37.988,
+   "end": 38.258
+  },
+  {
+   "word": "your",
+   "start": 38.281,
+   "end": 38.512
+  },
+  {
+   "word": "printer",
+   "start": 38.532,
+   "end": 38.879
+  },
+  {
+   "word": "first.",
+   "start": 38.909,
+   "end": 39.217
+  },
+  {
+   "word": "Good",
+   "start": 39.424,
+   "end": 39.645
+  },
+  {
+   "word": "ventilation",
+   "start": 39.664,
+   "end": 40.142
+  },
+  {
+   "word": "is",
+   "start": 40.184,
+   "end": 40.331
+  },
+  {
+   "word": "worth",
+   "start": 40.344,
+   "end": 40.602
+  },
+  {
+   "word": "having",
+   "start": 40.624,
+   "end": 40.918
+  },
+  {
+   "word": "whatever",
+   "start": 40.944,
+   "end": 41.312
+  },
+  {
+   "word": "you",
+   "start": 41.344,
+   "end": 41.528
+  },
+  {
+   "word": "print.",
+   "start": 41.544,
+   "end": 41.838
+  },
+  {
+   "word": "The",
+   "start": 42.044,
+   "end": 42.237
+  },
+  {
+   "word": "full",
+   "start": 42.254,
+   "end": 42.485
+  },
+  {
+   "word": "video",
+   "start": 42.505,
+   "end": 42.775
+  },
+  {
+   "word": "goes",
+   "start": 42.798,
+   "end": 43.03
+  },
+  {
+   "word": "through",
+   "start": 43.05,
+   "end": 43.397
+  },
+  {
+   "word": "how",
+   "start": 43.427,
+   "end": 43.62
+  },
+  {
+   "word": "hard",
+   "start": 43.636,
+   "end": 43.868
+  },
+  {
+   "word": "each",
+   "start": 43.888,
+   "end": 44.119
+  },
+  {
+   "word": "common",
+   "start": 44.139,
+   "end": 44.448
+  },
+  {
+   "word": "filament",
+   "start": 44.474,
+   "end": 44.86
+  },
+  {
+   "word": "is",
+   "start": 44.894,
+   "end": 45.048
+  },
+  {
+   "word": "to",
+   "start": 45.061,
+   "end": 45.215
+  },
+  {
+   "word": "print.",
+   "start": 45.229,
+   "end": 45.537
+  },
+  {
+   "word": "Like,",
+   "start": 45.744,
+   "end": 46.063
+  },
+  {
+   "word": "share",
+   "start": 46.091,
+   "end": 46.41
+  },
+  {
+   "word": "and",
+   "start": 46.437,
+   "end": 46.665
+  },
+  {
+   "word": "subscribe",
+   "start": 46.685,
+   "end": 47.186
+  },
+  {
+   "word": "for",
+   "start": 47.23,
+   "end": 47.458
+  },
+  {
+   "word": "more.",
+   "start": 47.477,
+   "end": 47.796
+  }
+ ]
+}

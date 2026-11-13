@@ -1,147 +1,155 @@
-# Reviewer Verdict — Lightswitch-Cover-Single (Jumbo Single-Gang Toggle Plate)
+# Lip Ornament (Meshy build) - final review
 
-## APPROVE (with one required documentation fix, non-blocking for print)
+Reviewer: independent review of the stage-9 files (7 STLs + 3MF), 2026-10-08.
 
-Both test targets are cleared for export/printing:
+## DECISION: APPROVE WITH CONDITIONS (gated)
 
-- **`Lightswitch Cover Single V2 (corrected jumbo)`** — cleared
-- **`Lightswitch Cover Single V2 (tapered edge)`** — cleared
+This is not a clean approval. The first two conditions are hard gates that must be met before the full front shell is printed. The design looks right and the modeler's numbers hold together. The fit-critical clearances are still ESTIMATED (never printed), and the final files have not been independently tested. Under the team rules, an ESTIMATED fit dimension is a blocker for a final sign-off. I am turning that blocker into a gate: the cheap parts can be printed now, and the expensive shell must wait for the test results.
 
-`Body1` remains reference-only and is correctly **not** cleared for shipping (confirmed
-unmodified — see §3 below).
+No marketing render was made, because this is a gated approval and not a final one. The render is produced only once the conditions clear, and it must come from the real geometry.
 
-This review independently re-measured the live Fusion geometry (own script pass, not a re-read
-of `tests.md`) and cross-checked the hardware standards against external sources. One real
-documentation defect was found in `specs.md` (a leftover incorrect number, not caught by the
-correction pass) — detailed in §4. It does not affect the exported geometry and does not block
-printing, but it should be fixed before this spec is called complete.
+## What I could and could not check
 
----
+Verified myself:
+- I read the spec, build report, progress log, tests.md and verdict.md.
+- I viewed 12 images against the boss's Meshy reference, the original photo, concept-front-r2 and brief.md.
+- I re-did the arithmetic in the report:
+  - Part volumes sum to 124.19 cm3. At 1.24 g/cm3 that is 154.0 g solid, which matches the report.
+  - The per-part print estimates sum to 109.1 g, which matches 109.2 g.
+  - Tilt = offset / 54 mm: 0.66/54 = 0.70 deg, 0.15/54 = 0.16 deg, nod 1.17 and 0.72 deg. All consistent.
+- Photos only: the teeth look aligned, with a matched midline. Both ends of the lower row show a white tooth. The six gold teeth are single smooth teeth with only vertical separations. No horizontal split is visible.
+- Photos only: the cap sits on the upper-lip ridge, left of the cupid's-bow dip.
 
-## 1. Business fit — PASS
+Could NOT verify:
+- My Bash/Python was denied, so I ran no trimesh or geometry checks of my own. The watertight, single-body, bounding-box and volume facts are the coordinator's trimesh check.
+- Not independently measured by anyone on the final files:
+  - the clearances (window 0.33, tongue 0.15, pegs, cap peg);
+  - the install-path result of 0 ray hits;
+  - the front wall thickness after the 2.4 to 2.1 mm change (the report says so itself);
+  - the exact mass and centre of gravity;
+  - the overhang and support area on the final shells.
+- There is no slicer run. Print time and support volume are my estimates only.
+- codex_review.md does not exist yet, so there was no second-model review to compare against.
+- Track record: in the previous test round the tester found the modeler's claims were too good. The report said window clearance was 0.20 mm and measured 0.133. The report said there were 0 install collisions and the tester found interference. The modeler has since fixed both. Even so, treat the new numbers as claims until a second tool re-measures them.
 
-The stated problem is a jumbo/oversized single-gang toggle wall plate that actually installs on
-a real switch, printable on standard FDM. This is met:
+## Question 1: Business fit - PASS
 
-- 3.5" × 5.5" (88.9mm × 139.7mm) is a real, commonly sold "jumbo/oversized single-gang toggle"
-  wall plate size — confirmed via independent web search against multiple retailers (Amazon
-  listings explicitly describe "Jumbo Light Switch Cover Oversize 1-Gang 5.5\" x 3.5\""),
-  matching `specs.md` §2 exactly.
-- The relief pocket clears a real toggle-switch yoke (44.45mm × 74.625mm) by 20.6mm / 30.9mm per
-  side — huge margin, no interference risk.
-- The critical fixed bug (screw channel too long/tight to seat a real screw) was independently
-  re-verified: I confirmed by direct point-containment testing in Fusion that the space between
-  the boss floor (Y=3.10mm) and the back face (Y=0) is empty on both screw holes — a screw
-  inserted from the front can physically pass all the way through. This matches the Tester's
-  face-enumeration finding via a different method.
-- Material volume is trivial (see §5) — nothing about the geometry makes this impractical to
-  print on a standard 0.4mm-nozzle FDM setup.
+- It looks like the boss's Meshy reference. Lip shape, sneer, tooth rows, cap position and loop all match.
+- The built teeth are more natural and more aligned than the Meshy teeth.
+- It drifts from concept-front-r2 in these ways:
+  - The lips are fuller and deeper (60.3 mm deep against the concept's 48.3).
+  - The gold teeth are boxier and less glossy-looking (a print, not a render).
+  - The loop is chunkier.
+  - The boss accepted the Meshy proportions, and the teeth follow his feedback and teeth_reference.png. Not a concern.
+- The 0.3 mm tooth gaps and the 0.10 mm upper-to-lower gap are below a 0.4 mm nozzle's resolution. The gaps will print as soft creases, not open slits, and the upper and lower rows will touch. That is acceptable. Set expectations, and consider a thin black paint pen line to bring the separations back.
+- The 0.33 mm window gap shows as a thin dark ring around the teeth in the renders. Painting the mouth interior black is already planned. Do it.
 
-## 2. Technical parity — PASS, independently re-verified
+## Question 2: Technical parity - NOT YET PROVEN (the gate)
 
-I did not take the PASS verdict at face value. I opened the live document
-(`urn:adsk.wipprod:dm.lineage:SszZxJywRyKQ40XwWnR3GQ`) myself and ran my own Fusion script pass,
-independent of `tests.md`'s script:
+Everything fit-related is ESTIMATED until a coupon is printed on the P2S in the real filament:
 
-| Check | My independent measurement | Spec value | Match |
-|---|---|---|---|
-| Overall envelope (both target bodies) | 88.9000 × 5.0000 × 139.7000 mm | 88.9 × 5 × 139.7mm | Exact |
-| Body volumes | 22.4765 cm³ / 22.0409 cm³ | (matches `tests.md` exactly) | Exact |
-| Screw hole spacing | Shank cylinders at Z=±30.1625mm → 60.3250mm | 60.325mm | Exact |
-| Screw shank diameter | r=2.3813mm → ⌀4.7625mm | 4.7625mm (3/16") | Exact |
-| Countersink half-angle | 45.00° (genuine Cone surface) | 90° included | Exact |
-| Boss collar diameter | r=4.5mm → ⌀9.0mm | 9mm | Exact |
-| Toggle opening | corner-radius cylinders (r=1.59mm) at ±5.16mm/±10.315mm offsets → 10.32×23.81mm opening | 10.32mm × 23.81mm | Exact |
-| Rim inset / cavity footprint | ceiling face bbox 85.60 × 136.40mm; inset = (88.9−85.6)/2 = 1.65mm | 1.65mm inset / 85.6×136.4mm | Exact |
-| Outer fillet radius | r=2.35mm cylinders at 4 corners | ~2.35mm | Exact |
-| Open screw path | point-containment test: void from Y=0 to Y=3.10mm at both hole centers | "opens into fully open cavity" | Confirmed |
+| Joint | Designed (per side) | Risk |
+|---|---|---|
+| Insert pegs in sockets | 0.045-0.065 mm (about 0.1 mm diametral) | HIGH. Printed holes usually come out 0.1-0.2 mm small, so these pegs may not enter. |
+| Seam tongue and groove, seam pegs | 0.15 mm | Medium |
+| Cap peg in neck socket | 0.15 mm | Medium |
+| Insert through window | 0.33 mm | Low |
 
-**Hardware standard cross-check (external, beyond what the Tester did):** I searched independently
-for switch-plate screw-hole geometry and found (Kyle Switch Plates, a name already cited in
-`specs.md`'s own sourcing): *"The screw holes themselves are 5/16\" across at the top and taper
-to a 3/16\" opening at the bottom."* That is **exactly** this model's countersink construction —
-7.9375mm (5/16") top diameter tapering via a genuine cone to 4.7625mm (3/16") — confirming the
-screw-hole geometry is a real switch-plate hardware convention, not an invented number. (Real
-switch-plate screws are 6-32 threaded, ~3.5mm major diameter, which passes with clearance through
-the 3/16" taper — consistent, no interference.) NEMA toggle strap spacing of 2.375" is standard
-industry knowledge and is also already in consistent use elsewhere in this project
-(`switch-plate-covers/parameters.md`, double-gang plate).
+Printability problems the report understates:
+1. **The insert pegs print hanging on supports.**
+   - The front shell prints seam-down. The posts (dia 5, up to about 29 mm long) hang from the lip skin down toward the bed, so each 3 mm peg tip is printed on interior support.
+   - A peg printed on support will not hold a 0.05 mm per side tolerance.
+   - If a peg or post is forced it can snap inside the shell, where it cannot be repaired.
+   - The report calls these loaded "mainly in compression", but a press-fit pushes on them.
+2. **The seam lands print above the bed.**
+   - The tongue is 3 mm tall and the 5 mm flange land sits 3 mm above the bed, on support.
+   - The mating face is therefore a rough support-contact surface. It can leave a seam gap or step.
+   - Expect to sand the lands flat. Dry-fit and feeler-gauge before gluing (target 0.3 mm or less).
+3. **The front-shell wall is not re-measured.**
+   - The pre-change measurement was 2.1 mm minimum against a 2.4 mm nominal.
+   - At 2.1 mm nominal the true minimum is probably about 1.8 to 2.1 mm.
+   - It is still above the 0.8 mm floor, but the report's "2.1 mm" is not a measurement.
+4. **The front shell is huge.** It has 1.19 million triangles (59 MB). The slicer may be slow or run out of memory.
+5. **The ornament is heavy for a tree.**
+   - About 95 to 110 g printed, against the original 70 to 85 g target.
+   - The hang rating is good (a 400 g test is still recommended), but weight matters on thin branches. Hang it on a strong branch or hook.
 
-I'm treating this as solid technical parity — the numbers aren't just internally self-consistent,
-they match real hardware.
+Honesty of the build report: mostly good. It flags the estimates, the unmodelled 6 degree tilt and MOUTH_FRAME, the crowded top peg boss (2.3 mm against the 3 mm spec), and that the hollowing attempt was reverted.
+- It overstates in two places. "0.1th percentile of thickness is 1.0 mm" sits beside "8 faces under 0.8 mm", which is unclear.
+- "Wall 2.1 mm" is described as verified when it was not re-measured.
+- The spec's 16.1 mm seam depth was superseded by 20.1 mm. This is fine, but the report should state it as a deviation.
 
-## 3. Body/topology sanity — PASS
+## Documentation - INCOMPLETE (a condition)
 
-- `Body1`: 80.0 × 5.0 × 125.0mm bounding box, unchanged — confirms it is genuinely kept as an
-  unmodified original-draft reference (matches the "80mm × 125mm" original-draft number cited in
-  `specs.md` §1), not shipped. Correct per the stated project intent.
-- Both target bodies are single solids (`isSolid=True`), confirming no split geometry.
-- Tapered-edge body's fillet-only diff (already verified by the Tester via face histogram) is
-  plausible and not something I re-derived in full, but the shared bounding box, volume delta
-  (22.48→22.04 cm³, consistent with removing material via edge fillets), and face-count delta are
-  all consistent with a fillet-only change.
+- Present: build_report.md (decent parts table, assembly order, open items) and an in-.blend PARAMETERS block.
+- Missing:
+  1. A README with the intended print orientation, a support strategy that is clear to a non-technical reader, material reasoning and known limitations. The material is currently covered only by a line in the build report.
+  2. A parameter sheet marking each dimension VERIFIED or ESTIMATED. Today all fits are ESTIMATED, which should be stated plainly.
+  3. A revision history. The design changed materially (proportions, cap moved, posts moved, tongue widened, wall reduced) and it is only in progress.md.
+  4. **The test coupon (spec section 11).** It was never delivered.
+  5. A slicer profile recommendation, a cost line and a print-time line.
+  6. A cleanup of the folder. It holds about 2.4 GB, including more than 15 old .blend stage files.
 
-## 4. Documentation completeness — ONE ERROR FOUND, requires fix
+## Cost and print time (my rough estimate, not a slicer result)
 
-`specs.md` was mostly corrected accurately — I independently confirmed the corrected rim
-inset (1.65mm) and cavity footprint (85.6×136.4mm) in §5/§9 match the live geometry exactly, so
-the main correction from the screw-hole revision round was applied correctly.
+- Filament: about 95 to 110 g printed, plus supports (about 15 to 25 g) and colour-change purge. Roughly 130 to 150 g in total.
+- At typical PLA prices that is about $3 to $4. This is cheap for a gift.
+- Time: the shells are large and finely layered. Expect 25 to 40 hours in total at 0.12 mm layers. 0.16 to 0.20 mm cuts that a lot. Real figures need the slicer.
 
-**However, one stale/incorrect value survived the correction pass:**
+## Prioritised conditions and fix list
 
-`specs.md` §5 and §9 both state:
+1. **GATE: print the coupon first (about 20 minutes).**
+   - It needs peg and socket pairs at 0.00, 0.10, 0.20 and 0.30 mm diametral, tongue and groove, and a diamond peg and socket.
+   - Print it in the real fuchsia PLA, caliper it, and note what actually fits. Do this before starting the front shell.
+   - The coordinator or modeler must create the coupon file. It does not exist.
+2. **GATE: independent re-test of the final STLs.**
+   - Someone with working Python or trimesh re-runs the 7 tester checks on the stage-9 files:
+     - the install path, with a swept boolean;
+     - window and joint clearances;
+     - the front wall minimum after the 2.1 mm change;
+     - the mass and CoG;
+     - the overhang area of the shell in print pose.
+   - Update the report with the real numbers.
+3. **Peg fit fix.**
+   - Decide from the coupon. If a 3.10 mm socket will not take a 3.0 mm peg, either rebuild the sockets at 3.3 mm or plan to ream them with a 3.2 mm bit.
+   - Do not force the pegs.
+   - Plan on glue for the inserts either way. Do not rely on the press-fit.
+4. **Slice the front shell and check the preview.** Look at the supports under the posts, the lands, the mouth plate and the cap boss. If the slicer chokes on 1.19 million triangles, decimate in Bambu Studio only if the checker says the fits survive.
+5. **Dry-fit before glue.**
+   - Check that both inserts seat on the post tops and that the back shell closes with a seam gap of 0.3 mm or less.
+   - Sand the lands if they are rough.
+6. **Write the README and parameter sheet**, with a revision history and the print-time and cost lines, and remove the stale .blend files.
+7. **Physical test:** hang 400 g from the cap for 24 hours before it goes on a tree.
+8. **Optional:** a black paint pen on the mouth interior and the tooth creases.
 
-> Boss collar depth (from front skin, i.e. how far the collar hangs into the cavity): **1.9mm**
-> (matches guide-channel depth) — tagged **VERIFIED — geometry**
+## Print and assembly guide (plain language)
 
-This is wrong, and it **contradicts `tests.md`'s own §5 finding on the same page**: *"the flat
-annulus at Y=3.10mm... connects to the rest of the solid only from above, via the **0.25mm-tall**
-collar wall up to the skin ceiling at Y=3.35mm."*
+**Parts and how to print them**
 
-I independently measured the two relevant planar faces directly in Fusion:
-- Cavity ceiling (general skin underside): **Y = 3.3500mm**
-- Boss floor annulus (both holes): **Y = 3.1000mm**
-- Collar wall height = 3.35 − 3.10 = **0.25mm**, not 1.9mm.
+| # | File | Colour | Orientation | Supports |
+|---|---|---|---|---|
+| 1 | 01_front_shell.stl | Fuchsia | Already lips-up, seam side on the bed | Yes, inside only. Under the insert posts and pegs, under the mouth plate and in the cap neck. Choose supports that touch the bed only. |
+| 2 | 02_back_shell.stl | Fuchsia | Already seam down, dome up | Interior only, if the preview shows any |
+| 3 | 03_upper_teeth.stl | White | Flat back on the bed, teeth up | None expected. Check the preview. |
+| 4 | 04_lower_teeth_grill_2colour.3mf | White end teeth, gold middle six | Flat back on the bed | None expected. The 3MF already has the two colours. If you have no multicolour, print 04 in gold and paint the two end teeth. |
+| 5 | 05_cap_printed_loop.stl | Gold | On its side, loop flat | Small supports only where flagged. Use 100% infill. |
 
-The 1.9mm figure is actually the **total guide-channel depth measured from the front face**
-(Y=5.0 → Y=3.10), a real and correctly-stated number elsewhere in the same section — it's just
-been copy-pasted into the wrong field and mislabeled as "how far the collar hangs into the
-cavity," which is a different, smaller dimension (0.25mm). Because it's tagged "VERIFIED —
-geometry," this is a false verification claim as currently written.
+Notes:
+- The files are already in print pose. Do not rotate them.
+- Do not print 00_assembled_combined_VISUAL_ONLY.stl. It is for viewing only.
+- Material is PLA. The ornament is for indoor use only: PLA softens near 55 C, so keep it out of a hot window or car.
+- Settings to try, which are not tested: 0.12 mm layers for the shells, 5 to 6 walls on the shells, 3 walls on the inserts, and lower infill (10% or less) on the inserts only. The shells are mostly wall already, so infill saves little there.
+- Suggested slicer settings: elephant-foot compensation on, and slower speed for silk PLA.
 
-**Impact:** none on the physical part — the exported geometry is correct and this was just a
-labeling/transcription error in the prose, not a modeling error. It does not block printing. It
-should be corrected (change 1.9mm → 0.25mm in `specs.md` §5 and §9, and reword so "guide-channel
-depth" and "collar wall height" are clearly distinguished) before this spec is considered fully
-accurate documentation.
+**Before you print the big parts:** print the coupon and measure it. Then check that a 3.0 mm peg goes into the socket size you will use.
 
-Revision history (§1) is otherwise clear and specific about what changed and why (jumbo size,
-screw spacing, toggle opening, corner radius, and the mid-project screw-channel/boss-collar
-rebuild) — no other stale numbers found in a full read-through.
+**Assembly order**
+1. Dry-fit everything first, with no glue.
+2. Paint the inside walls of the mouth black.
+3. Put the upper teeth insert in from the open back of the front shell. Press the pegs gently into the post sockets, then glue.
+4. Put the lower insert in the same way, after the upper one. The upper teeth overlap the lower, so the order cannot be reversed.
+5. Close the back shell onto the front: tongue into groove, with the 5 pegs lined up. Glue the lands and the groove. Clamp it until it cures.
+6. Epoxy the cap's diamond peg into the neck socket.
+7. Let everything cure, then hang it on a strong hook or branch.
 
-## 5. Cost / practicality — PASS
-
-Volume 22.48 cm³ for the primary body (22.04 cm³ for the tapered variant) — at PETG density
-(~1.27 g/cm³) that's roughly **28–29 grams**, i.e. a few cents of filament. The design is already
-a shelled/open-cavity part (not solid), so there's no excessive-infill concern, and nothing about
-the size (139.7mm max dimension) is unusual for a standard FDM bed. The one process note already
-flagged by the Tester — a small ~9mm-diameter unsupported bridge at each boss floor — is real
-(confirmed independently: it's a 0.25mm-thick floor spanning open cavity below) but small enough
-that it's a first-layer/bridging-setting check, not a redesign or reject condition.
-
-## What would have blocked this pass (none found)
-
-- A geometry mismatch between `specs.md`'s claimed values and the live Fusion model — not found,
-  full independent re-measurement matched on every dimension checked except the collar-depth
-  labeling error above (which is prose-only, not a geometry error).
-- An unverifiable or fabricated hardware standard — not found; the screw-hole taper geometry
-  matches an independently-sourced real switch-plate hardware description exactly.
-- A blocked screw path, split body, or non-manifold geometry — not found (re-confirmed
-  independently).
-- Impractical print economics or geometry — not found.
-
-## Action item before closing out this revision
-
-Fix the "Boss collar depth" value in `specs.md` §5 and §9 (1.9mm → 0.25mm, with clearer wording
-distinguishing it from the 1.9mm guide-channel depth). This does not block export/printing of the
-two cleared bodies.
+**Glue:** use CA gel or two-part epoxy for the seam, the inserts and the cap. Glue is required.

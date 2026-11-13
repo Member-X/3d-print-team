@@ -1,0 +1,23 @@
+{
+ "title": "0.2 vs 0.4 vs 0.6 vs 0.8: Which Nozzle Should You Use?",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "sketch",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.srt",
+ "duration": 571.384,
+ "captions": false,
+ "bars": null,
+ "fadeIn": 0.5,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": true,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

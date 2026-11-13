@@ -1,0 +1,475 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Print",
+   "start": 0.0,
+   "end": 0.274
+  },
+  {
+   "word": "broke,",
+   "start": 0.298,
+   "end": 0.611
+  },
+  {
+   "word": "so",
+   "start": 0.638,
+   "end": 0.795
+  },
+  {
+   "word": "you",
+   "start": 0.808,
+   "end": 1.004
+  },
+  {
+   "word": "turned",
+   "start": 1.021,
+   "end": 1.334
+  },
+  {
+   "word": "up",
+   "start": 1.361,
+   "end": 1.518
+  },
+  {
+   "word": "the",
+   "start": 1.531,
+   "end": 1.727
+  },
+  {
+   "word": "infill?",
+   "start": 1.744,
+   "end": 2.096
+  },
+  {
+   "word": "Try",
+   "start": 2.287,
+   "end": 2.547
+  },
+  {
+   "word": "more",
+   "start": 2.569,
+   "end": 2.881
+  },
+  {
+   "word": "walls",
+   "start": 2.908,
+   "end": 3.271
+  },
+  {
+   "word": "first.",
+   "start": 3.303,
+   "end": 3.718
+  },
+  {
+   "word": "When",
+   "start": 4.094,
+   "end": 4.329
+  },
+  {
+   "word": "a",
+   "start": 4.349,
+   "end": 4.467
+  },
+  {
+   "word": "part",
+   "start": 4.477,
+   "end": 4.712
+  },
+  {
+   "word": "bends,",
+   "start": 4.732,
+   "end": 5.045
+  },
+  {
+   "word": "the",
+   "start": 5.072,
+   "end": 5.268
+  },
+  {
+   "word": "stress",
+   "start": 5.285,
+   "end": 5.598
+  },
+  {
+   "word": "sits",
+   "start": 5.625,
+   "end": 5.86
+  },
+  {
+   "word": "in",
+   "start": 5.88,
+   "end": 6.037
+  },
+  {
+   "word": "the",
+   "start": 6.051,
+   "end": 6.246
+  },
+  {
+   "word": "outer",
+   "start": 6.263,
+   "end": 6.537
+  },
+  {
+   "word": "shell,",
+   "start": 6.561,
+   "end": 6.874
+  },
+  {
+   "word": "like",
+   "start": 6.901,
+   "end": 7.136
+  },
+  {
+   "word": "the",
+   "start": 7.156,
+   "end": 7.352
+  },
+  {
+   "word": "top",
+   "start": 7.369,
+   "end": 7.565
+  },
+  {
+   "word": "and",
+   "start": 7.582,
+   "end": 7.777
+  },
+  {
+   "word": "bottom",
+   "start": 7.794,
+   "end": 8.107
+  },
+  {
+   "word": "of",
+   "start": 8.135,
+   "end": 8.291
+  },
+  {
+   "word": "a",
+   "start": 8.305,
+   "end": 8.422
+  },
+  {
+   "word": "steel",
+   "start": 8.432,
+   "end": 8.706
+  },
+  {
+   "word": "I-beam.",
+   "start": 8.73,
+   "end": 9.082
+  },
+  {
+   "word": "That's",
+   "start": 9.273,
+   "end": 9.564
+  },
+  {
+   "word": "where",
+   "start": 9.589,
+   "end": 9.843
+  },
+  {
+   "word": "your",
+   "start": 9.866,
+   "end": 10.084
+  },
+  {
+   "word": "walls",
+   "start": 10.103,
+   "end": 10.357
+  },
+  {
+   "word": "are.",
+   "start": 10.379,
+   "end": 10.597
+  },
+  {
+   "word": "Prusa's",
+   "start": 10.776,
+   "end": 11.129
+  },
+  {
+   "word": "own",
+   "start": 11.16,
+   "end": 11.356
+  },
+  {
+   "word": "guide",
+   "start": 11.373,
+   "end": 11.647
+  },
+  {
+   "word": "says",
+   "start": 11.671,
+   "end": 11.907
+  },
+  {
+   "word": "strength",
+   "start": 11.927,
+   "end": 12.319
+  },
+  {
+   "word": "comes",
+   "start": 12.354,
+   "end": 12.628
+  },
+  {
+   "word": "mostly",
+   "start": 12.652,
+   "end": 12.966
+  },
+  {
+   "word": "from",
+   "start": 12.993,
+   "end": 13.228
+  },
+  {
+   "word": "the",
+   "start": 13.249,
+   "end": 13.445
+  },
+  {
+   "word": "number",
+   "start": 13.462,
+   "end": 13.776
+  },
+  {
+   "word": "of",
+   "start": 13.803,
+   "end": 13.96
+  },
+  {
+   "word": "perimeters,",
+   "start": 13.974,
+   "end": 14.484
+  },
+  {
+   "word": "not",
+   "start": 14.528,
+   "end": 14.724
+  },
+  {
+   "word": "the",
+   "start": 14.741,
+   "end": 14.937
+  },
+  {
+   "word": "infill.",
+   "start": 14.954,
+   "end": 15.307
+  },
+  {
+   "word": "For",
+   "start": 15.678,
+   "end": 15.885
+  },
+  {
+   "word": "parts",
+   "start": 15.903,
+   "end": 16.193
+  },
+  {
+   "word": "that",
+   "start": 16.218,
+   "end": 16.467
+  },
+  {
+   "word": "have",
+   "start": 16.489,
+   "end": 16.737
+  },
+  {
+   "word": "to",
+   "start": 16.759,
+   "end": 16.925
+  },
+  {
+   "word": "hold",
+   "start": 16.939,
+   "end": 17.188
+  },
+  {
+   "word": "up,",
+   "start": 17.209,
+   "end": 17.416
+  },
+  {
+   "word": "try",
+   "start": 17.434,
+   "end": 17.641
+  },
+  {
+   "word": "three",
+   "start": 17.659,
+   "end": 17.95
+  },
+  {
+   "word": "or",
+   "start": 17.975,
+   "end": 18.14
+  },
+  {
+   "word": "four",
+   "start": 18.155,
+   "end": 18.403
+  },
+  {
+   "word": "walls",
+   "start": 18.425,
+   "end": 18.715
+  },
+  {
+   "word": "with",
+   "start": 18.74,
+   "end": 18.989
+  },
+  {
+   "word": "fifteen",
+   "start": 19.011,
+   "end": 19.383
+  },
+  {
+   "word": "to",
+   "start": 19.416,
+   "end": 19.582
+  },
+  {
+   "word": "twenty-five",
+   "start": 19.596,
+   "end": 20.135
+  },
+  {
+   "word": "percent",
+   "start": 20.181,
+   "end": 20.554
+  },
+  {
+   "word": "infill.",
+   "start": 20.587,
+   "end": 20.96
+  },
+  {
+   "word": "And",
+   "start": 21.332,
+   "end": 21.514
+  },
+  {
+   "word": "if",
+   "start": 21.53,
+   "end": 21.676
+  },
+  {
+   "word": "it",
+   "start": 21.688,
+   "end": 21.834
+  },
+  {
+   "word": "snapped",
+   "start": 21.847,
+   "end": 22.175
+  },
+  {
+   "word": "along",
+   "start": 22.203,
+   "end": 22.458
+  },
+  {
+   "word": "a",
+   "start": 22.48,
+   "end": 22.59
+  },
+  {
+   "word": "layer",
+   "start": 22.599,
+   "end": 22.854
+  },
+  {
+   "word": "line,",
+   "start": 22.877,
+   "end": 23.132
+  },
+  {
+   "word": "turn",
+   "start": 23.154,
+   "end": 23.372
+  },
+  {
+   "word": "the",
+   "start": 23.391,
+   "end": 23.574
+  },
+  {
+   "word": "part",
+   "start": 23.589,
+   "end": 23.808
+  },
+  {
+   "word": "instead.",
+   "start": 23.827,
+   "end": 24.191
+  },
+  {
+   "word": "The",
+   "start": 24.563,
+   "end": 24.749
+  },
+  {
+   "word": "full",
+   "start": 24.765,
+   "end": 24.988
+  },
+  {
+   "word": "video",
+   "start": 25.007,
+   "end": 25.267
+  },
+  {
+   "word": "has",
+   "start": 25.289,
+   "end": 25.475
+  },
+  {
+   "word": "a",
+   "start": 25.491,
+   "end": 25.603
+  },
+  {
+   "word": "two-bar",
+   "start": 25.612,
+   "end": 25.946
+  },
+  {
+   "word": "test",
+   "start": 25.976,
+   "end": 26.198
+  },
+  {
+   "word": "you",
+   "start": 26.218,
+   "end": 26.403
+  },
+  {
+   "word": "can",
+   "start": 26.419,
+   "end": 26.605
+  },
+  {
+   "word": "try",
+   "start": 26.621,
+   "end": 26.807
+  },
+  {
+   "word": "at",
+   "start": 26.823,
+   "end": 26.972
+  },
+  {
+   "word": "home.",
+   "start": 26.984,
+   "end": 27.244
+  }
+ ]
+}

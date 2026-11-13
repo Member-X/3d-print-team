@@ -1,0 +1,686 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.114,
+  "text": "Your print looked perfect for three hours."
+ },
+ {
+  "i": 1,
+  "start": 2.274,
+  "end": 6.657,
+  "text": "Then one corner lifted, the nozzle caught it, and the whole thing went skidding across the bed."
+ },
+ {
+  "i": 2,
+  "start": 6.817,
+  "end": 8.11,
+  "text": "Or the opposite happens."
+ },
+ {
+  "i": 3,
+  "start": 8.27,
+  "end": 13.74,
+  "text": "The print finishes fine, and now it won't come off, and when it finally does, it takes a chunk of your build plate with it."
+ },
+ {
+  "i": 4,
+  "start": 13.9,
+  "end": 17.619,
+  "text": "Both problems start in the same place, the thin sheet your printer prints on."
+ },
+ {
+  "i": 5,
+  "start": 17.959,
+  "end": 21.089,
+  "text": "Most people never think about the build plate until something goes wrong."
+ },
+ {
+  "i": 6,
+  "start": 21.249,
+  "end": 27.903,
+  "text": "But the surface you print on decides how well your first layer grips, how the bottom of your part looks, and whether it lets go at the end."
+ },
+ {
+  "i": 7,
+  "start": 28.063,
+  "end": 36.334,
+  "text": "In this video we'll look at what a plate actually has to do, then go through smooth and textured P-E-I, glue stick, glass, and a couple of special plates."
+ },
+ {
+  "i": 8,
+  "start": 36.494,
+  "end": 40.688,
+  "text": "After that comes the one cleaning habit that fixes a surprising number of failed prints."
+ },
+ {
+  "i": 9,
+  "start": 41.138,
+  "end": 43.029,
+  "text": "Keep one question in mind as we go."
+ },
+ {
+  "i": 10,
+  "start": 43.189,
+  "end": 47.623,
+  "text": "Why does the same print stick perfectly one day and pop loose the next, with nothing changed?"
+ },
+ {
+  "i": 11,
+  "start": 47.783,
+  "end": 49.108,
+  "text": "We'll get to that at the end."
+ },
+ {
+  "i": 12,
+  "start": 49.448,
+  "end": 52.301,
+  "text": "A build plate has two jobs, and they fight each other."
+ },
+ {
+  "i": 13,
+  "start": 52.461,
+  "end": 54.987,
+  "text": "While the print is running, it has to hold on tight."
+ },
+ {
+  "i": 14,
+  "start": 55.147,
+  "end": 57.222,
+  "text": "When the print is done, it has to let go."
+ },
+ {
+  "i": 15,
+  "start": 57.382,
+  "end": 61.267,
+  "text": "The first job is harder than it sounds, because filament shrinks as it cools."
+ },
+ {
+  "i": 16,
+  "start": 61.427,
+  "end": 64.275,
+  "text": "Each new layer cools and tugs on the layers below it."
+ },
+ {
+  "i": 17,
+  "start": 64.435,
+  "end": 70.76,
+  "text": "On a wide part, all that tugging adds up at the corners, and if the grip on the plate is weaker than the pull, a corner peels up."
+ },
+ {
+  "i": 18,
+  "start": 70.92,
+  "end": 71.904,
+  "text": "That's warping."
+ },
+ {
+  "i": 19,
+  "start": 72.064,
+  "end": 79.679,
+  "text": "A cold draft across the printer makes it worse, because the part cools unevenly, which is one reason enclosures help so much with filaments that warp easily."
+ },
+ {
+  "i": 20,
+  "start": 79.839,
+  "end": 84.982,
+  "text": "A heated bed helps by keeping the bottom layers warm and less shrunk while the rest of the part builds."
+ },
+ {
+  "i": 21,
+  "start": 85.142,
+  "end": 89.316,
+  "text": "Then, when the print ends and the bed cools, a lot of parts loosen up on their own."
+ },
+ {
+  "i": 22,
+  "start": 89.476,
+  "end": 90.637,
+  "text": "So give it a few minutes."
+ },
+ {
+  "i": 23,
+  "start": 90.797,
+  "end": 94.542,
+  "text": "Yanking a part off a hot plate is how parts snap and plates get scratched."
+ },
+ {
+  "i": 24,
+  "start": 94.702,
+  "end": 96.916,
+  "text": "One quick note before we blame any plate, though."
+ },
+ {
+  "i": 25,
+  "start": 97.076,
+  "end": 103.156,
+  "text": "If your nozzle starts too high, the first layer just sits on top instead of getting pressed in, and no plate will save that."
+ },
+ {
+  "i": 26,
+  "start": 103.316,
+  "end": 109.508,
+  "text": "Most newer printers set this for you automatically, but if prints won't stick on a clean plate, first-layer height is the next thing to check."
+ },
+ {
+  "i": 27,
+  "start": 109.668,
+  "end": 114.561,
+  "text": "Keep that tug-of-war in mind, because every plate in this video is just a different way of winning it."
+ },
+ {
+  "i": 28,
+  "start": 114.901,
+  "end": 122.143,
+  "text": "P-E-I is short for polyetherimide, a tough, heat-proof material that filament grips when it's hot and lets go of when it cools."
+ },
+ {
+  "i": 29,
+  "start": 122.303,
+  "end": 129.061,
+  "text": "Most build plates are covered with it, either as a thin smooth film or a bumpy powder coat, and it usually sits on a thin sheet of spring steel."
+ },
+ {
+  "i": 30,
+  "start": 129.221,
+  "end": 133.184,
+  "text": "The smooth kind gives the bottom of your print a shiny, almost glassy finish."
+ },
+ {
+  "i": 31,
+  "start": 133.344,
+  "end": 140.185,
+  "text": "Fresh and clean, it grips P-L-A really well, and when the bed cools, most parts let go with a little bend of the steel sheet."
+ },
+ {
+  "i": 32,
+  "start": 140.345,
+  "end": 141.876,
+  "text": "That bend is the nice part."
+ },
+ {
+  "i": 33,
+  "start": 142.036,
+  "end": 145.157,
+  "text": "You pull the sheet off its magnet, flex it, and the print pops free."
+ },
+ {
+  "i": 34,
+  "start": 145.317,
+  "end": 150.823,
+  "text": "If you ever do have to pry something off, use a plastic scraper, because metal ones can scratch the coating."
+ },
+ {
+  "i": 35,
+  "start": 150.983,
+  "end": 154.275,
+  "text": "Smooth P-E-I does have a habit you need to know about, though."
+ },
+ {
+  "i": 36,
+  "start": 154.435,
+  "end": 157.742,
+  "text": "Some filaments grab it a little too well, and we'll get to those in a minute."
+ },
+ {
+  "i": 37,
+  "start": 157.902,
+  "end": 162.031,
+  "text": "It also shows every flaw in your first layer, since there's no texture to hide it."
+ },
+ {
+  "i": 38,
+  "start": 162.191,
+  "end": 167.386,
+  "text": "Where it really shines is anything with a flat face you'll see, like a sign, a coaster or a nameplate."
+ },
+ {
+  "i": 39,
+  "start": 167.726,
+  "end": 170.971,
+  "text": "Textured P-E-I is the bumpy, sandpaper-looking version."
+ },
+ {
+  "i": 40,
+  "start": 171.131,
+  "end": 176.971,
+  "text": "It's what a lot of printers ship with now, including both of mine, the Bambu Lab A1 and the P2S."
+ },
+ {
+  "i": 41,
+  "start": 177.131,
+  "end": 183.663,
+  "text": "The texture gives the bottom of your print a matte, slightly grainy finish, and it hides small first-layer mistakes really well."
+ },
+ {
+  "i": 42,
+  "start": 183.823,
+  "end": 189.071,
+  "text": "That pattern prints right into the part, which looks nice on things like boxes, trays and phone stands."
+ },
+ {
+  "i": 43,
+  "start": 189.231,
+  "end": 191.665,
+  "text": "It's also more forgiving when it comes time to let go."
+ },
+ {
+  "i": 44,
+  "start": 191.825,
+  "end": 196.297,
+  "text": "P-L-A and PETG usually come off without any fuss once the bed cools."
+ },
+ {
+  "i": 45,
+  "start": 196.457,
+  "end": 200.303,
+  "text": "The catch is that the bumps mean there's less flat surface touching the print."
+ },
+ {
+  "i": 46,
+  "start": 200.463,
+  "end": 205.656,
+  "text": "For big parts that doesn't matter, but tiny parts with a small footprint can have a harder time staying down."
+ },
+ {
+  "i": 47,
+  "start": 205.816,
+  "end": 209.379,
+  "text": "A brim, which is a few extra loops around the base, usually fixes that."
+ },
+ {
+  "i": 48,
+  "start": 209.539,
+  "end": 218.064,
+  "text": "Some slicers can also add little round discs just at the corners, sometimes called mouse ears or brim ears, which hold the corners down and snap off easily afterward."
+ },
+ {
+  "i": 49,
+  "start": 218.514,
+  "end": 220.622,
+  "text": "Now, about filaments that grab too well."
+ },
+ {
+  "i": 50,
+  "start": 220.962,
+  "end": 222.653,
+  "text": "This one surprises new owners."
+ },
+ {
+  "i": 51,
+  "start": 222.813,
+  "end": 229.243,
+  "text": "PETG and flexible TPU can bond to smooth P-E-I so strongly that pulling the print off rips out a piece of the coating."
+ },
+ {
+  "i": 52,
+  "start": 229.403,
+  "end": 232.48,
+  "text": "Once that happens, that spot on the plate is damaged for good."
+ },
+ {
+  "i": 53,
+  "start": 232.64,
+  "end": 237.622,
+  "text": "The fix is a release layer, something that sits between the print and the plate so they never touch directly."
+ },
+ {
+  "i": 54,
+  "start": 237.782,
+  "end": 240.17,
+  "text": "The most common release layer is plain glue stick."
+ },
+ {
+  "i": 55,
+  "start": 240.33,
+  "end": 245.267,
+  "text": "You swipe a thin layer on, print on top of it, and the part comes off the glue instead of the plate."
+ },
+ {
+  "i": 56,
+  "start": 245.427,
+  "end": 250.5,
+  "text": "That's why you'll see the advice \"use glue for PETG on smooth sheets\" all over the place."
+ },
+ {
+  "i": 57,
+  "start": 250.66,
+  "end": 256.399,
+  "text": "The good news is a lot of plates are double-sided, so if you do tear one side, you can flip it over and keep printing."
+ },
+ {
+  "i": 58,
+  "start": 256.559,
+  "end": 261.394,
+  "text": "Some even have smooth on one side and textured on the other, so you can pick the finish for each print."
+ },
+ {
+  "i": 59,
+  "start": 261.554,
+  "end": 267.819,
+  "text": "And here's a twist I'll come back to: the same glue stick that stops things sticking too much also helps things that don't stick enough."
+ },
+ {
+  "i": 60,
+  "start": 268.159,
+  "end": 275.835,
+  "text": "Most printing glue sticks are a water-washable glue, usually P-V-A or something close to it, the same kind of washable glue kids use at school."
+ },
+ {
+  "i": 61,
+  "start": 275.995,
+  "end": 278.512,
+  "text": "That's why one stick does two opposite jobs."
+ },
+ {
+  "i": 62,
+  "start": 278.672,
+  "end": 282.474,
+  "text": "When a filament won't grab the plate, the glue gives it something tacky to bite into."
+ },
+ {
+  "i": 63,
+  "start": 282.634,
+  "end": 288.744,
+  "text": "When a filament grabs too hard, the glue layer is the weak link, so the part lets go there instead of tearing the plate."
+ },
+ {
+  "i": 64,
+  "start": 288.904,
+  "end": 291.251,
+  "text": "And because it's water-washable, cleanup is easy."
+ },
+ {
+  "i": 65,
+  "start": 291.411,
+  "end": 294.809,
+  "text": "Run the plate under warm water, wipe it off, and it's back to bare."
+ },
+ {
+  "i": 66,
+  "start": 294.969,
+  "end": 297.268,
+  "text": "A thin, even layer is all you want."
+ },
+ {
+  "i": 67,
+  "start": 297.428,
+  "end": 300.152,
+  "text": "Big wet streaks can leave lumps on the bottom of your print."
+ },
+ {
+  "i": 68,
+  "start": 300.312,
+  "end": 305.506,
+  "text": "Some special plates are actually designed to be used with glue, so it's worth checking what your plate's maker says."
+ },
+ {
+  "i": 69,
+  "start": 305.846,
+  "end": 309.686,
+  "text": "Before spring steel sheets got popular, lots of people printed on glass."
+ },
+ {
+  "i": 70,
+  "start": 309.846,
+  "end": 314.83,
+  "text": "Glass is very flat and gives a super smooth bottom, but plain glass doesn't grip much on its own."
+ },
+ {
+  "i": 71,
+  "start": 314.99,
+  "end": 317.657,
+  "text": "People usually add glue stick or hairspray to help."
+ },
+ {
+  "i": 72,
+  "start": 317.817,
+  "end": 319.38,
+  "text": "The upside is a neat trick."
+ },
+ {
+  "i": 73,
+  "start": 319.54,
+  "end": 325.96,
+  "text": "Glass and the print shrink by different amounts as they cool, so when the bed cools down, a lot of prints just pop loose by themselves."
+ },
+ {
+  "i": 74,
+  "start": 326.12,
+  "end": 331.502,
+  "text": "The downsides are that glass is heavy, it takes longer to heat, and you can't flex it to free a part."
+ },
+ {
+  "i": 75,
+  "start": 331.952,
+  "end": 333.927,
+  "text": "There are also special-purpose plates."
+ },
+ {
+  "i": 76,
+  "start": 334.087,
+  "end": 340.484,
+  "text": "Bambu Lab, for example, sells a Cool Plate and an Engineering Plate, each meant for certain filaments and certain bed temperatures."
+ },
+ {
+  "i": 77,
+  "start": 340.644,
+  "end": 343.532,
+  "text": "The original Cool Plate needed glue for P-L-A."
+ },
+ {
+  "i": 78,
+  "start": 343.692,
+  "end": 349.365,
+  "text": "Its newer version, the Cool Plate SuperTack, is made to grip P-L-A and PETG without glue."
+ },
+ {
+  "i": 79,
+  "start": 349.525,
+  "end": 354.185,
+  "text": "But Bambu warns never to print TPU on it, because TPU can damage that coating."
+ },
+ {
+  "i": 80,
+  "start": 354.345,
+  "end": 357.509,
+  "text": "With any special plate, check the maker's chart before you print."
+ },
+ {
+  "i": 81,
+  "start": 357.669,
+  "end": 361.054,
+  "text": "A plate used outside its range can fail to stick or get damaged."
+ },
+ {
+  "i": 82,
+  "start": 361.394,
+  "end": 362.702,
+  "text": "Here's the habit I promised."
+ },
+ {
+  "i": 83,
+  "start": 362.862,
+  "end": 366.443,
+  "text": "The oils from your fingers are one of the most common reasons prints stop sticking."
+ },
+ {
+  "i": 84,
+  "start": 366.603,
+  "end": 371.849,
+  "text": "Every time you grab the plate in the middle, you leave a little smear of skin oil, and filament doesn't like to grip it."
+ },
+ {
+  "i": 85,
+  "start": 372.009,
+  "end": 375.898,
+  "text": "Over weeks that builds up, and you start blaming your filament or your settings."
+ },
+ {
+  "i": 86,
+  "start": 376.058,
+  "end": 378.046,
+  "text": "The fix is boring and it works."
+ },
+ {
+  "i": 87,
+  "start": 378.206,
+  "end": 384.496,
+  "text": "Every so often, wash the plate with warm water and a little dish soap, rinse it well, and let it dry without touching the printing area."
+ },
+ {
+  "i": 88,
+  "start": 384.656,
+  "end": 388.148,
+  "text": "Between washes, a quick wipe with isopropyl alcohol helps too."
+ },
+ {
+  "i": 89,
+  "start": 388.308,
+  "end": 395.293,
+  "text": "On textured plates, though, Bambu says soap and water does a better job, because alcohol can leave some of the grease behind in all those little bumps."
+ },
+ {
+  "i": 90,
+  "start": 395.453,
+  "end": 396.58,
+  "text": "Just skip acetone."
+ },
+ {
+  "i": 91,
+  "start": 396.74,
+  "end": 400.158,
+  "text": "It can damage textured P-E-I and some special plates for good."
+ },
+ {
+  "i": 92,
+  "start": 400.318,
+  "end": 402.669,
+  "text": "And when you handle the plate, hold it by the edges."
+ },
+ {
+  "i": 93,
+  "start": 402.829,
+  "end": 406.989,
+  "text": "It sounds too simple, but a clean plate fixes a lot of prints that seem cursed."
+ },
+ {
+  "i": 94,
+  "start": 407.329,
+  "end": 408.955,
+  "text": "So here's a simple way to choose."
+ },
+ {
+  "i": 95,
+  "start": 409.115,
+  "end": 419.27,
+  "text": "For P-L-A, textured or smooth P-E-I both work great, usually with the bed somewhere around a hundred and thirty to a hundred and fifty Fahrenheit, that's about fifty-five to sixty-five Celsius."
+ },
+ {
+  "i": 96,
+  "start": 419.43,
+  "end": 423.099,
+  "text": "For PETG, textured P-E-I is the easy choice."
+ },
+ {
+  "i": 97,
+  "start": 423.259,
+  "end": 425.652,
+  "text": "If you use smooth, add glue as a release layer."
+ },
+ {
+  "i": 98,
+  "start": 425.812,
+  "end": 432.699,
+  "text": "PETG usually likes a warmer bed, around a hundred and sixty to a hundred and seventy-five Fahrenheit, about seventy to eighty Celsius."
+ },
+ {
+  "i": 99,
+  "start": 432.859,
+  "end": 440.167,
+  "text": "It also soaks up moisture from the air, and wet PETG strings a lot and sticks badly, so if it starts acting up, dry the spool first."
+ },
+ {
+  "i": 100,
+  "start": 440.327,
+  "end": 450.209,
+  "text": "Flexible TPU likes textured, or glue on smooth, but it wants a much cooler bed, around ninety-five to a hundred and fifteen Fahrenheit, that's about thirty-five to forty-five Celsius."
+ },
+ {
+  "i": 101,
+  "start": 450.369,
+  "end": 458.767,
+  "text": "ABS and ASA need a hot bed, often near two hundred Fahrenheit, around ninety to a hundred Celsius, and they warp more, so a brim and an enclosure help a lot."
+ },
+ {
+  "i": 102,
+  "start": 458.927,
+  "end": 465.489,
+  "text": "On an enclosed printer, crack the door or take off the top lid for P-L-A, because too much trapped heat causes its own problems."
+ },
+ {
+  "i": 103,
+  "start": 465.649,
+  "end": 470.433,
+  "text": "And whatever your plate, your filament maker's suggested bed temperature is the best place to start."
+ },
+ {
+  "i": 104,
+  "start": 470.773,
+  "end": 472.529,
+  "text": "So, back to the question from the start."
+ },
+ {
+  "i": 105,
+  "start": 472.689,
+  "end": 476.402,
+  "text": "Why does the same print stick perfectly one day and pop loose the next?"
+ },
+ {
+  "i": 106,
+  "start": 476.562,
+  "end": 479.56,
+  "text": "A lot of the time, the plate changed, even if nothing else did."
+ },
+ {
+  "i": 107,
+  "start": 479.72,
+  "end": 485.576,
+  "text": "A few fingerprints, a little leftover glue, or a slightly dirty patch is enough to tip that tug-of-war the wrong way."
+ },
+ {
+  "i": 108,
+  "start": 485.736,
+  "end": 491.045,
+  "text": "And if a clean plate doesn't fix it, check your first layer height and whether your filament has soaked up moisture."
+ },
+ {
+  "i": 109,
+  "start": 491.205,
+  "end": 497.182,
+  "text": "Pick the plate that matches your filament, keep it clean, hold it by the edges, and that first layer gets a lot more predictable."
+ },
+ {
+  "i": 110,
+  "start": 497.342,
+  "end": 500.62,
+  "text": "Often, the fix costs nothing more than a sink and a drop of dish soap."
+ },
+ {
+  "i": 111,
+  "start": 500.96,
+  "end": 505.18,
+  "text": "Next time a print lets go halfway through, check the plate before you touch a single setting."
+ },
+ {
+  "i": 112,
+  "start": 505.34,
+  "end": 510.438,
+  "text": "Which plate do you print on most: smooth, textured, or something else, like glass or a SuperTack?"
+ },
+ {
+  "i": 113,
+  "start": 510.598,
+  "end": 514.746,
+  "text": "Tell me in the comments, and subscribe for more of the simple science behind the stuff we print."
+ }
+]

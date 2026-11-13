@@ -1,0 +1,124 @@
+[00:00.00 -> 00:01.35] The plate looks spotless.
+[00:01.51 -> 00:03.58] You wiped it with alcohol five minutes ago.
+[00:03.74 -> 00:08.58] And still, twenty minutes into the print, one corner curls up and the whole thing starts to rock.
+[00:08.74 -> 00:12.90] A textured plate can look perfectly clean and still be coated in a thin film you can't see.
+[00:13.06 -> 00:16.70] The usual quick fix, a swipe of alcohol, doesn't always get it out.
+[00:17.04 -> 00:18.70] This video is a cleaning ladder.
+[00:18.86 -> 00:24.83] There are three levels, from the thirty-second wipe to the deep wash to the "is this plate worth saving" stage.
+[00:24.99 -> 00:27.70] For each one, you'll learn when to use it and when to stop.
+[00:27.86 -> 00:33.71] Then I'll show you a simple test you can print to check your plate yourself, plus a few habits that keep it clean much longer.
+[00:34.16 -> 00:35.84] And keep one question in mind.
+[00:35.99 -> 00:38.89] If the plate looks clean, where is that grip actually going?
+[00:39.05 -> 00:40.40] We'll answer that at the end.
+[00:40.74 -> 00:43.59] A textured plate is covered in tiny bumps and valleys.
+[00:43.75 -> 00:49.09] That texture is what gives prints their grainy bottom, and it also gives grime lots of places to hide.
+[00:49.25 -> 00:52.82] Every time you touch the printing area, you leave a little skin oil behind.
+[00:52.98 -> 00:58.42] Add dust, bits of old glue, and tiny flecks of filament, and it slowly settles into those valleys.
+[00:58.58 -> 01:04.88] You can't see it, because the bumps still look the same color, and all that texture scatters the light, so even a greasy plate can look clean.
+[01:05.04 -> 01:10.07] But the first layer only grips what it actually touches, and now part of what it touches is a film of oil.
+[01:10.23 -> 01:14.93] That's why prints often fail in the same spot, usually where your hand lands when you lift the plate off.
+[01:15.09 -> 01:18.12] Bambu's advice is simple: hold the plate by its sides.
+[01:18.28 -> 01:22.74] And if one spot keeps failing even after a good wash, it might be worn, not dirty.
+[01:22.90 -> 01:23.94] We'll get to that later.
+[01:24.28 -> 01:28.72] The first rung is the quick wipe with isopropyl alcohol, ninety percent or stronger.
+[01:28.88 -> 01:32.39] It's fast and it dries in seconds, which makes it great between prints.
+[01:32.56 -> 01:37.38] Use plain alcohol and a clean, lint-free cloth or paper towel, nothing made for skin.
+[01:37.54 -> 01:41.01] That includes tissues with lotion in them, which put oil right back on.
+[01:41.17 -> 01:43.01] And do it once the plate has cooled down.
+[01:43.17 -> 01:49.70] On a hot plate, the alcohol dries before it has time to dissolve much, and you really don't want a flammable liquid on a hot surface anyway.
+[01:50.15 -> 01:55.73] The catch with textured plates is that alcohol can end up spreading skin oil around instead of lifting it all out.
+[01:55.89 -> 02:03.49] Bambu Lab actually says alcohol should work, but there's a higher chance some grease stays behind, so their default for textured plates is warm water and soap.
+[02:03.65 -> 02:08.17] Prusa still says alcohol is fine for everyday cleaning, with soap for when it stops working.
+[02:08.33 -> 02:10.32] So think of the wipe as a quick refresher.
+[02:10.48 -> 02:14.10] If prints keep letting go after a wipe, that's your sign to move up a rung.
+[02:14.44 -> 02:16.87] So why would plain dish soap beat a solvent?
+[02:17.03 -> 02:19.70] It comes down to what happens after the oil comes loose.
+[02:19.86 -> 02:23.58] Alcohol does dissolve some skin oil, but it also evaporates fast.
+[02:23.74 -> 02:28.53] As it dries, whatever it dissolved has to go somewhere, and some of it just settles back onto the plate.
+[02:28.69 -> 02:29.92] Soap works differently.
+[02:30.08 -> 02:34.42] Each soap molecule has one end that grabs onto oil and another end that loves water.
+[02:34.58 -> 02:39.01] So the soap wraps around the oil, and when you rinse, the water carries it right down the drain.
+[02:39.17 -> 02:43.61] In other words, soap doesn't just loosen the grease, it gives it a ride off the plate.
+[02:43.77 -> 02:46.10] That's the whole reason the next rung works so well.
+[02:46.44 -> 02:50.04] Rung two is the one that fixes most stubborn plates, and it's just a sink.
+[02:50.20 -> 02:52.32] Take the plate off the printer and let it cool.
+[02:52.48 -> 02:56.78] Run it under warm water, not hot, and add a few drops of plain dish soap.
+[02:56.94 -> 02:59.31] Grab dish soap, not hand soap.
+[02:59.47 -> 03:03.69] Prusa warns that anything made for skin can leave oils behind that ruin adhesion.
+[03:03.85 -> 03:10.01] Scrub gently with a soft sponge or a non-scratch pad, working across the whole surface so the soap gets down into the texture.
+[03:10.17 -> 03:14.41] A clean, soft brush, even an old toothbrush, helps reach into the bumps too.
+[03:14.57 -> 03:15.83] Then rinse it really well.
+[03:15.99 -> 03:21.61] Dry it right away with a clean paper towel, edges too, since most plates are steel underneath and can rust.
+[03:21.77 -> 03:25.85] If any water's left in the texture, let it finish drying standing on its edge.
+[03:26.01 -> 03:28.64] And from this moment on, don't touch the printing area.
+[03:29.09 -> 03:29.92] One heads up.
+[03:30.08 -> 03:35.73] Prusa says its textured sheets aren't waterproof, so don't soak them, and save the wash for when the wipe stops working.
+[03:35.89 -> 03:38.24] Do this right, and it can feel like a new plate.
+[03:38.40 -> 03:40.87] A lot of people never need to go past this step.
+[03:41.21 -> 03:44.75] Now, this next rung is where people ruin plates, so let's slow down.
+[03:44.91 -> 03:51.95] When a plate still won't grip after a proper wash, it's tempting to grab something stronger, like acetone, steel wool, or a magic eraser.
+[03:52.11 -> 03:55.70] Some of those are fine on one kind of plate and a disaster on another.
+[03:55.86 -> 03:59.11] Before you try anything here, find out what your plate actually is.
+[03:59.27 -> 04:05.34] Is it textured P-E-I, smooth P-E-I, glass, or a specialty plate like Bambu's SuperTack?
+[04:05.50 -> 04:07.84] The answer changes everything in the next chapter.
+[04:08.19 -> 04:09.40] Start with acetone.
+[04:09.56 -> 04:16.72] Bambu says to keep it off its P-E-I plates, Prusa says never on textured sheets, and it damages special coatings like the SuperTack.
+[04:16.88 -> 04:19.55] So on textured plates, acetone is off the table.
+[04:19.71 -> 04:26.34] Smooth P-E-I can sometimes take an occasional acetone wipe, and Prusa allows one or two a month when alcohol isn't enough.
+[04:26.50 -> 04:32.07] But some makers say no, and overdoing it can make the surface brittle, so check what your plate's maker says first.
+[04:32.52 -> 04:33.95] Next, abrasives.
+[04:34.11 -> 04:37.81] Steel wool, sandpaper and scouring pads physically wear the surface.
+[04:37.97 -> 04:42.68] On a textured plate, that means scraping off the very texture you paid for, so keep them away.
+[04:42.83 -> 04:44.85] Smooth P-E-I is different.
+[04:45.01 -> 04:52.08] Prusa actually suggests a light sanding with very fine sandpaper, around six hundred to a thousand grit, to freshen up a worn sheet.
+[04:52.24 -> 04:57.31] Go gently, wash off every bit of dust after, and only do it if your plate's maker says it's okay.
+[04:57.46 -> 05:02.54] Magic erasers are abrasive too, just finer, so keep them off textured plates and special coatings.
+[05:02.99 -> 05:04.98] If you're on glass, that's the tough one.
+[05:05.14 -> 05:11.58] Acetone and a razor scraper are usually fine there, which is exactly why you don't want to borrow glass habits for a P-E-I plate.
+[05:12.03 -> 05:14.32] For stuck-on glue, you don't need anything harsh.
+[05:14.48 -> 05:20.46] Glue stick washes off with warm water, so just give it a little extra time under the warm tap with a drop of dish soap.
+[05:20.62 -> 05:27.98] And if a print left a little smear of filament behind, wait for the plate to cool down, then a plastic scraper usually lifts it without hurting the coating.
+[05:28.14 -> 05:31.58] Skip metal blades on textured plates, because they can gouge the texture.
+[05:31.74 -> 05:33.87] And when in doubt, go back to soap and water.
+[05:34.03 -> 05:37.69] It's the one method both Bambu and Prusa list for their textured plates.
+[05:38.03 -> 05:41.60] Sometimes no amount of cleaning will help, because the problem isn't dirt.
+[05:41.76 -> 05:43.63] Look at the plate under a bright light.
+[05:43.79 -> 05:50.90] If you see shiny, smooth patches where the texture used to be, or spots where the coating has worn through or peeled, cleaning can't fix that.
+[05:51.06 -> 05:53.41] Prints will keep failing right over those spots.
+[05:53.57 -> 05:54.77] That's normal, by the way.
+[05:54.93 -> 05:59.55] Even the makers call build plates consumables, so wear after heavy use isn't your fault.
+[05:59.71 -> 06:02.86] If your plate is double-sided, flip it and use the other side.
+[06:03.02 -> 06:08.05] If not, it's time for a new plate, and for a lot of us that ends up cheaper than a stack of failed prints.
+[06:08.39 -> 06:10.79] Here's how to check your own plate instead of guessing.
+[06:10.95 -> 06:17.06] Print a simple first-layer test, a grid of flat squares spread across the whole bed, one layer or two thick.
+[06:17.22 -> 06:21.80] You can grab a free one from model sites like Printables, or make your own in the slicer in a minute.
+[06:21.96 -> 06:26.40] Use your normal filament and your normal temperatures, so the only thing you're testing is the plate.
+[06:26.56 -> 06:28.13] Watch the corners while it prints.
+[06:28.29 -> 06:30.41] Then, once it's cool, look at each square.
+[06:30.57 -> 06:32.74] On a healthy plate, they all stick evenly.
+[06:32.90 -> 06:37.43] If the squares in one area curl, smear or slide around, that's your problem spot.
+[06:37.59 -> 06:46.13] It's usually dirt or wear, but it can also mean the first layer is printing a little too high there, so if a good wash doesn't fix it, check your first-layer height and bed leveling.
+[06:46.29 -> 06:49.32] Wash the plate, print the same test again, and compare.
+[06:49.48 -> 06:55.77] If you want, put a little piece of tape on the back of the plate under any problem spot, so you can keep an eye on it over the next few weeks.
+[06:55.93 -> 06:59.12] It takes a few minutes, and it tells you exactly where the problem lives.
+[06:59.46 -> 07:01.58] A few habits keep you on the bottom rung.
+[07:01.74 -> 07:03.80] Hold the plate by its edges, every time.
+[07:03.96 -> 07:08.02] If you're handling plates a lot, a pair of nitrile gloves makes that even easier.
+[07:08.18 -> 07:13.25] Keep lotion and greasy snacks away from the printer, because whatever's on your hands ends up on the plate.
+[07:13.40 -> 07:18.61] Give it a quick alcohol wipe now and then, and a proper soap wash every so often, before problems show up.
+[07:18.77 -> 07:24.39] If you use glue stick, wash it off every so often too, because old layers build up into a lumpy film of their own.
+[07:24.55 -> 07:27.72] When you're not using a plate, store it somewhere it won't collect dust.
+[07:27.88 -> 07:36.95] And if a print is lifting while you track down the cause, raising the bed temperature a little can buy you some grip, maybe nine to eighteen degrees Fahrenheit, that's five to ten Celsius.
+[07:37.11 -> 07:39.96] Stay inside your filament's range, and don't overdo it.
+[07:40.12 -> 07:45.29] Too hot, and P-L-A can soften and squish out at the bottom, which is called elephant's foot.
+[07:45.63 -> 07:47.55] So, back to the question from the start.
+[07:47.71 -> 07:50.16] If the plate looks clean, where's the grip going?
+[07:50.32 -> 07:51.34] Into the surface.
+[07:51.50 -> 07:59.85] A thin film of skin oil and grime sits in the texture, or just spreads across a smooth plate, where you can't see it, and the first layer ends up gripping that film instead of the plate.
+[08:00.01 -> 08:01.87] A quick wipe handles the light stuff.
+[08:02.02 -> 08:04.94] A real wash gets out what the wipe leaves behind.
+[08:05.10 -> 08:08.49] And if the surface itself is worn out, no cleaner will bring it back.
+[08:08.65 -> 08:14.04] So start at the bottom of the ladder, climb only as far as you need, and know which rungs your plate can't take.
+[08:14.38 -> 08:19.32] Next time a print lets go on a plate that looks clean, take it to the sink before you touch a single setting.
+[08:19.48 -> 08:21.50] What's the worst plate disaster you've had?
+[08:21.66 -> 08:25.78] Tell me in the comments, and subscribe for more of the simple science behind the stuff we print.

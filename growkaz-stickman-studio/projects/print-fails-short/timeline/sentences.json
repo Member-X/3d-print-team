@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.319,
+  "text": "Every failed print leaves clues about what went wrong."
+ },
+ {
+  "i": 1,
+  "start": 2.499,
+  "end": 4.832,
+  "text": "Here are seven of them and what each one means, fast."
+ },
+ {
+  "i": 2,
+  "start": 5.462,
+  "end": 7.875,
+  "text": "Faint ripples right after a sharp corner are ghosting."
+ },
+ {
+  "i": 3,
+  "start": 8.055,
+  "end": 11.563,
+  "text": "The printer is shaking, so slow down the outer walls and tighten your belts."
+ },
+ {
+  "i": 4,
+  "start": 12.193,
+  "end": 14.678,
+  "text": "When the bottom edge bulges out, that's elephant foot."
+ },
+ {
+  "i": 5,
+  "start": 14.858,
+  "end": 17.415,
+  "text": "Raise your Z offset a tiny bit for the first layer."
+ },
+ {
+  "i": 6,
+  "start": 18.045,
+  "end": 19.84,
+  "text": "Thin hairs between parts are stringing."
+ },
+ {
+  "i": 7,
+  "start": 20.02,
+  "end": 23.396,
+  "text": "Lower the nozzle temperature a little, and dry your filament if it's wet."
+ },
+ {
+  "i": 8,
+  "start": 24.026,
+  "end": 25.981,
+  "text": "Thin, gappy walls mean under-extrusion."
+ },
+ {
+  "i": 9,
+  "start": 26.161,
+  "end": 28.704,
+  "text": "Check for a tangled spool or a partly clogged nozzle."
+ },
+ {
+  "i": 10,
+  "start": 29.334,
+  "end": 32.111,
+  "text": "If the print suddenly steps sideways, that's layer shift."
+ },
+ {
+  "i": 11,
+  "start": 32.291,
+  "end": 34.767,
+  "text": "A motor skipped, so check your belts and slow down."
+ },
+ {
+  "i": 12,
+  "start": 35.397,
+  "end": 37.293,
+  "text": "Corners peeling off the bed is warping."
+ },
+ {
+  "i": 13,
+  "start": 37.473,
+  "end": 39.504,
+  "text": "Wash the bed with dish soap and add a brim."
+ },
+ {
+  "i": 14,
+  "start": 40.134,
+  "end": 41.929,
+  "text": "And the big bird's nest is spaghetti."
+ },
+ {
+  "i": 15,
+  "start": 42.109,
+  "end": 44.659,
+  "text": "The part came loose, so always watch the first layer."
+ },
+ {
+  "i": 16,
+  "start": 45.289,
+  "end": 47.949,
+  "text": "Most of these come back to a clean bed and dry filament."
+ },
+ {
+  "i": 17,
+  "start": 48.129,
+  "end": 49.801,
+  "text": "The full breakdown is on my channel."
+ }
+]

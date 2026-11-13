@@ -1,0 +1,910 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "America's",
+   "start": 0.0,
+   "end": 0.489
+  },
+  {
+   "word": "Veterans",
+   "start": 0.532,
+   "end": 0.976
+  },
+  {
+   "word": "Day,",
+   "start": 1.015,
+   "end": 1.282
+  },
+  {
+   "word": "Memorial",
+   "start": 1.305,
+   "end": 1.75
+  },
+  {
+   "word": "Day",
+   "start": 1.788,
+   "end": 2.011
+  },
+  {
+   "word": "and",
+   "start": 2.03,
+   "end": 2.253
+  },
+  {
+   "word": "Armed",
+   "start": 2.272,
+   "end": 2.583
+  },
+  {
+   "word": "Forces",
+   "start": 2.61,
+   "end": 2.966
+  },
+  {
+   "word": "Day",
+   "start": 2.997,
+   "end": 3.219
+  },
+  {
+   "word": "are",
+   "start": 3.239,
+   "end": 3.461
+  },
+  {
+   "word": "easy",
+   "start": 3.48,
+   "end": 3.747
+  },
+  {
+   "word": "to",
+   "start": 3.77,
+   "end": 3.948
+  },
+  {
+   "word": "mix",
+   "start": 3.964,
+   "end": 4.186
+  },
+  {
+   "word": "up.",
+   "start": 4.205,
+   "end": 4.428
+  },
+  {
+   "word": "Here's",
+   "start": 4.627,
+   "end": 4.919
+  },
+  {
+   "word": "which",
+   "start": 4.945,
+   "end": 5.2
+  },
+  {
+   "word": "is",
+   "start": 5.222,
+   "end": 5.369
+  },
+  {
+   "word": "which,",
+   "start": 5.381,
+   "end": 5.673
+  },
+  {
+   "word": "in",
+   "start": 5.699,
+   "end": 5.845
+  },
+  {
+   "word": "under",
+   "start": 5.858,
+   "end": 6.113
+  },
+  {
+   "word": "a",
+   "start": 6.136,
+   "end": 6.245
+  },
+  {
+   "word": "minute.",
+   "start": 6.255,
+   "end": 6.583
+  },
+  {
+   "word": "Veterans",
+   "start": 6.792,
+   "end": 7.235
+  },
+  {
+   "word": "Day",
+   "start": 7.274,
+   "end": 7.495
+  },
+  {
+   "word": "is",
+   "start": 7.514,
+   "end": 7.691
+  },
+  {
+   "word": "November",
+   "start": 7.707,
+   "end": 8.15
+  },
+  {
+   "word": "eleventh.",
+   "start": 8.188,
+   "end": 8.676
+  },
+  {
+   "word": "It",
+   "start": 8.898,
+   "end": 9.048
+  },
+  {
+   "word": "honors",
+   "start": 9.061,
+   "end": 9.361
+  },
+  {
+   "word": "everyone",
+   "start": 9.387,
+   "end": 9.761
+  },
+  {
+   "word": "who",
+   "start": 9.794,
+   "end": 9.981
+  },
+  {
+   "word": "served,",
+   "start": 9.998,
+   "end": 10.335
+  },
+  {
+   "word": "so",
+   "start": 10.364,
+   "end": 10.514
+  },
+  {
+   "word": "it's",
+   "start": 10.527,
+   "end": 10.752
+  },
+  {
+   "word": "the",
+   "start": 10.771,
+   "end": 10.959
+  },
+  {
+   "word": "day",
+   "start": 10.975,
+   "end": 11.162
+  },
+  {
+   "word": "to",
+   "start": 11.179,
+   "end": 11.328
+  },
+  {
+   "word": "thank",
+   "start": 11.342,
+   "end": 11.604
+  },
+  {
+   "word": "a",
+   "start": 11.627,
+   "end": 11.739
+  },
+  {
+   "word": "veteran.",
+   "start": 11.749,
+   "end": 12.123
+  },
+  {
+   "word": "Memorial",
+   "start": 12.336,
+   "end": 12.773
+  },
+  {
+   "word": "Day",
+   "start": 12.811,
+   "end": 13.03
+  },
+  {
+   "word": "is",
+   "start": 13.049,
+   "end": 13.223
+  },
+  {
+   "word": "the",
+   "start": 13.239,
+   "end": 13.457
+  },
+  {
+   "word": "last",
+   "start": 13.476,
+   "end": 13.738
+  },
+  {
+   "word": "Monday",
+   "start": 13.761,
+   "end": 14.111
+  },
+  {
+   "word": "in",
+   "start": 14.141,
+   "end": 14.316
+  },
+  {
+   "word": "May.",
+   "start": 14.331,
+   "end": 14.593
+  },
+  {
+   "word": "It",
+   "start": 14.796,
+   "end": 14.934
+  },
+  {
+   "word": "remembers",
+   "start": 14.946,
+   "end": 15.325
+  },
+  {
+   "word": "the",
+   "start": 15.358,
+   "end": 15.531
+  },
+  {
+   "word": "service",
+   "start": 15.546,
+   "end": 15.856
+  },
+  {
+   "word": "members",
+   "start": 15.883,
+   "end": 16.193
+  },
+  {
+   "word": "who",
+   "start": 16.22,
+   "end": 16.393
+  },
+  {
+   "word": "died",
+   "start": 16.408,
+   "end": 16.615
+  },
+  {
+   "word": "while",
+   "start": 16.633,
+   "end": 16.874
+  },
+  {
+   "word": "serving.",
+   "start": 16.895,
+   "end": 17.24
+  },
+  {
+   "word": "Armed",
+   "start": 17.45,
+   "end": 17.746
+  },
+  {
+   "word": "Forces",
+   "start": 17.772,
+   "end": 18.11
+  },
+  {
+   "word": "Day",
+   "start": 18.139,
+   "end": 18.351
+  },
+  {
+   "word": "is",
+   "start": 18.369,
+   "end": 18.538
+  },
+  {
+   "word": "the",
+   "start": 18.553,
+   "end": 18.765
+  },
+  {
+   "word": "third",
+   "start": 18.783,
+   "end": 19.079
+  },
+  {
+   "word": "Saturday",
+   "start": 19.105,
+   "end": 19.528
+  },
+  {
+   "word": "in",
+   "start": 19.564,
+   "end": 19.734
+  },
+  {
+   "word": "May.",
+   "start": 19.748,
+   "end": 20.002
+  },
+  {
+   "word": "It",
+   "start": 20.204,
+   "end": 20.355
+  },
+  {
+   "word": "salutes",
+   "start": 20.368,
+   "end": 20.708
+  },
+  {
+   "word": "the",
+   "start": 20.737,
+   "end": 20.926
+  },
+  {
+   "word": "people",
+   "start": 20.942,
+   "end": 21.244
+  },
+  {
+   "word": "serving",
+   "start": 21.271,
+   "end": 21.61
+  },
+  {
+   "word": "right",
+   "start": 21.64,
+   "end": 21.904
+  },
+  {
+   "word": "now.",
+   "start": 21.927,
+   "end": 22.153
+  },
+  {
+   "word": "Veterans",
+   "start": 22.353,
+   "end": 22.77
+  },
+  {
+   "word": "Day",
+   "start": 22.806,
+   "end": 23.014
+  },
+  {
+   "word": "began",
+   "start": 23.033,
+   "end": 23.324
+  },
+  {
+   "word": "as",
+   "start": 23.35,
+   "end": 23.516
+  },
+  {
+   "word": "Armistice",
+   "start": 23.531,
+   "end": 23.989
+  },
+  {
+   "word": "Day,",
+   "start": 24.029,
+   "end": 24.279
+  },
+  {
+   "word": "marking",
+   "start": 24.301,
+   "end": 24.676
+  },
+  {
+   "word": "the",
+   "start": 24.709,
+   "end": 24.917
+  },
+  {
+   "word": "moment",
+   "start": 24.935,
+   "end": 25.269
+  },
+  {
+   "word": "fighting",
+   "start": 25.298,
+   "end": 25.715
+  },
+  {
+   "word": "on",
+   "start": 25.751,
+   "end": 25.918
+  },
+  {
+   "word": "the",
+   "start": 25.932,
+   "end": 26.14
+  },
+  {
+   "word": "Western",
+   "start": 26.159,
+   "end": 26.534
+  },
+  {
+   "word": "Front",
+   "start": 26.566,
+   "end": 26.858
+  },
+  {
+   "word": "stopped,",
+   "start": 26.883,
+   "end": 27.3
+  },
+  {
+   "word": "at",
+   "start": 27.337,
+   "end": 27.503
+  },
+  {
+   "word": "eleven",
+   "start": 27.518,
+   "end": 27.851
+  },
+  {
+   "word": "a.m.",
+   "start": 27.88,
+   "end": 28.13
+  },
+  {
+   "word": "on",
+   "start": 28.332,
+   "end": 28.486
+  },
+  {
+   "word": "November",
+   "start": 28.499,
+   "end": 28.885
+  },
+  {
+   "word": "eleventh,",
+   "start": 28.918,
+   "end": 29.342
+  },
+  {
+   "word": "nineteen",
+   "start": 29.379,
+   "end": 29.764
+  },
+  {
+   "word": "eighteen.",
+   "start": 29.797,
+   "end": 30.221
+  },
+  {
+   "word": "It",
+   "start": 30.438,
+   "end": 30.592
+  },
+  {
+   "word": "got",
+   "start": 30.605,
+   "end": 30.798
+  },
+  {
+   "word": "its",
+   "start": 30.815,
+   "end": 31.007
+  },
+  {
+   "word": "current",
+   "start": 31.024,
+   "end": 31.371
+  },
+  {
+   "word": "name",
+   "start": 31.401,
+   "end": 31.632
+  },
+  {
+   "word": "in",
+   "start": 31.652,
+   "end": 31.806
+  },
+  {
+   "word": "nineteen",
+   "start": 31.819,
+   "end": 32.204
+  },
+  {
+   "word": "fifty-four.",
+   "start": 32.238,
+   "end": 32.738
+  },
+  {
+   "word": "A",
+   "start": 32.962,
+   "end": 33.086
+  },
+  {
+   "word": "law",
+   "start": 33.097,
+   "end": 33.304
+  },
+  {
+   "word": "passed",
+   "start": 33.322,
+   "end": 33.653
+  },
+  {
+   "word": "in",
+   "start": 33.682,
+   "end": 33.847
+  },
+  {
+   "word": "nineteen",
+   "start": 33.862,
+   "end": 34.276
+  },
+  {
+   "word": "sixty-eight",
+   "start": 34.312,
+   "end": 34.85
+  },
+  {
+   "word": "moved",
+   "start": 34.897,
+   "end": 35.186
+  },
+  {
+   "word": "it",
+   "start": 35.212,
+   "end": 35.377
+  },
+  {
+   "word": "to",
+   "start": 35.392,
+   "end": 35.557
+  },
+  {
+   "word": "a",
+   "start": 35.572,
+   "end": 35.696
+  },
+  {
+   "word": "Monday",
+   "start": 35.706,
+   "end": 36.038
+  },
+  {
+   "word": "in",
+   "start": 36.066,
+   "end": 36.232
+  },
+  {
+   "word": "October,",
+   "start": 36.246,
+   "end": 36.66
+  },
+  {
+   "word": "starting",
+   "start": 36.696,
+   "end": 37.11
+  },
+  {
+   "word": "in",
+   "start": 37.146,
+   "end": 37.312
+  },
+  {
+   "word": "nineteen",
+   "start": 37.326,
+   "end": 37.74
+  },
+  {
+   "word": "seventy-one.",
+   "start": 37.776,
+   "end": 38.356
+  },
+  {
+   "word": "Veterans'",
+   "start": 38.586,
+   "end": 38.974
+  },
+  {
+   "word": "groups",
+   "start": 39.008,
+   "end": 39.29
+  },
+  {
+   "word": "and",
+   "start": 39.314,
+   "end": 39.491
+  },
+  {
+   "word": "many",
+   "start": 39.506,
+   "end": 39.718
+  },
+  {
+   "word": "others",
+   "start": 39.736,
+   "end": 40.018
+  },
+  {
+   "word": "pushed",
+   "start": 40.043,
+   "end": 40.325
+  },
+  {
+   "word": "back,",
+   "start": 40.349,
+   "end": 40.596
+  },
+  {
+   "word": "because",
+   "start": 40.618,
+   "end": 40.935
+  },
+  {
+   "word": "the",
+   "start": 40.963,
+   "end": 41.139
+  },
+  {
+   "word": "date",
+   "start": 41.154,
+   "end": 41.366
+  },
+  {
+   "word": "itself",
+   "start": 41.384,
+   "end": 41.666
+  },
+  {
+   "word": "carried",
+   "start": 41.691,
+   "end": 42.008
+  },
+  {
+   "word": "the",
+   "start": 42.036,
+   "end": 42.212
+  },
+  {
+   "word": "meaning.",
+   "start": 42.228,
+   "end": 42.58
+  },
+  {
+   "word": "A",
+   "start": 42.791,
+   "end": 42.913
+  },
+  {
+   "word": "law",
+   "start": 42.924,
+   "end": 43.127
+  },
+  {
+   "word": "signed",
+   "start": 43.144,
+   "end": 43.47
+  },
+  {
+   "word": "in",
+   "start": 43.498,
+   "end": 43.66
+  },
+  {
+   "word": "nineteen",
+   "start": 43.675,
+   "end": 44.081
+  },
+  {
+   "word": "seventy-five",
+   "start": 44.116,
+   "end": 44.685
+  },
+  {
+   "word": "put",
+   "start": 44.735,
+   "end": 44.938
+  },
+  {
+   "word": "it",
+   "start": 44.956,
+   "end": 45.118
+  },
+  {
+   "word": "back",
+   "start": 45.132,
+   "end": 45.376
+  },
+  {
+   "word": "on",
+   "start": 45.397,
+   "end": 45.56
+  },
+  {
+   "word": "November",
+   "start": 45.574,
+   "end": 45.981
+  },
+  {
+   "word": "eleventh,",
+   "start": 46.016,
+   "end": 46.463
+  },
+  {
+   "word": "starting",
+   "start": 46.502,
+   "end": 46.908
+  },
+  {
+   "word": "in",
+   "start": 46.944,
+   "end": 47.106
+  },
+  {
+   "word": "nineteen",
+   "start": 47.12,
+   "end": 47.527
+  },
+  {
+   "word": "seventy-eight.",
+   "start": 47.562,
+   "end": 48.212
+  },
+  {
+   "word": "The",
+   "start": 48.449,
+   "end": 48.64
+  },
+  {
+   "word": "full",
+   "start": 48.656,
+   "end": 48.885
+  },
+  {
+   "word": "video",
+   "start": 48.905,
+   "end": 49.171
+  },
+  {
+   "word": "covers",
+   "start": 49.195,
+   "end": 49.499
+  },
+  {
+   "word": "where",
+   "start": 49.526,
+   "end": 49.793
+  },
+  {
+   "word": "each",
+   "start": 49.816,
+   "end": 50.044
+  },
+  {
+   "word": "day",
+   "start": 50.064,
+   "end": 50.255
+  },
+  {
+   "word": "came",
+   "start": 50.271,
+   "end": 50.5
+  },
+  {
+   "word": "from,",
+   "start": 50.52,
+   "end": 50.787
+  },
+  {
+   "word": "who",
+   "start": 50.81,
+   "end": 51.0
+  },
+  {
+   "word": "counts",
+   "start": 51.017,
+   "end": 51.322
+  },
+  {
+   "word": "as",
+   "start": 51.348,
+   "end": 51.501
+  },
+  {
+   "word": "a",
+   "start": 51.514,
+   "end": 51.628
+  },
+  {
+   "word": "veteran,",
+   "start": 51.638,
+   "end": 52.019
+  },
+  {
+   "word": "and",
+   "start": 52.053,
+   "end": 52.243
+  },
+  {
+   "word": "how",
+   "start": 52.26,
+   "end": 52.45
+  },
+  {
+   "word": "Remembrance",
+   "start": 52.467,
+   "end": 52.962
+  },
+  {
+   "word": "Day",
+   "start": 53.005,
+   "end": 53.196
+  },
+  {
+   "word": "works",
+   "start": 53.212,
+   "end": 53.479
+  },
+  {
+   "word": "abroad.",
+   "start": 53.502,
+   "end": 53.845
+  },
+  {
+   "word": "It's",
+   "start": 54.055,
+   "end": 54.268
+  },
+  {
+   "word": "on",
+   "start": 54.287,
+   "end": 54.429
+  },
+  {
+   "word": "my",
+   "start": 54.442,
+   "end": 54.584
+  },
+  {
+   "word": "channel.",
+   "start": 54.596,
+   "end": 54.952
+  },
+  {
+   "word": "Like,",
+   "start": 55.163,
+   "end": 55.485
+  },
+  {
+   "word": "share",
+   "start": 55.513,
+   "end": 55.836
+  },
+  {
+   "word": "and",
+   "start": 55.864,
+   "end": 56.094
+  },
+  {
+   "word": "subscribe",
+   "start": 56.114,
+   "end": 56.621
+  },
+  {
+   "word": "for",
+   "start": 56.665,
+   "end": 56.895
+  },
+  {
+   "word": "more.",
+   "start": 56.915,
+   "end": 57.238
+  }
+ ]
+}

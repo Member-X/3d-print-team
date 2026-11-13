@@ -1,0 +1,2840 @@
+{
+ "title": "Which Filament Should You Use By Job",
+ "duration": 668.895,
+ "shots": [
+  {
+   "id": "b01",
+   "start": 0,
+   "end": 1.511,
+   "line": "PLA for everything?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b02",
+   "start": 1.511,
+   "end": 3.3,
+   "line": "Not if it lives in a parked car.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 3.3,
+   "end": 7.641,
+   "line": "A PLA phone mount left in the sun can droop like a candle before you get back.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b04",
+   "start": 7.641,
+   "end": 8.837,
+   "line": "The print was fine.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b05",
+   "start": 8.837,
+   "end": 11.365,
+   "line": "The filament didn't match the job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b06",
+   "start": 11.365,
+   "end": 15.836,
+   "line": "So let's choose the other way around, starting with the job and working back to the filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b07",
+   "start": 15.836,
+   "end": 25.94,
+   "line": "Almost every filament question comes down to five things. How hot will the part get? Does it need to bend? Will it live outside? How hard is it to print? And does food touch it?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b08",
+   "start": 25.94,
+   "end": 28.504,
+   "line": "Answer those, and the pick mostly makes itself.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 28.504,
+   "end": 31.493,
+   "line": "We'll go through the common jobs one at a time and give each a pick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b10",
+   "start": 31.493,
+   "end": 36.401,
+   "line": "At the end, I'll tell you the two spools I'd keep on the shelf if that was all I could have.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b11",
+   "start": 36.401,
+   "end": 44.523,
+   "line": "One note first. Heat numbers vary from brand to brand and test to test, so I'll give rough ranges, and the data sheet for your spool has the details.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b12",
+   "start": 44.523,
+   "end": 48.688,
+   "line": "If the part carries a load, also think about how heavy it is and for how long.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b13",
+   "start": 48.688,
+   "end": 50.571,
+   "line": "Let's start with the easy default.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b14",
+   "start": 50.571,
+   "end": 55.673,
+   "line": "For figurines, desk toys, prototypes, cosplay and display pieces, PLA is the pick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b15",
+   "start": 55.673,
+   "end": 61.192,
+   "line": "It's made from plants like corn and sugarcane, it prints at low temperatures, and it barely warps.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b16",
+   "start": 61.192,
+   "end": 65.703,
+   "line": "That makes it the friendliest filament for a new printer, and it holds fine detail well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b17",
+   "start": 65.703,
+   "end": 69.037,
+   "line": "PLA also tends to be one of the cheapest spools you can buy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b18",
+   "start": 69.037,
+   "end": 70.555,
+   "line": "The catch is heat.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b19",
+   "start": 70.555,
+   "end": 75.568,
+   "line": "PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b20",
+   "start": 75.568,
+   "end": 78.735,
+   "line": "A closed car or a sunny windowsill can get there in summer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b21",
+   "start": 78.735,
+   "end": 82.766,
+   "line": "If the part is staying on a shelf or a desk, PLA is hard to beat.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b22",
+   "start": 82.766,
+   "end": 85.016,
+   "line": "If it's going somewhere hot, keep watching.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b23",
+   "start": 85.016,
+   "end": 86.307,
+   "line": "Now the hot places.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b24",
+   "start": 86.307,
+   "end": 90.417,
+   "line": "Think of a car, a garage in July, or a part that sits near a warm motor.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b25",
+   "start": 90.417,
+   "end": 92.449,
+   "line": "PETG is the first step up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b26",
+   "start": 92.449,
+   "end": 102.262,
+   "line": "Depending on the brand and the test, it handles roughly a hundred and fifty to a hundred and seventy-five Fahrenheit, about sixty-five to eighty Celsius, so it copes with a warm car where PLA gives up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b27",
+   "start": 102.262,
+   "end": 109.784,
+   "line": "ABS and ASA go higher, roughly a hundred and eighty-five to two hundred and twelve Fahrenheit, that's about eighty-five to a hundred Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b28",
+   "start": 109.784,
+   "end": 118.481,
+   "line": "So the ladder runs like this. PLA at the bottom, PETG a notch above, and ABS or ASA at the top of the common ones.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b29",
+   "start": 118.481,
+   "end": 126.068,
+   "line": "These are rough heat-resistance guides, not safe working temperatures. Data sheets use different tests, so compare the same test and load.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b30",
+   "start": 126.068,
+   "end": 130.326,
+   "line": "A part under load can sag well before it looks soft, so leave yourself margin.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b31",
+   "start": 130.326,
+   "end": 142.163,
+   "line": "Sunlit car surfaces can exceed PETG's useful range, and cars can get extremely hot in summer, depending on where you live. ASA gives more heat margin, but check the mounting spot, the load and your exact filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b32",
+   "start": 142.163,
+   "end": 147.095,
+   "line": "Pick the lowest rung that clears your part's worst day, because the higher rungs are harder to print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b33",
+   "start": 147.095,
+   "end": 153.069,
+   "line": "For anything hotter, like a part touching an engine, check the maker's rating, because it may need a specialty material.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b34",
+   "start": 153.069,
+   "end": 155.016,
+   "line": "Outdoors is a different test.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b35",
+   "start": 155.016,
+   "end": 158.576,
+   "line": "Sun, rain and temperature swings all work on a part at once.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b36",
+   "start": 158.576,
+   "end": 160.196,
+   "line": "ASA is the pick here.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b37",
+   "start": 160.196,
+   "end": 166.593,
+   "line": "It's in the same family as ABS, but it's made to stand up to sunlight, so it holds its color and shape better outside.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b38",
+   "start": 166.593,
+   "end": 171.03,
+   "line": "That makes it a good fit for things like garden stakes, planter hooks and outdoor brackets.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b39",
+   "start": 171.03,
+   "end": 175.549,
+   "line": "PETG can work for shaded or covered spots, since it handles water and some heat.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b40",
+   "start": 175.549,
+   "end": 182.62,
+   "line": "PLA outdoors in a sunny place is the one to avoid, because the heat can soften it, and long sun exposure can wear it down over time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b41",
+   "start": 182.62,
+   "end": 184.869,
+   "line": "Cold is the other half of outdoors.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b42",
+   "start": 184.869,
+   "end": 190.841,
+   "line": "Most filaments get more brittle as the temperature drops, and PLA is the one to watch, because it has little give to start with.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b43",
+   "start": 190.841,
+   "end": 194.986,
+   "line": "A PLA part that survives a bump in July may crack in a freeze.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b44",
+   "start": 194.986,
+   "end": 198.173,
+   "line": "Water can also soak into layer lines and hollow parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b45",
+   "start": 198.173,
+   "end": 201.24,
+   "line": "If it freezes, it expands, and that may crack the part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b46",
+   "start": 201.24,
+   "end": 207.526,
+   "line": "So planters and anything that holds water need extra thought, like thicker walls, a sealed finish, or a drain hole.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b47",
+   "start": 207.526,
+   "end": 214.647,
+   "line": "Parts shrink a little in the cold, too, and metal screws and inserts move differently from plastic, so tight fits can loosen or bind.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b48",
+   "start": 214.647,
+   "end": 221.89,
+   "line": "Blends differ, but PETG and ASA are generally a safer bet than PLA in the cold, and ASA is still my outdoor pick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b49",
+   "start": 221.89,
+   "end": 228.276,
+   "line": "TPU usually stays flexible, though it stiffens a bit when it gets very cold, so it suits outdoor rubbery parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b50",
+   "start": 228.276,
+   "end": 232.306,
+   "line": "Most filament makers don't publish a cold rating, so don't count on finding one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b51",
+   "start": 232.306,
+   "end": 239.529,
+   "line": "Print a test part, leave it in the freezer overnight, which is about zero degrees Fahrenheit, minus eighteen Celsius, then give it a knock.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b52",
+   "start": 239.529,
+   "end": 242.055,
+   "line": "Better yet, leave one outside for a winter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b53",
+   "start": 242.055,
+   "end": 245.7,
+   "line": "If a part has to take a knock, ask whether it should bend or snap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b54",
+   "start": 245.7,
+   "end": 249.54,
+   "line": "PLA is stiff but brittle, so it can snap without much warning.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b55",
+   "start": 249.54,
+   "end": 250.933,
+   "line": "PETG is tougher.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b56",
+   "start": 250.933,
+   "end": 256.779,
+   "line": "It flexes a little before it breaks, which suits brackets, planters, tool holders and anything that gets bumped.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b57",
+   "start": 256.779,
+   "end": 266.944,
+   "line": "It does have habits. It strings more than PLA. It can also bond so well to a smooth plate that it pulls up a piece of the surface, so a thin layer of glue stick as a release layer is worth using.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b58",
+   "start": 266.944,
+   "end": 270.367,
+   "line": "My build plate video and my print fails video cover both.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b59",
+   "start": 270.367,
+   "end": 276.756,
+   "line": "For parts that rub and wear, like gears, hinges and clips, nylon is the usual choice, because it's tough and slippery.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b60",
+   "start": 276.756,
+   "end": 278.379,
+   "line": "Nylon has a weak spot, though.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b61",
+   "start": 278.379,
+   "end": 282.449,
+   "line": "It pulls water out of the air, so a damp spool prints weak and noisy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b62",
+   "start": 282.449,
+   "end": 285.192,
+   "line": "Dry it as the maker recommends, and store it sealed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b63",
+   "start": 285.192,
+   "end": 289.668,
+   "line": "A printed nylon part can also soak up moisture later, which can change how it fits.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b64",
+   "start": 289.668,
+   "end": 291.411,
+   "line": "Sometimes the job is bending.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b65",
+   "start": 291.411,
+   "end": 294.933,
+   "line": "Phone cases, gaskets, bumpers, little tires, feet for a speaker.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b66",
+   "start": 294.933,
+   "end": 297.239,
+   "line": "That's TPU, the rubbery one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b67",
+   "start": 297.239,
+   "end": 300.345,
+   "line": "You can squish it and stretch it, and it springs right back.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b68",
+   "start": 300.345,
+   "end": 306.243,
+   "line": "Hardness is often rated in Shore A, where lower numbers are softer, and harder grades may use Shore D.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b69",
+   "start": 306.243,
+   "end": 308.091,
+   "line": "The softer ones are harder to print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b70",
+   "start": 308.091,
+   "end": 310.147,
+   "line": "TPU likes slow speeds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b71",
+   "start": 310.147,
+   "end": 317.182,
+   "line": "It also does better on a direct drive printer, where the extruder sits right above the hot end, than on one that pushes filament down a long tube.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b72",
+   "start": 317.182,
+   "end": 322.935,
+   "line": "TPU can also bond hard to some plates, and I covered that in another video, which is linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b73",
+   "start": 322.935,
+   "end": 327.694,
+   "line": "Next comes the part that can save you real money: what your own printer can actually handle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b74",
+   "start": 327.694,
+   "end": 332.756,
+   "line": "For parts that need to be stiff, like drone frames, jigs and braces, there are carbon fiber blends.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b75",
+   "start": 332.756,
+   "end": 337.727,
+   "line": "They're a regular filament, such as nylon or PETG, with tiny chopped fibers mixed in.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b76",
+   "start": 337.727,
+   "end": 344.146,
+   "line": "The fibers can add stiffness, but some blends lose toughness or layer strength, so check the data sheet for parts that take knocks.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b77",
+   "start": 344.146,
+   "end": 349.109,
+   "line": "The fibers also wear down a standard brass nozzle over time, so use a hardened steel one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b78",
+   "start": 349.109,
+   "end": 352.315,
+   "line": "My nozzle video goes through that, and it's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b79",
+   "start": 352.315,
+   "end": 356.006,
+   "line": "Some printers ship with a hardened nozzle and some don't, so check yours.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b80",
+   "start": 356.006,
+   "end": 362.032,
+   "line": "Carbon fiber and nylon spools also tend to cost more, so test a small part before you buy a big spool.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b81",
+   "start": 362.032,
+   "end": 365.566,
+   "line": "A filament can be perfect for the job and still be wrong for your printer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b82",
+   "start": 365.566,
+   "end": 376.341,
+   "line": "PLA is the easiest. It barely warps and prints on almost anything. PETG is easy too, but it strings and likes a clean plate. TPU sits in the middle, because you have to slow down.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b83",
+   "start": 376.341,
+   "end": 381.888,
+   "line": "ABS and ASA are the warpers. They shrink as they cool, so corners curl.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b84",
+   "start": 381.888,
+   "end": 389.198,
+   "line": "An enclosure keeps the air warm and helps with that, and because they give off stronger fumes, an enclosure with good ventilation is the usual advice.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b85",
+   "start": 389.198,
+   "end": 392.303,
+   "line": "PLA and PETG are fine on an open printer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b86",
+   "start": 392.303,
+   "end": 395.86,
+   "line": "Good ventilation is worth having when you 3D print with any material.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b87",
+   "start": 395.86,
+   "end": 404.126,
+   "line": "Nylon is often the hardest of the common ones, because it needs to be dry and hot. Some nylons print in the open, so check your exact filament and printer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b88",
+   "start": 404.126,
+   "end": 417.667,
+   "line": "For ABS, ASA and nylon, check your printer's requirements first. An enclosure alone isn't enough, and some open printers shouldn't be enclosed. That's not a loss for most people, because PLA and PETG cover many everyday jobs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b89",
+   "start": 417.667,
+   "end": 420.506,
+   "line": "And if you're new, start with PLA and PETG.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b90",
+   "start": 420.506,
+   "end": 421.66,
+   "line": "What about food?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b91",
+   "start": 421.66,
+   "end": 425.366,
+   "line": "I went deep on this in the food safe video, so this is the short version.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b92",
+   "start": 425.366,
+   "end": 433.735,
+   "line": "A food-safe spool is only part of the answer. The nozzle, the layer lines and the heat all matter too, and PLA's heat limit rules out the dishwasher.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b93",
+   "start": 433.735,
+   "end": 442.815,
+   "line": "For a short-contact job like a cookie cutter, that video's checklist applies: a filament with food-contact paperwork, a stainless steel nozzle, a clean print, and hand washing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b94",
+   "start": 442.815,
+   "end": 455.978,
+   "line": "Bambu's PLA Pure is made for food contact, and Bambu says it has been tested for it, though it doesn't certify your finished cutter, and like other PLA it isn't dishwasher safe. Bambu also advises against bed glue for food-contact prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b95",
+   "start": 455.978,
+   "end": 458.548,
+   "line": "That lowers the risk, but it isn't a guarantee.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b96",
+   "start": 458.548,
+   "end": 466.587,
+   "line": "Some PP grades are made for dishwasher use, but check the maker's guidance for your exact filament, and it's hard to print. That video is linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b97",
+   "start": 466.587,
+   "end": 469.757,
+   "line": "Once you've picked a type, the spool itself tells you a lot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b98",
+   "start": 469.757,
+   "end": 475.648,
+   "line": "Look for the printing temperature range, the recommended bed temperature, and any note about drying or an enclosure.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b99",
+   "start": 475.648,
+   "end": 479.045,
+   "line": "Flexible filaments list a hardness, often Shore A.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b100",
+   "start": 479.045,
+   "end": 482.124,
+   "line": "Many makers also publish a data sheet with heat ratings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b101",
+   "start": 482.124,
+   "end": 487.233,
+   "line": "Check which test they used and what load they applied, because that number beats any rule of thumb I can give you.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b102",
+   "start": 487.233,
+   "end": 491.03,
+   "line": "Two spools of the same type can behave differently from different brands.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b103",
+   "start": 491.03,
+   "end": 495.323,
+   "line": "So when a job really matters, check the data sheet for the exact one in your hand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b104",
+   "start": 495.323,
+   "end": 498.12,
+   "line": "Before the test, three mistakes I see a lot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b105",
+   "start": 498.12,
+   "end": 503.673,
+   "line": "The first is shopping for the strongest filament, when the job really needed one that survives the heat or the sun.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b106",
+   "start": 503.673,
+   "end": 506.109,
+   "line": "Strength won't save a part that's gone soft.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b107",
+   "start": 506.109,
+   "end": 515.478,
+   "line": "The second is buying something exotic before you've printed a few spools of PLA and PETG. Starting there helps you learn your printer before you tackle more demanding materials.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b108",
+   "start": 515.478,
+   "end": 519.646,
+   "line": "The third is choosing by how the part prints instead of where it will live.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b109",
+   "start": 519.646,
+   "end": 525.95,
+   "line": "If a part will live in a hot car or out in the garden, pick for that place, then make sure your printer can produce it reliably.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b110",
+   "start": 525.95,
+   "end": 528.934,
+   "line": "Let's run the five questions on six real jobs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b111",
+   "start": 528.934,
+   "end": 536.692,
+   "line": "A phone mount for the car: cars can get extremely hot in summer, and it gets knocked around, so start with ASA, then check the heat and the load.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b112",
+   "start": 536.692,
+   "end": 540.032,
+   "line": "A desk organizer: cool and still, so PLA.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b113",
+   "start": 540.032,
+   "end": 546.816,
+   "line": "A hose holder on the garden wall: sun and rain, so ASA if your printer can do it, or PETG in a shaded spot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b114",
+   "start": 546.816,
+   "end": 551.199,
+   "line": "A set of rubber feet for a speaker: it has to squish, so TPU.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b115",
+   "start": 551.199,
+   "end": 557.997,
+   "line": "A small gear or hinge that rubs all day: that's wear, so nylon, printed dry, and check the fit afterward.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b116",
+   "start": 557.997,
+   "end": 565.667,
+   "line": "A light-duty shelf bracket: PETG, but check the load and the direction of the layers, and don't trust a printed part with anything heavy or dangerous.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b117",
+   "start": 565.667,
+   "end": 569.047,
+   "line": "Each one took a few seconds, and I never started with the filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b118",
+   "start": 569.047,
+   "end": 571.341,
+   "line": "If you're not sure, test before you commit.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b119",
+   "start": 571.341,
+   "end": 576.541,
+   "line": "Print matching small parts in PLA and PETG, with the same shape and the same layer direction.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b120",
+   "start": 576.541,
+   "end": 580.247,
+   "line": "Use separate pieces for each test, so one doesn't spoil the next.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b121",
+   "start": 580.247,
+   "end": 584.035,
+   "line": "Leave one of each in a sunny window for an afternoon and see if either sags.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b122",
+   "start": 584.035,
+   "end": 588.155,
+   "line": "Bend another until it flexes or snaps, and wear safety glasses for that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b123",
+   "start": 588.155,
+   "end": 590.402,
+   "line": "Soak a third overnight and measure it again.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b124",
+   "start": 590.402,
+   "end": 592.053,
+   "line": "It takes almost no filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b125",
+   "start": 592.053,
+   "end": 596.743,
+   "line": "These checks can reveal problems, but they don't prove a part will last, so write down what you see.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b126",
+   "start": 596.743,
+   "end": 627.343,
+   "line": "Here's the cheat sheet. Display pieces and prototypes: PLA. Inside a car: ASA, because of the heat, if your printer can handle it, then check the load. A warm garage: PETG. Outdoors in sun or cold: ASA, tested where it lives. Things that get bumped: PETG. Gears and moving parts: nylon, printed dry. Rubbery parts: TPU. Stiff parts: a carbon fiber blend, with a hardened nozzle. Kitchen: follow the food safe checklist.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b127",
+   "start": 627.343,
+   "end": 629.196,
+   "line": "So back to the question I promised.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b128",
+   "start": 629.196,
+   "end": 633.443,
+   "line": "If I could only keep two spools on the shelf, I'd pick PLA and PETG.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b129",
+   "start": 633.443,
+   "end": 639.84,
+   "line": "PLA covers the shelf and the desk, and PETG covers plenty of everyday parts that get warm, wet or bumped.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b130",
+   "start": 639.84,
+   "end": 643.412,
+   "line": "That's my own take, and it assumes your printer handles PETG.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b131",
+   "start": 643.412,
+   "end": 650.452,
+   "line": "Add ASA when something has to live outside, TPU when something has to bend, and the rest when a job asks for it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b132",
+   "start": 650.452,
+   "end": 656.066,
+   "line": "One more thing worth knowing is that filament soaks up water from the air, and some soak up more than others.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b133",
+   "start": 656.066,
+   "end": 658.352,
+   "line": "I'll cover that properly in an upcoming video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b134",
+   "start": 658.352,
+   "end": 662.326,
+   "line": "What's the oddest job you've ever picked a filament for? Tell me in the comments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b135",
+   "start": 662.326,
+   "end": 668.895,
+   "line": "If this helped you choose, give it a like. Share it with someone who's about to buy a spool, and subscribe for more facts worth repeating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 48.688,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 48.688,
+   "end": 85.016,
+   "mood": "hopeful",
+   "intensity": 0.36
+  },
+  {
+   "start": 85.016,
+   "end": 242.055,
+   "mood": "tension",
+   "intensity": 0.34
+  },
+  {
+   "start": 242.055,
+   "end": 327.694,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 327.694,
+   "end": 362.032,
+   "mood": "wonder",
+   "intensity": 0.36
+  },
+  {
+   "start": 362.032,
+   "end": 420.506,
+   "mood": "calm",
+   "intensity": 0.34
+  },
+  {
+   "start": 420.506,
+   "end": 495.323,
+   "mood": "calm",
+   "intensity": 0.32
+  },
+  {
+   "start": 495.323,
+   "end": 569.047,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 569.047,
+   "end": 596.743,
+   "mood": "wonder",
+   "intensity": 0.36
+  },
+  {
+   "start": 596.743,
+   "end": 627.343,
+   "mood": "hopeful",
+   "intensity": 0.38
+  },
+  {
+   "start": 627.343,
+   "end": 668.895,
+   "mood": "hopeful",
+   "intensity": 0.44
+  }
+ ],
+ "sfx": []
+}

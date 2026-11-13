@@ -44,3 +44,7 @@ node_modules/
 */build/
 animation-studio/out/
 *.bak-*
+
+# Local backups and per-machine settings
+*.bak
+.claude/settings.local.json

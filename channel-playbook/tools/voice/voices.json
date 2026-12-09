@@ -1,0 +1,14 @@
+{
+  "_about": "Narrator presets for voiceover.py / ScriptForge. engine kokoro = local Kokoro server (free); azure = Azure Speech (key in user env var layersExplainedAzure). speed 1.0 = normal; for azure it becomes a rate percent (1.1 = +10%). lang forces an accent on Azure multilingual voices.",
+  "default": "heart-kore",
+  "voices": {
+    "kory":       { "label": "Kory = Heart + Kore blend (same as heart-kore)", "engine": "kokoro", "voice": "af_heart+af_kore", "speed": 1.3, "wpm": 220 },
+    "heart-kore": { "label": "Heart + Kore blend, aka Kory (channel default, female)", "engine": "kokoro", "voice": "af_heart+af_kore", "speed": 1.3, "wpm": 220 },
+    "brian-uk":   { "label": "Brian (UK accent, male, Azure)", "engine": "azure", "voice": "en-US-BrianMultilingualNeural", "lang": "en-GB", "speed": 1.2, "wpm": 200 },
+    "lola-us":    { "label": "Lola (US, female, Azure)", "engine": "azure", "voice": "en-US-LolaMultilingualNeural", "speed": 1.1, "wpm": 185 },
+    "ryan-uk-hd": { "label": "Ryan HD (UK, male, Azure HD - may cost past free tier)", "engine": "azure", "voice": "en-GB-Ryan:DragonHDLatestNeural", "speed": 1.1, "wpm": 216 },
+    "kore":       { "label": "Kore (female, Kokoro)", "engine": "kokoro", "voice": "af_kore", "speed": 1.0, "wpm": 150 },
+    "heart":      { "label": "Heart (bright female, Kokoro)", "engine": "kokoro", "voice": "af_heart", "speed": 1.0, "wpm": 150 },
+    "michael":    { "label": "Michael (warm male, Kokoro)", "engine": "kokoro", "voice": "am_michael", "speed": 1.0, "wpm": 150 }
+  }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elevat3d Lithophane Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body>
+<header>
+  <h1>Elevat3d <span>Lithophane Studio</span></h1>
+  <div class="head-actions">
+    <button id="saveProject">Save project</button>
+    <label class="btn">Open project<input id="openProject" type="file" accept=".json" hidden></label>
+  </div>
+</header>
+<main>
+  <aside id="left">
+    <h2>Photo</h2>
+    <label class="field">Layout<select id="layout"><option value="panels">Front and back photos</option><option value="wrap">Wrap all the way round</option></select></label>
+    <div id="wrapBox" hidden>
+      <canvas id="wrapStrip" title="The wrap unrolled. Click a photo to adjust it."></canvas>
+      <div class="row">
+        <button id="moveLeft" title="Move this photo earlier">&#9664;</button>
+        <button id="moveRight" title="Move this photo later">&#9654;</button>
+        <button id="removePhoto">Remove photo</button>
+      </div>
+      <p class="note">The middle of photo 1 faces the front. The others follow to the right.</p>
+      <label class="field">Photo shape<select id="wrapFit"><option value="fill">Crop to fill (no distortion)</option><option value="stretch">Stretch the whole photo</option></select></label>
+      <div id="wrapControls"></div>
+    </div>
+    <div class="tabs" id="faceTabs">
+      <button data-face="front" class="on">Front</button>
+      <button data-face="back">Back</button>
+    </div>
+    <label class="check" id="backRow" hidden><input type="checkbox" id="backPhoto"> Put a photo on the back</label>
+    <label class="btn primary block"><span id="chooseLabel">Choose photo</span><input id="file" type="file" accept="image/*" hidden></label>
+    <div class="crop"><canvas id="crop"></canvas><p id="cropHint">Drop a photo here</p></div>
+    <p class="note">Drag to move, scroll to zoom. This is what gets printed.</p>
+    <div id="photoControls"></div>
+    <button id="resetPhoto">Reset photo settings</button>
+  </aside>
+
+  <section id="center">
+    <div id="viewBar">
+      <div class="tabs" id="viewTabs">
+        <button data-view="lit" class="on">Lit</button>
+        <button data-view="unlit">Unlit</button>
+        <button data-view="exploded">Exploded</button>
+      </div>
+      <button id="frontView">Front view</button>
+      <button id="backViewBtn">Back view</button>
+      <label class="detail">Preview detail<select id="detail"><option value="0.8">Fast</option><option value="0.35" selected>Sharp</option><option value="0.22">Max</option></select></label>
+    </div>
+    <div id="view"></div>
+    <div id="status"></div>
+  </section>
+
+  <aside id="right">
+    <h2>Shape</h2>
+    <label class="field">Shape<select id="shape"></select></label>
+    <div id="shapeControls"></div>
+    <h2>Light</h2>
+    <label class="field">Light<select id="light"></select></label>
+    <div id="lightControls"></div>
+    <p class="note" id="lightNote"></p>
+    <h2>Lithophane</h2>
+    <div id="lithoControls"></div>
+    <h2>Printer</h2>
+    <label class="field">Printer<select id="printer"></select></label>
+    <label class="field">Nozzle<select id="nozzle"><option>0.2</option><option selected>0.4</option><option>0.6</option><option>0.8</option></select></label>
+    <label class="field">Layer height<select id="layer"><option>0.08</option><option selected>0.12</option><option>0.16</option><option>0.2</option><option>0.28</option></select></label>
+    <label class="field">Export detail<select id="quality"><option value="0.6">Draft</option><option value="0.4" selected>Standard</option><option value="0.3">High</option><option value="0.22">Ultra (big files)</option></select></label>
+    <ul id="checks"></ul>
+    <h2>Export</h2>
+    <button class="primary block" id="export3mf">Download 3MF (all parts)</button>
+    <button class="block" id="exportZip">Download STL files (.zip)</button>
+    <button class="block" id="exportStrip">Download shade test strip</button>
+    <details>
+      <summary>Print notes</summary>
+      <ul class="note">
+        <li><b>The 3MF opens in Bambu Studio with these settings already on</b>, one part per plate, for the printer picked above (0.4 mm nozzle, Bambu PLA Basic). STL files can't carry settings, so set them yourself.</li>
+        <li>Lithophane (cup, football or panel): white PLA (not silk), standing as exported, 0.12 mm layers, 6 wall loops, 15% infill, no supports.</li>
+        <li>Brim: on for panels and the football.</li>
+        <li>Outer wall speed: 40 mm/s on flat and curved panels. Cups, cylinders and footballs are left at normal speed, because slowing them down can double the print time. Set 40 yourself for a finer surface.</li>
+        <li>Base, stand, handles and other parts: any color, 0.20 mm layers, 15% infill, no supports.</li>
+        <li data-shapes="trophy">Ring: exported upside down on purpose. No supports.</li>
+        <li data-shapes="cylinder">Ring: exported upside down on purpose. No supports.</li>
+        <li data-shapes="football">Football: prints standing on its open end, with a brim. The end cap prints as exported. Assembly: push or glue the end cap on, feed the plug down through the stand, drop the light in with its cable in the back channel, and set the football on the stand with its opening over the collar.</li>
+        <li data-shapes="cylinder">Assembly: feed the plug down through the base, drop the light in with its cable in the back channel, set the cylinder in turned slightly and twist clockwise, press the ring on.</li>
+        <li data-shapes="flat curved">Assembly: drop the panel into the slot (print it with a brim). Press the light into the light cup with its cable out of the side gap, push the cup's tab into the angle foot, and set the foot on the stand behind the panel. The preview shows it at the Light distance you picked; on the real stand you can slide it closer or further until the photo lights evenly. For a different tilt, change Light tilt and print only the angle foot again.</li>
+        <li data-shapes="trophy">Assembly: feed the plug down through the base, drop the light in with its cable in the back channel, set the cup in turned slightly and twist clockwise, press the ring on. Scroll and loop handles: line the ring ears up with the cup sockets and push each handle straight in (a drop of glue if loose). Long handles: lower them into the ring and base.</li>
+      </ul>
+    </details>
+  </aside>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

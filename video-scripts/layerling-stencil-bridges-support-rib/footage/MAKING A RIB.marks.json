@@ -1,0 +1,70 @@
+{
+ "slot": 56.96999999999997,
+ "marks": [
+  {
+   "phrase": "Select the tilted part",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "pick Support rib",
+   "target": 1.15,
+   "actual": 1.65
+  },
+  {
+   "phrase": "thin triangle under it",
+   "target": 9.72,
+   "actual": 9.72
+  },
+  {
+   "phrase": "The foot sits on the bed",
+   "target": 11.14,
+   "actual": 11.34
+  },
+  {
+   "phrase": "thin oval plate",
+   "target": 18.08,
+   "actual": 18.09
+  },
+  {
+   "phrase": "Good bed adhesion",
+   "target": 24.46,
+   "actual": 24.47
+  },
+  {
+   "phrase": "Then come the bridges",
+   "target": 26.58,
+   "actual": 26.58
+  },
+  {
+   "phrase": "one layer high",
+   "target": 30.25,
+   "actual": 30.25
+  },
+  {
+   "phrase": "leans toward the rib",
+   "target": 35.9,
+   "actual": 35.9
+  },
+  {
+   "phrase": "tip away",
+   "target": 39.11,
+   "actual": 39.12
+  },
+  {
+   "phrase": "set the nozzle, layer height",
+   "target": 42.39,
+   "actual": 42.39
+  },
+  {
+   "phrase": "exact layer",
+   "target": 48.07,
+   "actual": 48.09
+  },
+  {
+   "phrase": "fixed layer height",
+   "target": 49.21,
+   "actual": 51.29
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 131.82421875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 22.83819580078125,
+                "Custom": 35.221275329589844,
+                "Gap infill": 0.7556240558624268,
+                "Inner wall": 649.0040283203125,
+                "Internal solid infill": 546.7713623046875,
+                "Outer wall": 848.1983032226563,
+                "Sparse infill": 629.0484619140625,
+                "Top surface": 10.689276695251465,
+                "Travel": 236.14389038085938,
+                "Undefined": 220.7838134765625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 9.338139533996582,
+                    "total_used_g": 9.338139533996582
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 2943.480224609375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 20.0,
+                        "height": 67.88224792480469,
+                        "width": 41.0121955871582,
+                        "x": 107.493896484375,
+                        "y": 118.0,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "hook3.stl",
+                    "triangle_count": 2012
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 1,
+                "export_gcode_time": 636,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 12,
+                "infill_generate_time": 23,
+                "infill_time": 38,
+                "ironing_time": 0,
+                "make_perimeters_time": 44,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 15,
+                "region_split_time": 1,
+                "skirt_brim_time": 1,
+                "slice_layers_time": 8,
+                "sliced_time": 742,
+                "sliced_time_with_cache": 637,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 6,
+                "wall_time": 35,
+                "wipe_tower_time": 2
+            },
+            "total_predication": 2963.310791015625,
+            "triangle_count": 2012,
+            "warning_message": "It seems object hook3.stl has floating regions. Please re-orient the object or enable support generation."
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 88,
+        "export_slicedata_time": 0,
+        "export_time": 255,
+        "import_time": 5,
+        "load_slicedata_time": 0,
+        "prepare_time": 18
+    },
+    "wall_loops": 2
+}

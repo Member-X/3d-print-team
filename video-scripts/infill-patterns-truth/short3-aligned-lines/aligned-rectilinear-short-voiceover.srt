@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:05,205
+Your slicer's plain line infill, often called rectilinear, turns ninety degrees on every layer.
+
+2
+00:00:05,385 --> 00:00:10,501
+So if one direction follows a pull, like on a strap, roughly half the infill layers run across it.
+
+3
+00:00:10,681 --> 00:00:13,370
+A printed line carries a pull well along its own length.
+
+4
+00:00:13,550 --> 00:00:16,358
+Across the lines, the joints between them carry it instead.
+
+5
+00:00:16,538 --> 00:00:21,577
+PrusaSlicer, Bambu Studio and Orca have a pattern called aligned rectilinear.
+
+6
+00:00:21,757 --> 00:00:24,064
+It lays every infill layer the same way.
+
+7
+00:00:24,244 --> 00:00:28,990
+Then set the infill angle, or turn the part on the plate, so the lines point along the pull.
+
+8
+00:00:29,170 --> 00:00:30,062
+Check the preview.
+
+9
+00:00:30,242 --> 00:00:33,464
+On my test block, the estimated print time barely changed.
+
+10
+00:00:33,644 --> 00:00:38,316
+In Cura, pick lines and enter a single angle under infill line directions.
+
+11
+00:00:38,496 --> 00:00:40,027
+It only changes the infill.
+
+12
+00:00:40,207 --> 00:00:44,052
+On a thin strap, the walls carry a lot of the pull, so add walls first.
+
+13
+00:00:44,232 --> 00:00:46,676
+It won't remove the risk of splitting between layers.
+
+14
+00:00:46,856 --> 00:00:51,119
+And for loads from different directions, gyroid or cubic is a good starting point.
+
+15
+00:00:51,299 --> 00:00:53,327
+The full video covers every main pattern.
+
+16
+00:00:53,507 --> 00:00:55,681
+Like, share and subscribe for more.
+

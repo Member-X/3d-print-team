@@ -1,0 +1,925 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "By",
+   "start": 0.0,
+   "end": 0.148
+  },
+  {
+   "word": "my",
+   "start": 0.16,
+   "end": 0.308
+  },
+  {
+   "word": "numbers,",
+   "start": 0.321,
+   "end": 0.69
+  },
+  {
+   "word": "a",
+   "start": 0.722,
+   "end": 0.832
+  },
+  {
+   "word": "small",
+   "start": 0.842,
+   "end": 1.1
+  },
+  {
+   "word": "box",
+   "start": 1.123,
+   "end": 1.307
+  },
+  {
+   "word": "like",
+   "start": 1.323,
+   "end": 1.544
+  },
+  {
+   "word": "this",
+   "start": 1.564,
+   "end": 1.785
+  },
+  {
+   "word": "costs",
+   "start": 1.804,
+   "end": 2.062
+  },
+  {
+   "word": "about",
+   "start": 2.085,
+   "end": 2.343
+  },
+  {
+   "word": "two",
+   "start": 2.366,
+   "end": 2.55
+  },
+  {
+   "word": "dollars",
+   "start": 2.566,
+   "end": 2.898
+  },
+  {
+   "word": "and",
+   "start": 2.927,
+   "end": 3.111
+  },
+  {
+   "word": "ten",
+   "start": 3.127,
+   "end": 3.312
+  },
+  {
+   "word": "cents",
+   "start": 3.328,
+   "end": 3.586
+  },
+  {
+   "word": "to",
+   "start": 3.609,
+   "end": 3.756
+  },
+  {
+   "word": "print,",
+   "start": 3.769,
+   "end": 4.064
+  },
+  {
+   "word": "and",
+   "start": 4.09,
+   "end": 4.274
+  },
+  {
+   "word": "the",
+   "start": 4.29,
+   "end": 4.475
+  },
+  {
+   "word": "filament",
+   "start": 4.491,
+   "end": 4.86
+  },
+  {
+   "word": "is",
+   "start": 4.892,
+   "end": 5.039
+  },
+  {
+   "word": "only",
+   "start": 5.052,
+   "end": 5.273
+  },
+  {
+   "word": "part",
+   "start": 5.293,
+   "end": 5.514
+  },
+  {
+   "word": "of",
+   "start": 5.533,
+   "end": 5.681
+  },
+  {
+   "word": "it.",
+   "start": 5.694,
+   "end": 5.878
+  },
+  {
+   "word": "Say",
+   "start": 6.074,
+   "end": 6.275
+  },
+  {
+   "word": "it",
+   "start": 6.293,
+   "end": 6.454
+  },
+  {
+   "word": "uses",
+   "start": 6.468,
+   "end": 6.709
+  },
+  {
+   "word": "a",
+   "start": 6.73,
+   "end": 6.851
+  },
+  {
+   "word": "hundred",
+   "start": 6.861,
+   "end": 7.224
+  },
+  {
+   "word": "grams",
+   "start": 7.255,
+   "end": 7.537
+  },
+  {
+   "word": "of",
+   "start": 7.561,
+   "end": 7.722
+  },
+  {
+   "word": "filament",
+   "start": 7.736,
+   "end": 8.139
+  },
+  {
+   "word": "and",
+   "start": 8.174,
+   "end": 8.375
+  },
+  {
+   "word": "takes",
+   "start": 8.392,
+   "end": 8.674
+  },
+  {
+   "word": "four",
+   "start": 8.699,
+   "end": 8.94
+  },
+  {
+   "word": "hours.",
+   "start": 8.961,
+   "end": 9.283
+  },
+  {
+   "word": "At",
+   "start": 9.491,
+   "end": 9.643
+  },
+  {
+   "word": "thirteen",
+   "start": 9.656,
+   "end": 10.036
+  },
+  {
+   "word": "dollars",
+   "start": 10.07,
+   "end": 10.412
+  },
+  {
+   "word": "a",
+   "start": 10.441,
+   "end": 10.556
+  },
+  {
+   "word": "kilo,",
+   "start": 10.565,
+   "end": 10.832
+  },
+  {
+   "word": "filament",
+   "start": 10.855,
+   "end": 11.235
+  },
+  {
+   "word": "is",
+   "start": 11.268,
+   "end": 11.42
+  },
+  {
+   "word": "about",
+   "start": 11.433,
+   "end": 11.699
+  },
+  {
+   "word": "one",
+   "start": 11.723,
+   "end": 11.913
+  },
+  {
+   "word": "point",
+   "start": 11.929,
+   "end": 12.195
+  },
+  {
+   "word": "three",
+   "start": 12.218,
+   "end": 12.485
+  },
+  {
+   "word": "cents",
+   "start": 12.508,
+   "end": 12.774
+  },
+  {
+   "word": "a",
+   "start": 12.797,
+   "end": 12.911
+  },
+  {
+   "word": "gram,",
+   "start": 12.921,
+   "end": 13.187
+  },
+  {
+   "word": "so",
+   "start": 13.21,
+   "end": 13.362
+  },
+  {
+   "word": "a",
+   "start": 13.376,
+   "end": 13.49
+  },
+  {
+   "word": "dollar",
+   "start": 13.499,
+   "end": 13.804
+  },
+  {
+   "word": "thirty.",
+   "start": 13.83,
+   "end": 14.172
+  },
+  {
+   "word": "Power",
+   "start": 14.382,
+   "end": 14.699
+  },
+  {
+   "word": "for",
+   "start": 14.727,
+   "end": 14.954
+  },
+  {
+   "word": "four",
+   "start": 14.974,
+   "end": 15.246
+  },
+  {
+   "word": "hours",
+   "start": 15.269,
+   "end": 15.587
+  },
+  {
+   "word": "is",
+   "start": 15.614,
+   "end": 15.796
+  },
+  {
+   "word": "about",
+   "start": 15.812,
+   "end": 16.129
+  },
+  {
+   "word": "thirteen",
+   "start": 16.157,
+   "end": 16.61
+  },
+  {
+   "word": "cents.",
+   "start": 16.65,
+   "end": 17.012
+  },
+  {
+   "word": "My",
+   "start": 17.224,
+   "end": 17.391
+  },
+  {
+   "word": "parts",
+   "start": 17.406,
+   "end": 17.698
+  },
+  {
+   "word": "and",
+   "start": 17.723,
+   "end": 17.932
+  },
+  {
+   "word": "supplies,",
+   "start": 17.95,
+   "end": 18.409
+  },
+  {
+   "word": "like",
+   "start": 18.449,
+   "end": 18.7
+  },
+  {
+   "word": "hot",
+   "start": 18.722,
+   "end": 18.93
+  },
+  {
+   "word": "ends,",
+   "start": 18.949,
+   "end": 19.241
+  },
+  {
+   "word": "build",
+   "start": 19.266,
+   "end": 19.559
+  },
+  {
+   "word": "plates",
+   "start": 19.584,
+   "end": 19.918
+  },
+  {
+   "word": "and",
+   "start": 19.947,
+   "end": 20.156
+  },
+  {
+   "word": "glue,",
+   "start": 20.174,
+   "end": 20.466
+  },
+  {
+   "word": "work",
+   "start": 20.492,
+   "end": 20.742
+  },
+  {
+   "word": "out",
+   "start": 20.764,
+   "end": 20.973
+  },
+  {
+   "word": "to",
+   "start": 20.991,
+   "end": 21.158
+  },
+  {
+   "word": "about",
+   "start": 21.172,
+   "end": 21.465
+  },
+  {
+   "word": "five",
+   "start": 21.49,
+   "end": 21.741
+  },
+  {
+   "word": "cents",
+   "start": 21.762,
+   "end": 22.055
+  },
+  {
+   "word": "per",
+   "start": 22.08,
+   "end": 22.289
+  },
+  {
+   "word": "printing",
+   "start": 22.307,
+   "end": 22.725
+  },
+  {
+   "word": "hour,",
+   "start": 22.761,
+   "end": 23.053
+  },
+  {
+   "word": "so",
+   "start": 23.079,
+   "end": 23.246
+  },
+  {
+   "word": "about",
+   "start": 23.26,
+   "end": 23.552
+  },
+  {
+   "word": "twenty",
+   "start": 23.578,
+   "end": 23.912
+  },
+  {
+   "word": "cents.",
+   "start": 23.941,
+   "end": 24.275
+  },
+  {
+   "word": "That's",
+   "start": 24.484,
+   "end": 24.775
+  },
+  {
+   "word": "about",
+   "start": 24.8,
+   "end": 25.054
+  },
+  {
+   "word": "a",
+   "start": 25.076,
+   "end": 25.186
+  },
+  {
+   "word": "dollar",
+   "start": 25.195,
+   "end": 25.486
+  },
+  {
+   "word": "sixty-four",
+   "start": 25.511,
+   "end": 25.947
+  },
+  {
+   "word": "to",
+   "start": 25.985,
+   "end": 26.13
+  },
+  {
+   "word": "run",
+   "start": 26.143,
+   "end": 26.325
+  },
+  {
+   "word": "it.",
+   "start": 26.341,
+   "end": 26.522
+  },
+  {
+   "word": "Then",
+   "start": 26.718,
+   "end": 26.948
+  },
+  {
+   "word": "there's",
+   "start": 26.968,
+   "end": 27.312
+  },
+  {
+   "word": "the",
+   "start": 27.342,
+   "end": 27.533
+  },
+  {
+   "word": "printer",
+   "start": 27.55,
+   "end": 27.894
+  },
+  {
+   "word": "and",
+   "start": 27.924,
+   "end": 28.115
+  },
+  {
+   "word": "its",
+   "start": 28.132,
+   "end": 28.323
+  },
+  {
+   "word": "two",
+   "start": 28.34,
+   "end": 28.531
+  },
+  {
+   "word": "AMS",
+   "start": 28.548,
+   "end": 28.739
+  },
+  {
+   "word": "units,",
+   "start": 28.756,
+   "end": 29.062
+  },
+  {
+   "word": "about",
+   "start": 29.088,
+   "end": 29.356
+  },
+  {
+   "word": "twelve",
+   "start": 29.379,
+   "end": 29.685
+  },
+  {
+   "word": "hundred",
+   "start": 29.712,
+   "end": 30.056
+  },
+  {
+   "word": "dollars",
+   "start": 30.086,
+   "end": 30.431
+  },
+  {
+   "word": "at",
+   "start": 30.46,
+   "end": 30.614
+  },
+  {
+   "word": "list",
+   "start": 30.627,
+   "end": 30.856
+  },
+  {
+   "word": "price.",
+   "start": 30.876,
+   "end": 31.182
+  },
+  {
+   "word": "I",
+   "start": 31.389,
+   "end": 31.521
+  },
+  {
+   "word": "spread",
+   "start": 31.533,
+   "end": 31.885
+  },
+  {
+   "word": "that",
+   "start": 31.916,
+   "end": 32.18
+  },
+  {
+   "word": "over",
+   "start": 32.203,
+   "end": 32.468
+  },
+  {
+   "word": "three",
+   "start": 32.491,
+   "end": 32.799
+  },
+  {
+   "word": "years.",
+   "start": 32.826,
+   "end": 33.178
+  },
+  {
+   "word": "At",
+   "start": 33.389,
+   "end": 33.557
+  },
+  {
+   "word": "how",
+   "start": 33.572,
+   "end": 33.783
+  },
+  {
+   "word": "much",
+   "start": 33.801,
+   "end": 34.054
+  },
+  {
+   "word": "I",
+   "start": 34.076,
+   "end": 34.202
+  },
+  {
+   "word": "print,",
+   "start": 34.213,
+   "end": 34.55
+  },
+  {
+   "word": "that's",
+   "start": 34.579,
+   "end": 34.916
+  },
+  {
+   "word": "about",
+   "start": 34.945,
+   "end": 35.24
+  },
+  {
+   "word": "twelve",
+   "start": 35.266,
+   "end": 35.602
+  },
+  {
+   "word": "cents",
+   "start": 35.632,
+   "end": 35.926
+  },
+  {
+   "word": "an",
+   "start": 35.952,
+   "end": 36.12
+  },
+  {
+   "word": "hour,",
+   "start": 36.135,
+   "end": 36.43
+  },
+  {
+   "word": "so",
+   "start": 36.455,
+   "end": 36.624
+  },
+  {
+   "word": "forty-seven",
+   "start": 36.639,
+   "end": 37.186
+  },
+  {
+   "word": "cents",
+   "start": 37.234,
+   "end": 37.528
+  },
+  {
+   "word": "for",
+   "start": 37.554,
+   "end": 37.764
+  },
+  {
+   "word": "this",
+   "start": 37.783,
+   "end": 38.035
+  },
+  {
+   "word": "box.",
+   "start": 38.057,
+   "end": 38.31
+  },
+  {
+   "word": "Those",
+   "start": 38.512,
+   "end": 38.816
+  },
+  {
+   "word": "hundred",
+   "start": 38.843,
+   "end": 39.234
+  },
+  {
+   "word": "grams",
+   "start": 39.268,
+   "end": 39.573
+  },
+  {
+   "word": "include",
+   "start": 39.599,
+   "end": 39.991
+  },
+  {
+   "word": "supports",
+   "start": 40.025,
+   "end": 40.459
+  },
+  {
+   "word": "and",
+   "start": 40.497,
+   "end": 40.715
+  },
+  {
+   "word": "purge",
+   "start": 40.734,
+   "end": 41.038
+  },
+  {
+   "word": "too.",
+   "start": 41.064,
+   "end": 41.325
+  },
+  {
+   "word": "Put",
+   "start": 41.528,
+   "end": 41.716
+  },
+  {
+   "word": "your",
+   "start": 41.733,
+   "end": 41.959
+  },
+  {
+   "word": "price",
+   "start": 41.979,
+   "end": 42.243
+  },
+  {
+   "word": "per",
+   "start": 42.266,
+   "end": 42.454
+  },
+  {
+   "word": "kilo",
+   "start": 42.47,
+   "end": 42.697
+  },
+  {
+   "word": "in",
+   "start": 42.716,
+   "end": 42.867
+  },
+  {
+   "word": "your",
+   "start": 42.88,
+   "end": 43.106
+  },
+  {
+   "word": "slicer's",
+   "start": 43.126,
+   "end": 43.503
+  },
+  {
+   "word": "filament",
+   "start": 43.536,
+   "end": 43.913
+  },
+  {
+   "word": "settings,",
+   "start": 43.946,
+   "end": 44.36
+  },
+  {
+   "word": "and",
+   "start": 44.396,
+   "end": 44.585
+  },
+  {
+   "word": "it",
+   "start": 44.601,
+   "end": 44.752
+  },
+  {
+   "word": "shows",
+   "start": 44.765,
+   "end": 45.029
+  },
+  {
+   "word": "the",
+   "start": 45.052,
+   "end": 45.24
+  },
+  {
+   "word": "filament",
+   "start": 45.257,
+   "end": 45.634
+  },
+  {
+   "word": "cost",
+   "start": 45.667,
+   "end": 45.893
+  },
+  {
+   "word": "before",
+   "start": 45.912,
+   "end": 46.214
+  },
+  {
+   "word": "you",
+   "start": 46.24,
+   "end": 46.429
+  },
+  {
+   "word": "print.",
+   "start": 46.445,
+   "end": 46.747
+  },
+  {
+   "word": "The",
+   "start": 46.953,
+   "end": 47.143
+  },
+  {
+   "word": "full",
+   "start": 47.159,
+   "end": 47.387
+  },
+  {
+   "word": "video,",
+   "start": 47.407,
+   "end": 47.71
+  },
+  {
+   "word": "with",
+   "start": 47.736,
+   "end": 47.964
+  },
+  {
+   "word": "my",
+   "start": 47.984,
+   "end": 48.136
+  },
+  {
+   "word": "whole",
+   "start": 48.149,
+   "end": 48.414
+  },
+  {
+   "word": "year",
+   "start": 48.437,
+   "end": 48.665
+  },
+  {
+   "word": "of",
+   "start": 48.685,
+   "end": 48.837
+  },
+  {
+   "word": "costs,",
+   "start": 48.85,
+   "end": 49.153
+  },
+  {
+   "word": "is",
+   "start": 49.18,
+   "end": 49.331
+  },
+  {
+   "word": "on",
+   "start": 49.345,
+   "end": 49.496
+  },
+  {
+   "word": "the",
+   "start": 49.509,
+   "end": 49.699
+  },
+  {
+   "word": "channel.",
+   "start": 49.716,
+   "end": 50.095
+  },
+  {
+   "word": "So",
+   "start": 50.308,
+   "end": 50.472
+  },
+  {
+   "word": "that",
+   "start": 50.486,
+   "end": 50.732
+  },
+  {
+   "word": "hundred-gram",
+   "start": 50.753,
+   "end": 51.326
+  },
+  {
+   "word": "box",
+   "start": 51.376,
+   "end": 51.581
+  },
+  {
+   "word": "costs",
+   "start": 51.599,
+   "end": 51.885
+  },
+  {
+   "word": "me",
+   "start": 51.91,
+   "end": 52.074
+  },
+  {
+   "word": "about",
+   "start": 52.088,
+   "end": 52.375
+  },
+  {
+   "word": "two",
+   "start": 52.4,
+   "end": 52.605
+  },
+  {
+   "word": "dollars",
+   "start": 52.622,
+   "end": 52.991
+  },
+  {
+   "word": "ten.",
+   "start": 53.023,
+   "end": 53.269
+  }
+ ]
+}

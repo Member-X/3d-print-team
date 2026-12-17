@@ -4,7 +4,7 @@ agent: 3d-director
 title: How do sites like STLBuddy.com and Printpal.com generate revenue when 
 project: 3d print sites generating revenue
 status: open
-updated: 2026-11-07T21:18:09.897Z
+updated: 2026-12-13T19:27:48.252Z
 ---
 
 # How do sites like STLBuddy.com and Printpal.com generate revenue when 

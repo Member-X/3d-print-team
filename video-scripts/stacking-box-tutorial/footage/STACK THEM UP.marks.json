@@ -1,0 +1,35 @@
+{
+ "slot": 38.46999999999997,
+ "marks": [
+  {
+   "phrase": "I lift the orange box",
+   "target": 2.4,
+   "actual": 2.4
+  },
+  {
+   "phrase": "Forty-five minus",
+   "target": 9.67,
+   "actual": 9.67
+  },
+  {
+   "phrase": "And there it is",
+   "target": 14.54,
+   "actual": 14.54
+  },
+  {
+   "phrase": "Section view",
+   "target": 22.5,
+   "actual": 22.51
+  },
+  {
+   "phrase": "a little gap all around",
+   "target": 24.71,
+   "actual": 29.79
+  },
+  {
+   "phrase": "test print of one corner",
+   "target": 35.72,
+   "actual": 39.14
+  }
+ ]
+}

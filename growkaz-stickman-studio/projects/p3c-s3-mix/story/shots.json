@@ -1,0 +1,175 @@
+{
+ "title": "p3c-s3-mix",
+ "duration": 50.486,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 7.586,
+   "line": "Before you buy a Bambu P3C, check the space where it's going to sit, especially above it. This one needs more headroom than you'd think.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 7.586,
+   "end": 13.565,
+   "line": "The print area matches a P2S, two fifty-six millimeters each way across, and it's four millimeters taller.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 13.565,
+   "end": 24.95,
+   "line": "But the new AMS 3P sits on top. Together they stand about ninety-four centimeters tall, roughly thirty-seven inches. Bambu recommends about four feet of height, so you can open the lid and change spools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 24.95,
+   "end": 31.344,
+   "line": "The printer and AMS together weigh about twenty-six and a half kilos before you add spools, around fifty-eight pounds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 31.344,
+   "end": 37.374,
+   "line": "And the AMS 3P only takes spools just under eight inches across and fifty to sixty-eight millimeters wide.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 37.374,
+   "end": 44.374,
+   "line": "Many standard one kilo spools fit, but check the size, because weight alone doesn't tell you. Bigger spools go on an external holder.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 44.374,
+   "end": 48.503,
+   "line": "That's one of ten things I'd check before buying. The rest are in the full video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 48.503,
+   "end": 50.486,
+   "line": "Like, share and subscribe.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 50.486,
+   "mood": "playful",
+   "intensity": 0.36
+  }
+ ],
+ "sfx": []
+}

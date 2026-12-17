@@ -1,0 +1,17 @@
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const W = 1920, H = 1080;
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: W, height: H });
+const objs = async () => (await lay.call("layerling_list_objects")).objects;
+const o = await objs(); if (o.length) await lay.call("layerling_delete_objects", { ids: o.map((x) => x.id) });
+const r = await lay.call("layerling_create_shape", { kind: "vase", name: "Pot", width: 100, depth: 100, height: 90, vase: { profile: "trichter", body: "hohl", wall: 2, bottom: 2.4, drainHoles: 5, drainDiameter: 6, floorSlope: 3, saucerMode: "schale" } });
+const id = (await objs()).at(-1).id;
+const u = await lay.call("layerling_update_object", { id, vaseParts: true }); console.log("UPDATE", JSON.stringify(u).slice(0, 600));
+await sleep(2000);
+await lay.call("layerling_select_objects", { ids: [id] }); await sleep(800);
+const t = await page.locator("body").innerText(); console.log("ML lines:", t.split("\n").filter((l) => /ml|holds|fasst/i.test(l)).join(" || "));
+await lay.call("layerling_update_object", { id, vase: { watertight: "ja" } }); await sleep(1500);
+const t2 = await page.locator("body").innerText(); console.log("CONFLICT lines:", t2.split("\n").filter((l) => /contradict|water/i.test(l)).join(" || "));
+const names = await page.getByRole("button").evaluateAll((b) => b.map((x) => x.getAttribute("aria-label") || x.title || x.innerText).filter(Boolean));
+console.log(names.filter((n) => /view|zoom|center|bottom/i.test(n)).join(" | "));
+await browser.close(); lay.close();

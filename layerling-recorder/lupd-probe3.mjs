@@ -1,0 +1,12 @@
+import fs from "node:fs";
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const OUT = process.argv[2];
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: 1600, height: 1000 });
+const objs = async () => (await lay.call("layerling_list_objects")).objects;
+const cap = async (n, face) => { const res = await lay.rpc("tools/call", { name: "layerling_capture_image", arguments: { ...lay.editor, face, clean: true, plate: false } }); const im = res.result?.content?.find((c) => c.type === "image"); if (im) { fs.writeFileSync(`${OUT}/${n}.png`, Buffer.from(im.data, "base64")); return; } console.log("noimg"); };
+const capOld = async (n, face) => { const r = await lay.call("layerling_capture_image", { face, clean: true, plate: false }); const s = typeof r === "string" ? r : JSON.stringify(r); const m = s.match(/"(?:path|file|filePath)"\s*:\s*"([^"]+)"/); if (m) fs.copyFileSync(m[1].replace(/\\/g,"\\"), `${OUT}/${n}.png`); else { const b = s.match(/base64,([A-Za-z0-9+/=]+)/) || s.match(/"(?:data|base64|png)"\s*:\s*"([A-Za-z0-9+/=]{100,})"/); if (b) fs.writeFileSync(`${OUT}/${n}.png`, Buffer.from(b[1], "base64")); else console.log("CAP?", s.slice(0, 300)); } };
+await lay.call("layerling_create_shape", { kind: "skadis", name: "Board", settings: { skadisPart: "board" } });
+await lay.call("layerling_create_shape", { kind: "skadis", name: "J", x: 0, z: 30, elevation: 100, settings: { skadisPart: "hook", skadisHookStyle: "j" } });
+await cap("c-left", "left"); await cap("c-front", "front");
+await browser.close(); lay.close();

@@ -1,0 +1,750 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.118
+  },
+  {
+   "word": "two-hour",
+   "start": 0.128,
+   "end": 0.52
+  },
+  {
+   "word": "slicer",
+   "start": 0.554,
+   "end": 0.867
+  },
+  {
+   "word": "estimate",
+   "start": 0.894,
+   "end": 1.286
+  },
+  {
+   "word": "can",
+   "start": 1.32,
+   "end": 1.516
+  },
+  {
+   "word": "really",
+   "start": 1.533,
+   "end": 1.847
+  },
+  {
+   "word": "mean",
+   "start": 1.874,
+   "end": 2.109
+  },
+  {
+   "word": "two",
+   "start": 2.13,
+   "end": 2.326
+  },
+  {
+   "word": "hours",
+   "start": 2.343,
+   "end": 2.617
+  },
+  {
+   "word": "and",
+   "start": 2.641,
+   "end": 2.837
+  },
+  {
+   "word": "sixteen",
+   "start": 2.854,
+   "end": 3.206
+  },
+  {
+   "word": "minutes.",
+   "start": 3.237,
+   "end": 3.629
+  },
+  {
+   "word": "You",
+   "start": 3.843,
+   "end": 4.005
+  },
+  {
+   "word": "can",
+   "start": 4.019,
+   "end": 4.181
+  },
+  {
+   "word": "work",
+   "start": 4.195,
+   "end": 4.39
+  },
+  {
+   "word": "out",
+   "start": 4.407,
+   "end": 4.569
+  },
+  {
+   "word": "your",
+   "start": 4.583,
+   "end": 4.778
+  },
+  {
+   "word": "own",
+   "start": 4.795,
+   "end": 4.957
+  },
+  {
+   "word": "number",
+   "start": 4.971,
+   "end": 5.23
+  },
+  {
+   "word": "in",
+   "start": 5.253,
+   "end": 5.383
+  },
+  {
+   "word": "a",
+   "start": 5.394,
+   "end": 5.491
+  },
+  {
+   "word": "few",
+   "start": 5.5,
+   "end": 5.662
+  },
+  {
+   "word": "prints.",
+   "start": 5.676,
+   "end": 5.968
+  },
+  {
+   "word": "For",
+   "start": 6.173,
+   "end": 6.362
+  },
+  {
+   "word": "your",
+   "start": 6.379,
+   "end": 6.606
+  },
+  {
+   "word": "next",
+   "start": 6.626,
+   "end": 6.853
+  },
+  {
+   "word": "few",
+   "start": 6.873,
+   "end": 7.062
+  },
+  {
+   "word": "prints,",
+   "start": 7.078,
+   "end": 7.419
+  },
+  {
+   "word": "write",
+   "start": 7.449,
+   "end": 7.714
+  },
+  {
+   "word": "down",
+   "start": 7.737,
+   "end": 7.964
+  },
+  {
+   "word": "the",
+   "start": 7.983,
+   "end": 8.173
+  },
+  {
+   "word": "slicer's",
+   "start": 8.189,
+   "end": 8.568
+  },
+  {
+   "word": "total",
+   "start": 8.601,
+   "end": 8.866
+  },
+  {
+   "word": "and",
+   "start": 8.889,
+   "end": 9.078
+  },
+  {
+   "word": "the",
+   "start": 9.094,
+   "end": 9.284
+  },
+  {
+   "word": "real",
+   "start": 9.3,
+   "end": 9.527
+  },
+  {
+   "word": "time",
+   "start": 9.547,
+   "end": 9.774
+  },
+  {
+   "word": "from",
+   "start": 9.794,
+   "end": 10.021
+  },
+  {
+   "word": "pressing",
+   "start": 10.041,
+   "end": 10.419
+  },
+  {
+   "word": "print",
+   "start": 10.452,
+   "end": 10.717
+  },
+  {
+   "word": "to",
+   "start": 10.74,
+   "end": 10.892
+  },
+  {
+   "word": "done.",
+   "start": 10.905,
+   "end": 11.17
+  },
+  {
+   "word": "Try",
+   "start": 11.373,
+   "end": 11.566
+  },
+  {
+   "word": "a",
+   "start": 11.583,
+   "end": 11.699
+  },
+  {
+   "word": "short",
+   "start": 11.709,
+   "end": 11.979
+  },
+  {
+   "word": "print",
+   "start": 12.003,
+   "end": 12.273
+  },
+  {
+   "word": "and",
+   "start": 12.296,
+   "end": 12.489
+  },
+  {
+   "word": "a",
+   "start": 12.506,
+   "end": 12.622
+  },
+  {
+   "word": "long",
+   "start": 12.632,
+   "end": 12.864
+  },
+  {
+   "word": "one,",
+   "start": 12.884,
+   "end": 13.116
+  },
+  {
+   "word": "and",
+   "start": 13.136,
+   "end": 13.329
+  },
+  {
+   "word": "skip",
+   "start": 13.346,
+   "end": 13.577
+  },
+  {
+   "word": "any",
+   "start": 13.598,
+   "end": 13.791
+  },
+  {
+   "word": "you",
+   "start": 13.807,
+   "end": 14.0
+  },
+  {
+   "word": "paused.",
+   "start": 14.017,
+   "end": 14.365
+  },
+  {
+   "word": "After",
+   "start": 14.575,
+   "end": 14.859
+  },
+  {
+   "word": "a",
+   "start": 14.884,
+   "end": 15.006
+  },
+  {
+   "word": "few,",
+   "start": 15.017,
+   "end": 15.26
+  },
+  {
+   "word": "you",
+   "start": 15.281,
+   "end": 15.484
+  },
+  {
+   "word": "may",
+   "start": 15.502,
+   "end": 15.705
+  },
+  {
+   "word": "find",
+   "start": 15.723,
+   "end": 15.967
+  },
+  {
+   "word": "a",
+   "start": 15.988,
+   "end": 16.11
+  },
+  {
+   "word": "fixed",
+   "start": 16.12,
+   "end": 16.405
+  },
+  {
+   "word": "extra",
+   "start": 16.429,
+   "end": 16.714
+  },
+  {
+   "word": "time",
+   "start": 16.738,
+   "end": 16.982
+  },
+  {
+   "word": "plus",
+   "start": 17.003,
+   "end": 17.247
+  },
+  {
+   "word": "a",
+   "start": 17.268,
+   "end": 17.39
+  },
+  {
+   "word": "small",
+   "start": 17.401,
+   "end": 17.685
+  },
+  {
+   "word": "percentage",
+   "start": 17.71,
+   "end": 18.197
+  },
+  {
+   "word": "of",
+   "start": 18.239,
+   "end": 18.402
+  },
+  {
+   "word": "the",
+   "start": 18.416,
+   "end": 18.619
+  },
+  {
+   "word": "slicer's",
+   "start": 18.637,
+   "end": 19.043
+  },
+  {
+   "word": "estimate.",
+   "start": 19.078,
+   "end": 19.525
+  },
+  {
+   "word": "Say",
+   "start": 19.744,
+   "end": 19.961
+  },
+  {
+   "word": "yours",
+   "start": 19.98,
+   "end": 20.283
+  },
+  {
+   "word": "is",
+   "start": 20.309,
+   "end": 20.483
+  },
+  {
+   "word": "ten",
+   "start": 20.498,
+   "end": 20.714
+  },
+  {
+   "word": "extra",
+   "start": 20.733,
+   "end": 21.036
+  },
+  {
+   "word": "minutes",
+   "start": 21.063,
+   "end": 21.453
+  },
+  {
+   "word": "plus",
+   "start": 21.487,
+   "end": 21.747
+  },
+  {
+   "word": "five",
+   "start": 21.769,
+   "end": 22.029
+  },
+  {
+   "word": "percent.",
+   "start": 22.052,
+   "end": 22.485
+  },
+  {
+   "word": "Five",
+   "start": 22.703,
+   "end": 22.95
+  },
+  {
+   "word": "percent",
+   "start": 22.971,
+   "end": 23.341
+  },
+  {
+   "word": "of",
+   "start": 23.374,
+   "end": 23.538
+  },
+  {
+   "word": "two",
+   "start": 23.553,
+   "end": 23.758
+  },
+  {
+   "word": "hours",
+   "start": 23.776,
+   "end": 24.064
+  },
+  {
+   "word": "is",
+   "start": 24.089,
+   "end": 24.254
+  },
+  {
+   "word": "six",
+   "start": 24.268,
+   "end": 24.474
+  },
+  {
+   "word": "minutes,",
+   "start": 24.491,
+   "end": 24.903
+  },
+  {
+   "word": "so",
+   "start": 24.939,
+   "end": 25.103
+  },
+  {
+   "word": "two",
+   "start": 25.117,
+   "end": 25.323
+  },
+  {
+   "word": "hours",
+   "start": 25.341,
+   "end": 25.629
+  },
+  {
+   "word": "becomes",
+   "start": 25.654,
+   "end": 26.024
+  },
+  {
+   "word": "two",
+   "start": 26.056,
+   "end": 26.262
+  },
+  {
+   "word": "hours",
+   "start": 26.28,
+   "end": 26.568
+  },
+  {
+   "word": "sixteen.",
+   "start": 26.593,
+   "end": 27.004
+  },
+  {
+   "word": "Add",
+   "start": 27.22,
+   "end": 27.434
+  },
+  {
+   "word": "any",
+   "start": 27.452,
+   "end": 27.666
+  },
+  {
+   "word": "pauses",
+   "start": 27.684,
+   "end": 28.026
+  },
+  {
+   "word": "you",
+   "start": 28.056,
+   "end": 28.27
+  },
+  {
+   "word": "plan",
+   "start": 28.288,
+   "end": 28.545
+  },
+  {
+   "word": "to",
+   "start": 28.567,
+   "end": 28.738
+  },
+  {
+   "word": "make.",
+   "start": 28.753,
+   "end": 29.052
+  },
+  {
+   "word": "Lots",
+   "start": 29.258,
+   "end": 29.493
+  },
+  {
+   "word": "of",
+   "start": 29.513,
+   "end": 29.67
+  },
+  {
+   "word": "filament",
+   "start": 29.683,
+   "end": 30.075
+  },
+  {
+   "word": "changes",
+   "start": 30.109,
+   "end": 30.461
+  },
+  {
+   "word": "can",
+   "start": 30.492,
+   "end": 30.688
+  },
+  {
+   "word": "add",
+   "start": 30.705,
+   "end": 30.9
+  },
+  {
+   "word": "more",
+   "start": 30.917,
+   "end": 31.152
+  },
+  {
+   "word": "error,",
+   "start": 31.173,
+   "end": 31.486
+  },
+  {
+   "word": "so",
+   "start": 31.513,
+   "end": 31.67
+  },
+  {
+   "word": "time",
+   "start": 31.683,
+   "end": 31.918
+  },
+  {
+   "word": "those",
+   "start": 31.938,
+   "end": 32.212
+  },
+  {
+   "word": "prints",
+   "start": 32.236,
+   "end": 32.549
+  },
+  {
+   "word": "on",
+   "start": 32.577,
+   "end": 32.733
+  },
+  {
+   "word": "their",
+   "start": 32.747,
+   "end": 33.021
+  },
+  {
+   "word": "own.",
+   "start": 33.045,
+   "end": 33.28
+  },
+  {
+   "word": "And",
+   "start": 33.48,
+   "end": 33.669
+  },
+  {
+   "word": "if",
+   "start": 33.685,
+   "end": 33.836
+  },
+  {
+   "word": "longer",
+   "start": 33.849,
+   "end": 34.151
+  },
+  {
+   "word": "prints",
+   "start": 34.178,
+   "end": 34.48
+  },
+  {
+   "word": "keep",
+   "start": 34.506,
+   "end": 34.732
+  },
+  {
+   "word": "gaining",
+   "start": 34.752,
+   "end": 35.092
+  },
+  {
+   "word": "more",
+   "start": 35.121,
+   "end": 35.348
+  },
+  {
+   "word": "extra",
+   "start": 35.367,
+   "end": 35.632
+  },
+  {
+   "word": "minutes,",
+   "start": 35.655,
+   "end": 36.032
+  },
+  {
+   "word": "check",
+   "start": 36.065,
+   "end": 36.329
+  },
+  {
+   "word": "your",
+   "start": 36.352,
+   "end": 36.579
+  },
+  {
+   "word": "printer",
+   "start": 36.598,
+   "end": 36.938
+  },
+  {
+   "word": "profile.",
+   "start": 36.968,
+   "end": 37.345
+  },
+  {
+   "word": "The",
+   "start": 37.558,
+   "end": 37.762
+  },
+  {
+   "word": "full",
+   "start": 37.78,
+   "end": 38.025
+  },
+  {
+   "word": "video",
+   "start": 38.046,
+   "end": 38.332
+  },
+  {
+   "word": "is",
+   "start": 38.357,
+   "end": 38.52
+  },
+  {
+   "word": "on",
+   "start": 38.535,
+   "end": 38.698
+  },
+  {
+   "word": "the",
+   "start": 38.712,
+   "end": 38.916
+  },
+  {
+   "word": "channel.",
+   "start": 38.934,
+   "end": 39.342
+  },
+  {
+   "word": "Two",
+   "start": 39.558,
+   "end": 39.762
+  },
+  {
+   "word": "hours",
+   "start": 39.78,
+   "end": 40.066
+  },
+  {
+   "word": "on",
+   "start": 40.091,
+   "end": 40.254
+  },
+  {
+   "word": "the",
+   "start": 40.268,
+   "end": 40.473
+  },
+  {
+   "word": "slicer,",
+   "start": 40.49,
+   "end": 40.858
+  },
+  {
+   "word": "about",
+   "start": 40.89,
+   "end": 41.176
+  },
+  {
+   "word": "two",
+   "start": 41.201,
+   "end": 41.405
+  },
+  {
+   "word": "sixteen",
+   "start": 41.423,
+   "end": 41.79
+  },
+  {
+   "word": "for",
+   "start": 41.822,
+   "end": 42.026
+  },
+  {
+   "word": "real.",
+   "start": 42.044,
+   "end": 42.33
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+[00:00.00 -> 00:04.33] A fish like this can come off the printer in one piece, with every joint already built in.
+[00:04.51 -> 00:05.72] Nobody puts it together.
+[00:05.91 -> 00:07.89] There's no glue and no pins.
+[00:08.07 -> 00:12.69] So how does a printer make a joint that can move, when it builds everything as one stack of layers?
+[00:12.87 -> 00:14.33] That's called print-in-place.
+[00:14.51 -> 00:18.77] The parts print already put together, and they move after a gentle wiggle once they cool.
+[00:18.95 -> 00:21.52] Today I'll show you the three tricks that make it work.
+[00:21.70 -> 00:26.22] Then we'll build two kinds of joint in Layerling, a free CAD program that runs in your browser.
+[00:26.40 -> 00:29.80] One wiggles side to side, and one folds up and down like a keychain.
+[00:29.98 -> 00:32.46] At the end I'll answer the question you might be asking.
+[00:32.64 -> 00:37.20] If the printer lays hot filament right next to the joint, why doesn't it just weld itself shut?
+[00:37.38 -> 00:38.85] The first trick is a gap.
+[00:39.03 -> 00:42.38] Inside each part, the hot filament bonds to the layers around it.
+[00:42.56 -> 00:46.38] Between the moving parts, we leave a small space of air, all the way round the joint.
+[00:46.56 -> 00:49.37] It's usually a few tenths of a millimeter on each side.
+[00:49.55 -> 00:51.61] Layerling starts at zero point four.
+[00:51.79 -> 00:53.28] That gap is a balance.
+[00:53.46 -> 00:58.63] Too small, and the filament from one side squishes or strings into the other, and the joint fuses.
+[00:58.81 -> 01:03.05] Too big, and the joint wobbles and feels loose, or the knuckle can pop out.
+[01:03.23 -> 01:08.44] Every printer is a little different, so the right gap depends on your printer, your filament and your settings.
+[01:08.62 -> 01:12.06] If you watched the lids video, this is the same idea as the fit test there.
+[01:12.24 -> 01:14.88] But that test is a pin in a hole, printed apart.
+[01:15.06 -> 01:20.37] These joints print together, so they need their own test, and Layerling's joints don't read that fit test number.
+[01:20.55 -> 01:24.28] I'll show you a quick joint test later, and the lids video is linked in the description.
+[01:24.46 -> 01:27.86] A gap on its own isn't enough, because the printer builds from the bottom up.
+[01:28.04 -> 01:30.19] Each new layer needs something under it.
+[01:30.38 -> 01:36.03] If too much of the joint hangs out over thin air, the filament can droop into the gap below, and the joint sticks.
+[01:36.21 -> 01:41.13] Most printers can handle an overhang up to about forty-five degrees from straight up without support.
+[01:41.31 -> 01:45.84] Go much past that, and it gets harder, though the real limit depends on your printer and cooling.
+[01:46.02 -> 01:48.45] So print-in-place joints are shaped around that rule.
+[01:48.64 -> 01:54.62] The knuckle in Layerling's joints is wider in the middle and narrower at the ends, made of two cones at forty-five degrees.
+[01:54.80 -> 02:00.18] The bottom cone grows outward a little on every layer, each layer mostly resting on the one below.
+[02:00.36 -> 02:04.48] The socket's roof slopes in at the same angle, so it never hangs out over the gap either.
+[02:04.66 -> 02:06.40] That shape does a second job.
+[02:06.58 -> 02:09.16] Because the knuckle is fatter in the middle, it's trapped.
+[02:09.34 -> 02:12.59] It can't slide up out of the socket, and it can't pull out sideways.
+[02:12.77 -> 02:16.85] So the joint holds together, even though the two parts never touched while they were printing.
+[02:17.03 -> 02:18.93] The third trick happens at the printer.
+[02:19.11 -> 02:23.06] Print these links flat, exactly as they were designed, with supports turned off.
+[02:23.24 -> 02:25.81] Supports could fill the gaps and glue things together.
+[02:25.99 -> 02:29.01] Skip the brim too, because it can join the bottoms of the links.
+[02:29.19 -> 02:30.38] Watch the first layer.
+[02:30.56 -> 02:33.72] It gets squished onto the plate, so it spreads a little wider than the rest.
+[02:33.91 -> 02:38.74] That's called elephant's foot, and it can close up a gap right at the bottom, where these joints start.
+[02:38.92 -> 02:45.53] Raising the nozzle a hair on the first layer helps, and most slicers have an elephant foot compensation setting that shrinks the bottom layer.
+[02:45.71 -> 02:47.74] The print fails video has more on it.
+[02:47.92 -> 02:51.21] When the print is done, let it cool, then work each joint gently.
+[02:51.39 -> 02:53.50] Bend it a little each way until it frees up.
+[02:53.68 -> 02:56.76] If one is really stuck, don't pry it with a knife or pliers.
+[02:56.94 -> 02:58.97] Try a bit more clearance next time instead.
+[02:59.15 -> 03:01.37] There's a catch with gaps that's easy to miss.
+[03:01.55 -> 03:06.41] A gap beside a part, side to side, depends on how accurately the nozzle places each line.
+[03:06.59 -> 03:11.15] A gap above or below a part works differently, because the slicer cuts the model into layers.
+[03:11.33 -> 03:18.46] With zero point two millimeter layers, a flat gap thinner than one layer can disappear completely when it's sliced, and the two parts print as one.
+[03:18.64 -> 03:23.76] So flat gaps above or below a part need at least one full layer of air, and two is safer.
+[03:23.94 -> 03:25.51] Check the layer preview to be sure.
+[03:25.69 -> 03:28.95] That's one more reason joints use cones instead of flat shelves.
+[03:29.13 -> 03:34.16] A sloped gap gets sliced into lots of small steps, instead of one thin layer that might vanish.
+[03:34.34 -> 03:37.01] The forty-five degree rule shows up in holes too.
+[03:37.19 -> 03:43.08] A round hole printed lying on its side has a ceiling that's almost flat at the very top, so it tends to sag.
+[03:43.26 -> 03:47.70] That's why you'll see teardrop holes, with a pointed top made of two forty-five degree slopes.
+[03:47.88 -> 03:54.37] Layerling has a teardrop hole shape, and its lid hinges use teardrop pin holes by default, so they print without that droop.
+[03:54.55 -> 03:55.62] Those are the tricks.
+[03:55.80 -> 03:59.50] Now let's build some, and at the end I'll come back to that question about welding shut.
+[03:59.69 -> 04:01.50] Here's Layerling, open in Chrome.
+[04:01.68 -> 04:06.20] I've drawn a simple fish outline and pulled it up into a flat body, about eight millimeters thick.
+[04:06.38 -> 04:09.00] Flexi joints needs a body lying flat on the plate.
+[04:09.18 -> 04:14.61] Where the joints go, it should be at least about six millimeters high and twelve wide, so there's room for the knuckle.
+[04:14.79 -> 04:17.55] With the fish selected, I click Flexi joints.
+[04:17.73 -> 04:20.47] The panel says it cuts a flat body into links that move.
+[04:20.65 -> 04:23.87] Cut along is set to the longer side, which is nose to tail.
+[04:24.05 -> 04:26.83] Links move is set to the sides, so the fish will wiggle.
+[04:27.01 -> 04:29.26] Then there's Joints, how many cuts to make.
+[04:29.44 -> 04:33.65] Layerling has already filled in a number that fits the body, so I'll leave it as it is for now.
+[04:33.83 -> 04:37.42] Clearance is the gap from trick one, zero point four millimeters to start.
+[04:37.60 -> 04:41.94] The hint underneath says that suits most printers, and to take more if the links stick together.
+[04:42.12 -> 04:46.06] Swing to each side is how far each link can turn before it bumps into the next one.
+[04:46.25 -> 04:47.88] Thirty degrees is the default.
+[04:48.06 -> 04:51.58] The cut between the links opens out in a V, so they have room to turn.
+[04:51.76 -> 04:57.51] On a small joint the real swing can come out a bit less, and the message at the end tells you the number you actually got.
+[04:57.69 -> 04:58.77] Then Make links.
+[04:58.95 -> 05:02.80] The fish gets cut into links, each joined to the next with a knuckle and socket.
+[05:02.98 -> 05:07.73] The status line tells you how many links and joints it made, and how far each one swings.
+[05:07.91 -> 05:10.84] It also says to print them as they lie, in one piece.
+[05:11.02 -> 05:14.43] The links come back bundled together, and each one is its own body.
+[05:14.61 -> 05:17.62] So you can still give one link its own color for a multicolor print.
+[05:17.80 -> 05:20.64] Just don't move a link on its own, or its joint won't line up.
+[05:20.82 -> 05:21.88] Let's look inside.
+[05:22.06 -> 05:24.87] I'll turn on the section view and cut straight through a joint.
+[05:25.05 -> 05:29.16] There's the knuckle, standing upright in its socket, with the thin gap all the way round it.
+[05:29.34 -> 05:34.92] You can see the two cones, top and bottom, and how the socket wraps around the fat middle, so the knuckle can't come out.
+[05:35.10 -> 05:39.48] Layerling sets the clearance across those sloped faces, not just straight out to the side.
+[05:39.66 -> 05:42.00] So the gap stays even all the way up the cone.
+[05:42.19 -> 05:45.76] If you want the joints in particular places, you can set the number of joints yourself.
+[05:45.94 -> 05:48.11] Links all the same length is ticked to start with.
+[05:48.29 -> 05:53.13] Untick it, and you can set how far the first joint sits from the nose, and the last one from the tail.
+[05:53.31 -> 05:59.68] If a joint doesn't fit, Layerling tells you which one and what's wrong, like how wide the body is there, so you know what to change.
+[05:59.86 -> 06:01.04] Now the second kind.
+[06:01.22 -> 06:04.52] I've made a flat strip with rounded ends, like a keychain tag.
+[06:04.70 -> 06:08.13] This time, in Flexi joints, I set Links move to Up and down.
+[06:08.31 -> 06:12.13] Now each cut becomes a hinge that folds, instead of a pivot that swings.
+[06:12.31 -> 06:14.51] For folding, the body needs a bit more room.
+[06:14.69 -> 06:19.58] Where the hinges go, it should be at least about five millimeters high and fifteen to twenty wide.
+[06:19.76 -> 06:24.07] The swing setting turns into Fold up and down by, the angle each band can fold.
+[06:24.25 -> 06:26.12] I'll make the links and look at a hinge.
+[06:26.31 -> 06:33.03] Here the knuckles sit side by side across the cut, taking turns between the two bands, with a cone on one knuckle reaching into the next.
+[06:33.21 -> 06:38.00] It's the same idea as before, a trapped shape with a gap all round, just turned on its side.
+[06:38.18 -> 06:41.02] Layerling also has a ready-made Hinge in its shapes.
+[06:41.20 -> 06:43.85] Its default style prints a pin right through the knuckles.
+[06:44.03 -> 06:47.24] Switch Style to With cones, and there's no pin at all.
+[06:47.42 -> 06:52.68] Cones on every other knuckle nest into recesses in the others, so it prints lying flat without sagging.
+[06:52.86 -> 06:56.12] Those cones are forty-five degrees, the same rule again.
+[06:56.30 -> 07:01.45] Clearance starts at zero point four, like the joints, and you can set the number of knuckles and the opening angle.
+[07:01.81 -> 07:03.38] Here's a quick way to find your number.
+[07:03.56 -> 07:06.60] Make three short strips, each with two or three joints.
+[07:06.77 -> 07:13.01] Give the first one zero point three millimeters of clearance, the next zero point four, and the last zero point five.
+[07:13.19 -> 07:14.54] Print all three together.
+[07:14.71 -> 07:17.73] Then check which joints move freely and still hold together.
+[07:17.91 -> 07:21.44] The smallest gap that does both is your starting point for joints like these.
+[07:21.62 -> 07:27.41] Write it on a piece of tape on the printer, with the filament and layer height you used, and test again when those change.
+[07:27.59 -> 07:29.58] Before you export, run Print check.
+[07:29.76 -> 07:35.77] It flags walls that are too thin for your nozzle, parts floating in the air, and overhangs that may need supports.
+[07:35.95 -> 07:38.48] It only reports, and never changes your design.
+[07:38.66 -> 07:40.33] It doesn't check moving parts, though.
+[07:40.51 -> 07:44.20] For that, there's Check clearance, with an option for print-in-place parts.
+[07:44.38 -> 07:46.95] It finds links that touch or sit too close.
+[07:47.13 -> 07:49.84] Even then, only a printed test tells you for sure.
+[07:50.02 -> 07:52.08] If you're making a box, there's another option.
+[07:52.26 -> 07:58.02] In the lids video, Layerling's lid tool made a hinge with a separate pin, often just a piece of filament pushed through.
+[07:58.20 -> 08:01.54] You fit that pin after printing, and you can take the hinge apart again.
+[08:01.72 -> 08:06.47] A print-in-place hinge saves the pin and the putting together, but it only works if the gap is right.
+[08:06.65 -> 08:09.91] So if your printer is new to you, print a short test strip first.
+[08:10.09 -> 08:11.65] A few tips before you print.
+[08:11.83 -> 08:13.87] PLA is fine for most of these.
+[08:14.05 -> 08:17.07] Print them flat, as they lie, with supports and brim off.
+[08:17.25 -> 08:20.95] Keep the part cooling fan strong, so the cones set before they can sag.
+[08:21.13 -> 08:25.23] PETG strings more than PLA, and those strings can bridge a small gap.
+[08:25.41 -> 08:28.54] Fix the stringing first, then try a little more clearance.
+[08:28.71 -> 08:34.38] If every joint fuses, check your flow, because extra filament makes the knuckles fatter and eats the gap.
+[08:34.57 -> 08:37.37] And don't scale a print-in-place model down in the slicer.
+[08:37.55 -> 08:39.95] The gap shrinks with it, and the joints fuse.
+[08:40.13 -> 08:43.56] Print a short section with two or three joints before you print a whole fish.
+[08:43.74 -> 08:45.90] You'll see these ideas all over the place.
+[08:46.08 -> 08:53.05] Fidget toys, articulated animals, chain links, box hinges and little ratchets often print in place, using the same tricks.
+[08:53.24 -> 08:56.22] The details change, but there's always a gap where things move.
+[08:56.40 -> 08:58.38] So, back to the question from the start.
+[08:58.56 -> 09:01.13] The filament next to the joint is only hot for a moment.
+[09:01.31 -> 09:06.70] With the cooling fan on, each line firms up quickly, so the gap only has to make it through that short window.
+[09:06.88 -> 09:11.18] The cones keep each new layer resting on the one below, so nothing droops into the gap.
+[09:11.36 -> 09:13.48] With supports off, nothing fills it either.
+[09:13.66 -> 09:16.37] Now and then a few thin strands still cross the gap.
+[09:16.54 -> 09:18.99] That's why you bend each joint a little at first.
+[09:19.16 -> 09:21.61] You're snapping those strands, not breaking the joint.
+[09:21.78 -> 09:23.35] Try a flexi fish first.
+[09:23.53 -> 09:26.70] It's small, quick, and it tells you a lot about your printer.
+[09:26.88 -> 09:29.73] What would you make with joints that print already put together?
+[09:29.91 -> 09:30.96] Tell me in the comments.
+[09:31.14 -> 09:35.93] If this helped, give it a like, share it with someone who loves fidget toys, and subscribe for the next one.

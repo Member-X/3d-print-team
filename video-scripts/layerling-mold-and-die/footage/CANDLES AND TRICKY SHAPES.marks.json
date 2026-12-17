@@ -1,0 +1,50 @@
+{
+ "slot": 39.98999999999995,
+ "marks": [
+  {
+   "phrase": "Turn the candle upside down",
+   "target": 1.7,
+   "actual": 1.71
+  },
+  {
+   "phrase": "left and right",
+   "target": 6.25,
+   "actual": 6.26
+  },
+  {
+   "phrase": "Standing, through the seam",
+   "target": 9,
+   "actual": 9.49
+  },
+  {
+   "phrase": "wick hole",
+   "target": 13.59,
+   "actual": 13.6
+  },
+  {
+   "phrase": "There's even a notch",
+   "target": 14.23,
+   "actual": 15.89
+  },
+  {
+   "phrase": "Print this one in PETG",
+   "target": 17.35,
+   "actual": 19.51
+  },
+  {
+   "phrase": "If two halves still trap",
+   "target": 19.35,
+   "actual": 21.02
+  },
+  {
+   "phrase": "Check the undercut number",
+   "target": 27.18,
+   "actual": 27.18
+  },
+  {
+   "phrase": "save filament",
+   "target": 31.87,
+   "actual": 31.87
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:02,344
+Printed a hole for a bolt, and the bolt won't go in?
+
+2
+00:00:02,524 --> 00:00:04,996
+Bambu Studio has a setting for exactly that.
+
+3
+00:00:05,176 --> 00:00:07,742
+An STL file can't store a perfect circle.
+
+4
+00:00:07,922 --> 00:00:13,031
+A round hole is made of lots of short straight edges, and they can sit just inside the real circle.
+
+5
+00:00:13,211 --> 00:00:16,944
+Add a little shrinking as the filament cools, and the hole can end up tight.
+
+6
+00:00:17,124 --> 00:00:19,380
+It's called X-Y hole compensation.
+
+7
+00:00:19,560 --> 00:00:24,441
+Turn on Advanced, or Develop mode in the preferences, then go to Quality, then Precision.
+
+8
+00:00:24,621 --> 00:00:26,441
+It's zero by default.
+
+9
+00:00:26,621 --> 00:00:30,184
+A positive number pushes the edge of each hole outward, on every side.
+
+10
+00:00:30,364 --> 00:00:35,870
+So zero point zero five millimeters makes a round hole about zero point one millimeters wider.
+
+11
+00:00:36,050 --> 00:00:38,662
+Print a small test with your bolt, then adjust.
+
+12
+00:00:38,842 --> 00:00:43,912
+It works on holes that run up through the layers, like one pointing straight up as the part sits on the plate.
+
+13
+00:00:44,092 --> 00:00:46,580
+A hole lying on its side usually won't change.
+
+14
+00:00:46,760 --> 00:00:49,441
+That's one of seven settings in the full video on the channel.
+
+15
+00:00:49,621 --> 00:00:51,441
+Like, share and subscribe.
+

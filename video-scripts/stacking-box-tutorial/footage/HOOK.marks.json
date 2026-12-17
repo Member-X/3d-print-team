@@ -1,0 +1,35 @@
+{
+ "slot": 24.21,
+ "marks": [
+  {
+   "phrase": "its own compartments",
+   "target": 3.91,
+   "actual": 4.37
+  },
+  {
+   "phrase": "lid with latches",
+   "target": 5.96,
+   "actual": 6.21
+  },
+  {
+   "phrase": "two clips on the sides",
+   "target": 7.09,
+   "actual": 7.63
+  },
+  {
+   "phrase": "designed to print",
+   "target": 11.19,
+   "actual": 11.2
+  },
+  {
+   "phrase": "click by click",
+   "target": 15.42,
+   "actual": 23.18
+  },
+  {
+   "phrase": "By the end",
+   "target": 20.03,
+   "actual": 27.75
+  }
+ ]
+}

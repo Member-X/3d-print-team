@@ -1,0 +1,241 @@
+{
+ "scale": 2,
+ "w": 1080,
+ "h": 1920,
+ "marks": [
+  {
+   "name": "gear1",
+   "t": 7.73,
+   "box": {
+    "x": 1032,
+    "y": 1.5,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "gear1:click",
+   "t": 8.72,
+   "box": {
+    "x": 1032,
+    "y": 1.5,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "dialog1",
+   "t": 9.22,
+   "box": {
+    "x": 0,
+    "y": 121,
+    "width": 1080,
+    "height": 1769
+   }
+  },
+  {
+   "name": "workplane1",
+   "t": 10.29,
+   "box": {
+    "x": 169,
+    "y": 503,
+    "width": 148,
+    "height": 42
+   }
+  },
+  {
+   "name": "workplane1:click",
+   "t": 10.77,
+   "box": {
+    "x": 169,
+    "y": 503,
+    "width": 148,
+    "height": 42
+   }
+  },
+  {
+   "name": "printer",
+   "t": 12.41,
+   "box": {
+    "x": 497,
+    "y": 301.5,
+    "width": 404,
+    "height": 26
+   }
+  },
+  {
+   "name": "printer:click",
+   "t": 13.07,
+   "box": {
+    "x": 497,
+    "y": 301.5,
+    "width": 404,
+    "height": 26
+   }
+  },
+  {
+   "name": "printerplay",
+   "t": 15.9,
+   "box": {
+    "x": 344,
+    "y": 384.296875,
+    "width": 557,
+    "height": 252.78125
+   }
+  },
+  {
+   "name": "pinbase",
+   "t": 18.21,
+   "box": {
+    "x": 497,
+    "y": 470.796875,
+    "width": 13,
+    "height": 13
+   }
+  },
+  {
+   "name": "pinbase:click",
+   "t": 19.03,
+   "box": {
+    "x": 497,
+    "y": 470.796875,
+    "width": 13,
+    "height": 13
+   }
+  },
+  {
+   "name": "make",
+   "t": 20.95,
+   "box": {
+    "x": 497,
+    "y": 494.296875,
+    "width": 91.359375,
+    "height": 26
+   }
+  },
+  {
+   "name": "make:click",
+   "t": 22.19,
+   "box": {
+    "x": 497,
+    "y": 494.296875,
+    "width": 91.359375,
+    "height": 26
+   }
+  },
+  {
+   "name": "topcut",
+   "t": 23.31
+  },
+  {
+   "name": "gear2",
+   "t": 40.05,
+   "box": {
+    "x": 1032,
+    "y": 1.5,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "gear2:click",
+   "t": 40.45,
+   "box": {
+    "x": 1032,
+    "y": 1.5,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "dialog2",
+   "t": 40.9,
+   "box": {
+    "x": 0,
+    "y": 121,
+    "width": 1080,
+    "height": 1769
+   }
+  },
+  {
+   "name": "workplane2",
+   "t": 41.45,
+   "box": {
+    "x": 169,
+    "y": 503,
+    "width": 148,
+    "height": 42
+   }
+  },
+  {
+   "name": "workplane2:click",
+   "t": 41.78,
+   "box": {
+    "x": 169,
+    "y": 503,
+    "width": 148,
+    "height": 42
+   }
+  },
+  {
+   "name": "v015",
+   "t": 42.64,
+   "box": {
+    "x": 587.71875,
+    "y": 418.296875,
+    "width": 41.359375,
+    "height": 26
+   }
+  },
+  {
+   "name": "v015:click",
+   "t": 43.37,
+   "box": {
+    "x": 587.71875,
+    "y": 418.296875,
+    "width": 41.359375,
+    "height": 26
+   }
+  },
+  {
+   "name": "field",
+   "t": 44.44,
+   "box": {
+    "x": 497,
+    "y": 384.296875,
+    "width": 110,
+    "height": 26
+   }
+  },
+  {
+   "name": "close",
+   "t": 49.94,
+   "box": {
+    "x": 869,
+    "y": 147,
+    "width": 40,
+    "height": 40
+   }
+  },
+  {
+   "name": "close:click",
+   "t": 50.14,
+   "box": {
+    "x": 869,
+    "y": 147,
+    "width": 40,
+    "height": 40
+   }
+  },
+  {
+   "name": "gear3",
+   "t": 54.1,
+   "box": {
+    "x": 1032,
+    "y": 1.5,
+    "width": 34,
+    "height": 34
+   }
+  }
+ ]
+}

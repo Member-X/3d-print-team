@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 1.82,
+  "text": "Your slicer says twenty minutes."
+ },
+ {
+  "i": 1,
+  "start": 2.0,
+  "end": 4.71,
+  "text": "So why is that little part still printing when you come back?"
+ },
+ {
+  "i": 2,
+  "start": 4.89,
+  "end": 11.105,
+  "text": "Before the first layer, my P2S heats the bed and the nozzle, and depending on the settings, checks the bed and calibrates."
+ },
+ {
+  "i": 3,
+  "start": 11.285,
+  "end": 13.105,
+  "text": "The slicer can't measure that."
+ },
+ {
+  "i": 4,
+  "start": 13.285,
+  "end": 16.952,
+  "text": "Some slicers count it as almost nothing, and others add a set guess."
+ },
+ {
+  "i": 5,
+  "start": 17.132,
+  "end": 21.153,
+  "text": "In Bambu Studio the guess is the prepare time, already inside the total."
+ },
+ {
+  "i": 6,
+  "start": 21.333,
+  "end": 23.688,
+  "text": "On my P2S it was about seven minutes."
+ },
+ {
+  "i": 7,
+  "start": 23.868,
+  "end": 28.246,
+  "text": "Heat a hotter bed, or start from cold, and the real start can run longer than the guess."
+ },
+ {
+  "i": 8,
+  "start": 28.426,
+  "end": 31.087,
+  "text": "On a ten-hour print, a few extra minutes hardly matter."
+ },
+ {
+  "i": 9,
+  "start": 31.267,
+  "end": 34.579,
+  "text": "On a twenty-minute part, the same few minutes are a big share of the job."
+ },
+ {
+  "i": 10,
+  "start": 34.759,
+  "end": 36.579,
+  "text": "So batch your small parts."
+ },
+ {
+  "i": 11,
+  "start": 36.759,
+  "end": 39.377,
+  "text": "Ten copies on one plate pay for the warm-up once."
+ },
+ {
+  "i": 12,
+  "start": 39.557,
+  "end": 41.95,
+  "text": "Slice the full plate to see its estimated total."
+ },
+ {
+  "i": 13,
+  "start": 42.13,
+  "end": 44.57,
+  "text": "The full video covers the main gaps in the estimate."
+ },
+ {
+  "i": 14,
+  "start": 44.75,
+  "end": 46.57,
+  "text": "It's on the channel."
+ },
+ {
+  "i": 15,
+  "start": 46.75,
+  "end": 49.081,
+  "text": "That's one reason your twenty-minute part runs late."
+ }
+]

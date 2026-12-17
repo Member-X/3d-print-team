@@ -1,0 +1,70 @@
+{
+ "slot": 56.269999999999996,
+ "marks": [
+  {
+   "phrase": "Standard",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "J hook is",
+   "target": 2.9,
+   "actual": 4.32
+  },
+  {
+   "phrase": "Arm length",
+   "target": 6.73,
+   "actual": 7.82
+  },
+  {
+   "phrase": "Arm thickness",
+   "target": 9.01,
+   "actual": 12.46
+  },
+  {
+   "phrase": "Tip height",
+   "target": 11.06,
+   "actual": 14.29
+  },
+  {
+   "phrase": "Curve width",
+   "target": 14.72,
+   "actual": 18.55
+  },
+  {
+   "phrase": "Double hook",
+   "target": 17.24,
+   "actual": 20.47
+  },
+  {
+   "phrase": "Fork is",
+   "target": 21.45,
+   "actual": 24.1
+  },
+  {
+   "phrase": "Fork gap",
+   "target": 26.11,
+   "actual": 27.6
+  },
+  {
+   "phrase": "Shelf is",
+   "target": 28.57,
+   "actual": 32.03
+  },
+  {
+   "phrase": "Pin rack is",
+   "target": 33.14,
+   "actual": 35.65
+  },
+  {
+   "phrase": "Round edges",
+   "target": 36.63,
+   "actual": 39.2
+  },
+  {
+   "phrase": "Rounded inner corners",
+   "target": 45.19,
+   "actual": 45.19
+  }
+ ]
+}

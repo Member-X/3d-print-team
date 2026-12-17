@@ -1,0 +1,80 @@
+1
+00:00:00,000 --> 00:00:01,820
+Where's the fit test in Layerling?
+
+2
+00:00:02,000 --> 00:00:04,381
+Someone asked in the comments, so here's every click.
+
+3
+00:00:04,561 --> 00:00:06,381
+Open any design first.
+
+4
+00:00:06,561 --> 00:00:09,307
+Then click the little gear in the top right corner of the window.
+
+5
+00:00:09,487 --> 00:00:11,369
+On the left, click Workplane.
+
+6
+00:00:11,549 --> 00:00:15,122
+Pick your printer in the Printer box, because each printer keeps its own number.
+
+7
+00:00:15,302 --> 00:00:20,019
+Under Printer play, if your bed slides back and forth, check Test pin on a breakaway base.
+
+8
+00:00:20,199 --> 00:00:22,019
+Then click Make fit test.
+
+9
+00:00:22,199 --> 00:00:24,733
+The window closes and the test sits on your plate.
+
+10
+00:00:24,913 --> 00:00:28,162
+Seven holes, each a little bigger, and a five millimeter pin.
+
+11
+00:00:28,342 --> 00:00:30,587
+Print it with your usual filament and settings.
+
+12
+00:00:30,767 --> 00:00:32,587
+Snap off the base if you added one.
+
+13
+00:00:32,767 --> 00:00:36,015
+Push the pin in beveled end first, starting with the tightest hole.
+
+14
+00:00:36,195 --> 00:00:39,086
+The snuggest hole it still turns in is your starting number.
+
+15
+00:00:39,266 --> 00:00:43,695
+Open the gear again, click Workplane, and under Printer play, click that number.
+
+16
+00:00:43,875 --> 00:00:47,029
+New lids, snap fits, dovetails and nuts start from it.
+
+17
+00:00:47,209 --> 00:00:49,029
+Old designs stay as they are.
+
+18
+00:00:49,209 --> 00:00:51,029
+Change filament?
+
+19
+00:00:51,209 --> 00:00:53,029
+Print the fit test again.
+
+20
+00:00:53,209 --> 00:00:55,589
+It's the gear, top right, under Workplane.
+

@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.928,
+  "text": "Does a 0.8 nozzle really cut your print time in half?"
+ },
+ {
+  "i": 1,
+  "start": 3.108,
+  "end": 8.508,
+  "text": "I sliced two very different phone stands to find out, and got almost exactly the same answer twice."
+ },
+ {
+  "i": 2,
+  "start": 8.688,
+  "end": 15.244,
+  "text": "Same printer, same filament, a standard 0.4 against a 0.8 High Flow, each with Bambu's profile."
+ },
+ {
+  "i": 3,
+  "start": 15.424,
+  "end": 18.96,
+  "text": "The ribbed stand went from two hours thirteen to an hour thirteen."
+ },
+ {
+  "i": 4,
+  "start": 19.14,
+  "end": 22.771,
+  "text": "The chunky truss went from just under two hours to an hour and three."
+ },
+ {
+  "i": 5,
+  "start": 22.951,
+  "end": 25.059,
+  "text": "Both about forty five percent less."
+ },
+ {
+  "i": 6,
+  "start": 25.239,
+  "end": 27.059,
+  "text": "So, a bit under half."
+ },
+ {
+  "i": 7,
+  "start": 27.239,
+  "end": 29.9,
+  "text": "Bambu Studio's Line type view shows why."
+ },
+ {
+  "i": 8,
+  "start": 30.08,
+  "end": 33.107,
+  "text": "On the truss, infill time dropped by about three quarters."
+ },
+ {
+  "i": 9,
+  "start": 33.287,
+  "end": 38.14,
+  "text": "But the walls only took about forty percent less time, because the 0.8's walls are twice as thick."
+ },
+ {
+  "i": 10,
+  "start": 38.32,
+  "end": 40.613,
+  "text": "And walls are the biggest share of this stand."
+ },
+ {
+  "i": 11,
+  "start": 40.793,
+  "end": 42.613,
+  "text": "Mine's a High Flow hot end, too."
+ },
+ {
+  "i": 12,
+  "start": 42.793,
+  "end": 45.056,
+  "text": "A standard 0.8 saves less."
+ },
+ {
+  "i": 13,
+  "start": 45.236,
+  "end": 47.169,
+  "text": "Then I printed the truss both ways."
+ },
+ {
+  "i": 14,
+  "start": 47.349,
+  "end": 50.089,
+  "text": "The 0.4 took two hours and three minutes."
+ },
+ {
+  "i": 15,
+  "start": 50.269,
+  "end": 52.758,
+  "text": "The 0.8 took an hour and six minutes."
+ },
+ {
+  "i": 16,
+  "start": 52.938,
+  "end": 56.701,
+  "text": "The filament it cost and the detail close-ups are in the full video on the channel."
+ },
+ {
+  "i": 17,
+  "start": 56.881,
+  "end": 58.903,
+  "text": "Like, share and subscribe for more."
+ }
+]

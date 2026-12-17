@@ -4,7 +4,7 @@ agent: 3d-director
 title: Urban Ornaments
 project: Urban Ornaments
 status: approved
-updated: 2026-11-07T21:18:09.887Z
+updated: 2026-12-13T19:27:48.240Z
 ---
 
 # Urban Ornaments

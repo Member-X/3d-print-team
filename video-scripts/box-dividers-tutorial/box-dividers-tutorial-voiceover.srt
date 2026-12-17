@@ -1,0 +1,660 @@
+1
+00:00:00,000 --> 00:00:02,425
+Five boxes, each built for one job.
+
+2
+00:00:03,305 --> 00:00:06,920
+A toy box with scoops, so small fingers can get the pieces out.
+
+3
+00:00:07,100 --> 00:00:09,318
+A card box sized for sleeved cards.
+
+4
+00:00:09,498 --> 00:00:12,434
+A battery box with its own labeled lid for each size.
+
+5
+00:00:12,614 --> 00:00:15,423
+A stand with a slot sized for each USB drive.
+
+6
+00:00:15,603 --> 00:00:17,889
+And a desk tray with a slanted pen section.
+
+7
+00:00:18,769 --> 00:00:23,577
+They all start as the same plain box in Layerling, a free CAD program that runs in your browser.
+
+8
+00:00:24,457 --> 00:00:27,970
+I'll build all five, and show you which setting to reach for, and why.
+
+9
+00:00:28,150 --> 00:00:30,492
+Let's start with the settings, on a plain box.
+
+10
+00:00:31,372 --> 00:00:34,617
+I drag a box onto the workplane, select it, and click Hollow.
+
+11
+00:00:34,797 --> 00:00:37,810
+Wall thickness, two millimeters, and the top stays open.
+
+12
+00:00:38,690 --> 00:00:41,799
+Scroll down, open Box extras, and click Dividers.
+
+13
+00:00:41,979 --> 00:00:43,799
+Even grid is the quick way.
+
+14
+00:00:43,979 --> 00:00:49,312
+One slider sets the dividers across, the other the dividers along, up to eight each, evenly spaced.
+
+15
+00:00:50,192 --> 00:00:53,992
+While the panel's open, every compartment shows its size right on the box.
+
+16
+00:00:54,172 --> 00:00:56,692
+That's the number to check against whatever you want to store.
+
+17
+00:00:57,572 --> 00:01:01,226
+Below that is Divider thickness, one point two millimeters to begin with.
+
+18
+00:01:01,406 --> 00:01:03,226
+Then the height.
+
+19
+00:01:03,406 --> 00:01:09,622
+There are quick buttons for twenty-five, fifty and seventy-five percent, and Flush, which takes them right up to the rim.
+
+20
+00:01:09,802 --> 00:01:11,858
+Or drag the slider to any height you like.
+
+21
+00:01:12,738 --> 00:01:15,822
+And then there's By hand, where you place every wall yourself.
+
+22
+00:01:16,002 --> 00:01:17,822
+We'll use that a lot.
+
+23
+00:01:18,702 --> 00:01:20,522
+Okay, let's build something real.
+
+24
+00:01:20,702 --> 00:01:22,522
+First, a toy box.
+
+25
+00:01:22,702 --> 00:01:26,745
+Small figures, building bricks, toy cars, whatever's taking over the floor.
+
+26
+00:01:27,625 --> 00:01:30,883
+The box is a hundred and eighty by a hundred and twenty, and fifty tall.
+
+27
+00:01:31,063 --> 00:01:34,116
+Even grid, two dividers one way and one the other.
+
+28
+00:01:34,296 --> 00:01:36,116
+That's six compartments.
+
+29
+00:01:36,996 --> 00:01:41,834
+Toy boxes get dropped, so I set Divider thickness to two millimeters instead of one point two.
+
+30
+00:01:42,714 --> 00:01:44,534
+Now the height.
+
+31
+00:01:44,714 --> 00:01:48,432
+Flush dividers make deep, narrow pits, and small hands have to dig.
+
+32
+00:01:48,612 --> 00:01:50,432
+So I click fifty percent.
+
+33
+00:01:50,612 --> 00:01:52,432
+A kid can reach right over.
+
+34
+00:01:52,612 --> 00:01:56,137
+Just know that if the box tips, small pieces can hop over low walls.
+
+35
+00:01:57,017 --> 00:01:58,837
+Next, finger scoops.
+
+36
+00:01:59,017 --> 00:02:01,262
+Each compartment on the box shows a little hand.
+
+37
+00:02:01,442 --> 00:02:04,892
+Tap it, and the floor of that compartment curves up into the front wall.
+
+38
+00:02:05,072 --> 00:02:07,146
+Tap again, and it moves to the next side.
+
+39
+00:02:08,026 --> 00:02:11,196
+I want them everywhere, so I click Scoop in every compartment.
+
+40
+00:02:11,376 --> 00:02:15,310
+Now a piece slides up and out with one finger, instead of getting stuck in a corner.
+
+41
+00:02:16,190 --> 00:02:18,674
+The scoop starts at a twelve millimeter radius.
+
+42
+00:02:18,854 --> 00:02:22,826
+Bigger is easier for little fingers, but it takes more room in each compartment.
+
+43
+00:02:23,706 --> 00:02:25,812
+For the lid, I want one that slides shut.
+
+44
+00:02:25,992 --> 00:02:29,193
+I click Lid and pick Slide-in, like a wooden pencil box.
+
+45
+00:02:29,373 --> 00:02:32,819
+It runs in grooves in three walls, and slides in over the fourth.
+
+46
+00:02:32,999 --> 00:02:36,152
+I leave Slides in from on Front, so that's the wall it goes in over.
+
+47
+00:02:37,032 --> 00:02:38,852
+I tick Click bumps.
+
+48
+00:02:39,032 --> 00:02:43,051
+A small bump under the end of the lid clicks past that wall, which helps hold it shut.
+
+49
+00:02:43,231 --> 00:02:44,704
+Test the fit once it's printed.
+
+50
+00:02:45,584 --> 00:02:47,832
+Then, under Handle, Finger notch.
+
+51
+00:02:48,012 --> 00:02:53,270
+On a slide-in lid, that means four grooves across the top of the lid for your thumb, not a cut in the wall.
+
+52
+00:02:54,150 --> 00:02:57,945
+The dividers get cut down under the lid too, so it slides all the way across.
+
+53
+00:02:58,125 --> 00:03:00,451
+At fifty percent, they're well clear of it anyway.
+
+54
+00:03:00,631 --> 00:03:02,451
+Next, collectible cards.
+
+55
+00:03:02,631 --> 00:03:08,880
+Standard-size trading cards are about sixty-three by eighty-eight millimeters, roughly two and a half by three and a half inches.
+
+56
+00:03:09,760 --> 00:03:12,840
+In standard sleeves they're about sixty-six by ninety-one.
+
+57
+00:03:13,020 --> 00:03:15,418
+Sleeves vary, so measure a few of yours.
+
+58
+00:03:16,298 --> 00:03:18,561
+The cards stand on edge, in lanes.
+
+59
+00:03:18,741 --> 00:03:23,802
+So the box is two hundred and seventeen wide, a hundred and twenty deep, and a hundred and five tall.
+
+60
+00:03:23,982 --> 00:03:26,111
+That leaves room above the cards for a lid.
+
+61
+00:03:26,991 --> 00:03:29,570
+I start with Even grid and two dividers across.
+
+62
+00:03:29,750 --> 00:03:35,177
+That gives three lanes, each about seventy millimeters wide, so a sleeved card goes in with a little room.
+
+63
+00:03:36,057 --> 00:03:37,877
+Now I switch to By hand.
+
+64
+00:03:38,057 --> 00:03:41,527
+The first time you switch, the even dividers become walls you can move.
+
+65
+00:03:41,707 --> 00:03:44,562
+The panel draws the box from above, with the back at the top.
+
+66
+00:03:45,442 --> 00:03:49,197
+One of my sets is small, so I click just that lane and add a wall across it.
+
+67
+00:03:49,377 --> 00:03:53,171
+It splits only the compartment I clicked, and the rest stays as it was.
+
+68
+00:03:54,051 --> 00:03:56,986
+For the height, I don't want the walls as tall as the cards.
+
+69
+00:03:57,166 --> 00:04:01,419
+Fifty percent holds them upright, and the tops stand clear, so you can grab a whole stack.
+
+70
+00:04:02,299 --> 00:04:04,218
+For the lid, I pick Over the top.
+
+71
+00:04:04,398 --> 00:04:08,734
+Its rim goes around the outside, so nothing reaches down inside to press on the cards.
+
+72
+00:04:09,614 --> 00:04:14,098
+You might want the set names on the lid here, but labels need dividers that reach the rim.
+
+73
+00:04:14,278 --> 00:04:18,907
+The lid finds each compartment just below the rim, and low dividers look like one big opening.
+
+74
+00:04:19,087 --> 00:04:20,928
+So we'll do labels on the next box.
+
+75
+00:04:21,808 --> 00:04:24,064
+Check both parts against your bed before you print.
+
+76
+00:04:24,244 --> 00:04:30,539
+The lid comes out about two hundred and twenty-one millimeters wide, so on most printers the box and lid go as two separate jobs.
+
+77
+00:04:30,719 --> 00:04:32,539
+Now something for the kitchen drawer.
+
+78
+00:04:32,719 --> 00:04:33,440
+Batteries.
+
+79
+00:04:34,320 --> 00:04:38,437
+An AA is about fourteen and a half millimeters across and fifty and a half long.
+
+80
+00:04:38,617 --> 00:04:41,694
+A triple A is ten and a half by forty-four and a half.
+
+81
+00:04:41,874 --> 00:04:47,363
+A nine volt is about twenty-six and a half by seventeen and a half, and forty-eight and a half tall.
+
+82
+00:04:48,243 --> 00:04:51,002
+They'll stand up, so the box is sixty-five tall.
+
+83
+00:04:51,182 --> 00:04:56,850
+And each lane needs its own width, so I switch straight to By hand, click Remove all walls, and add my own.
+
+84
+00:04:57,730 --> 00:05:00,131
+I add walls and drag each one into place.
+
+85
+00:05:00,311 --> 00:05:03,344
+Thirty-two millimeters for the AAs, that's two rows.
+
+86
+00:05:03,524 --> 00:05:05,344
+Twenty-four for the triple As.
+
+87
+00:05:05,524 --> 00:05:07,344
+Thirty for the nine volts.
+
+88
+00:05:07,524 --> 00:05:09,916
+And the last lane for coin cells and spares.
+
+89
+00:05:10,796 --> 00:05:14,211
+Flush dividers this time, so a battery can't lean over into the next lane.
+
+90
+00:05:15,091 --> 00:05:16,893
+Now the lid, and this is a good one.
+
+91
+00:05:17,073 --> 00:05:21,501
+In the Lid panel I pick Push in, and under Split the lid, One per compartment.
+
+92
+00:05:21,681 --> 00:05:23,501
+Every lane gets its own lid.
+
+93
+00:05:24,381 --> 00:05:26,894
+I add a hinge at the back, set to Outside.
+
+94
+00:05:27,074 --> 00:05:29,738
+Every lid gets its own knuckles, all in one line.
+
+95
+00:05:29,918 --> 00:05:34,946
+I set the pin to three millimeters and tick Print the pin too, so one printed pin goes through them all.
+
+96
+00:05:35,826 --> 00:05:38,853
+And because these dividers reach the rim, labels work here.
+
+97
+00:05:39,033 --> 00:05:45,239
+Under Labels for the compartments, I pick Outside and type AA, triple A, nine volt and coin.
+
+98
+00:05:45,419 --> 00:05:49,124
+They're cut into the lids, not raised, so the lids still print flat.
+
+99
+00:05:50,004 --> 00:05:53,706
+Now you open just the triple As, take one, and the rest stay shut.
+
+100
+00:05:54,586 --> 00:05:56,406
+One tip while we're here.
+
+101
+00:05:56,586 --> 00:05:59,887
+Keep nine volts in their packaging, or put tape over the terminals.
+
+102
+00:06:00,067 --> 00:06:03,103
+If something metal touches both, they can short and get hot.
+
+103
+00:06:03,983 --> 00:06:06,028
+One more option, for a messier drawer.
+
+104
+00:06:06,208 --> 00:06:11,921
+On a plain copy of this box, I tick Dividers as a loose insert, and the dividers become a tray you lift out.
+
+105
+00:06:12,801 --> 00:06:16,656
+That's handy in a bathroom drawer, with hair ties, cotton swabs and things that leak.
+
+106
+00:06:16,836 --> 00:06:19,587
+Lift the insert out, rinse it, and drop it back in.
+
+107
+00:06:19,767 --> 00:06:24,215
+Its outer wall stops four and a half millimeters below the rim, so a lid still fits.
+
+108
+00:06:24,395 --> 00:06:28,467
+Scoops and shaped pockets need fixed dividers, though, so they don't go on an insert.
+
+109
+00:06:28,647 --> 00:06:30,467
+USB drives are next.
+
+110
+00:06:30,647 --> 00:06:33,438
+They come in every shape, so this one starts with measuring.
+
+111
+00:06:34,318 --> 00:06:38,338
+My stick is about forty-five millimeters long, eighteen wide and eight thick.
+
+112
+00:06:38,518 --> 00:06:40,807
+Yours will be different, and that's the point.
+
+113
+00:06:41,687 --> 00:06:44,213
+I make a box the size of the stick, as a stand-in.
+
+114
+00:06:44,393 --> 00:06:50,244
+Layerling adds point three millimeters of play around every pocket by itself, so the stand-in can be the real size.
+
+115
+00:06:50,424 --> 00:06:53,457
+Still, test one slot before you print the whole stand.
+
+116
+00:06:54,337 --> 00:06:59,690
+The stand is a box a hundred and ten by seventy, and thirty tall, hollowed with the top open like the others.
+
+117
+00:06:59,870 --> 00:07:04,997
+I stand the stick on its end over it, open Hollow on the stand again, and go down to Shaped pocket.
+
+118
+00:07:05,877 --> 00:07:08,905
+I pick the stick as the part, and click Shaped pocket for this part.
+
+119
+00:07:09,085 --> 00:07:13,617
+Layerling fills the box, and cuts the stick's outline into the filling, right down to the floor.
+
+120
+00:07:14,497 --> 00:07:16,370
+That's too deep for a stick standing up.
+
+121
+00:07:16,550 --> 00:07:19,308
+So I set Depth of the last pocket to twenty millimeters.
+
+122
+00:07:19,488 --> 00:07:22,695
+Now the stick drops in, and more than half of it stands up to grab.
+
+123
+00:07:23,575 --> 00:07:26,150
+Then I move the stand-in over and make the next pocket.
+
+124
+00:07:26,330 --> 00:07:30,181
+Each new pocket starts at the floor again, so I set it to twenty every time.
+
+125
+00:07:30,361 --> 00:07:32,181
+Eight slots, in two rows.
+
+126
+00:07:33,061 --> 00:07:35,362
+And a row of thinner slots for SD cards.
+
+127
+00:07:35,542 --> 00:07:39,421
+Those are thirty-two by twenty-four millimeters, and just over two thick.
+
+128
+00:07:39,601 --> 00:07:42,094
+Their depth gets set the same way, one at a time.
+
+129
+00:07:42,974 --> 00:07:45,460
+Filling height sets how high the filling goes.
+
+130
+00:07:45,640 --> 00:07:48,889
+At the full height, the top is one flat face with the slots in it.
+
+131
+00:07:49,769 --> 00:07:52,893
+Before you export, delete the stand-ins, or they'll print too.
+
+132
+00:07:53,073 --> 00:07:54,893
+Last one, the desk.
+
+133
+00:07:55,073 --> 00:07:58,557
+Pens, sticky notes and paper clips, all in one tray.
+
+134
+00:07:59,437 --> 00:08:03,358
+The box is two hundred and twenty by a hundred and seventy-five, and sixty tall.
+
+135
+00:08:03,538 --> 00:08:07,919
+That depth leaves room for a full-length pen and a fifteen centimeter ruler to lie flat.
+
+136
+00:08:08,099 --> 00:08:09,919
+By hand again.
+
+137
+00:08:10,799 --> 00:08:12,954
+A wall doesn't have to run straight across.
+
+138
+00:08:13,134 --> 00:08:17,570
+Pull one of its ends off the wall's line, or type a Slant, and it runs at an angle.
+
+139
+00:08:17,750 --> 00:08:23,445
+I use one to make a narrow wedge on the left, for pens and a ruler, and a small corner beside it for erasers.
+
+140
+00:08:24,325 --> 00:08:26,145
+Then Mirror left to right.
+
+141
+00:08:26,325 --> 00:08:30,482
+It adds a copy of every wall on the other side, so both ends of the tray match.
+
+142
+00:08:31,362 --> 00:08:33,436
+In the middle, a square for sticky notes.
+
+143
+00:08:33,616 --> 00:08:41,774
+The standard size is three by three inches, about seventy-six millimeters, so I make a clear seventy-eight millimeter square, with straight walls on all four sides.
+
+144
+00:08:42,654 --> 00:08:48,007
+And one small compartment in front for paper clips, with a scoop, so you can slide them out instead of picking at them.
+
+145
+00:08:48,887 --> 00:08:50,707
+No lid on this one.
+
+146
+00:08:50,887 --> 00:08:52,707
+It lives out on the desk.
+
+147
+00:08:52,887 --> 00:08:54,816
+Before you print, three quick things.
+
+148
+00:08:55,696 --> 00:08:57,516
+First, divider thickness.
+
+149
+00:08:57,696 --> 00:09:01,351
+One point two millimeters is a good start for light storage like cards.
+
+150
+00:09:01,531 --> 00:09:06,053
+For anything that gets knocked around, try thicker, like the toy box, and test the printed box.
+
+151
+00:09:06,233 --> 00:09:08,053
+It goes up to three.
+
+152
+00:09:08,933 --> 00:09:10,753
+Second, play.
+
+153
+00:09:10,933 --> 00:09:13,642
+Every size in this video has a little room built in.
+
+154
+00:09:13,822 --> 00:09:17,475
+A compartment sized exactly to the part will feel tight once it's printed.
+
+155
+00:09:18,355 --> 00:09:21,186
+And third, print one small box with its lid first.
+
+156
+00:09:21,366 --> 00:09:24,582
+If the lid's too tight, pick the next looser fit in the Lid panel.
+
+157
+00:09:24,762 --> 00:09:28,877
+Normal is a gap of point two millimeters on each side, loose is point three.
+
+158
+00:09:29,057 --> 00:09:33,357
+My lid video has a small fit test print that gives you a starting gap for your printer.
+
+159
+00:09:34,237 --> 00:09:38,574
+That one's linked in the description, along with the newer lid options and the stacking boxes video.
+
+160
+00:09:38,754 --> 00:09:41,556
+So that's five organizers, all from a plain box.
+
+161
+00:09:41,736 --> 00:09:50,976
+Even grid when you want it quick, By hand for exact sizes, scoops for small fingers, shaped pockets sized to your parts, and a lid for each compartment when you only want to open one.
+
+162
+00:09:51,856 --> 00:09:53,676
+What would you sort first?
+
+163
+00:09:53,856 --> 00:09:56,293
+Tell me in the comments, and I might build it in a future video.
+
+164
+00:09:57,173 --> 00:10:03,136
+If this helped, give it a like, share it with someone whose junk drawer needs it, and subscribe for more free CAD tutorials.
+
+165
+00:10:04,016 --> 00:10:05,836
+See you in the next one.
+

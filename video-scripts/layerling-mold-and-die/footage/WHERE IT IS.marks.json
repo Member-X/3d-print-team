@@ -1,0 +1,50 @@
+{
+ "slot": 34.510000000000005,
+ "marks": [
+  {
+   "phrase": "Split and shape",
+   "target": 1.61,
+   "actual": 1.62
+  },
+  {
+   "phrase": "Mold and die",
+   "target": 3.54,
+   "actual": 3.54
+  },
+  {
+   "phrase": "You select the shape",
+   "target": 4.67,
+   "actual": 5.34
+  },
+  {
+   "phrase": "then click the button",
+   "target": 8.09,
+   "actual": 8.1
+  },
+  {
+   "phrase": "choose what to make",
+   "target": 11,
+   "actual": 11.37
+  },
+  {
+   "phrase": "stays exactly where",
+   "target": 12.89,
+   "actual": 13.96
+  },
+  {
+   "phrase": "already turned the way they print",
+   "target": 16.45,
+   "actual": 16.45
+  },
+  {
+   "phrase": "version one point two",
+   "target": 21.99,
+   "actual": 21.99
+  },
+  {
+   "phrase": "By the end",
+   "target": 28.51,
+   "actual": 28.52
+  }
+ ]
+}

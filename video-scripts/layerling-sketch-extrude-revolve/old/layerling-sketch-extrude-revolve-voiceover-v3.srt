@@ -1,0 +1,716 @@
+1
+00:00:00,000 --> 00:00:03,034
+Boxes, cylinders and spheres will only get you so far.
+
+2
+00:00:03,214 --> 00:00:05,549
+Sooner or later you want a part with your own outline.
+
+3
+00:00:05,729 --> 00:00:08,395
+A phone stand that leans back at just the right angle.
+
+4
+00:00:08,575 --> 00:00:10,394
+A vase with a curve you picked.
+
+5
+00:00:10,574 --> 00:00:16,525
+In Layerling, you draw that outline flat, and then you either pull it up into a solid, or spin it round like a pot on a wheel.
+
+6
+00:00:16,705 --> 00:00:18,971
+Neither takes long once you know where things are.
+
+7
+00:00:19,151 --> 00:00:21,628
+In this video, we'll make two parts from scratch.
+
+8
+00:00:21,808 --> 00:00:27,735
+First, a phone stand, drawn by typing lengths and angles, with rounded corners and holes cut through its side.
+
+9
+00:00:27,915 --> 00:00:31,402
+Then a vase, drawn as half a side view and turned into a round body.
+
+10
+00:00:31,582 --> 00:00:40,144
+Along the way, I'll show you how to change a sketch after it's already a solid, why some outlines won't build, and the one setting that gets rid of flat facets on round parts.
+
+11
+00:00:40,324 --> 00:00:45,069
+And stick around for the end, because one sketch can become either kind of body with one quick switch.
+
+12
+00:00:45,249 --> 00:00:48,902
+At the top of the editor, there's a switch between 3D editor and Sketch.
+
+13
+00:00:49,082 --> 00:00:50,902
+Click Sketch.
+
+14
+00:00:51,082 --> 00:00:55,237
+In the ribbon, three buttons sit side by side, and they decide what your outline will become.
+
+15
+00:00:55,417 --> 00:00:59,842
+Extrude sketch pulls the outline straight up, like squeezing icing through a shaped nozzle.
+
+16
+00:01:00,022 --> 00:01:02,603
+Revolve sketch spins it around an axis, like a lathe.
+
+17
+00:01:02,783 --> 00:01:06,800
+Sweep sketch pulls it along a path, for things like a cable channel that turns a corner.
+
+18
+00:01:06,980 --> 00:01:08,800
+We'll stick to the first two today.
+
+19
+00:01:08,980 --> 00:01:11,786
+Pick Extrude sketch, and you get a flat sheet with a grid.
+
+20
+00:01:11,966 --> 00:01:13,786
+That's your drawing surface.
+
+21
+00:01:13,966 --> 00:01:20,439
+It sits on the workplane, so if you want to draw on top of another part, put the workplane on that face first, then start the sketch.
+
+22
+00:01:20,619 --> 00:01:22,439
+Here's the phone stand.
+
+23
+00:01:22,619 --> 00:01:25,471
+I'm drawing it from the side, the way you'd see it on a desk.
+
+24
+00:01:25,651 --> 00:01:27,471
+Pick the Line tool.
+
+25
+00:01:27,651 --> 00:01:30,477
+You can just click points, and every click snaps to the grid.
+
+26
+00:01:30,657 --> 00:01:35,630
+Hold Shift, and the line snaps in fifteen degree steps, so flat and upright lines are easy.
+
+27
+00:01:35,810 --> 00:01:37,838
+For exact sizes, though, type them.
+
+28
+00:01:38,018 --> 00:01:40,219
+Click the first point, then type a number.
+
+29
+00:01:40,399 --> 00:01:43,656
+Two little fields pop up next to the line, length and angle.
+
+30
+00:01:43,836 --> 00:01:47,358
+Type the length, press Tab, type the angle, then Enter.
+
+31
+00:01:47,538 --> 00:01:50,423
+Angles count from the right and go round anticlockwise.
+
+32
+00:01:50,603 --> 00:01:55,350
+Zero is right, ninety is straight up, one eighty is left, and two seventy is down.
+
+33
+00:01:55,530 --> 00:02:01,228
+So I type ninety, Tab, zero, Enter, for a base ninety millimeters long.
+
+34
+00:02:01,408 --> 00:02:04,777
+Then six, Tab, ninety, for the back of the base.
+
+35
+00:02:04,957 --> 00:02:08,886
+Then thirty, Tab, one eighty, to come back along the top.
+
+36
+00:02:09,066 --> 00:02:10,886
+Now the back rest.
+
+37
+00:02:11,066 --> 00:02:16,820
+It's seventy millimeters long at sixty-five degrees, so it leans back a little, and its top still sits over the base.
+
+38
+00:02:17,000 --> 00:02:22,521
+Fifteen at one eighty makes its flat top, and seventy at two forty-five brings the front face back down.
+
+39
+00:02:22,701 --> 00:02:26,998
+Two forty-five is just sixty-five plus one eighty, the same line going the other way.
+
+40
+00:02:27,178 --> 00:02:32,882
+Then a fifteen millimeter slot for the phone, a small lip so it can't slide off, and the rest of the base to the front.
+
+41
+00:02:33,062 --> 00:02:34,882
+All the numbers are on screen.
+
+42
+00:02:35,062 --> 00:02:39,549
+You can even type sums, like forty plus twelve point five, and Layerling works it out.
+
+43
+00:02:39,729 --> 00:02:44,811
+Leave the angle empty, and the line just follows your mouse, so you only give the length and point the way.
+
+44
+00:02:44,991 --> 00:02:47,703
+Press Escape to close the fields without ending the line.
+
+45
+00:02:47,883 --> 00:02:51,494
+If you need a curve in the middle of all those straight lines, there's the Arc tool.
+
+46
+00:02:51,674 --> 00:02:54,693
+Click the two ends, then a third point the arc should pass through.
+
+47
+00:02:54,873 --> 00:02:57,314
+An end clicked on an existing point joins it.
+
+48
+00:02:57,494 --> 00:02:59,663
+To finish, click the first point again.
+
+49
+00:02:59,843 --> 00:03:03,692
+That closes the outline, and a closed outline is what fills in as a solid.
+
+50
+00:03:03,872 --> 00:03:06,954
+Later on, I'll show you the one way to build from an open line.
+
+51
+00:03:07,134 --> 00:03:13,120
+If you want to stop a chain of lines without closing it, right-click without moving the mouse, or double-click the last point.
+
+52
+00:03:13,300 --> 00:03:16,322
+Now pick the Select tool, the arrow, and click any corner.
+
+53
+00:03:16,502 --> 00:03:20,294
+Layerling shows the lengths of the lines that meet there, and the angle between them.
+
+54
+00:03:20,474 --> 00:03:22,444
+Click a number, and you can type a new one.
+
+55
+00:03:22,624 --> 00:03:26,108
+So if the back rest should lean a bit more, click the angle and change it.
+
+56
+00:03:26,288 --> 00:03:28,108
+You don't have to redraw anything.
+
+57
+00:03:28,288 --> 00:03:32,216
+Sharp inside corners are where printed parts like to crack, so let's round a few.
+
+58
+00:03:32,396 --> 00:03:34,464
+Click a corner, and choose Fillet corner.
+
+59
+00:03:34,644 --> 00:03:36,799
+Type the radius, and confirm with the tick.
+
+60
+00:03:36,979 --> 00:03:38,799
+Want to do several at once?
+
+61
+00:03:38,979 --> 00:03:43,914
+Hold Shift and click each corner, or drag a box around them, then choose Fillet corner from the bar.
+
+62
+00:03:44,094 --> 00:03:45,914
+They all get the same radius.
+
+63
+00:03:46,094 --> 00:03:49,256
+If you'd rather have a flat bevel, Chamfer corner works the same way.
+
+64
+00:03:49,436 --> 00:03:51,900
+This works on corners where two straight lines meet.
+
+65
+00:03:52,080 --> 00:03:53,900
+It won't round a point on a curve.
+
+66
+00:03:54,080 --> 00:03:57,114
+To smooth a join there, drag the curve's handles instead.
+
+67
+00:03:57,294 --> 00:03:59,407
+Now let's take some filament out of the stand.
+
+68
+00:03:59,587 --> 00:04:03,762
+A hole in a sketch is just a second outline drawn completely inside the first.
+
+69
+00:04:03,942 --> 00:04:07,834
+Open Add sketch shape, pick a circle, and drag it into the back rest.
+
+70
+00:04:08,014 --> 00:04:11,148
+Then pull its handles to size it, or type the width and height.
+
+71
+00:04:11,328 --> 00:04:15,707
+Because we're drawing the side of the stand, that hole will run straight through it, from one side to the other.
+
+72
+00:04:15,887 --> 00:04:20,363
+To put it in an exact spot, use the X and Y fields in the bar above the sketch.
+
+73
+00:04:20,543 --> 00:04:24,283
+They say where the middle of the selection is, in millimeters from the sketch's origin.
+
+74
+00:04:24,463 --> 00:04:26,283
+One thing catches people out.
+
+75
+00:04:26,463 --> 00:04:29,358
+If two outlines only overlap, you don't get a hole.
+
+76
+00:04:29,538 --> 00:04:32,068
+You get two shapes that merge into one solid.
+
+77
+00:04:32,248 --> 00:04:36,330
+The hole only appears when the inner outline sits completely inside the outer one.
+
+78
+00:04:36,510 --> 00:04:40,720
+Click Finish sketch, and the outline becomes a solid, lying flat on the workplane.
+
+79
+00:04:40,900 --> 00:04:46,594
+The height of that solid is how wide the stand will be, so set the height in its settings, the same as any other shape.
+
+80
+00:04:46,774 --> 00:04:48,594
+I'll make it seventy millimeters.
+
+81
+00:04:48,774 --> 00:04:50,594
+And there's a bonus.
+
+82
+00:04:50,774 --> 00:04:54,207
+The stand is lying on its side, exactly how you'd want to print it.
+
+83
+00:04:54,387 --> 00:05:00,005
+Every layer is a full side view of the stand, so the joint between the back rest and the base can't split along a layer line.
+
+84
+00:05:00,185 --> 00:05:03,208
+And those holes run straight up, so they need no supports.
+
+85
+00:05:03,388 --> 00:05:06,058
+If Layerling won't build it, the message tells you why.
+
+86
+00:05:06,238 --> 00:05:10,042
+Open ends get a red ring, so you can see exactly where the outline has a gap.
+
+87
+00:05:10,222 --> 00:05:12,042
+There's no save button, by the way.
+
+88
+00:05:12,222 --> 00:05:15,663
+Layerling saves your design in the browser after every change.
+
+89
+00:05:15,843 --> 00:05:21,227
+When you're ready to print, click Export, pick STL or 3MF, and open the file in your slicer.
+
+90
+00:05:21,407 --> 00:05:24,442
+Now, what if the stand needs to change after it's a solid?
+
+91
+00:05:24,622 --> 00:05:27,651
+Select it, and click Edit sketch, or just double-click it.
+
+92
+00:05:27,831 --> 00:05:30,047
+You're back in the sketch, at its current size.
+
+93
+00:05:30,227 --> 00:05:33,073
+Drag a point, type a new length, and finish again.
+
+94
+00:05:33,253 --> 00:05:35,531
+The solid is rebuilt from the new outline.
+
+95
+00:05:35,711 --> 00:05:40,903
+Rounded edges you added in 3D come back too, as long as the shape still has the same number of edges.
+
+96
+00:05:41,083 --> 00:05:45,100
+Add or remove a corner, and Layerling tells you how many it had to leave out.
+
+97
+00:05:45,280 --> 00:05:47,754
+Undo brings everything back if you change your mind.
+
+98
+00:05:47,934 --> 00:05:51,905
+And if you drew a few separate outlines in one sketch, they all end up as one body.
+
+99
+00:05:52,085 --> 00:06:01,928
+Select it and click Separate Parts, before you round any edges in 3D, and each outer outline becomes its own body, with its own sketch, so you can raise or move them one at a time.
+
+100
+00:06:02,108 --> 00:06:03,945
+Extrude has a couple more tricks.
+
+101
+00:06:04,125 --> 00:06:08,662
+Open Add sketch shape, set the number of points at the bottom of the menu, and add a star.
+
+102
+00:06:08,842 --> 00:06:10,662
+Finish it, and make it tall.
+
+103
+00:06:10,842 --> 00:06:16,096
+In its settings, Taper makes the top smaller than the bottom, and Twist and Lean turns the shape as it goes up.
+
+104
+00:06:16,276 --> 00:06:19,028
+Together you get a twisted star from one flat star.
+
+105
+00:06:19,208 --> 00:06:22,500
+Print it in your slicer's vase mode, and it comes out as a vase.
+
+106
+00:06:22,680 --> 00:06:29,171
+And because the sketch is still there, you can open it later and drag the star's points to reshape it, and the taper and twist stay on.
+
+107
+00:06:29,351 --> 00:06:31,171
+So that's extrude.
+
+108
+00:06:31,351 --> 00:06:33,831
+Now the part I use most for anything round.
+
+109
+00:06:34,011 --> 00:06:36,530
+Vases, cups, knobs, plant pots.
+
+110
+00:06:36,710 --> 00:06:41,475
+And after that, the setting that makes those curved walls come out smooth instead of faceted.
+
+111
+00:06:41,655 --> 00:06:44,856
+Go back to Sketch, and this time choose Revolve sketch.
+
+112
+00:06:45,036 --> 00:06:49,612
+Now there's an axis down the middle of the sheet, and you draw half of the side view, to the left of it.
+
+113
+00:06:49,792 --> 00:06:53,489
+Think of cutting a vase in half from top to bottom and tracing one side.
+
+114
+00:06:53,669 --> 00:06:56,158
+Next to the sketch, there's a live 3D preview.
+
+115
+00:06:56,338 --> 00:06:58,547
+As you draw, it shows the body you'll get.
+
+116
+00:06:58,727 --> 00:07:00,670
+You can turn it and zoom it with the mouse.
+
+117
+00:07:00,850 --> 00:07:02,670
+I'll start with the Line tool.
+
+118
+00:07:02,850 --> 00:07:07,057
+Click on the axis where it meets the ground, and draw out along the ground for the bottom of the vase.
+
+119
+00:07:07,237 --> 00:07:10,461
+Now switch to Smooth Curve, and the line carries on from that point.
+
+120
+00:07:10,641 --> 00:07:14,936
+Click your way up the side: in for the waist, out for the belly, and back in for the neck.
+
+121
+00:07:15,116 --> 00:07:21,045
+Then switch back to Line, draw straight across to the axis for the top, and down the axis to the first point to close it.
+
+122
+00:07:21,225 --> 00:07:24,258
+Flat bottom, flat top, and a smooth side in between.
+
+123
+00:07:24,438 --> 00:07:28,883
+The horizontal line through the middle of the sheet is the ground, so draw your vase sitting on it.
+
+124
+00:07:29,063 --> 00:07:32,230
+The further a point is from the axis, the wider the vase is there.
+
+125
+00:07:32,410 --> 00:07:33,156
+Want it bigger?
+
+126
+00:07:33,336 --> 00:07:35,156
+Just move the profile further out.
+
+127
+00:07:35,336 --> 00:07:41,216
+Any other parts in your design show up from the front, next to the axis, so you can draw a lid that matches a pot you already made.
+
+128
+00:07:41,396 --> 00:07:43,216
+Keep the slopes gentle.
+
+129
+00:07:43,396 --> 00:07:49,552
+Where the side swings out, like under the belly, steeper than about forty-five degrees from upright, it may need supports.
+
+130
+00:07:49,732 --> 00:07:51,552
+Print check will show you.
+
+131
+00:07:51,732 --> 00:07:54,122
+Click Finish revolve, and there's your vase.
+
+132
+00:07:54,302 --> 00:07:57,043
+Right now that vase is solid all the way through.
+
+133
+00:07:57,223 --> 00:07:59,397
+There are two easy ways to make it hollow.
+
+134
+00:07:59,577 --> 00:08:02,819
+The first is the Hollow tool, the same one you'd use on a box.
+
+135
+00:08:02,999 --> 00:08:06,853
+A revolved body is an exact solid, so it hollows like any other shape.
+
+136
+00:08:07,033 --> 00:08:07,815
+One catch.
+
+137
+00:08:07,995 --> 00:08:11,505
+If you edit the sketch later, the hollow is dropped, and you have to hollow it again.
+
+138
+00:08:11,685 --> 00:08:13,505
+The second way doesn't have that problem.
+
+139
+00:08:13,685 --> 00:08:15,505
+The second is done in the sketch.
+
+140
+00:08:15,685 --> 00:08:19,573
+Draw the wall as one open line, to the left of the axis, without closing it.
+
+141
+00:08:19,753 --> 00:08:25,535
+Start on the axis with the Line tool and run along the ground for the floor, then switch to Smooth Curve for the side.
+
+142
+00:08:25,715 --> 00:08:27,535
+Then click Stroke.
+
+143
+00:08:27,715 --> 00:08:32,333
+Build as a stroke is already ticked, so just set a width, say two millimeters.
+
+144
+00:08:32,513 --> 00:08:38,900
+Layerling builds the line itself at that thickness, so you get the wall and the floor in one go, and the revolve spins that thin band.
+
+145
+00:08:39,080 --> 00:08:42,193
+Because the wall is part of the sketch, it stays when you edit.
+
+146
+00:08:42,373 --> 00:08:46,908
+And if it's going to hold real flowers, fill a printed one with water and check for leaks first.
+
+147
+00:08:47,088 --> 00:08:49,002
+Now the setting I promised at the start.
+
+148
+00:08:49,182 --> 00:08:56,066
+A revolved body is cut into lots of small flat pieces for the screen, and for the STL or 3MF file you export and print.
+
+149
+00:08:56,246 --> 00:08:59,729
+On a big pot, you can sometimes see those flat facets on the finished print.
+
+150
+00:08:59,909 --> 00:09:04,353
+Select the body, find Smoothness in its settings, and set it to Fine, or Extra fine.
+
+151
+00:09:04,533 --> 00:09:06,947
+The round faces get cut into smaller pieces.
+
+152
+00:09:07,127 --> 00:09:11,926
+The catch is that the model gets a lot more of those little pieces, so the design gets a bit slower.
+
+153
+00:09:12,106 --> 00:09:14,165
+I only turn it up on big round parts.
+
+154
+00:09:14,345 --> 00:09:17,720
+And if you want something fun, give a revolved body a Pitch above zero.
+
+155
+00:09:17,900 --> 00:09:22,236
+Instead of closed rings, the outline winds up as a spiral, like filament on a spool.
+
+156
+00:09:22,416 --> 00:09:25,348
+That coil is a mesh, though, so Hollow won't work on it.
+
+157
+00:09:25,528 --> 00:09:27,348
+Now the switch I mentioned at the start.
+
+158
+00:09:27,528 --> 00:09:33,095
+At the top of every sketch is a badge that says what it becomes, Extrude sketch or Revolve sketch.
+
+159
+00:09:33,275 --> 00:09:36,793
+Click it and pick Revolve sketch, or Extrude sketch to go back.
+
+160
+00:09:36,973 --> 00:09:38,944
+It works on a body you made earlier too.
+
+161
+00:09:39,124 --> 00:09:41,103
+Just open it with Edit sketch first.
+
+162
+00:09:41,283 --> 00:09:44,674
+A flat outline becomes a round part, and the other way round.
+
+163
+00:09:44,854 --> 00:09:48,846
+So a logo you imported as an SVG can become a knob or a vase.
+
+164
+00:09:49,026 --> 00:09:50,846
+A few things that save time.
+
+165
+00:09:51,026 --> 00:09:53,182
+Use as few points as the shape needs.
+
+166
+00:09:53,362 --> 00:09:58,302
+Every extra point is one more place a curve can pick up a bump, so use just enough to get the shape.
+
+167
+00:09:58,482 --> 00:10:02,592
+Dashed construction lines help you line things up, and they never become part of the solid.
+
+168
+00:10:02,772 --> 00:10:06,936
+Draw half of a symmetrical part, select it, and use Mirror to make the other half.
+
+169
+00:10:07,116 --> 00:10:13,379
+Points that sit right on the mirror line are shared, so a half outline whose ends touch the line comes back as one closed outline.
+
+170
+00:10:13,559 --> 00:10:17,047
+And if you've got a drawing or a photo, you can put it under the sketch and trace it.
+
+171
+00:10:17,227 --> 00:10:19,047
+So that's sketching in Layerling.
+
+172
+00:10:19,227 --> 00:10:22,982
+Draw a closed outline, by clicking or by typing lengths and angles.
+
+173
+00:10:23,162 --> 00:10:24,982
+Round the corners you'll be printing.
+
+174
+00:10:25,162 --> 00:10:26,982
+Put holes completely inside.
+
+175
+00:10:27,162 --> 00:10:33,362
+Then Extrude for parts with a flat outline, like the stand, and Revolve for anything round, like the vase.
+
+176
+00:10:33,542 --> 00:10:36,050
+And you can open the sketch and change it whenever you like.
+
+177
+00:10:36,230 --> 00:10:38,050
+What would you draw first?
+
+178
+00:10:38,230 --> 00:10:40,050
+Tell me in the comments.
+
+179
+00:10:40,230 --> 00:10:46,805
+If this helped, give it a like, share it with someone who's stuck on boxes and cylinders, and subscribe for more Layerling and slicer how-tos.
+

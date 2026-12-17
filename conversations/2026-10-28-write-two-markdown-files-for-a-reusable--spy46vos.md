@@ -4,7 +4,7 @@ agent: codex
 title: Write two Markdown files for a reusable Claude Code skill (this is a d
 project: Grinch Pole Ornament
 status: archived
-updated: 2026-11-07T21:18:09.896Z
+updated: 2026-12-13T19:27:48.251Z
 ---
 
 # Write two Markdown files for a reusable Claude Code skill (this is a d

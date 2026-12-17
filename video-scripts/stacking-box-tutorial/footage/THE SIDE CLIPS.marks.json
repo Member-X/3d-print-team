@@ -1,0 +1,70 @@
+{
+ "slot": 70.54999999999995,
+ "marks": [
+  {
+   "phrase": "bottom one stays behind",
+   "target": 6.31,
+   "actual": 6.32
+  },
+  {
+   "phrase": "shape called Latch",
+   "target": 12.61,
+   "actual": 12.61
+  },
+  {
+   "phrase": "Pins and clip",
+   "target": 15.1,
+   "actual": 20.9
+  },
+  {
+   "phrase": "seam between the two boxes",
+   "target": 21.09,
+   "actual": 32.65
+  },
+  {
+   "phrase": "Pin spacing, twenty-four",
+   "target": 27.96,
+   "actual": 35.06
+  },
+  {
+   "phrase": "small trick I promised",
+   "target": 33.84,
+   "actual": 38.05
+  },
+  {
+   "phrase": "would hang in the air",
+   "target": 42.75,
+   "actual": 42.76
+  },
+  {
+   "phrase": "Separate Parts splits",
+   "target": 46.68,
+   "actual": 46.68
+  },
+  {
+   "phrase": "I delete the top pin",
+   "target": 50.83,
+   "actual": 50.83
+  },
+  {
+   "phrase": "copy the bottom one",
+   "target": 52.01,
+   "actual": 53.03
+  },
+  {
+   "phrase": "Then I group the lower pin",
+   "target": 56.42,
+   "actual": 56.42
+  },
+  {
+   "phrase": "same on the left side",
+   "target": 61.24,
+   "actual": 64.32
+  },
+  {
+   "phrase": "slope into the wall",
+   "target": 65.33,
+   "actual": 69.04
+  }
+ ]
+}

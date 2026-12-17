@@ -1,0 +1,30 @@
+{
+ "slot": 28.08000000000004,
+ "marks": [
+  {
+   "phrase": "third box",
+   "target": 5.85,
+   "actual": 5.86
+  },
+  {
+   "phrase": "deeper for tools",
+   "target": 7.57,
+   "actual": 7.57
+  },
+  {
+   "phrase": "loose insert",
+   "target": 12.59,
+   "actual": 12.6
+  },
+  {
+   "phrase": "bottom box a lid",
+   "target": 17.1,
+   "actual": 17.1
+  },
+  {
+   "phrase": "sliders and draw latches",
+   "target": 23.39,
+   "actual": 23.39
+  }
+ ]
+}

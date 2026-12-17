@@ -1,0 +1,90 @@
+{
+ "slot": 88.60000000000002,
+ "marks": [
+  {
+   "phrase": "next to Gridfinity",
+   "target": 2.35,
+   "actual": 2.37
+  },
+  {
+   "phrase": "tool insert makes",
+   "target": 9.81,
+   "actual": 9.82
+  },
+  {
+   "phrase": "You make it from a photo",
+   "target": 15.91,
+   "actual": 15.91
+  },
+  {
+   "phrase": "Here's mine",
+   "target": 34.21,
+   "actual": 34.23
+  },
+  {
+   "phrase": "Choose the photo",
+   "target": 41.82,
+   "actual": 41.83
+  },
+  {
+   "phrase": "sheet size",
+   "target": 43.93,
+   "actual": 45.24
+  },
+  {
+   "phrase": "finds the sheet",
+   "target": 46.95,
+   "actual": 48.78
+  },
+  {
+   "phrase": "traces each tool",
+   "target": 50.02,
+   "actual": 50.03
+  },
+  {
+   "phrase": "If a corner is off",
+   "target": 51.09,
+   "actual": 51.09
+  },
+  {
+   "phrase": "Sensitivity",
+   "target": 57.46,
+   "actual": 57.46
+  },
+  {
+   "phrase": "Check the outlines",
+   "target": 58.33,
+   "actual": 59.84
+  },
+  {
+   "phrase": "pliers sat too close",
+   "target": 61.3,
+   "actual": 62.13
+  },
+  {
+   "phrase": "Taking that pocket out",
+   "target": 65.95,
+   "actual": 65.95
+  },
+  {
+   "phrase": "So either retake",
+   "target": 68.62,
+   "actual": 68.64
+  },
+  {
+   "phrase": "I removed the deburring tool",
+   "target": 73.16,
+   "actual": 73.17
+  },
+  {
+   "phrase": "SVG drawing",
+   "target": 78.73,
+   "actual": 84.2
+  },
+  {
+   "phrase": "Every closed outline",
+   "target": 80.64,
+   "actual": 86.91
+  }
+ ]
+}

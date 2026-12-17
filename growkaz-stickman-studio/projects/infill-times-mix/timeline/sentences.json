@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.838,
+  "text": "I sliced the same block in Bambu Studio with twelve different infill patterns."
+ },
+ {
+  "i": 1,
+  "start": 4.018,
+  "end": 7.4,
+  "text": "Same printer profile, same settings, twenty percent infill."
+ },
+ {
+  "i": 2,
+  "start": 7.58,
+  "end": 9.058,
+  "text": "Here's what the estimates showed."
+ },
+ {
+  "i": 3,
+  "start": 9.238,
+  "end": 11.166,
+  "text": "Most came out at about twenty minutes."
+ },
+ {
+  "i": 4,
+  "start": 11.346,
+  "end": 15.449,
+  "text": "Grid, rectilinear, triangles, cubic, even concentric."
+ },
+ {
+  "i": 5,
+  "start": 15.629,
+  "end": 19.832,
+  "text": "Adaptive cubic was a touch quicker, and it used less filament than plain cubic."
+ },
+ {
+  "i": 6,
+  "start": 20.012,
+  "end": 20.901,
+  "text": "Three were slower."
+ },
+ {
+  "i": 7,
+  "start": 21.081,
+  "end": 26.228,
+  "text": "Cross hatch took about twenty-four minutes, gyroid about twenty-eight, and honeycomb about thirty."
+ },
+ {
+  "i": 8,
+  "start": 26.408,
+  "end": 28.903,
+  "text": "Those curves and turns can hold the nozzle back."
+ },
+ {
+  "i": 9,
+  "start": 29.083,
+  "end": 30.562,
+  "text": "Lightning was the surprise."
+ },
+ {
+  "i": 10,
+  "start": 30.742,
+  "end": 36.501,
+  "text": "It used about half the filament of grid, seven grams instead of thirteen, but the estimate was about the same time."
+ },
+ {
+  "i": 11,
+  "start": 36.681,
+  "end": 42.311,
+  "text": "On a block this small, every layer gets a minimum time to cool, and the walls and solid layers take time too."
+ },
+ {
+  "i": 12,
+  "start": 42.491,
+  "end": 46.664,
+  "text": "Lightning is mainly there to hold up the top surfaces, not to reinforce the part."
+ },
+ {
+  "i": 13,
+  "start": 46.844,
+  "end": 48.597,
+  "text": "And this is one small block."
+ },
+ {
+  "i": 14,
+  "start": 48.777,
+  "end": 52.347,
+  "text": "A bulkier part spends more time on infill, so the gaps can grow."
+ },
+ {
+  "i": 15,
+  "start": 52.527,
+  "end": 54.101,
+  "text": "Check your own slicer's estimate."
+ },
+ {
+  "i": 16,
+  "start": 54.281,
+  "end": 56.836,
+  "text": "The full video covers how to choose a pattern for the job."
+ },
+ {
+  "i": 17,
+  "start": 57.016,
+  "end": 59.221,
+  "text": "Like, share and subscribe for more."
+ }
+]

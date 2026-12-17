@@ -1,0 +1,215 @@
+{
+ "title": "0.12 vs 0.28 Layers Where You Can See It",
+ "duration": 53.286,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 6.757,
+   "line": "Thin layers mostly show on slopes and curves. Here's one dome, sliced at point two eight and at point one two millimeters.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 6.757,
+   "end": 13.181,
+   "line": "On a vertical wall, each layer lines up with the one below, so there's no staircase, though you can still see fine layer lines.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 13.181,
+   "end": 17.772,
+   "line": "A flat top doesn't step either. If it looks rough, check the top shell and the flow.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 17.772,
+   "end": 26.871,
+   "line": "Slopes and curves are where it shows. Every time the shape steps in, it leaves a ledge. At forty five degrees from the bed, each ledge sticks out about one layer height.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 26.871,
+   "end": 31.799,
+   "line": "Near the top of a dome, those ledges get wide, and thinner layers make every one of them smaller.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 31.799,
+   "end": 37.716,
+   "line": "It costs time. Against point two, point one two adds about sixty percent to this dome's estimated time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 37.716,
+   "end": 42.292,
+   "line": "So save thin layers for figures, busts and curved parts people look at up close.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 42.292,
+   "end": 48.867,
+   "line": "Very thick layers can bond worse, so for parts that hold weight, stay at point two or a little under, and test it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 48.867,
+   "end": 51.215,
+   "line": "The full layer height comparison is on the channel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b010",
+   "start": 51.215,
+   "end": 53.286,
+   "line": "Like, share and subscribe.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 53.286,
+   "mood": "playful",
+   "intensity": 0.36
+  }
+ ],
+ "sfx": []
+}

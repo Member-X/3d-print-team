@@ -4,7 +4,7 @@ agent: 3d-director
 title: I want to have a workflow so I can provide the Initial image, potentia
 project: Grinch Pole Ornament
 status: archived
-updated: 2026-11-07T21:18:09.893Z
+updated: 2026-12-13T19:27:48.248Z
 ---
 
 # I want to have a workflow so I can provide the Initial image, potentia

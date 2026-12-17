@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 6.419,
+  "text": "I picked one different option in Bambu Studio, and this plain block's estimated print time jumped by about six minutes."
+ },
+ {
+  "i": 1,
+  "start": 6.599,
+  "end": 8.163,
+  "text": "The layer height didn't change."
+ },
+ {
+  "i": 2,
+  "start": 8.343,
+  "end": 10.187,
+  "text": "The option was the filament profile."
+ },
+ {
+  "i": 3,
+  "start": 10.367,
+  "end": 15.967,
+  "text": "I switched from Bambu's PLA Basic profile to Generic PLA, with point two millimeter layers on both."
+ },
+ {
+  "i": 4,
+  "start": 16.147,
+  "end": 19.472,
+  "text": "Each profile has a flow limit, called max volumetric speed."
+ },
+ {
+  "i": 5,
+  "start": 19.652,
+  "end": 22.719,
+  "text": "That's how much filament the hot end may melt each second."
+ },
+ {
+  "i": 6,
+  "start": 22.899,
+  "end": 26.361,
+  "text": "PLA Basic allows twenty one cubic millimeters a second."
+ },
+ {
+  "i": 7,
+  "start": 26.541,
+  "end": 32.102,
+  "text": "The generic profile allows twelve, and it slows small layers down more, so each one gets longer to cool."
+ },
+ {
+  "i": 8,
+  "start": 32.282,
+  "end": 33.624,
+  "text": "So everything prints slower."
+ },
+ {
+  "i": 9,
+  "start": 33.804,
+  "end": 36.592,
+  "text": "Then I tried point two eight layers on the generic profile."
+ },
+ {
+  "i": 10,
+  "start": 36.772,
+  "end": 39.08,
+  "text": "That only won back a little over two minutes."
+ },
+ {
+  "i": 11,
+  "start": 39.26,
+  "end": 42.381,
+  "text": "With PLA Basic, the same change saved less than a minute."
+ },
+ {
+  "i": 12,
+  "start": 42.561,
+  "end": 46.509,
+  "text": "On this block, the filament profile changed the time more than the layer height did."
+ },
+ {
+  "i": 13,
+  "start": 46.689,
+  "end": 50.76,
+  "text": "If there's a profile for your exact filament, use it, and check the time in the preview."
+ },
+ {
+  "i": 14,
+  "start": 50.94,
+  "end": 53.131,
+  "text": "The full layer height test is on the channel."
+ },
+ {
+  "i": 15,
+  "start": 53.311,
+  "end": 54.851,
+  "text": "Like, share and subscribe."
+ }
+]

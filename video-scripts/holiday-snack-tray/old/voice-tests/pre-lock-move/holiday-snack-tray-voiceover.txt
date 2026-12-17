@@ -1,0 +1,121 @@
+So this Christmas tree tray? It started as a free picture I found online.
+And the gingerbread man started as an AI picture.
+Each one took me about five minutes in Layerling, which is free and runs right in your browser.
+The two pictures need two different ways of tracing, so I'll show you both.
+And by the end, you'll have a tray file ready to print.
+Okay, let's do the tree first.
+First thing, not every picture makes a good tray.
+You want one solid shape on a plain background.
+Chunky is good. Thin bits, like branches or a skinny tail, turn into walls that are too narrow to hold anything.
+I found this tree on Openclipart, where the pictures are free to use.
+I just searched for Christmas tree silhouette, and picked one without swirls or gaps.
+A PNG or a JPG, either one works.
+Alright, over in Layerling, click the Sketch tab.
+Pick Extrude sketch.
+Now hit Add Image, and grab your picture.
+There it is, right in the middle of the sketch.
+Once it's where you want it, press Control L to lock it, so you don't bump it by accident.
+The picture's width sets how big the tray ends up, so let's type that in.
+I'm going with a hundred and eighty millimeters. That's about seven inches.
+Keep in mind that's the whole picture, white space and all, so check the tray's real size once it's traced.
+On a 256 millimeter print bed, that fits with room to spare.
+On a smaller printer, check the other direction too.
+This tree comes out a little taller than it is wide, about a hundred and ninety-one millimeters.
+So on a 180 millimeter bed, I'd set the width to a hundred and sixty instead.
+And if you know a real size somewhere in your picture, there's Calibrate. Click two points, type the distance, and it scales the picture to match.
+Over on the right, you've got the picture's settings. Click Trace.
+It's black on white, so we want Dark shape.
+See that red line? That's the outline Layerling found.
+Points is how closely it follows the picture. Fewer points, smoother curves.
+Ninety looks about right for this tree.
+If your picture's sitting a bit crooked, Rotation under Align straightens it before you trace.
+Threshold is where dark turns into light. With a clean black picture like this, you can just leave it.
+And Leave out specks gets rid of tiny dots, so a bit of dust in the picture doesn't turn into a wall.
+Now hit Apply.
+And there you go, it's a regular sketch now, so you can still move any point you don't like.
+Click Finish sketch.
+And now the tree's a solid.
+Let's set the height to twenty-five millimeters, that's about an inch.
+Deep enough for nuts and candy, and it doesn't take forever to print.
+Next, open Hollow.
+Set the wall to two point four millimeters, and leave the top open.
+Then click Hollow.
+One tip here. If you want rounded corners on the inside, round the outside edges first, then hollow it, and the inside follows.
+The walls grow inward, so the outside stays the size you set.
+And the floor gets the same two point four millimeters.
+That gives the rim some stiffness, without wasting filament on a thick wall.
+Now, a snack tray's a lot more useful with sections.
+So open the Hollow tool again.
+Turn on Dividers.
+Set Dividers along to two, and Dividers across to zero.
+Then click Hollow.
+And you've got three sections, top, middle and bottom.
+Each divider runs straight across, and stops at the tree's walls.
+Pretzels in one, chocolate in the next, nuts down at the bottom.
+The dividers start out one point two millimeters thick. That's plenty for snacks.
+If you'd rather put them where you want, switch Dividers to By hand, and drag each wall around yourself.
+There's also Finger scoop. It curves the floor up into one side of a section, so the last few nuts slide out easier.
+And later on, the Change compartments button on the tray lets you change all this without starting over.
+Okay, now the gingerbread man.
+This time there's no picture to download, so I asked an AI image tool to make one.
+And how you ask really matters.
+I asked for a flat cartoon, seen straight from the front, with short, thick arms and legs.
+On a plain white background, with no shadow.
+That way you get one chunky shape, with nothing touching the edges.
+If the first one comes back with thin fingers or a shadow, just ask again.
+Start a new sketch, and add the picture the same way.
+I'm making this one a hundred and seventy millimeters wide.
+Click Trace.
+Notice Layerling chose Object on its own.
+Object treats the color at the picture's edge as the background.
+And everything that stands out from it becomes one outline, icing, buttons and all.
+Twenty-seven points is plenty for these round shapes.
+If part of the cookie gets missed, lower the Threshold a little.
+And if you've got a photo with a busy background, the Magnetic lasso lets you click around the shape yourself.
+Then hit Apply.
+Finish the sketch.
+Height's twenty-five again.
+Then Hollow, two point four millimeter walls, top open.
+I left this one as one big bowl, for cookies.
+It comes out about a hundred and forty-three by a hundred and sixty-four millimeters.
+That's a bit smaller than the tree, because the picture had white space around the cookie.
+Before you print, run the print check.
+It looks for walls too thin to print, parts floating in the air, and steep overhangs.
+Both trays came back with no warnings.
+Then export it as an STL or a 3MF.
+The export window even shows roughly how much filament it'll weigh, before you open your slicer.
+Print it floor down.
+The walls go straight up, so you don't need any supports.
+On my P2S, with the standard 0.2 millimeter profile and PLA, Bambu Studio says the tree takes about two hours and forty-three minutes.
+And about ninety-two grams of filament.
+The gingerbread man's quicker, about an hour fifty, and sixty-nine grams.
+If it's just for wrapped candy, go with any color you like. Green for the tree, brown for the cookie.
+And none of this is Christmas only.
+A heart works for Valentine's Day.
+A pumpkin or a bat for Halloween, and an egg for Easter.
+Same rules every time.
+Keep the shape chunky, and put it on a plain background.
+A black silhouette traces as a Dark shape.
+A colorful drawing traces as an Object.
+And if a pointy tip is too thin to hold a wall, widen it before you finish the sketch.
+Just move the two points beside it apart, or round the tip off, then check the hollowed tray again.
+Now, a quick word on food.
+A snack tray holds food for hours, and it's often oily stuff, like nuts and chocolate.
+Long contact and oily food both raise the risk, compared to something like a cookie cutter.
+The easy option is wrapped candy, or a food-safe liner in the tray.
+For loose snacks, set your printer up for the kitchen first.
+Use a filament with food contact paperwork that covers the color you're printing. If it doesn't cover colors, go with the natural one.
+That paperwork covers the filament, not your finished tray, so the rest of these steps matter too.
+Print with a stainless steel nozzle, ideally one you only use for food, because common brass nozzles can contain a little lead.
+Push some fresh filament through first.
+Wash the tray before and after use, by hand, in warm soapy water with a soft sponge, and keep it out of the dishwasher.
+PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius, so let cookies cool before they go in.
+And once it gets scratched or cracked, just print a new one.
+I've got a whole video on food safe filaments that goes into all of this. It's linked in the description.
+So that's really the whole job.
+Pick one solid shape on a plain background.
+Add it to a sketch, and set the width.
+Trace it, finish the sketch, and hollow it.
+Then add dividers if you want sections.
+So what picture would you turn into a tray? Let me know in the comments.
+And if this helped, give it a like, share it with someone who's hosting this year, and subscribe for more free design builds.

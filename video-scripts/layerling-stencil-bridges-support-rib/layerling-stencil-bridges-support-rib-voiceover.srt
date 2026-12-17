@@ -1,0 +1,623 @@
+1
+00:00:00,000 --> 00:00:05,078
+Cut the word BOOK through a plate, print it, and the middles of both O's and the B drop straight out.
+
+2
+00:00:05,958 --> 00:00:09,940
+A few clicks in Layerling put tiny bridges in, so every letter keeps its middle.
+
+3
+00:00:10,120 --> 00:00:16,827
+And in the second half, a part leaning on one thin edge, the kind that tips over halfway through a print, gets a rib that holds it up.
+
+4
+00:00:17,007 --> 00:00:21,748
+Both of these live in Layerling's Split and Shape group, the same one we used for molds last time.
+
+5
+00:00:21,928 --> 00:00:23,748
+Layerling is free.
+
+6
+00:00:23,928 --> 00:00:27,241
+It runs in your browser, or you can download it from layerling.com.
+
+7
+00:00:27,421 --> 00:00:30,357
+We'll start with stencils, because lots of fonts have this problem.
+
+8
+00:00:30,537 --> 00:00:34,433
+Then the support rib, for a problem slicers usually solve with full supports.
+
+9
+00:00:34,613 --> 00:00:40,291
+And stick around for the end, where I'll show how a rib that stays a hair away from your part can still hold it steady.
+
+10
+00:00:40,471 --> 00:00:45,134
+When you cut a letter right through a plate, some letters leave a piece completely surrounded by the cut.
+
+11
+00:00:45,314 --> 00:00:47,134
+The inside of an O.
+
+12
+00:00:47,314 --> 00:00:49,134
+The two holes in a B.
+
+13
+00:00:49,314 --> 00:00:51,133
+The little triangle in an A.
+
+14
+00:00:51,313 --> 00:00:55,711
+Those pieces aren't attached to anything, so the moment you lift the stencil, they stay behind.
+
+15
+00:00:55,891 --> 00:00:57,711
+People call them islands.
+
+16
+00:00:57,891 --> 00:00:59,711
+It's not only O and B.
+
+17
+00:00:59,891 --> 00:01:03,542
+Think of R and D, a lowercase e, or the numbers 6 and 8.
+
+18
+00:01:03,722 --> 00:01:06,254
+So a lot of the words you'd type have at least one.
+
+19
+00:01:06,434 --> 00:01:09,600
+Stencil fonts get around this by drawing gaps into the letters.
+
+20
+00:01:09,780 --> 00:01:12,352
+That's the broken look you see on crates and signs.
+
+21
+00:01:12,532 --> 00:01:14,792
+It works, but you're stuck with those fonts.
+
+22
+00:01:14,972 --> 00:01:18,418
+Stencil bridges let you keep the font you like and add the gaps yourself.
+
+23
+00:01:18,598 --> 00:01:24,488
+To make the plate, I typed the word as text, made it a hole, and grouped it with a thin plate so the letters go right through.
+
+24
+00:01:24,668 --> 00:01:26,488
+Now select the plate.
+
+25
+00:01:26,668 --> 00:01:29,278
+Open Split and Shape and pick Stencil bridges.
+
+26
+00:01:29,458 --> 00:01:32,992
+You can also right-click the plate, or press Control K and type it.
+
+27
+00:01:33,172 --> 00:01:35,600
+The panel says it's looking for parts that would fall out.
+
+28
+00:01:35,780 --> 00:01:38,895
+Then it tells you how many it found, and how many bridges will hold them.
+
+29
+00:01:39,075 --> 00:01:41,199
+For BOOK, that's four islands.
+
+30
+00:01:41,379 --> 00:01:43,548
+Two in the B, and one in each O.
+
+31
+00:01:43,728 --> 00:01:46,052
+With two bridges each, that's eight bridges.
+
+32
+00:01:46,232 --> 00:01:48,052
+Click Create.
+
+33
+00:01:48,232 --> 00:01:52,153
+Layerling looks at the plate from above, the same way a cutter or a laser would see it.
+
+34
+00:01:52,333 --> 00:01:54,666
+Anything sitting inside a hole gets bridges.
+
+35
+00:01:54,846 --> 00:01:57,911
+It spreads them around each piece and turns them to keep them short.
+
+36
+00:01:58,091 --> 00:02:01,006
+Short bridges print cleaner, and they hide better in the letter.
+
+37
+00:02:01,186 --> 00:02:04,293
+One thing it won't do is bridge text that doesn't go all the way through.
+
+38
+00:02:04,473 --> 00:02:08,462
+Engraved text is still one solid piece from above, so nothing can fall out.
+
+39
+00:02:08,642 --> 00:02:13,515
+If you try it on that, the panel tells you nothing needs holding, and to cut the text right through the plate.
+
+40
+00:02:13,695 --> 00:02:15,515
+There are four settings.
+
+41
+00:02:15,695 --> 00:02:17,713
+Width is how wide each bridge is.
+
+42
+00:02:17,893 --> 00:02:19,921
+It starts at one and a half millimeters.
+
+43
+00:02:20,101 --> 00:02:24,524
+Thinner bridges hide better, but too thin and they snap when you peel the stencil off your work.
+
+44
+00:02:24,704 --> 00:02:28,146
+With a normal point four nozzle, one and a half is a good place to start.
+
+45
+00:02:28,326 --> 00:02:30,667
+Bridges per part goes from one to four.
+
+46
+00:02:30,847 --> 00:02:34,862
+One bridge leaves the island hanging off one side, so it can flap or bend.
+
+47
+00:02:35,042 --> 00:02:38,195
+Two holds it from both sides, and that's the default for a reason.
+
+48
+00:02:38,375 --> 00:02:40,296
+Height is how thick each bridge is.
+
+49
+00:02:40,476 --> 00:02:42,482
+It starts at the plate's full thickness.
+
+50
+00:02:42,662 --> 00:02:48,697
+Lower it, and the last setting, Position, decides where the bridge sits: at the bottom, the middle, or the top of the plate.
+
+51
+00:02:48,877 --> 00:02:49,527
+Why bother?
+
+52
+00:02:49,707 --> 00:02:52,270
+First, know which side goes down on your work.
+
+53
+00:02:52,450 --> 00:02:58,126
+Lay the stencil bed side down, so top means up off the surface, and bottom means right against it.
+
+54
+00:02:58,306 --> 00:03:02,426
+A bridge at full height blocks paint all the way down, so you get a clear gap in the letter.
+
+55
+00:03:02,606 --> 00:03:08,098
+A raised bridge leaves a little space under it, and spray may reach in there and make that gap less obvious.
+
+56
+00:03:08,278 --> 00:03:11,712
+It can blur the edge, too, so compare both on scrap first.
+
+57
+00:03:11,892 --> 00:03:16,423
+If a gap is too narrow for the width you set, the panel says how many parts it couldn't reach.
+
+58
+00:03:16,603 --> 00:03:18,631
+Make the bridges narrower and try again.
+
+59
+00:03:18,811 --> 00:03:21,597
+Every bridge is a plain box, grouped with the plate.
+
+60
+00:03:21,777 --> 00:03:27,256
+So if one lands somewhere you don't like, open the group and move it, delete it, or copy one and add your own.
+
+61
+00:03:27,436 --> 00:03:30,278
+If you change the text, run Stencil bridges on the group again.
+
+62
+00:03:30,458 --> 00:03:35,162
+It swaps out the bridges it made before and puts new ones in, so you don't end up with two sets.
+
+63
+00:03:35,342 --> 00:03:42,966
+And if your stencil is going to a laser or a vinyl cutter instead of a printer, Layerling's DXF and SVG export can add bridges for you there too.
+
+64
+00:03:43,146 --> 00:03:44,966
+Want a pattern instead of words?
+
+65
+00:03:45,146 --> 00:03:50,535
+The Patties pattern plate in the shape library has a stencil mode, with dots, flowers, stars and more.
+
+66
+00:03:50,715 --> 00:03:56,816
+You can even use a picture of your own, and Layerling fills in any holes inside it, so there's nothing to fall out in the first place.
+
+67
+00:03:56,996 --> 00:03:58,816
+Print the stencil flat on the plate.
+
+68
+00:03:58,996 --> 00:04:02,351
+Bridges at the bottom or at full height start right on the bed.
+
+69
+00:04:02,531 --> 00:04:05,777
+Bridges in the middle or at the top span the opening in the letter.
+
+70
+00:04:05,957 --> 00:04:11,656
+Those spans are short, so most slicers bridge them in the air with no supports, but check the preview on a big letter.
+
+71
+00:04:11,836 --> 00:04:15,568
+For a flat stencil, try about one millimeter thick and test the result.
+
+72
+00:04:15,748 --> 00:04:19,918
+A thinner stencil hugs the surface better, so paint has less room to creep under.
+
+73
+00:04:20,098 --> 00:04:22,670
+PLA is stiff, which keeps letters straight.
+
+74
+00:04:22,850 --> 00:04:28,204
+PETG bends a little more, so for a curved surface like a flowerpot, go thinner and try PETG.
+
+75
+00:04:28,384 --> 00:04:30,955
+When you paint, hold the stencil flat or tape it down.
+
+76
+00:04:31,135 --> 00:04:36,979
+Use very little paint, and dab straight down rather than brushing across, so paint doesn't get pushed under the edges.
+
+77
+00:04:37,159 --> 00:04:39,951
+With spray paint, a few light coats beat one heavy one.
+
+78
+00:04:40,131 --> 00:04:44,067
+Spray outside or somewhere well ventilated, and follow what the can says.
+
+79
+00:04:44,247 --> 00:04:46,181
+Stencils aren't only for paint, either.
+
+80
+00:04:46,361 --> 00:04:49,333
+People use them to dust powdered sugar or cocoa on a cake.
+
+81
+00:04:49,513 --> 00:04:53,219
+The sugar touches the stencil too, so check your filament and printer first.
+
+82
+00:04:53,399 --> 00:04:56,424
+The food-safe video linked in the description covers what to look for.
+
+83
+00:04:56,604 --> 00:04:58,424
+OK, that's stencils.
+
+84
+00:04:58,604 --> 00:05:02,590
+The support rib solves a completely different problem, and it's the smarter of the two.
+
+85
+00:05:02,770 --> 00:05:04,590
+Some parts print better tilted.
+
+86
+00:05:04,770 --> 00:05:06,590
+Take this hook.
+
+87
+00:05:06,770 --> 00:05:11,685
+In this position, part of it hangs out in the air, and Layerling's overhang view shows it in red.
+
+88
+00:05:11,865 --> 00:05:18,765
+Tilt it over onto one edge, and the overhangs drop under about forty-five degrees, a common starting point for printing without supports.
+
+89
+00:05:18,945 --> 00:05:23,371
+Your filament, cooling and the shape decide the real limit, so check it in your slicer.
+
+90
+00:05:23,551 --> 00:05:26,533
+The catch is that it's now standing on one thin edge.
+
+91
+00:05:26,713 --> 00:05:30,466
+As it gets taller, it can start to wobble, especially if the nozzle catches it.
+
+92
+00:05:30,646 --> 00:05:32,466
+Sometimes it tips right over.
+
+93
+00:05:32,646 --> 00:05:36,082
+A brim helps a lot with sticking to the bed, and it's worth using here too.
+
+94
+00:05:36,262 --> 00:05:39,474
+The rib adds bracing higher up, where a brim can't reach.
+
+95
+00:05:39,654 --> 00:05:42,598
+You could let the slicer fill the space underneath with supports.
+
+96
+00:05:42,778 --> 00:05:46,986
+That works, but it uses more filament and can leave marks on the face it holds.
+
+97
+00:05:47,166 --> 00:05:51,113
+The support rib is one thin wall, and only tiny bridges touch the part.
+
+98
+00:05:51,293 --> 00:05:55,221
+Select the tilted part, and pick Support rib from the Split and Shape group.
+
+99
+00:05:55,401 --> 00:06:00,107
+Then click the lower face, the one leaning out over the bed, right where you want the rib to stand.
+
+100
+00:06:00,287 --> 00:06:02,546
+Layerling builds a thin triangle under it.
+
+101
+00:06:02,726 --> 00:06:08,424
+The foot sits on the bed, the back stands upright, and the sloped side runs along your part, a tiny gap away.
+
+102
+00:06:08,604 --> 00:06:10,621
+Under it all is a thin oval plate.
+
+103
+00:06:10,801 --> 00:06:15,872
+That gives the thin rib more grip on the bed, and with no sharp corners, it's less likely to lift.
+
+104
+00:06:16,052 --> 00:06:17,989
+Good bed adhesion still matters.
+
+105
+00:06:18,169 --> 00:06:19,989
+Then come the bridges.
+
+106
+00:06:20,169 --> 00:06:26,688
+Every three millimeters, a strip one layer high and about one nozzle wide reaches from the rib across that gap and into the part.
+
+107
+00:06:26,868 --> 00:06:29,710
+If the part leans toward the rib, the slope catches it.
+
+108
+00:06:29,890 --> 00:06:32,472
+If it starts to tip away, the bridges hold it back.
+
+109
+00:06:32,652 --> 00:06:37,488
+Before you click Create, set the nozzle, layer height and first layer to match your slicer.
+
+110
+00:06:37,668 --> 00:06:40,328
+Layerling places every bridge on an exact layer.
+
+111
+00:06:40,508 --> 00:06:48,081
+Use a fixed layer height in the slicer, not adaptive layers, and don't scale the part afterwards, or the bridges can end up off their layers or go missing.
+
+112
+00:06:48,261 --> 00:06:50,292
+Rib height starts halfway up the face.
+
+113
+00:06:50,472 --> 00:06:54,274
+A taller rib braces higher up, but adds more bridges to break off later.
+
+114
+00:06:54,454 --> 00:06:58,435
+Bridges every sets how far apart they are, rounded to whole layers.
+
+115
+00:06:58,615 --> 00:07:04,228
+Under More settings, the rib's thickness, the gap and the bridge width all follow your nozzle unless you change them.
+
+116
+00:07:04,408 --> 00:07:10,941
+With a point four nozzle, that's a rib point eight millimeters thick, a gap of point two, and bridges point four wide.
+
+117
+00:07:11,121 --> 00:07:13,019
+There's also a gap at the bridge ends.
+
+118
+00:07:13,199 --> 00:07:15,964
+At zero, each bridge reaches right into the part.
+
+119
+00:07:16,144 --> 00:07:19,046
+Set a small gap, and the bridges stop just short of it.
+
+120
+00:07:19,226 --> 00:07:26,401
+The idea is that the slicer prints each one as its own little line, and the squash of that line grabs the part, with less of a mark when it breaks off.
+
+121
+00:07:26,581 --> 00:07:31,889
+If you use it, widen Gap to the part too, or the panel will tell you the bridges would end inside the rib.
+
+122
+00:07:32,069 --> 00:07:34,056
+Bundle with the part is on by default.
+
+123
+00:07:34,236 --> 00:07:37,949
+The rib and the part move together, and they go to the slicer side by side.
+
+124
+00:07:38,129 --> 00:07:41,579
+The rib is picky about where it'll go, and the panel tells you what's wrong.
+
+125
+00:07:41,759 --> 00:07:45,779
+The face has to lean between fifteen and seventy-five degrees, measured from the bed.
+
+126
+00:07:45,959 --> 00:07:49,390
+That's the tool's allowed range, not a promise the part will be stable.
+
+127
+00:07:49,570 --> 00:07:54,180
+The face has to be flat, so on a rounded part, click the flat face just above the rounding.
+
+128
+00:07:54,360 --> 00:07:58,376
+It has to reach the bed, or stop within three millimeters of it at a rounded edge.
+
+129
+00:07:58,556 --> 00:08:01,944
+And the part has to sit on the bed, so drop it to the workplane first.
+
+130
+00:08:02,124 --> 00:08:04,470
+Layerling's Print analysis can send you here too.
+
+131
+00:08:04,650 --> 00:08:09,078
+When it finds an area without support, one of the fixes it offers is a Support rib button.
+
+132
+00:08:09,258 --> 00:08:12,510
+Export the part and the rib together and slice them as they are.
+
+133
+00:08:12,690 --> 00:08:18,853
+If the rest of the model prints fine without supports, leave automatic supports off, so they don't fill the gap you wanted to keep.
+
+134
+00:08:19,033 --> 00:08:22,327
+If other spots still need support, paint supports on just those.
+
+135
+00:08:22,507 --> 00:08:28,210
+In the slice preview, scroll through the layers and look for each bridge, a short path jumping from the rib to the part.
+
+136
+00:08:28,390 --> 00:08:33,715
+If one's missing, check both layer heights, your line width, and any setting that drops thin details.
+
+137
+00:08:33,895 --> 00:08:36,333
+When it's done, let it cool, then remove the rib.
+
+138
+00:08:36,513 --> 00:08:39,316
+Thin bridges in PLA often snap with your fingers.
+
+139
+00:08:39,496 --> 00:08:43,244
+A tougher filament like PETG bends instead, so use flush cutters.
+
+140
+00:08:43,424 --> 00:08:45,585
+The oval foot comes off the bed with the rib.
+
+141
+00:08:45,765 --> 00:08:50,966
+For any nubs left on the face, hold the part steady and trim carefully, with your fingers clear of the blade.
+
+142
+00:08:51,146 --> 00:08:52,995
+One more thing so you don't mix them up.
+
+143
+00:08:53,175 --> 00:08:55,654
+Layerling also has a Rib shape in its library.
+
+144
+00:08:55,834 --> 00:08:58,720
+That one stays on your part to stiffen a floor or a wall.
+
+145
+00:08:58,900 --> 00:09:00,720
+The Support rib is the opposite.
+
+146
+00:09:00,900 --> 00:09:02,935
+It's only there for the print, and it comes off.
+
+147
+00:09:03,115 --> 00:09:06,777
+So how does a rib that stays a hair away from your part still hold it?
+
+148
+00:09:06,957 --> 00:09:11,065
+The slope stays a gap away the whole way up, so it never prints onto that face.
+
+149
+00:09:11,245 --> 00:09:15,177
+If the part leans toward it, the slope catches it after a fraction of a millimeter.
+
+150
+00:09:15,357 --> 00:09:20,117
+If it tips away, the little one-layer bridges hold it back, and they're the only bits that touch.
+
+151
+00:09:20,297 --> 00:09:24,533
+The aim is a tilted part that stays steady, with small marks where the bridges were.
+
+152
+00:09:24,713 --> 00:09:29,734
+And for the stencil, keep the font you like, add bridges, and check that every loose middle is held.
+
+153
+00:09:29,914 --> 00:09:33,441
+Next in the Split and Shape series, a deeper look at the Split tool itself.
+
+154
+00:09:33,621 --> 00:09:35,549
+What word would you make into a stencil?
+
+155
+00:09:35,729 --> 00:09:37,549
+Tell me in the comments.
+
+156
+00:09:37,729 --> 00:09:43,707
+If this helped, give it a like, share it with someone who paints or bakes, and subscribe so you catch the rest of the series.

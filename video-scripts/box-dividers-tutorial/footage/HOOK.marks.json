@@ -1,0 +1,40 @@
+{
+ "slot": 28.15,
+ "marks": [
+  {
+   "phrase": "A toy box",
+   "target": 3.01,
+   "actual": 3.01
+  },
+  {
+   "phrase": "A card box",
+   "target": 6.8,
+   "actual": 6.8
+  },
+  {
+   "phrase": "A battery box",
+   "target": 9.2,
+   "actual": 9.21
+  },
+  {
+   "phrase": "A stand with a slot",
+   "target": 12.31,
+   "actual": 12.32
+  },
+  {
+   "phrase": "And a desk tray",
+   "target": 15.3,
+   "actual": 15.3
+  },
+  {
+   "phrase": "the same plain box",
+   "target": 19.37,
+   "actual": 19.37
+  },
+  {
+   "phrase": "a free CAD program",
+   "target": 21.02,
+   "actual": 21.03
+  }
+ ]
+}

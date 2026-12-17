@@ -1,0 +1,195 @@
+{
+ "title": "This Setting Changed My Print Time More Than Layer Height",
+ "duration": 55.031,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 8.243,
+   "line": "I picked one different option in Bambu Studio, and this plain block's estimated print time jumped by about six minutes. The layer height didn't change.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 8.243,
+   "end": 16.047,
+   "line": "The option was the filament profile. I switched from Bambu's PLA Basic profile to Generic PLA, with point two millimeter layers on both.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 16.047,
+   "end": 26.441,
+   "line": "Each profile has a flow limit, called max volumetric speed. That's how much filament the hot end may melt each second. PLA Basic allows twenty one cubic millimeters a second.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 26.441,
+   "end": 33.704,
+   "line": "The generic profile allows twelve, and it slows small layers down more, so each one gets longer to cool. So everything prints slower.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 33.704,
+   "end": 42.461,
+   "line": "Then I tried point two eight layers on the generic profile. That only won back a little over two minutes. With PLA Basic, the same change saved less than a minute.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 42.461,
+   "end": 46.589,
+   "line": "On this block, the filament profile changed the time more than the layer height did.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 46.589,
+   "end": 50.84,
+   "line": "If there's a profile for your exact filament, use it, and check the time in the preview.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 50.84,
+   "end": 53.211,
+   "line": "The full layer height test is on the channel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 53.211,
+   "end": 55.031,
+   "line": "Like, share and subscribe.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 55.031,
+   "mood": "playful",
+   "intensity": 0.36
+  }
+ ],
+ "sfx": []
+}

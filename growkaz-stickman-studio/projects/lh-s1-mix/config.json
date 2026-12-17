@@ -1,0 +1,23 @@
+{
+ "title": "Why 0.28 Layers Barely Sped Up My Print",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "sketch",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.srt",
+ "duration": 52.724,
+ "captions": false,
+ "bars": null,
+ "fadeIn": 0.2,
+ "fadeOut": 0.5,
+ "music": {
+  "enabled": false,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

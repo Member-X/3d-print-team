@@ -1,0 +1,65 @@
+{
+ "slot": 59.81999999999999,
+ "marks": [
+  {
+   "phrase": "Pens, sticky notes",
+   "target": 1.7,
+   "actual": 1.71
+  },
+  {
+   "phrase": "The box is two hundred and twenty",
+   "target": 6.07,
+   "actual": 6.08
+  },
+  {
+   "phrase": "By hand again",
+   "target": 14.73,
+   "actual": 14.73
+  },
+  {
+   "phrase": "A wall doesn't have to run straight",
+   "target": 17.43,
+   "actual": 20.74
+  },
+  {
+   "phrase": "or type a Slant",
+   "target": 22.01,
+   "actual": 25.09
+  },
+  {
+   "phrase": "a small corner beside it",
+   "target": 28.14,
+   "actual": 28.14
+  },
+  {
+   "phrase": "Then Mirror left to right",
+   "target": 30.95,
+   "actual": 32.94
+  },
+  {
+   "phrase": "a square for sticky notes",
+   "target": 38.75,
+   "actual": 38.75
+  },
+  {
+   "phrase": "about seventy-six millimeters",
+   "target": 42.43,
+   "actual": 42.44
+  },
+  {
+   "phrase": "one small compartment in front",
+   "target": 49.46,
+   "actual": 49.47
+  },
+  {
+   "phrase": "with a scoop",
+   "target": 51.62,
+   "actual": 52.31
+  },
+  {
+   "phrase": "No lid on this one",
+   "target": 55.52,
+   "actual": 55.53
+  }
+ ]
+}

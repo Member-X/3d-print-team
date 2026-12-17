@@ -4,7 +4,7 @@ agent: 3d-director
 title: Have the marketer and researcher look into 3d printed planters like th
 project: Plantee
 status: approved
-updated: 2026-11-07T21:18:09.889Z
+updated: 2026-12-13T19:27:48.242Z
 ---
 
 # Have the marketer and researcher look into 3d printed planters like th

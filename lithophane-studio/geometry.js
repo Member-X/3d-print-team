@@ -29,7 +29,7 @@ export const LIGHTS = {
 
 export const DEFAULTS = {
   height: 140, topDia: 130, bottomDia: 70, bulge: 8, lip: 3,
-  minT: 0.8, maxT: 4, borderT: 1.6,
+  minT: 0.8, maxT: 4, baseColor: '#7a4a32', rimColor: '#7a4a32', handleColor: '#7a4a32', borderT: 1.6,
   coverage: 65, marginBottom: 8, marginTop: 8, mapping: 'front', backPhoto: false,
   light: 'bambu001', lightDia: 59, lightHeight: 18,
   handles: 'scroll', handleFlare: 30, clearance: 0.3,

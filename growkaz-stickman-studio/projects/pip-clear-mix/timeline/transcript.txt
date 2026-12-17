@@ -1,0 +1,18 @@
+[00:00.00 -> 00:02.80] Print-in-place joints fused, or flopping around?
+[00:02.98 -> 00:05.37] Your gap or your print settings could be the problem.
+[00:05.55 -> 00:07.33] Here's how to find a gap that works.
+[00:07.51 -> 00:11.81] Joints like these need a small gap between the moving parts, so they don't fuse together.
+[00:11.99 -> 00:14.06] Too small, and the parts fuse.
+[00:14.24 -> 00:16.95] Too big, and the joint wobbles or comes apart.
+[00:17.13 -> 00:21.11] In Layerling, Flexi joints start at zero point four millimeters on each side.
+[00:21.29 -> 00:25.12] They don't use the fit test number from the lids video, because these parts print together.
+[00:25.30 -> 00:28.60] So make three matching strips, each with two or three joints.
+[00:28.78 -> 00:35.85] Give them zero point three, zero point four and zero point five millimeters of clearance, and print them together with the settings you'll really use.
+[00:36.03 -> 00:38.43] Once they cool, work each joint gently.
+[00:38.61 -> 00:43.41] The smallest gap that moves freely and still holds together is your starting point for joints like these.
+[00:43.59 -> 00:46.47] If even zero point three moves, try a smaller one.
+[00:46.65 -> 00:49.04] Write the number down with the filament and layer height.
+[00:49.22 -> 00:54.52] Before you print, Layerling's Check clearance can flag links that overlap, touch or sit too close.
+[00:54.70 -> 00:58.45] It can't promise a joint will move, though, so the printed test still decides.
+[00:58.63 -> 01:02.94] The full video shows the three tricks behind print-in-place, and builds the joints in Layerling.
+[01:03.12 -> 01:04.95] Like, share and subscribe for more.

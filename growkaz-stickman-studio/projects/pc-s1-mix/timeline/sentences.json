@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.029,
+  "text": "My 3D printer ran three thousand four hundred and fifty hours over the past year."
+ },
+ {
+  "i": 1,
+  "start": 4.209,
+  "end": 7.792,
+  "text": "I worked out the electricity for all of it at about a hundred and nineteen dollars."
+ },
+ {
+  "i": 2,
+  "start": 7.972,
+  "end": 14.82,
+  "text": "After a few minutes of warm-up, Bambu lists the P2S at one to two hundred watts while it prints PLA, depending on the page."
+ },
+ {
+  "i": 3,
+  "start": 15.0,
+  "end": 17.786,
+  "text": "I haven't measured mine, so I used two hundred to be safe."
+ },
+ {
+  "i": 4,
+  "start": 17.966,
+  "end": 22.943,
+  "text": "Two hundred watts for three thousand four hundred and fifty hours is six hundred and ninety kilowatt hours."
+ },
+ {
+  "i": 5,
+  "start": 23.123,
+  "end": 27.657,
+  "text": "At my rate, about sixteen cents a kilowatt hour, that's about a hundred and thirteen dollars."
+ },
+ {
+  "i": 6,
+  "start": 27.837,
+  "end": 30.492,
+  "text": "Leaving it on between prints adds about seven more."
+ },
+ {
+  "i": 7,
+  "start": 30.672,
+  "end": 32.826,
+  "text": "So it's about three cents per hour of printing."
+ },
+ {
+  "i": 8,
+  "start": 33.006,
+  "end": 37.03,
+  "text": "Even at thirty cents a kilowatt hour, it would be about two hundred and twenty dollars."
+ },
+ {
+  "i": 9,
+  "start": 37.21,
+  "end": 42.186,
+  "text": "And the filament I bought, about five hundred and twenty dollars, cost more than four times my power."
+ },
+ {
+  "i": 10,
+  "start": 42.366,
+  "end": 45.216,
+  "text": "The full video, with filament and parts, is on the channel."
+ },
+ {
+  "i": 11,
+  "start": 45.396,
+  "end": 50.425,
+  "text": "That's about a hundred and nineteen dollars of power, for a printer that averaged nine and a half hours a day."
+ }
+]

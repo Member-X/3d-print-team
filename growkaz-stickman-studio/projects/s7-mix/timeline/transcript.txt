@@ -1,0 +1,157 @@
+[00:00.00 -> 00:02.05] It's easy to stick with the default settings.
+[00:02.23 -> 00:04.13] And honestly, they're a good starting point.
+[00:04.31 -> 00:08.80] But there are a handful of settings, a click or two away, that fix things the defaults can't.
+[00:08.98 -> 00:14.55] Like a seam that runs down the front of your print, a rough flat top, or a bolt that won't go through its hole.
+[00:14.73 -> 00:18.94] In this video, we'll go through seven settings in Bambu Studio that are worth knowing.
+[00:19.12 -> 00:22.91] For each one you'll see what it does, where to find it, and when to leave it alone.
+[00:23.09 -> 00:25.24] I'll show the sliced toolpaths for each setting.
+[00:25.42 -> 00:30.25] They show what the printer is told to do, but the real finish and fit still need a printed test.
+[00:30.43 -> 00:35.48] These settings are in OrcaSlicer too, often under the same names, and PrusaSlicer has most of them.
+[00:35.66 -> 00:37.48] Quick tip before we start.
+[00:37.66 -> 00:43.67] Several of these settings only show up in Advanced mode, so flip the Advanced switch at the top of the print settings panel first.
+[00:43.85 -> 00:50.80] Otherwise you'll go looking for them and they won't be there, unless you've turned on Develop mode in the preferences, which shows everything and greys that switch out.
+[00:50.98 -> 00:54.28] Defaults can also change a little between printers and presets.
+[00:54.46 -> 00:55.22] One more thing.
+[00:55.40 -> 01:02.50] In the same section as number five, there's a setting that's already active on most Bambu printers, and it helps with a problem you might not even know you had.
+[01:02.68 -> 01:04.47] By the end, you'll know what it is.
+[01:04.66 -> 01:07.21] Every wall loop has to start and stop somewhere.
+[01:07.39 -> 01:14.85] Where it starts, there's a tiny bump or gap, and when those line up layer after layer, you get a seam: a thin line running up the side of the print.
+[01:15.03 -> 01:17.15] You'll find it under Quality, then Seam.
+[01:17.33 -> 01:22.28] The default is Aligned, which tries to stack the seam in one tidy line, often in a corner.
+[01:22.46 -> 01:25.66] Back favors the back of the build plate, so turn your model to suit.
+[01:25.84 -> 01:29.27] It's great for anything with an obvious front, like a figure or a sign.
+[01:29.44 -> 01:35.75] Nearest still looks for a corner to hide the seam in, but if there isn't one, it puts the seam wherever the nozzle is closest, which saves travel.
+[01:35.93 -> 01:38.91] And Random scatters it all over, so there's no single line.
+[01:39.09 -> 01:42.34] The catch is that you get small bumps all over the surface instead.
+[01:42.52 -> 01:46.53] Newer versions of Bambu Studio also have a scarf seam, and it's usually off.
+[01:46.71 -> 01:52.92] Instead of starting the loop at full height, it ramps the start in and overlaps the end, a bit like a scarf joint in woodwork.
+[01:53.10 -> 01:56.00] Normally it's set for each filament, in the filament settings.
+[01:56.18 -> 02:03.88] To switch it on for one print, go to the same Seam section, tick Override filament scarf seam setting, then set Scarf seam type to Contour.
+[02:04.06 -> 02:07.58] On smooth, curved walls, it can make the seam much harder to see.
+[02:07.75 -> 02:11.13] It won't make it vanish on every print, so try it on a round box first.
+[02:11.31 -> 02:14.52] And if you want full control, Bambu Studio lets you paint the seam.
+[02:14.70 -> 02:21.59] Pick the seam painting tool, brush a line onto the model where you want the seam, like an inside corner or the back edge, and the slicer puts it there.
+[02:21.77 -> 02:23.59] Next up, ironing.
+[02:23.77 -> 02:28.88] A flat top surface is made of lines laid side by side, and you can see and feel every one of them.
+[02:29.06 -> 02:34.41] Ironing sends the hot nozzle back over the top layer, very slowly, while it pushes out just a little filament.
+[02:34.59 -> 02:37.63] On most Bambu printers, that's set to ten percent flow.
+[02:37.81 -> 02:40.52] A few, like the P3C, use a bit more.
+[02:40.70 -> 02:44.60] That fills the tiny valleys between the lines and smooths the surface out.
+[02:44.78 -> 02:47.67] It's under Quality, then Ironing, and it's off by default.
+[02:47.85 -> 02:50.73] Topmost surface irons the highest top of each object.
+[02:50.91 -> 02:53.98] Top surfaces irons every flat area that faces up.
+[02:54.16 -> 02:58.34] On a sign, a coaster or the lid of a box, the difference can be really obvious.
+[02:58.52 -> 03:00.34] There are two catches.
+[03:00.52 -> 03:04.86] It adds time, because the nozzle has to cover the whole top again at a slow speed.
+[03:05.04 -> 03:07.95] And it works best on flat tops that sit level with the plate.
+[03:08.13 -> 03:15.37] On a curved or sloped top, it can touch the tiny steps between layers, but it can't smooth out the curve, so it mostly adds time.
+[03:15.55 -> 03:17.62] It does nothing for the sides of the print either.
+[03:17.80 -> 03:23.90] On some printers, long ironing passes can also lead to a clog, so if that happens, turn it back off for big tops.
+[03:24.08 -> 03:26.43] Ironing also can't rescue a bad top layer.
+[03:26.61 -> 03:29.81] If the top already has gaps or pillowing, sort that first.
+[03:29.99 -> 03:31.81] That's actually our next setting.
+[03:31.99 -> 03:35.06] This one fixes a problem lots of people blame on their printer.
+[03:35.24 -> 03:40.57] You print a box with low infill, and the top comes out with little bumps and gaps, almost like a quilt.
+[03:40.75 -> 03:42.57] That's called pillowing.
+[03:42.75 -> 03:45.87] The first top layers have to bridge across the gaps in the infill below.
+[03:46.05 -> 03:49.66] They can sag, curl or leave holes before the later layers cover them.
+[03:49.84 -> 03:51.87] The fix is often just more top layers.
+[03:52.05 -> 03:54.76] It's under Strength, in the top and bottom shell section.
+[03:54.94 -> 04:00.74] Bambu's zero point two millimeter standard profile uses five top layers, or one millimeter, whichever is thicker.
+[04:00.92 -> 04:03.12] If you see pillowing, try six or seven.
+[04:03.30 -> 04:06.47] Each extra layer gets one more chance to cover the one before it.
+[04:06.65 -> 04:10.68] Raising the infill a little can help as well, because the gaps under the top get smaller.
+[04:10.85 -> 04:14.24] And check your cooling, because those first bridging lines need air to set.
+[04:14.42 -> 04:16.90] If your tops already look clean, leave it alone.
+[04:17.08 -> 04:19.42] Extra top layers cost filament and time.
+[04:19.60 -> 04:24.33] If you saw my walls versus infill video, you'll know top layers matter for strength as well.
+[04:24.51 -> 04:26.33] It's linked in the description.
+[04:26.51 -> 04:29.18] So far that's seams, ironing and top layers.
+[04:29.36 -> 04:33.75] Next, we'll look at thin details, fit, texture, and printing several parts at once.
+[04:33.93 -> 04:35.82] Number four is the wall generator.
+[04:36.00 -> 04:39.17] It's under Quality, and Bambu Studio's default is Classic.
+[04:39.35 -> 04:42.69] Classic uses fixed line widths for the outer and inner walls.
+[04:42.87 -> 04:44.69] That works well on most parts.
+[04:44.87 -> 04:53.26] But on thin features, like small lettering, a thin rib or a sharp point, those fixed lines don't fit neatly, and the slicer leaves gaps or tiny filler lines.
+[04:53.44 -> 04:56.31] Arachne can change the width of each line to fit the space.
+[04:56.50 -> 04:58.90] Where a wall gets thin, the lines get thinner.
+[04:59.08 -> 05:01.01] Where it gets wide, they get wider.
+[05:01.19 -> 05:03.93] So thin details come out more solid and more complete.
+[05:04.11 -> 05:07.24] It's especially good for text and small, detailed parts.
+[05:07.42 -> 05:09.24] You can see it for yourself in the preview.
+[05:09.42 -> 05:14.27] Switch the view to line width, and Arachne's walls show up in different colors where the width changes.
+[05:14.45 -> 05:16.27] It isn't better for everything.
+[05:16.45 -> 05:20.28] Some people find Classic gives more even outer walls on simple boxy parts.
+[05:20.46 -> 05:26.81] So a good rule is Classic for plain shapes, and Arachne when the preview shows gaps or missing bits in thin areas.
+[05:26.99 -> 05:30.55] Have you ever printed something with a hole for a bolt, and the bolt wouldn't go in?
+[05:30.73 -> 05:33.97] Holes in printed parts often come out a little smaller than designed.
+[05:34.15 -> 05:36.18] Part of the reason is the file itself.
+[05:36.36 -> 05:44.48] An STL file can't store a perfect circle, so a round hole is made of lots of short straight edges, and those edges sit just inside the real circle.
+[05:44.66 -> 05:48.78] Add a little shrinking as the filament cools, and a bolt that should slide in gets stuck.
+[05:48.96 -> 05:53.65] Bambu Studio has a setting for exactly this: X-Y hole compensation.
+[05:53.83 -> 05:57.63] It's under Quality, in the Precision section, and it's set to zero by default.
+[05:57.81 -> 06:00.49] A positive number pushes the edge of each hole outward.
+[06:00.67 -> 06:04.13] It works on every side, so the hole gets about twice that much wider.
+[06:04.31 -> 06:07.01] Try zero point zero five millimeters first.
+[06:07.19 -> 06:10.39] That adds about zero point one to the width of a round hole.
+[06:10.57 -> 06:14.12] Then print a small test piece with your bolt or pin, and adjust from there.
+[06:14.30 -> 06:16.12] One catch.
+[06:16.30 -> 06:21.50] It works on holes that run up through the layers, like one pointing straight up as the part sits on the plate.
+[06:21.68 -> 06:25.61] A hole lying on its side usually won't change, so don't think the setting is broken.
+[06:25.79 -> 06:28.49] Right next to it is X-Y contour compensation.
+[06:28.67 -> 06:31.02] It does the same job for the outside of the part.
+[06:31.20 -> 06:37.82] Use it carefully, because it changes the size of the whole outside, so a part that fits into something else can end up too big or too small.
+[06:38.00 -> 06:41.76] And if you design your own parts, the better fix is to add the gap in the model.
+[06:41.94 -> 06:46.47] My lid video shows how much gap to leave for a lid that fits, and it's linked in the description.
+[06:46.65 -> 06:48.48] Number six is just fun.
+[06:48.65 -> 06:56.14] Fuzzy skin makes the nozzle wobble in and out as it prints the outer wall, so the surface comes out rough, a bit like felt or a stone texture.
+[06:56.32 -> 07:01.70] It hides layer lines really well, and it gives things like handles, pots and phone stands a grippy feel.
+[07:01.88 -> 07:03.96] It's under Others, and it's off by default.
+[07:04.14 -> 07:09.60] You can choose Contour, which only does the outside, or Contour and hole, or All walls.
+[07:09.78 -> 07:12.71] Thickness sets how far the nozzle moves in and out.
+[07:12.89 -> 07:15.24] The default is zero point three millimeters.
+[07:15.42 -> 07:17.99] Point distance sets how far apart the bumps are.
+[07:18.17 -> 07:20.77] Keep it off any surface that has to fit something else.
+[07:20.95 -> 07:25.50] A fuzzy outer wall is bumpier, so a lid or a peg that fitted before can stop fitting.
+[07:25.69 -> 07:29.61] And it only changes the walls, so flat tops and bottoms keep their normal finish.
+[07:29.79 -> 07:32.69] Last up, a handy option for printing several parts.
+[07:32.87 -> 07:37.17] When you print several parts on one plate, Bambu Studio's default is By layer.
+[07:37.35 -> 07:41.50] It prints layer one of every part, then layer two of every part, and so on.
+[07:41.68 -> 07:46.15] That's fine, but the nozzle travels between parts on every layer, which can leave strings.
+[07:46.33 -> 07:49.37] And if one part fails, the mess can knock the others over.
+[07:49.55 -> 07:53.71] Picture four small figures on one plate, with a string between every one of them.
+[07:53.89 -> 07:59.51] Switch Print sequence to By object, under Others, and it prints one whole part, then moves on to the next.
+[07:59.69 -> 08:03.54] There's less travel between parts, and one failure doesn't have to ruin the whole plate.
+[08:03.72 -> 08:05.54] There's a limit, though.
+[08:05.72 -> 08:10.92] The whole toolhead, and the parts of the printer around it, have to move past the parts that are already finished.
+[08:11.10 -> 08:14.81] So the parts need space between them, and only the last one can be really tall.
+[08:14.99 -> 08:16.81] How tall depends on your printer.
+[08:16.99 -> 08:23.09] Pick the right printer in Bambu Studio, spread the parts out, and fix every clearance warning it shows you before you print.
+[08:23.27 -> 08:25.35] So what about the setting that's already active?
+[08:25.53 -> 08:30.15] It's elephant foot compensation, in the same Precision section as hole compensation.
+[08:30.33 -> 08:34.54] The first layer gets pressed onto the plate, so it spreads out a little wider than the rest.
+[08:34.72 -> 08:38.85] That's elephant foot, and it's why a box can be slightly wider at the very bottom.
+[08:39.03 -> 08:42.01] This setting shrinks the first layer a touch to make up for it.
+[08:42.19 -> 08:46.16] On most Bambu printers it's already on, at less than two tenths of a millimeter.
+[08:46.35 -> 08:49.01] The A1 mini is the one that has it set to zero.
+[08:49.19 -> 08:52.68] If your lid catches only at the bottom edge, this is the number to look at.
+[08:52.86 -> 08:57.16] My seven print fails video covers the other fixes for it, and it's linked below too.
+[08:57.34 -> 08:59.16] So that's seven settings.
+[08:59.34 -> 09:02.15] Seam position and the scarf seam for a cleaner side.
+[09:02.33 -> 09:04.15] Ironing for flat tops.
+[09:04.33 -> 09:06.15] More top layers for pillowing.
+[09:06.33 -> 09:08.15] Arachne for thin details.
+[09:08.33 -> 09:10.68] Hole compensation for parts that have to fit.
+[09:10.86 -> 09:12.70] Fuzzy skin for texture and grip.
+[09:12.88 -> 09:15.33] And print by object when the parts have enough room.
+[09:15.51 -> 09:22.58] I left out supports and wall count on purpose, because each of those has its own video on the channel, and brims came up in the seven print fails video.
+[09:22.76 -> 09:24.64] None of these need to be on all the time.
+[09:24.82 -> 09:29.79] Change one, check the slicer preview, and print a small test before you trust it on a big print.
+[09:29.97 -> 09:33.26] Save the ones you like as your own preset, so you don't have to set them again.
+[09:33.44 -> 09:35.89] Some of these can be changed for just one part, too.
+[09:36.07 -> 09:40.73] Select a part in the object list, right-click it and add a setting just for that part.
+[09:40.91 -> 09:44.38] So one part can get fuzzy skin and the lid next to it stays smooth.
+[09:44.56 -> 09:47.36] Print sequence is different, because it applies to the whole plate.
+[09:47.54 -> 09:49.36] Which of these are you trying first?
+[09:49.54 -> 09:51.36] Let me know in the comments.
+[09:51.54 -> 09:56.83] And if this helped, give it a like, share it with someone who still prints everything on the defaults, and subscribe for more.

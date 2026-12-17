@@ -1,0 +1,45 @@
+{
+ "slot": 38.129999999999995,
+ "marks": [
+  {
+   "phrase": "completely surrounded",
+   "target": 2.9,
+   "actual": 2.9
+  },
+  {
+   "phrase": "The inside of an O",
+   "target": 4.54,
+   "actual": 4.73
+  },
+  {
+   "phrase": "two holes in a B",
+   "target": 6.89,
+   "actual": 6.89
+  },
+  {
+   "phrase": "little triangle in an A",
+   "target": 8.8,
+   "actual": 8.81
+  },
+  {
+   "phrase": "lift the stencil",
+   "target": 13.32,
+   "actual": 13.33
+  },
+  {
+   "phrase": "People call them islands",
+   "target": 15.12,
+   "actual": 15.13
+  },
+  {
+   "phrase": "Think of R and D",
+   "target": 19.12,
+   "actual": 19.13
+  },
+  {
+   "phrase": "Stencil fonts",
+   "target": 25.66,
+   "actual": 25.67
+  }
+ ]
+}

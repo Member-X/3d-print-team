@@ -3,7 +3,7 @@ thread: 79ee5n74
 agent: 3d-director
 title: If I want one of the agents to fix a model from Meshy AI, what format(
 status: archived
-updated: 2026-11-08T19:29:01.491Z
+updated: 2026-12-13T19:27:48.253Z
 ---
 
 # If I want one of the agents to fix a model from Meshy AI, what format(

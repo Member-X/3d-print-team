@@ -1,0 +1,10630 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "I",
+   "start": 0.0,
+   "end": 0.132
+  },
+  {
+   "word": "sliced",
+   "start": 0.144,
+   "end": 0.496
+  },
+  {
+   "word": "the",
+   "start": 0.527,
+   "end": 0.748
+  },
+  {
+   "word": "same",
+   "start": 0.767,
+   "end": 1.031
+  },
+  {
+   "word": "little",
+   "start": 1.054,
+   "end": 1.407
+  },
+  {
+   "word": "dome",
+   "start": 1.438,
+   "end": 1.702
+  },
+  {
+   "word": "three",
+   "start": 1.725,
+   "end": 2.034
+  },
+  {
+   "word": "times.",
+   "start": 2.061,
+   "end": 2.413
+  },
+  {
+   "word": "At",
+   "start": 2.624,
+   "end": 2.783
+  },
+  {
+   "word": "point",
+   "start": 2.797,
+   "end": 3.074
+  },
+  {
+   "word": "one",
+   "start": 3.098,
+   "end": 3.297
+  },
+  {
+   "word": "two",
+   "start": 3.314,
+   "end": 3.512
+  },
+  {
+   "word": "millimeters,",
+   "start": 3.53,
+   "end": 4.085
+  },
+  {
+   "word": "Bambu",
+   "start": 4.134,
+   "end": 4.411
+  },
+  {
+   "word": "Studio",
+   "start": 4.435,
+   "end": 4.753
+  },
+  {
+   "word": "says",
+   "start": 4.78,
+   "end": 5.019
+  },
+  {
+   "word": "it",
+   "start": 5.039,
+   "end": 5.198
+  },
+  {
+   "word": "takes",
+   "start": 5.212,
+   "end": 5.49
+  },
+  {
+   "word": "twenty",
+   "start": 5.514,
+   "end": 5.831
+  },
+  {
+   "word": "minutes.",
+   "start": 5.859,
+   "end": 6.255
+  },
+  {
+   "word": "At",
+   "start": 6.47,
+   "end": 6.665
+  },
+  {
+   "word": "point",
+   "start": 6.682,
+   "end": 7.023
+  },
+  {
+   "word": "two,",
+   "start": 7.053,
+   "end": 7.346
+  },
+  {
+   "word": "about",
+   "start": 7.371,
+   "end": 7.712
+  },
+  {
+   "word": "thirteen.",
+   "start": 7.742,
+   "end": 8.278
+  },
+  {
+   "word": "At",
+   "start": 8.505,
+   "end": 8.67
+  },
+  {
+   "word": "point",
+   "start": 8.684,
+   "end": 8.972
+  },
+  {
+   "word": "two",
+   "start": 8.997,
+   "end": 9.203
+  },
+  {
+   "word": "eight,",
+   "start": 9.221,
+   "end": 9.55
+  },
+  {
+   "word": "just",
+   "start": 9.578,
+   "end": 9.825
+  },
+  {
+   "word": "under",
+   "start": 9.847,
+   "end": 10.135
+  },
+  {
+   "word": "ten.",
+   "start": 10.16,
+   "end": 10.407
+  },
+  {
+   "word": "So",
+   "start": 11.308,
+   "end": 11.461
+  },
+  {
+   "word": "the",
+   "start": 11.474,
+   "end": 11.665
+  },
+  {
+   "word": "thick",
+   "start": 11.682,
+   "end": 11.949
+  },
+  {
+   "word": "layers",
+   "start": 11.972,
+   "end": 12.278
+  },
+  {
+   "word": "win,",
+   "start": 12.305,
+   "end": 12.534
+  },
+  {
+   "word": "right?",
+   "start": 12.554,
+   "end": 12.859
+  },
+  {
+   "word": "Then",
+   "start": 13.066,
+   "end": 13.282
+  },
+  {
+   "word": "I",
+   "start": 13.301,
+   "end": 13.409
+  },
+  {
+   "word": "sliced",
+   "start": 13.419,
+   "end": 13.707
+  },
+  {
+   "word": "a",
+   "start": 13.732,
+   "end": 13.84
+  },
+  {
+   "word": "plain",
+   "start": 13.85,
+   "end": 14.102
+  },
+  {
+   "word": "block,",
+   "start": 14.124,
+   "end": 14.412
+  },
+  {
+   "word": "and",
+   "start": 14.437,
+   "end": 14.617
+  },
+  {
+   "word": "going",
+   "start": 14.633,
+   "end": 14.885
+  },
+  {
+   "word": "from",
+   "start": 14.907,
+   "end": 15.124
+  },
+  {
+   "word": "point",
+   "start": 15.142,
+   "end": 15.395
+  },
+  {
+   "word": "two",
+   "start": 15.417,
+   "end": 15.597
+  },
+  {
+   "word": "to",
+   "start": 15.612,
+   "end": 15.757
+  },
+  {
+   "word": "point",
+   "start": 15.769,
+   "end": 16.021
+  },
+  {
+   "word": "two",
+   "start": 16.043,
+   "end": 16.224
+  },
+  {
+   "word": "eight",
+   "start": 16.239,
+   "end": 16.492
+  },
+  {
+   "word": "saved",
+   "start": 16.514,
+   "end": 16.766
+  },
+  {
+   "word": "less",
+   "start": 16.788,
+   "end": 17.004
+  },
+  {
+   "word": "than",
+   "start": 17.023,
+   "end": 17.239
+  },
+  {
+   "word": "a",
+   "start": 17.258,
+   "end": 17.366
+  },
+  {
+   "word": "minute.",
+   "start": 17.375,
+   "end": 17.7
+  },
+  {
+   "word": "Layer",
+   "start": 17.908,
+   "end": 18.142
+  },
+  {
+   "word": "height",
+   "start": 18.163,
+   "end": 18.431
+  },
+  {
+   "word": "is",
+   "start": 18.454,
+   "end": 18.588
+  },
+  {
+   "word": "one",
+   "start": 18.599,
+   "end": 18.767
+  },
+  {
+   "word": "of",
+   "start": 18.781,
+   "end": 18.915
+  },
+  {
+   "word": "the",
+   "start": 18.927,
+   "end": 19.094
+  },
+  {
+   "word": "first",
+   "start": 19.109,
+   "end": 19.343
+  },
+  {
+   "word": "settings",
+   "start": 19.364,
+   "end": 19.699
+  },
+  {
+   "word": "you",
+   "start": 19.728,
+   "end": 19.895
+  },
+  {
+   "word": "see",
+   "start": 19.91,
+   "end": 20.077
+  },
+  {
+   "word": "in",
+   "start": 20.092,
+   "end": 20.225
+  },
+  {
+   "word": "your",
+   "start": 20.237,
+   "end": 20.438
+  },
+  {
+   "word": "slicer.",
+   "start": 20.455,
+   "end": 20.757
+  },
+  {
+   "word": "In",
+   "start": 20.963,
+   "end": 21.108
+  },
+  {
+   "word": "this",
+   "start": 21.121,
+   "end": 21.338
+  },
+  {
+   "word": "video",
+   "start": 21.357,
+   "end": 21.611
+  },
+  {
+   "word": "we'll",
+   "start": 21.633,
+   "end": 21.887
+  },
+  {
+   "word": "look",
+   "start": 21.909,
+   "end": 22.126
+  },
+  {
+   "word": "at",
+   "start": 22.145,
+   "end": 22.29
+  },
+  {
+   "word": "what",
+   "start": 22.303,
+   "end": 22.52
+  },
+  {
+   "word": "it",
+   "start": 22.539,
+   "end": 22.684
+  },
+  {
+   "word": "changes",
+   "start": 22.697,
+   "end": 23.023
+  },
+  {
+   "word": "and",
+   "start": 23.052,
+   "end": 23.233
+  },
+  {
+   "word": "what",
+   "start": 23.249,
+   "end": 23.466
+  },
+  {
+   "word": "it",
+   "start": 23.485,
+   "end": 23.63
+  },
+  {
+   "word": "doesn't.",
+   "start": 23.643,
+   "end": 24.005
+  },
+  {
+   "word": "That",
+   "start": 24.217,
+   "end": 24.532
+  },
+  {
+   "word": "covers",
+   "start": 24.559,
+   "end": 24.979
+  },
+  {
+   "word": "time,",
+   "start": 25.016,
+   "end": 25.383
+  },
+  {
+   "word": "looks,",
+   "start": 25.415,
+   "end": 25.835
+  },
+  {
+   "word": "strength",
+   "start": 25.871,
+   "end": 26.396
+  },
+  {
+   "word": "and",
+   "start": 26.442,
+   "end": 26.704
+  },
+  {
+   "word": "fit.",
+   "start": 26.727,
+   "end": 27.042
+  },
+  {
+   "word": "Then",
+   "start": 27.249,
+   "end": 27.437
+  },
+  {
+   "word": "I'll",
+   "start": 27.453,
+   "end": 27.642
+  },
+  {
+   "word": "give",
+   "start": 27.658,
+   "end": 27.846
+  },
+  {
+   "word": "you",
+   "start": 27.862,
+   "end": 28.019
+  },
+  {
+   "word": "a",
+   "start": 28.033,
+   "end": 28.127
+  },
+  {
+   "word": "pick",
+   "start": 28.135,
+   "end": 28.323
+  },
+  {
+   "word": "for",
+   "start": 28.34,
+   "end": 28.496
+  },
+  {
+   "word": "each",
+   "start": 28.51,
+   "end": 28.698
+  },
+  {
+   "word": "kind",
+   "start": 28.715,
+   "end": 28.903
+  },
+  {
+   "word": "of",
+   "start": 28.919,
+   "end": 29.044
+  },
+  {
+   "word": "print.",
+   "start": 29.055,
+   "end": 29.306
+  },
+  {
+   "word": "And",
+   "start": 29.508,
+   "end": 29.676
+  },
+  {
+   "word": "by",
+   "start": 29.691,
+   "end": 29.826
+  },
+  {
+   "word": "the",
+   "start": 29.837,
+   "end": 30.006
+  },
+  {
+   "word": "end,",
+   "start": 30.02,
+   "end": 30.222
+  },
+  {
+   "word": "you'll",
+   "start": 30.24,
+   "end": 30.509
+  },
+  {
+   "word": "know",
+   "start": 30.532,
+   "end": 30.734
+  },
+  {
+   "word": "why",
+   "start": 30.752,
+   "end": 30.92
+  },
+  {
+   "word": "the",
+   "start": 30.935,
+   "end": 31.103
+  },
+  {
+   "word": "thick",
+   "start": 31.118,
+   "end": 31.354
+  },
+  {
+   "word": "layers",
+   "start": 31.374,
+   "end": 31.643
+  },
+  {
+   "word": "saved",
+   "start": 31.667,
+   "end": 31.902
+  },
+  {
+   "word": "so",
+   "start": 31.923,
+   "end": 32.057
+  },
+  {
+   "word": "little",
+   "start": 32.069,
+   "end": 32.338
+  },
+  {
+   "word": "time",
+   "start": 32.362,
+   "end": 32.564
+  },
+  {
+   "word": "on",
+   "start": 32.581,
+   "end": 32.716
+  },
+  {
+   "word": "that",
+   "start": 32.728,
+   "end": 32.93
+  },
+  {
+   "word": "block.",
+   "start": 32.947,
+   "end": 33.217
+  },
+  {
+   "word": "Your",
+   "start": 33.42,
+   "end": 33.651
+  },
+  {
+   "word": "printer",
+   "start": 33.671,
+   "end": 34.018
+  },
+  {
+   "word": "builds",
+   "start": 34.048,
+   "end": 34.356
+  },
+  {
+   "word": "a",
+   "start": 34.383,
+   "end": 34.499
+  },
+  {
+   "word": "part",
+   "start": 34.509,
+   "end": 34.74
+  },
+  {
+   "word": "out",
+   "start": 34.76,
+   "end": 34.952
+  },
+  {
+   "word": "of",
+   "start": 34.969,
+   "end": 35.123
+  },
+  {
+   "word": "flat",
+   "start": 35.137,
+   "end": 35.368
+  },
+  {
+   "word": "slices,",
+   "start": 35.388,
+   "end": 35.735
+  },
+  {
+   "word": "one",
+   "start": 35.765,
+   "end": 35.957
+  },
+  {
+   "word": "on",
+   "start": 35.974,
+   "end": 36.128
+  },
+  {
+   "word": "top",
+   "start": 36.141,
+   "end": 36.334
+  },
+  {
+   "word": "of",
+   "start": 36.351,
+   "end": 36.505
+  },
+  {
+   "word": "another.",
+   "start": 36.518,
+   "end": 36.904
+  },
+  {
+   "word": "Layer",
+   "start": 37.117,
+   "end": 37.431
+  },
+  {
+   "word": "height",
+   "start": 37.458,
+   "end": 37.816
+  },
+  {
+   "word": "is",
+   "start": 37.847,
+   "end": 38.026
+  },
+  {
+   "word": "how",
+   "start": 38.042,
+   "end": 38.266
+  },
+  {
+   "word": "tall",
+   "start": 38.285,
+   "end": 38.554
+  },
+  {
+   "word": "each",
+   "start": 38.578,
+   "end": 38.846
+  },
+  {
+   "word": "slice",
+   "start": 38.87,
+   "end": 39.183
+  },
+  {
+   "word": "is.",
+   "start": 39.211,
+   "end": 39.435
+  },
+  {
+   "word": "For",
+   "start": 39.634,
+   "end": 39.814
+  },
+  {
+   "word": "a",
+   "start": 39.83,
+   "end": 39.938
+  },
+  {
+   "word": "quick",
+   "start": 39.947,
+   "end": 40.199
+  },
+  {
+   "word": "estimate,",
+   "start": 40.221,
+   "end": 40.617
+  },
+  {
+   "word": "divide",
+   "start": 40.652,
+   "end": 40.94
+  },
+  {
+   "word": "the",
+   "start": 40.965,
+   "end": 41.145
+  },
+  {
+   "word": "part's",
+   "start": 41.161,
+   "end": 41.449
+  },
+  {
+   "word": "height",
+   "start": 41.474,
+   "end": 41.762
+  },
+  {
+   "word": "by",
+   "start": 41.787,
+   "end": 41.931
+  },
+  {
+   "word": "the",
+   "start": 41.944,
+   "end": 42.124
+  },
+  {
+   "word": "layer",
+   "start": 42.14,
+   "end": 42.392
+  },
+  {
+   "word": "height.",
+   "start": 42.414,
+   "end": 42.738
+  },
+  {
+   "word": "A",
+   "start": 42.946,
+   "end": 43.059
+  },
+  {
+   "word": "part",
+   "start": 43.069,
+   "end": 43.294
+  },
+  {
+   "word": "two",
+   "start": 43.314,
+   "end": 43.502
+  },
+  {
+   "word": "centimeters",
+   "start": 43.518,
+   "end": 44.008
+  },
+  {
+   "word": "tall",
+   "start": 44.05,
+   "end": 44.276
+  },
+  {
+   "word": "gets",
+   "start": 44.295,
+   "end": 44.521
+  },
+  {
+   "word": "about",
+   "start": 44.541,
+   "end": 44.804
+  },
+  {
+   "word": "a",
+   "start": 44.827,
+   "end": 44.94
+  },
+  {
+   "word": "hundred",
+   "start": 44.95,
+   "end": 45.288
+  },
+  {
+   "word": "layers",
+   "start": 45.318,
+   "end": 45.619
+  },
+  {
+   "word": "at",
+   "start": 45.645,
+   "end": 45.795
+  },
+  {
+   "word": "point",
+   "start": 45.808,
+   "end": 46.072
+  },
+  {
+   "word": "two.",
+   "start": 46.095,
+   "end": 46.32
+  },
+  {
+   "word": "At",
+   "start": 46.52,
+   "end": 46.672
+  },
+  {
+   "word": "point",
+   "start": 46.685,
+   "end": 46.952
+  },
+  {
+   "word": "one",
+   "start": 46.975,
+   "end": 47.165
+  },
+  {
+   "word": "two,",
+   "start": 47.181,
+   "end": 47.409
+  },
+  {
+   "word": "that's",
+   "start": 47.429,
+   "end": 47.734
+  },
+  {
+   "word": "about",
+   "start": 47.76,
+   "end": 48.026
+  },
+  {
+   "word": "a",
+   "start": 48.049,
+   "end": 48.163
+  },
+  {
+   "word": "hundred",
+   "start": 48.173,
+   "end": 48.516
+  },
+  {
+   "word": "and",
+   "start": 48.545,
+   "end": 48.735
+  },
+  {
+   "word": "sixty",
+   "start": 48.752,
+   "end": 49.018
+  },
+  {
+   "word": "seven.",
+   "start": 49.041,
+   "end": 49.346
+  },
+  {
+   "word": "At",
+   "start": 49.552,
+   "end": 49.722
+  },
+  {
+   "word": "point",
+   "start": 49.737,
+   "end": 50.035
+  },
+  {
+   "word": "two",
+   "start": 50.061,
+   "end": 50.274
+  },
+  {
+   "word": "eight,",
+   "start": 50.293,
+   "end": 50.633
+  },
+  {
+   "word": "about",
+   "start": 50.663,
+   "end": 50.961
+  },
+  {
+   "word": "seventy",
+   "start": 50.987,
+   "end": 51.37
+  },
+  {
+   "word": "one.",
+   "start": 51.403,
+   "end": 51.659
+  },
+  {
+   "word": "One",
+   "start": 51.861,
+   "end": 52.063
+  },
+  {
+   "word": "exception",
+   "start": 52.081,
+   "end": 52.527
+  },
+  {
+   "word": "is",
+   "start": 52.565,
+   "end": 52.727
+  },
+  {
+   "word": "the",
+   "start": 52.741,
+   "end": 52.944
+  },
+  {
+   "word": "very",
+   "start": 52.962,
+   "end": 53.205
+  },
+  {
+   "word": "first",
+   "start": 53.226,
+   "end": 53.509
+  },
+  {
+   "word": "layer.",
+   "start": 53.534,
+   "end": 53.858
+  },
+  {
+   "word": "Bambu",
+   "start": 54.066,
+   "end": 54.329
+  },
+  {
+   "word": "Studio",
+   "start": 54.352,
+   "end": 54.653
+  },
+  {
+   "word": "keeps",
+   "start": 54.679,
+   "end": 54.942
+  },
+  {
+   "word": "it",
+   "start": 54.965,
+   "end": 55.116
+  },
+  {
+   "word": "at",
+   "start": 55.129,
+   "end": 55.279
+  },
+  {
+   "word": "point",
+   "start": 55.292,
+   "end": 55.556
+  },
+  {
+   "word": "two",
+   "start": 55.579,
+   "end": 55.767
+  },
+  {
+   "word": "whatever",
+   "start": 55.783,
+   "end": 56.159
+  },
+  {
+   "word": "you",
+   "start": 56.192,
+   "end": 56.38
+  },
+  {
+   "word": "pick,",
+   "start": 56.396,
+   "end": 56.659
+  },
+  {
+   "word": "because",
+   "start": 56.682,
+   "end": 57.021
+  },
+  {
+   "word": "a",
+   "start": 57.05,
+   "end": 57.163
+  },
+  {
+   "word": "thicker",
+   "start": 57.173,
+   "end": 57.511
+  },
+  {
+   "word": "first",
+   "start": 57.541,
+   "end": 57.804
+  },
+  {
+   "word": "layer",
+   "start": 57.827,
+   "end": 58.09
+  },
+  {
+   "word": "sticks",
+   "start": 58.113,
+   "end": 58.414
+  },
+  {
+   "word": "to",
+   "start": 58.44,
+   "end": 58.59
+  },
+  {
+   "word": "the",
+   "start": 58.604,
+   "end": 58.792
+  },
+  {
+   "word": "plate",
+   "start": 58.808,
+   "end": 59.071
+  },
+  {
+   "word": "better.",
+   "start": 59.094,
+   "end": 59.433
+  },
+  {
+   "word": "So",
+   "start": 59.642,
+   "end": 59.808
+  },
+  {
+   "word": "your",
+   "start": 59.822,
+   "end": 60.07
+  },
+  {
+   "word": "slicer's",
+   "start": 60.092,
+   "end": 60.506
+  },
+  {
+   "word": "count",
+   "start": 60.542,
+   "end": 60.832
+  },
+  {
+   "word": "can",
+   "start": 60.857,
+   "end": 61.064
+  },
+  {
+   "word": "be",
+   "start": 61.082,
+   "end": 61.248
+  },
+  {
+   "word": "off",
+   "start": 61.262,
+   "end": 61.469
+  },
+  {
+   "word": "by",
+   "start": 61.487,
+   "end": 61.653
+  },
+  {
+   "word": "one.",
+   "start": 61.667,
+   "end": 61.915
+  },
+  {
+   "word": "It's",
+   "start": 62.117,
+   "end": 62.348
+  },
+  {
+   "word": "easy",
+   "start": 62.368,
+   "end": 62.6
+  },
+  {
+   "word": "to",
+   "start": 62.62,
+   "end": 62.774
+  },
+  {
+   "word": "mix",
+   "start": 62.787,
+   "end": 62.98
+  },
+  {
+   "word": "this",
+   "start": 62.997,
+   "end": 63.228
+  },
+  {
+   "word": "up",
+   "start": 63.248,
+   "end": 63.403
+  },
+  {
+   "word": "with",
+   "start": 63.416,
+   "end": 63.647
+  },
+  {
+   "word": "nozzle",
+   "start": 63.667,
+   "end": 63.976
+  },
+  {
+   "word": "size.",
+   "start": 64.003,
+   "end": 64.273
+  },
+  {
+   "word": "The",
+   "start": 64.476,
+   "end": 64.691
+  },
+  {
+   "word": "slicer's",
+   "start": 64.709,
+   "end": 65.139
+  },
+  {
+   "word": "line",
+   "start": 65.176,
+   "end": 65.434
+  },
+  {
+   "word": "width",
+   "start": 65.456,
+   "end": 65.757
+  },
+  {
+   "word": "sets",
+   "start": 65.783,
+   "end": 66.041
+  },
+  {
+   "word": "how",
+   "start": 66.063,
+   "end": 66.278
+  },
+  {
+   "word": "wide",
+   "start": 66.297,
+   "end": 66.554
+  },
+  {
+   "word": "each",
+   "start": 66.577,
+   "end": 66.835
+  },
+  {
+   "word": "line",
+   "start": 66.857,
+   "end": 67.115
+  },
+  {
+   "word": "is,",
+   "start": 67.137,
+   "end": 67.352
+  },
+  {
+   "word": "side",
+   "start": 67.371,
+   "end": 67.628
+  },
+  {
+   "word": "to",
+   "start": 67.651,
+   "end": 67.822
+  },
+  {
+   "word": "side,",
+   "start": 67.837,
+   "end": 68.138
+  },
+  {
+   "word": "and",
+   "start": 68.164,
+   "end": 68.379
+  },
+  {
+   "word": "the",
+   "start": 68.398,
+   "end": 68.612
+  },
+  {
+   "word": "nozzle",
+   "start": 68.631,
+   "end": 68.975
+  },
+  {
+   "word": "size",
+   "start": 69.005,
+   "end": 69.262
+  },
+  {
+   "word": "decides",
+   "start": 69.285,
+   "end": 69.671
+  },
+  {
+   "word": "what",
+   "start": 69.705,
+   "end": 69.963
+  },
+  {
+   "word": "widths",
+   "start": 69.985,
+   "end": 70.329
+  },
+  {
+   "word": "make",
+   "start": 70.358,
+   "end": 70.616
+  },
+  {
+   "word": "sense.",
+   "start": 70.639,
+   "end": 70.982
+  },
+  {
+   "word": "Layer",
+   "start": 71.192,
+   "end": 71.506
+  },
+  {
+   "word": "height",
+   "start": 71.533,
+   "end": 71.891
+  },
+  {
+   "word": "sets",
+   "start": 71.922,
+   "end": 72.191
+  },
+  {
+   "word": "how",
+   "start": 72.214,
+   "end": 72.438
+  },
+  {
+   "word": "tall",
+   "start": 72.458,
+   "end": 72.727
+  },
+  {
+   "word": "the",
+   "start": 72.75,
+   "end": 72.974
+  },
+  {
+   "word": "line",
+   "start": 72.993,
+   "end": 73.262
+  },
+  {
+   "word": "is.",
+   "start": 73.286,
+   "end": 73.51
+  },
+  {
+   "word": "I",
+   "start": 73.709,
+   "end": 73.808
+  },
+  {
+   "word": "covered",
+   "start": 73.816,
+   "end": 74.112
+  },
+  {
+   "word": "nozzles",
+   "start": 74.138,
+   "end": 74.434
+  },
+  {
+   "word": "in",
+   "start": 74.46,
+   "end": 74.592
+  },
+  {
+   "word": "their",
+   "start": 74.603,
+   "end": 74.834
+  },
+  {
+   "word": "own",
+   "start": 74.854,
+   "end": 75.018
+  },
+  {
+   "word": "video,",
+   "start": 75.032,
+   "end": 75.296
+  },
+  {
+   "word": "and",
+   "start": 75.319,
+   "end": 75.483
+  },
+  {
+   "word": "it's",
+   "start": 75.498,
+   "end": 75.695
+  },
+  {
+   "word": "linked",
+   "start": 75.712,
+   "end": 75.975
+  },
+  {
+   "word": "in",
+   "start": 75.998,
+   "end": 76.13
+  },
+  {
+   "word": "the",
+   "start": 76.141,
+   "end": 76.306
+  },
+  {
+   "word": "description.",
+   "start": 76.32,
+   "end": 76.781
+  },
+  {
+   "word": "There's",
+   "start": 77.001,
+   "end": 77.3
+  },
+  {
+   "word": "a",
+   "start": 77.326,
+   "end": 77.425
+  },
+  {
+   "word": "limit",
+   "start": 77.434,
+   "end": 77.666
+  },
+  {
+   "word": "to",
+   "start": 77.687,
+   "end": 77.819
+  },
+  {
+   "word": "how",
+   "start": 77.831,
+   "end": 77.997
+  },
+  {
+   "word": "thick",
+   "start": 78.011,
+   "end": 78.244
+  },
+  {
+   "word": "you",
+   "start": 78.264,
+   "end": 78.43
+  },
+  {
+   "word": "can",
+   "start": 78.444,
+   "end": 78.61
+  },
+  {
+   "word": "go.",
+   "start": 78.625,
+   "end": 78.791
+  },
+  {
+   "word": "A",
+   "start": 78.985,
+   "end": 79.09
+  },
+  {
+   "word": "common",
+   "start": 79.099,
+   "end": 79.378
+  },
+  {
+   "word": "rule",
+   "start": 79.402,
+   "end": 79.612
+  },
+  {
+   "word": "of",
+   "start": 79.63,
+   "end": 79.77
+  },
+  {
+   "word": "thumb",
+   "start": 79.782,
+   "end": 80.026
+  },
+  {
+   "word": "is",
+   "start": 80.048,
+   "end": 80.187
+  },
+  {
+   "word": "to",
+   "start": 80.199,
+   "end": 80.339
+  },
+  {
+   "word": "keep",
+   "start": 80.351,
+   "end": 80.561
+  },
+  {
+   "word": "layers",
+   "start": 80.579,
+   "end": 80.858
+  },
+  {
+   "word": "under",
+   "start": 80.883,
+   "end": 81.127
+  },
+  {
+   "word": "about",
+   "start": 81.148,
+   "end": 81.393
+  },
+  {
+   "word": "three",
+   "start": 81.414,
+   "end": 81.658
+  },
+  {
+   "word": "quarters",
+   "start": 81.68,
+   "end": 82.029
+  },
+  {
+   "word": "of",
+   "start": 82.059,
+   "end": 82.199
+  },
+  {
+   "word": "the",
+   "start": 82.211,
+   "end": 82.386
+  },
+  {
+   "word": "nozzle",
+   "start": 82.401,
+   "end": 82.68
+  },
+  {
+   "word": "width.",
+   "start": 82.704,
+   "end": 82.984
+  },
+  {
+   "word": "With",
+   "start": 83.188,
+   "end": 83.41
+  },
+  {
+   "word": "the",
+   "start": 83.429,
+   "end": 83.614
+  },
+  {
+   "word": "standard",
+   "start": 83.63,
+   "end": 84.0
+  },
+  {
+   "word": "point",
+   "start": 84.032,
+   "end": 84.291
+  },
+  {
+   "word": "four",
+   "start": 84.314,
+   "end": 84.536
+  },
+  {
+   "word": "nozzle,",
+   "start": 84.555,
+   "end": 84.888
+  },
+  {
+   "word": "that's",
+   "start": 84.917,
+   "end": 85.213
+  },
+  {
+   "word": "around",
+   "start": 85.238,
+   "end": 85.534
+  },
+  {
+   "word": "point",
+   "start": 85.56,
+   "end": 85.819
+  },
+  {
+   "word": "three.",
+   "start": 85.841,
+   "end": 86.137
+  },
+  {
+   "word": "Bambu",
+   "start": 86.343,
+   "end": 86.613
+  },
+  {
+   "word": "Studio's",
+   "start": 86.637,
+   "end": 87.023
+  },
+  {
+   "word": "own",
+   "start": 87.056,
+   "end": 87.25
+  },
+  {
+   "word": "limit",
+   "start": 87.266,
+   "end": 87.537
+  },
+  {
+   "word": "for",
+   "start": 87.56,
+   "end": 87.753
+  },
+  {
+   "word": "that",
+   "start": 87.77,
+   "end": 88.002
+  },
+  {
+   "word": "nozzle",
+   "start": 88.022,
+   "end": 88.331
+  },
+  {
+   "word": "is",
+   "start": 88.357,
+   "end": 88.512
+  },
+  {
+   "word": "point",
+   "start": 88.525,
+   "end": 88.796
+  },
+  {
+   "word": "two",
+   "start": 88.819,
+   "end": 89.012
+  },
+  {
+   "word": "eight,",
+   "start": 89.029,
+   "end": 89.338
+  },
+  {
+   "word": "so",
+   "start": 89.365,
+   "end": 89.519
+  },
+  {
+   "word": "point",
+   "start": 89.533,
+   "end": 89.803
+  },
+  {
+   "word": "two",
+   "start": 89.826,
+   "end": 90.019
+  },
+  {
+   "word": "eight",
+   "start": 90.036,
+   "end": 90.306
+  },
+  {
+   "word": "is",
+   "start": 90.33,
+   "end": 90.484
+  },
+  {
+   "word": "right",
+   "start": 90.498,
+   "end": 90.768
+  },
+  {
+   "word": "at",
+   "start": 90.792,
+   "end": 90.946
+  },
+  {
+   "word": "the",
+   "start": 90.959,
+   "end": 91.153
+  },
+  {
+   "word": "ceiling.",
+   "start": 91.169,
+   "end": 91.555
+  },
+  {
+   "word": "Bambu",
+   "start": 91.769,
+   "end": 92.04
+  },
+  {
+   "word": "Studio",
+   "start": 92.064,
+   "end": 92.374
+  },
+  {
+   "word": "gives",
+   "start": 92.401,
+   "end": 92.673
+  },
+  {
+   "word": "these",
+   "start": 92.696,
+   "end": 92.968
+  },
+  {
+   "word": "heights",
+   "start": 92.991,
+   "end": 93.34
+  },
+  {
+   "word": "names,",
+   "start": 93.371,
+   "end": 93.681
+  },
+  {
+   "word": "and",
+   "start": 93.708,
+   "end": 93.902
+  },
+  {
+   "word": "the",
+   "start": 93.919,
+   "end": 94.113
+  },
+  {
+   "word": "names",
+   "start": 94.13,
+   "end": 94.401
+  },
+  {
+   "word": "depend",
+   "start": 94.425,
+   "end": 94.735
+  },
+  {
+   "word": "on",
+   "start": 94.762,
+   "end": 94.917
+  },
+  {
+   "word": "your",
+   "start": 94.931,
+   "end": 95.163
+  },
+  {
+   "word": "printer.",
+   "start": 95.183,
+   "end": 95.571
+  },
+  {
+   "word": "On",
+   "start": 95.785,
+   "end": 95.988
+  },
+  {
+   "word": "the",
+   "start": 96.006,
+   "end": 96.259
+  },
+  {
+   "word": "X1,",
+   "start": 96.281,
+   "end": 96.535
+  },
+  {
+   "word": "P1",
+   "start": 96.557,
+   "end": 96.76
+  },
+  {
+   "word": "and",
+   "start": 96.778,
+   "end": 97.031
+  },
+  {
+   "word": "A1",
+   "start": 97.054,
+   "end": 97.257
+  },
+  {
+   "word": "printers,",
+   "start": 97.274,
+   "end": 97.832
+  },
+  {
+   "word": "point",
+   "start": 97.881,
+   "end": 98.236
+  },
+  {
+   "word": "one",
+   "start": 98.267,
+   "end": 98.521
+  },
+  {
+   "word": "two",
+   "start": 98.543,
+   "end": 98.796
+  },
+  {
+   "word": "is",
+   "start": 98.819,
+   "end": 99.021
+  },
+  {
+   "word": "Fine",
+   "start": 99.039,
+   "end": 99.344
+  },
+  {
+   "word": "and",
+   "start": 99.37,
+   "end": 99.624
+  },
+  {
+   "word": "point",
+   "start": 99.646,
+   "end": 100.001
+  },
+  {
+   "word": "two",
+   "start": 100.032,
+   "end": 100.286
+  },
+  {
+   "word": "is",
+   "start": 100.308,
+   "end": 100.511
+  },
+  {
+   "word": "Standard.",
+   "start": 100.528,
+   "end": 101.086
+  },
+  {
+   "word": "Point",
+   "start": 101.315,
+   "end": 101.617
+  },
+  {
+   "word": "two",
+   "start": 101.643,
+   "end": 101.859
+  },
+  {
+   "word": "four",
+   "start": 101.877,
+   "end": 102.136
+  },
+  {
+   "word": "is",
+   "start": 102.159,
+   "end": 102.331
+  },
+  {
+   "word": "Draft,",
+   "start": 102.346,
+   "end": 102.691
+  },
+  {
+   "word": "and",
+   "start": 102.721,
+   "end": 102.936
+  },
+  {
+   "word": "point",
+   "start": 102.955,
+   "end": 103.257
+  },
+  {
+   "word": "two",
+   "start": 103.283,
+   "end": 103.499
+  },
+  {
+   "word": "eight",
+   "start": 103.518,
+   "end": 103.819
+  },
+  {
+   "word": "is",
+   "start": 103.846,
+   "end": 104.018
+  },
+  {
+   "word": "Extra",
+   "start": 104.033,
+   "end": 104.335
+  },
+  {
+   "word": "Draft.",
+   "start": 104.361,
+   "end": 104.706
+  },
+  {
+   "word": "Newer",
+   "start": 104.916,
+   "end": 105.208
+  },
+  {
+   "word": "printers",
+   "start": 105.234,
+   "end": 105.651
+  },
+  {
+   "word": "like",
+   "start": 105.687,
+   "end": 105.938
+  },
+  {
+   "word": "the",
+   "start": 105.959,
+   "end": 106.168
+  },
+  {
+   "word": "P2S",
+   "start": 106.186,
+   "end": 106.395
+  },
+  {
+   "word": "use",
+   "start": 106.413,
+   "end": 106.622
+  },
+  {
+   "word": "names",
+   "start": 106.64,
+   "end": 106.932
+  },
+  {
+   "word": "like",
+   "start": 106.958,
+   "end": 107.208
+  },
+  {
+   "word": "High",
+   "start": 107.23,
+   "end": 107.48
+  },
+  {
+   "word": "Quality",
+   "start": 107.502,
+   "end": 107.878
+  },
+  {
+   "word": "and",
+   "start": 107.91,
+   "end": 108.119
+  },
+  {
+   "word": "Standard,",
+   "start": 108.137,
+   "end": 108.596
+  },
+  {
+   "word": "and",
+   "start": 108.636,
+   "end": 108.845
+  },
+  {
+   "word": "their",
+   "start": 108.863,
+   "end": 109.155
+  },
+  {
+   "word": "list",
+   "start": 109.181,
+   "end": 109.431
+  },
+  {
+   "word": "stops",
+   "start": 109.453,
+   "end": 109.745
+  },
+  {
+   "word": "at",
+   "start": 109.771,
+   "end": 109.937
+  },
+  {
+   "word": "point",
+   "start": 109.952,
+   "end": 110.244
+  },
+  {
+   "word": "two",
+   "start": 110.27,
+   "end": 110.478
+  },
+  {
+   "word": "four.",
+   "start": 110.496,
+   "end": 110.789
+  },
+  {
+   "word": "You",
+   "start": 110.994,
+   "end": 111.172
+  },
+  {
+   "word": "can",
+   "start": 111.187,
+   "end": 111.365
+  },
+  {
+   "word": "still",
+   "start": 111.381,
+   "end": 111.63
+  },
+  {
+   "word": "type",
+   "start": 111.652,
+   "end": 111.865
+  },
+  {
+   "word": "your",
+   "start": 111.884,
+   "end": 112.097
+  },
+  {
+   "word": "own",
+   "start": 112.116,
+   "end": 112.294
+  },
+  {
+   "word": "value",
+   "start": 112.309,
+   "end": 112.558
+  },
+  {
+   "word": "into",
+   "start": 112.58,
+   "end": 112.794
+  },
+  {
+   "word": "the",
+   "start": 112.812,
+   "end": 112.99
+  },
+  {
+   "word": "layer",
+   "start": 113.006,
+   "end": 113.255
+  },
+  {
+   "word": "height",
+   "start": 113.276,
+   "end": 113.561
+  },
+  {
+   "word": "box,",
+   "start": 113.586,
+   "end": 113.799
+  },
+  {
+   "word": "anywhere",
+   "start": 113.818,
+   "end": 114.174
+  },
+  {
+   "word": "from",
+   "start": 114.205,
+   "end": 114.418
+  },
+  {
+   "word": "point",
+   "start": 114.437,
+   "end": 114.686
+  },
+  {
+   "word": "zero",
+   "start": 114.708,
+   "end": 114.921
+  },
+  {
+   "word": "eight",
+   "start": 114.94,
+   "end": 115.189
+  },
+  {
+   "word": "to",
+   "start": 115.211,
+   "end": 115.353
+  },
+  {
+   "word": "point",
+   "start": 115.365,
+   "end": 115.614
+  },
+  {
+   "word": "two",
+   "start": 115.636,
+   "end": 115.814
+  },
+  {
+   "word": "eight.",
+   "start": 115.83,
+   "end": 116.114
+  },
+  {
+   "word": "Go",
+   "start": 116.319,
+   "end": 116.505
+  },
+  {
+   "word": "past",
+   "start": 116.521,
+   "end": 116.799
+  },
+  {
+   "word": "that",
+   "start": 116.823,
+   "end": 117.102
+  },
+  {
+   "word": "and",
+   "start": 117.126,
+   "end": 117.358
+  },
+  {
+   "word": "Bambu",
+   "start": 117.378,
+   "end": 117.703
+  },
+  {
+   "word": "Studio",
+   "start": 117.732,
+   "end": 118.103
+  },
+  {
+   "word": "warns",
+   "start": 118.135,
+   "end": 118.46
+  },
+  {
+   "word": "you.",
+   "start": 118.488,
+   "end": 118.767
+  },
+  {
+   "word": "One",
+   "start": 118.971,
+   "end": 119.182
+  },
+  {
+   "word": "thing",
+   "start": 119.201,
+   "end": 119.497
+  },
+  {
+   "word": "to",
+   "start": 119.522,
+   "end": 119.691
+  },
+  {
+   "word": "know",
+   "start": 119.706,
+   "end": 119.96
+  },
+  {
+   "word": "before",
+   "start": 119.982,
+   "end": 120.32
+  },
+  {
+   "word": "you",
+   "start": 120.349,
+   "end": 120.561
+  },
+  {
+   "word": "compare",
+   "start": 120.579,
+   "end": 120.959
+  },
+  {
+   "word": "presets.",
+   "start": 120.993,
+   "end": 121.415
+  },
+  {
+   "word": "Picking",
+   "start": 121.632,
+   "end": 121.943
+  },
+  {
+   "word": "a",
+   "start": 121.97,
+   "end": 122.074
+  },
+  {
+   "word": "different",
+   "start": 122.083,
+   "end": 122.464
+  },
+  {
+   "word": "preset",
+   "start": 122.497,
+   "end": 122.773
+  },
+  {
+   "word": "can",
+   "start": 122.798,
+   "end": 122.97
+  },
+  {
+   "word": "change",
+   "start": 122.986,
+   "end": 123.262
+  },
+  {
+   "word": "more",
+   "start": 123.286,
+   "end": 123.494
+  },
+  {
+   "word": "than",
+   "start": 123.512,
+   "end": 123.719
+  },
+  {
+   "word": "the",
+   "start": 123.737,
+   "end": 123.91
+  },
+  {
+   "word": "layer",
+   "start": 123.925,
+   "end": 124.168
+  },
+  {
+   "word": "height.",
+   "start": 124.189,
+   "end": 124.5
+  },
+  {
+   "word": "On",
+   "start": 124.707,
+   "end": 124.88
+  },
+  {
+   "word": "the",
+   "start": 124.895,
+   "end": 125.111
+  },
+  {
+   "word": "P2S,",
+   "start": 125.13,
+   "end": 125.39
+  },
+  {
+   "word": "for",
+   "start": 125.412,
+   "end": 125.629
+  },
+  {
+   "word": "example,",
+   "start": 125.647,
+   "end": 126.08
+  },
+  {
+   "word": "the",
+   "start": 126.118,
+   "end": 126.334
+  },
+  {
+   "word": "point",
+   "start": 126.353,
+   "end": 126.656
+  },
+  {
+   "word": "one",
+   "start": 126.682,
+   "end": 126.898
+  },
+  {
+   "word": "two",
+   "start": 126.917,
+   "end": 127.133
+  },
+  {
+   "word": "preset",
+   "start": 127.152,
+   "end": 127.498
+  },
+  {
+   "word": "also",
+   "start": 127.528,
+   "end": 127.788
+  },
+  {
+   "word": "slows",
+   "start": 127.81,
+   "end": 128.113
+  },
+  {
+   "word": "the",
+   "start": 128.139,
+   "end": 128.356
+  },
+  {
+   "word": "walls",
+   "start": 128.375,
+   "end": 128.677
+  },
+  {
+   "word": "right",
+   "start": 128.704,
+   "end": 129.007
+  },
+  {
+   "word": "down.",
+   "start": 129.033,
+   "end": 129.336
+  },
+  {
+   "word": "So",
+   "start": 129.542,
+   "end": 129.698
+  },
+  {
+   "word": "for",
+   "start": 129.711,
+   "end": 129.905
+  },
+  {
+   "word": "my",
+   "start": 129.922,
+   "end": 130.078
+  },
+  {
+   "word": "tests,",
+   "start": 130.091,
+   "end": 130.403
+  },
+  {
+   "word": "I",
+   "start": 130.43,
+   "end": 130.546
+  },
+  {
+   "word": "started",
+   "start": 130.556,
+   "end": 130.906
+  },
+  {
+   "word": "from",
+   "start": 130.937,
+   "end": 131.17
+  },
+  {
+   "word": "the",
+   "start": 131.19,
+   "end": 131.385
+  },
+  {
+   "word": "point",
+   "start": 131.402,
+   "end": 131.674
+  },
+  {
+   "word": "two",
+   "start": 131.698,
+   "end": 131.892
+  },
+  {
+   "word": "Standard",
+   "start": 131.909,
+   "end": 132.298
+  },
+  {
+   "word": "profile",
+   "start": 132.332,
+   "end": 132.682
+  },
+  {
+   "word": "and",
+   "start": 132.712,
+   "end": 132.906
+  },
+  {
+   "word": "changed",
+   "start": 132.923,
+   "end": 133.273
+  },
+  {
+   "word": "only",
+   "start": 133.304,
+   "end": 133.537
+  },
+  {
+   "word": "the",
+   "start": 133.557,
+   "end": 133.752
+  },
+  {
+   "word": "layer",
+   "start": 133.769,
+   "end": 134.041
+  },
+  {
+   "word": "height.",
+   "start": 134.065,
+   "end": 134.415
+  },
+  {
+   "word": "That",
+   "start": 134.625,
+   "end": 134.842
+  },
+  {
+   "word": "way,",
+   "start": 134.861,
+   "end": 135.078
+  },
+  {
+   "word": "the",
+   "start": 135.097,
+   "end": 135.278
+  },
+  {
+   "word": "differences",
+   "start": 135.293,
+   "end": 135.764
+  },
+  {
+   "word": "come",
+   "start": 135.804,
+   "end": 136.021
+  },
+  {
+   "word": "from",
+   "start": 136.04,
+   "end": 136.257
+  },
+  {
+   "word": "the",
+   "start": 136.276,
+   "end": 136.457
+  },
+  {
+   "word": "layer",
+   "start": 136.473,
+   "end": 136.726
+  },
+  {
+   "word": "height,",
+   "start": 136.748,
+   "end": 137.073
+  },
+  {
+   "word": "not",
+   "start": 137.102,
+   "end": 137.283
+  },
+  {
+   "word": "from",
+   "start": 137.298,
+   "end": 137.515
+  },
+  {
+   "word": "other",
+   "start": 137.534,
+   "end": 137.787
+  },
+  {
+   "word": "preset",
+   "start": 137.809,
+   "end": 138.099
+  },
+  {
+   "word": "changes.",
+   "start": 138.124,
+   "end": 138.486
+  },
+  {
+   "word": "Here's",
+   "start": 138.697,
+   "end": 138.985
+  },
+  {
+   "word": "the",
+   "start": 139.01,
+   "end": 139.19
+  },
+  {
+   "word": "dome.",
+   "start": 139.205,
+   "end": 139.457
+  },
+  {
+   "word": "It's",
+   "start": 139.659,
+   "end": 139.923
+  },
+  {
+   "word": "thirty",
+   "start": 139.946,
+   "end": 140.298
+  },
+  {
+   "word": "millimeters",
+   "start": 140.328,
+   "end": 140.9
+  },
+  {
+   "word": "across",
+   "start": 140.949,
+   "end": 141.301
+  },
+  {
+   "word": "and",
+   "start": 141.332,
+   "end": 141.552
+  },
+  {
+   "word": "thirty",
+   "start": 141.571,
+   "end": 141.923
+  },
+  {
+   "word": "tall,",
+   "start": 141.953,
+   "end": 142.261
+  },
+  {
+   "word": "sliced",
+   "start": 142.288,
+   "end": 142.639
+  },
+  {
+   "word": "for",
+   "start": 142.67,
+   "end": 142.89
+  },
+  {
+   "word": "PLA",
+   "start": 142.909,
+   "end": 143.129
+  },
+  {
+   "word": "on",
+   "start": 143.148,
+   "end": 143.324
+  },
+  {
+   "word": "a",
+   "start": 143.339,
+   "end": 143.471
+  },
+  {
+   "word": "point",
+   "start": 143.483,
+   "end": 143.79
+  },
+  {
+   "word": "four",
+   "start": 143.817,
+   "end": 144.081
+  },
+  {
+   "word": "nozzle.",
+   "start": 144.104,
+   "end": 144.5
+  },
+  {
+   "word": "These",
+   "start": 144.714,
+   "end": 145.05
+  },
+  {
+   "word": "are",
+   "start": 145.079,
+   "end": 145.319
+  },
+  {
+   "word": "all",
+   "start": 145.34,
+   "end": 145.58
+  },
+  {
+   "word": "Bambu",
+   "start": 145.601,
+   "end": 145.937
+  },
+  {
+   "word": "Studio's",
+   "start": 145.966,
+   "end": 146.446
+  },
+  {
+   "word": "estimates.",
+   "start": 146.488,
+   "end": 147.064
+  },
+  {
+   "word": "At",
+   "start": 147.294,
+   "end": 147.457
+  },
+  {
+   "word": "point",
+   "start": 147.472,
+   "end": 147.758
+  },
+  {
+   "word": "two,",
+   "start": 147.782,
+   "end": 148.028
+  },
+  {
+   "word": "it",
+   "start": 148.049,
+   "end": 148.212
+  },
+  {
+   "word": "says",
+   "start": 148.227,
+   "end": 148.472
+  },
+  {
+   "word": "twelve",
+   "start": 148.493,
+   "end": 148.82
+  },
+  {
+   "word": "minutes",
+   "start": 148.848,
+   "end": 149.216
+  },
+  {
+   "word": "and",
+   "start": 149.248,
+   "end": 149.452
+  },
+  {
+   "word": "fifty",
+   "start": 149.47,
+   "end": 149.756
+  },
+  {
+   "word": "seconds.",
+   "start": 149.781,
+   "end": 150.189
+  },
+  {
+   "word": "Drop",
+   "start": 150.405,
+   "end": 150.636
+  },
+  {
+   "word": "to",
+   "start": 150.657,
+   "end": 150.811
+  },
+  {
+   "word": "point",
+   "start": 150.824,
+   "end": 151.094
+  },
+  {
+   "word": "one",
+   "start": 151.118,
+   "end": 151.311
+  },
+  {
+   "word": "two",
+   "start": 151.327,
+   "end": 151.52
+  },
+  {
+   "word": "and",
+   "start": 151.537,
+   "end": 151.73
+  },
+  {
+   "word": "it",
+   "start": 151.747,
+   "end": 151.901
+  },
+  {
+   "word": "goes",
+   "start": 151.914,
+   "end": 152.146
+  },
+  {
+   "word": "up",
+   "start": 152.166,
+   "end": 152.32
+  },
+  {
+   "word": "to",
+   "start": 152.334,
+   "end": 152.488
+  },
+  {
+   "word": "twenty",
+   "start": 152.501,
+   "end": 152.81
+  },
+  {
+   "word": "minutes",
+   "start": 152.837,
+   "end": 153.184
+  },
+  {
+   "word": "and",
+   "start": 153.214,
+   "end": 153.407
+  },
+  {
+   "word": "twenty",
+   "start": 153.424,
+   "end": 153.732
+  },
+  {
+   "word": "two",
+   "start": 153.759,
+   "end": 153.952
+  },
+  {
+   "word": "seconds.",
+   "start": 153.969,
+   "end": 154.354
+  },
+  {
+   "word": "That's",
+   "start": 154.568,
+   "end": 154.9
+  },
+  {
+   "word": "about",
+   "start": 154.928,
+   "end": 155.219
+  },
+  {
+   "word": "sixty",
+   "start": 155.244,
+   "end": 155.534
+  },
+  {
+   "word": "percent",
+   "start": 155.559,
+   "end": 155.932
+  },
+  {
+   "word": "longer.",
+   "start": 155.965,
+   "end": 156.338
+  },
+  {
+   "word": "Go",
+   "start": 156.55,
+   "end": 156.705
+  },
+  {
+   "word": "all",
+   "start": 156.719,
+   "end": 156.913
+  },
+  {
+   "word": "the",
+   "start": 156.93,
+   "end": 157.124
+  },
+  {
+   "word": "way",
+   "start": 157.141,
+   "end": 157.335
+  },
+  {
+   "word": "down",
+   "start": 157.351,
+   "end": 157.584
+  },
+  {
+   "word": "to",
+   "start": 157.605,
+   "end": 157.76
+  },
+  {
+   "word": "point",
+   "start": 157.773,
+   "end": 158.045
+  },
+  {
+   "word": "zero",
+   "start": 158.069,
+   "end": 158.301
+  },
+  {
+   "word": "eight,",
+   "start": 158.322,
+   "end": 158.632
+  },
+  {
+   "word": "and",
+   "start": 158.659,
+   "end": 158.853
+  },
+  {
+   "word": "it's",
+   "start": 158.87,
+   "end": 159.103
+  },
+  {
+   "word": "almost",
+   "start": 159.123,
+   "end": 159.434
+  },
+  {
+   "word": "thirty",
+   "start": 159.461,
+   "end": 159.771
+  },
+  {
+   "word": "minutes.",
+   "start": 159.798,
+   "end": 160.186
+  },
+  {
+   "word": "Going",
+   "start": 160.4,
+   "end": 160.689
+  },
+  {
+   "word": "thinner",
+   "start": 160.714,
+   "end": 161.085
+  },
+  {
+   "word": "costs",
+   "start": 161.117,
+   "end": 161.406
+  },
+  {
+   "word": "time",
+   "start": 161.431,
+   "end": 161.678
+  },
+  {
+   "word": "in",
+   "start": 161.7,
+   "end": 161.865
+  },
+  {
+   "word": "a",
+   "start": 161.879,
+   "end": 162.003
+  },
+  {
+   "word": "fairly",
+   "start": 162.014,
+   "end": 162.344
+  },
+  {
+   "word": "steady",
+   "start": 162.372,
+   "end": 162.702
+  },
+  {
+   "word": "way.",
+   "start": 162.731,
+   "end": 162.978
+  },
+  {
+   "word": "Smaller",
+   "start": 163.18,
+   "end": 163.509
+  },
+  {
+   "word": "layers",
+   "start": 163.538,
+   "end": 163.831
+  },
+  {
+   "word": "mean",
+   "start": 163.856,
+   "end": 164.076
+  },
+  {
+   "word": "more",
+   "start": 164.095,
+   "end": 164.315
+  },
+  {
+   "word": "of",
+   "start": 164.334,
+   "end": 164.48
+  },
+  {
+   "word": "them",
+   "start": 164.493,
+   "end": 164.712
+  },
+  {
+   "word": "to",
+   "start": 164.732,
+   "end": 164.878
+  },
+  {
+   "word": "print.",
+   "start": 164.891,
+   "end": 165.184
+  },
+  {
+   "word": "Dropping",
+   "start": 165.389,
+   "end": 165.785
+  },
+  {
+   "word": "from",
+   "start": 165.819,
+   "end": 166.056
+  },
+  {
+   "word": "point",
+   "start": 166.077,
+   "end": 166.354
+  },
+  {
+   "word": "two",
+   "start": 166.378,
+   "end": 166.576
+  },
+  {
+   "word": "to",
+   "start": 166.593,
+   "end": 166.751
+  },
+  {
+   "word": "point",
+   "start": 166.765,
+   "end": 167.042
+  },
+  {
+   "word": "one",
+   "start": 167.066,
+   "end": 167.263
+  },
+  {
+   "word": "two",
+   "start": 167.281,
+   "end": 167.478
+  },
+  {
+   "word": "added",
+   "start": 167.496,
+   "end": 167.772
+  },
+  {
+   "word": "about",
+   "start": 167.796,
+   "end": 168.073
+  },
+  {
+   "word": "sixty",
+   "start": 168.097,
+   "end": 168.374
+  },
+  {
+   "word": "percent",
+   "start": 168.398,
+   "end": 168.754
+  },
+  {
+   "word": "on",
+   "start": 168.785,
+   "end": 168.943
+  },
+  {
+   "word": "both",
+   "start": 168.957,
+   "end": 169.195
+  },
+  {
+   "word": "test",
+   "start": 169.215,
+   "end": 169.452
+  },
+  {
+   "word": "parts.",
+   "start": 169.473,
+   "end": 169.789
+  },
+  {
+   "word": "The",
+   "start": 169.997,
+   "end": 170.175
+  },
+  {
+   "word": "block",
+   "start": 170.19,
+   "end": 170.44
+  },
+  {
+   "word": "went",
+   "start": 170.461,
+   "end": 170.675
+  },
+  {
+   "word": "from",
+   "start": 170.693,
+   "end": 170.907
+  },
+  {
+   "word": "thirteen",
+   "start": 170.925,
+   "end": 171.281
+  },
+  {
+   "word": "minutes",
+   "start": 171.312,
+   "end": 171.632
+  },
+  {
+   "word": "to",
+   "start": 171.66,
+   "end": 171.803
+  },
+  {
+   "word": "twenty",
+   "start": 171.815,
+   "end": 172.1
+  },
+  {
+   "word": "one,",
+   "start": 172.125,
+   "end": 172.338
+  },
+  {
+   "word": "just",
+   "start": 172.357,
+   "end": 172.57
+  },
+  {
+   "word": "like",
+   "start": 172.589,
+   "end": 172.802
+  },
+  {
+   "word": "the",
+   "start": 172.821,
+   "end": 172.999
+  },
+  {
+   "word": "dome.",
+   "start": 173.014,
+   "end": 173.263
+  },
+  {
+   "word": "The",
+   "start": 173.465,
+   "end": 173.655
+  },
+  {
+   "word": "filament",
+   "start": 173.672,
+   "end": 174.053
+  },
+  {
+   "word": "barely",
+   "start": 174.086,
+   "end": 174.39
+  },
+  {
+   "word": "changed",
+   "start": 174.417,
+   "end": 174.759
+  },
+  {
+   "word": "on",
+   "start": 174.789,
+   "end": 174.941
+  },
+  {
+   "word": "the",
+   "start": 174.954,
+   "end": 175.145
+  },
+  {
+   "word": "dome.",
+   "start": 175.161,
+   "end": 175.428
+  },
+  {
+   "word": "The",
+   "start": 175.631,
+   "end": 175.839
+  },
+  {
+   "word": "slicer",
+   "start": 175.858,
+   "end": 176.191
+  },
+  {
+   "word": "estimated",
+   "start": 176.22,
+   "end": 176.679
+  },
+  {
+   "word": "just",
+   "start": 176.718,
+   "end": 176.969
+  },
+  {
+   "word": "under",
+   "start": 176.99,
+   "end": 177.282
+  },
+  {
+   "word": "seven",
+   "start": 177.307,
+   "end": 177.599
+  },
+  {
+   "word": "grams",
+   "start": 177.625,
+   "end": 177.916
+  },
+  {
+   "word": "at",
+   "start": 177.942,
+   "end": 178.109
+  },
+  {
+   "word": "every",
+   "start": 178.123,
+   "end": 178.415
+  },
+  {
+   "word": "height.",
+   "start": 178.44,
+   "end": 178.815
+  },
+  {
+   "word": "Other",
+   "start": 179.028,
+   "end": 179.273
+  },
+  {
+   "word": "shapes",
+   "start": 179.295,
+   "end": 179.575
+  },
+  {
+   "word": "can",
+   "start": 179.599,
+   "end": 179.775
+  },
+  {
+   "word": "shift",
+   "start": 179.79,
+   "end": 180.035
+  },
+  {
+   "word": "a",
+   "start": 180.057,
+   "end": 180.162
+  },
+  {
+   "word": "little",
+   "start": 180.171,
+   "end": 180.451
+  },
+  {
+   "word": "more,",
+   "start": 180.476,
+   "end": 180.721
+  },
+  {
+   "word": "and",
+   "start": 180.742,
+   "end": 180.918
+  },
+  {
+   "word": "we'll",
+   "start": 180.933,
+   "end": 181.178
+  },
+  {
+   "word": "see",
+   "start": 181.199,
+   "end": 181.375
+  },
+  {
+   "word": "why",
+   "start": 181.39,
+   "end": 181.565
+  },
+  {
+   "word": "in",
+   "start": 181.58,
+   "end": 181.721
+  },
+  {
+   "word": "a",
+   "start": 181.733,
+   "end": 181.838
+  },
+  {
+   "word": "moment.",
+   "start": 181.847,
+   "end": 182.163
+  },
+  {
+   "word": "These",
+   "start": 182.37,
+   "end": 182.685
+  },
+  {
+   "word": "are",
+   "start": 182.712,
+   "end": 182.937
+  },
+  {
+   "word": "slicer",
+   "start": 182.957,
+   "end": 183.316
+  },
+  {
+   "word": "estimates",
+   "start": 183.348,
+   "end": 183.842
+  },
+  {
+   "word": "for",
+   "start": 183.885,
+   "end": 184.11
+  },
+  {
+   "word": "one",
+   "start": 184.13,
+   "end": 184.355
+  },
+  {
+   "word": "printer",
+   "start": 184.374,
+   "end": 184.779
+  },
+  {
+   "word": "and",
+   "start": 184.814,
+   "end": 185.039
+  },
+  {
+   "word": "two",
+   "start": 185.058,
+   "end": 185.283
+  },
+  {
+   "word": "simple",
+   "start": 185.303,
+   "end": 185.663
+  },
+  {
+   "word": "parts.",
+   "start": 185.694,
+   "end": 186.054
+  },
+  {
+   "word": "Your",
+   "start": 186.265,
+   "end": 186.471
+  },
+  {
+   "word": "numbers",
+   "start": 186.489,
+   "end": 186.797
+  },
+  {
+   "word": "will",
+   "start": 186.824,
+   "end": 187.03
+  },
+  {
+   "word": "be",
+   "start": 187.048,
+   "end": 187.185
+  },
+  {
+   "word": "different,",
+   "start": 187.197,
+   "end": 187.608
+  },
+  {
+   "word": "so",
+   "start": 187.644,
+   "end": 187.781
+  },
+  {
+   "word": "it's",
+   "start": 187.793,
+   "end": 187.999
+  },
+  {
+   "word": "worth",
+   "start": 188.016,
+   "end": 188.256
+  },
+  {
+   "word": "slicing",
+   "start": 188.277,
+   "end": 188.586
+  },
+  {
+   "word": "your",
+   "start": 188.613,
+   "end": 188.818
+  },
+  {
+   "word": "own",
+   "start": 188.836,
+   "end": 189.008
+  },
+  {
+   "word": "and",
+   "start": 189.023,
+   "end": 189.194
+  },
+  {
+   "word": "comparing.",
+   "start": 189.209,
+   "end": 189.62
+  },
+  {
+   "word": "Now",
+   "start": 189.836,
+   "end": 189.999
+  },
+  {
+   "word": "the",
+   "start": 190.013,
+   "end": 190.176
+  },
+  {
+   "word": "other",
+   "start": 190.19,
+   "end": 190.418
+  },
+  {
+   "word": "direction.",
+   "start": 190.437,
+   "end": 190.828
+  },
+  {
+   "word": "On",
+   "start": 191.042,
+   "end": 191.191
+  },
+  {
+   "word": "the",
+   "start": 191.203,
+   "end": 191.389
+  },
+  {
+   "word": "dome,",
+   "start": 191.405,
+   "end": 191.665
+  },
+  {
+   "word": "going",
+   "start": 191.688,
+   "end": 191.948
+  },
+  {
+   "word": "from",
+   "start": 191.97,
+   "end": 192.193
+  },
+  {
+   "word": "point",
+   "start": 192.212,
+   "end": 192.472
+  },
+  {
+   "word": "two",
+   "start": 192.495,
+   "end": 192.681
+  },
+  {
+   "word": "up",
+   "start": 192.697,
+   "end": 192.845
+  },
+  {
+   "word": "to",
+   "start": 192.858,
+   "end": 193.007
+  },
+  {
+   "word": "point",
+   "start": 193.02,
+   "end": 193.279
+  },
+  {
+   "word": "two",
+   "start": 193.302,
+   "end": 193.488
+  },
+  {
+   "word": "eight",
+   "start": 193.504,
+   "end": 193.764
+  },
+  {
+   "word": "cut",
+   "start": 193.786,
+   "end": 193.972
+  },
+  {
+   "word": "the",
+   "start": 193.988,
+   "end": 194.174
+  },
+  {
+   "word": "time",
+   "start": 194.19,
+   "end": 194.413
+  },
+  {
+   "word": "from",
+   "start": 194.432,
+   "end": 194.655
+  },
+  {
+   "word": "twelve",
+   "start": 194.674,
+   "end": 194.971
+  },
+  {
+   "word": "minutes",
+   "start": 194.997,
+   "end": 195.331
+  },
+  {
+   "word": "fifty",
+   "start": 195.36,
+   "end": 195.62
+  },
+  {
+   "word": "to",
+   "start": 195.643,
+   "end": 195.791
+  },
+  {
+   "word": "nine",
+   "start": 195.804,
+   "end": 196.027
+  },
+  {
+   "word": "minutes",
+   "start": 196.046,
+   "end": 196.381
+  },
+  {
+   "word": "forty",
+   "start": 196.41,
+   "end": 196.67
+  },
+  {
+   "word": "seven.",
+   "start": 196.692,
+   "end": 196.989
+  },
+  {
+   "word": "That's",
+   "start": 197.195,
+   "end": 197.451
+  },
+  {
+   "word": "about",
+   "start": 197.473,
+   "end": 197.697
+  },
+  {
+   "word": "a",
+   "start": 197.717,
+   "end": 197.813
+  },
+  {
+   "word": "quarter",
+   "start": 197.821,
+   "end": 198.109
+  },
+  {
+   "word": "of",
+   "start": 198.134,
+   "end": 198.263
+  },
+  {
+   "word": "the",
+   "start": 198.274,
+   "end": 198.434
+  },
+  {
+   "word": "time",
+   "start": 198.448,
+   "end": 198.64
+  },
+  {
+   "word": "gone.",
+   "start": 198.656,
+   "end": 198.881
+  },
+  {
+   "word": "On",
+   "start": 199.08,
+   "end": 199.237
+  },
+  {
+   "word": "the",
+   "start": 199.25,
+   "end": 199.446
+  },
+  {
+   "word": "block,",
+   "start": 199.463,
+   "end": 199.777
+  },
+  {
+   "word": "the",
+   "start": 199.804,
+   "end": 200.0
+  },
+  {
+   "word": "same",
+   "start": 200.017,
+   "end": 200.252
+  },
+  {
+   "word": "change",
+   "start": 200.272,
+   "end": 200.585
+  },
+  {
+   "word": "saved",
+   "start": 200.613,
+   "end": 200.887
+  },
+  {
+   "word": "less",
+   "start": 200.911,
+   "end": 201.146
+  },
+  {
+   "word": "than",
+   "start": 201.166,
+   "end": 201.401
+  },
+  {
+   "word": "a",
+   "start": 201.422,
+   "end": 201.539
+  },
+  {
+   "word": "minute,",
+   "start": 201.549,
+   "end": 201.902
+  },
+  {
+   "word": "out",
+   "start": 201.933,
+   "end": 202.128
+  },
+  {
+   "word": "of",
+   "start": 202.145,
+   "end": 202.302
+  },
+  {
+   "word": "thirteen.",
+   "start": 202.316,
+   "end": 202.747
+  },
+  {
+   "word": "The",
+   "start": 202.964,
+   "end": 203.144
+  },
+  {
+   "word": "main",
+   "start": 203.159,
+   "end": 203.375
+  },
+  {
+   "word": "reason",
+   "start": 203.394,
+   "end": 203.681
+  },
+  {
+   "word": "is",
+   "start": 203.706,
+   "end": 203.85
+  },
+  {
+   "word": "a",
+   "start": 203.863,
+   "end": 203.971
+  },
+  {
+   "word": "limit",
+   "start": 203.98,
+   "end": 204.232
+  },
+  {
+   "word": "on",
+   "start": 204.254,
+   "end": 204.397
+  },
+  {
+   "word": "how",
+   "start": 204.41,
+   "end": 204.59
+  },
+  {
+   "word": "fast",
+   "start": 204.605,
+   "end": 204.821
+  },
+  {
+   "word": "filament",
+   "start": 204.84,
+   "end": 205.199
+  },
+  {
+   "word": "can",
+   "start": 205.231,
+   "end": 205.41
+  },
+  {
+   "word": "be",
+   "start": 205.426,
+   "end": 205.57
+  },
+  {
+   "word": "melted.",
+   "start": 205.582,
+   "end": 205.906
+  },
+  {
+   "word": "Bambu",
+   "start": 206.114,
+   "end": 206.409
+  },
+  {
+   "word": "Studio",
+   "start": 206.434,
+   "end": 206.771
+  },
+  {
+   "word": "has",
+   "start": 206.8,
+   "end": 207.011
+  },
+  {
+   "word": "a",
+   "start": 207.029,
+   "end": 207.155
+  },
+  {
+   "word": "setting",
+   "start": 207.166,
+   "end": 207.545
+  },
+  {
+   "word": "called",
+   "start": 207.578,
+   "end": 207.914
+  },
+  {
+   "word": "max",
+   "start": 207.944,
+   "end": 208.154
+  },
+  {
+   "word": "volumetric",
+   "start": 208.172,
+   "end": 208.678
+  },
+  {
+   "word": "speed",
+   "start": 208.721,
+   "end": 209.016
+  },
+  {
+   "word": "for",
+   "start": 209.042,
+   "end": 209.252
+  },
+  {
+   "word": "each",
+   "start": 209.27,
+   "end": 209.523
+  },
+  {
+   "word": "filament.",
+   "start": 209.545,
+   "end": 210.008
+  },
+  {
+   "word": "It's",
+   "start": 210.228,
+   "end": 210.469
+  },
+  {
+   "word": "the",
+   "start": 210.49,
+   "end": 210.69
+  },
+  {
+   "word": "profile's",
+   "start": 210.708,
+   "end": 211.149
+  },
+  {
+   "word": "limit",
+   "start": 211.187,
+   "end": 211.468
+  },
+  {
+   "word": "for",
+   "start": 211.492,
+   "end": 211.693
+  },
+  {
+   "word": "how",
+   "start": 211.71,
+   "end": 211.911
+  },
+  {
+   "word": "many",
+   "start": 211.928,
+   "end": 212.169
+  },
+  {
+   "word": "cubic",
+   "start": 212.19,
+   "end": 212.471
+  },
+  {
+   "word": "millimeters",
+   "start": 212.495,
+   "end": 213.017
+  },
+  {
+   "word": "the",
+   "start": 213.062,
+   "end": 213.263
+  },
+  {
+   "word": "hot",
+   "start": 213.28,
+   "end": 213.481
+  },
+  {
+   "word": "end",
+   "start": 213.498,
+   "end": 213.699
+  },
+  {
+   "word": "melts",
+   "start": 213.716,
+   "end": 213.997
+  },
+  {
+   "word": "every",
+   "start": 214.021,
+   "end": 214.302
+  },
+  {
+   "word": "second.",
+   "start": 214.327,
+   "end": 214.688
+  },
+  {
+   "word": "For",
+   "start": 214.899,
+   "end": 215.145
+  },
+  {
+   "word": "Bambu's",
+   "start": 215.166,
+   "end": 215.609
+  },
+  {
+   "word": "own",
+   "start": 215.648,
+   "end": 215.893
+  },
+  {
+   "word": "PLA",
+   "start": 215.915,
+   "end": 216.161
+  },
+  {
+   "word": "Basic",
+   "start": 216.182,
+   "end": 216.527
+  },
+  {
+   "word": "profile",
+   "start": 216.556,
+   "end": 216.999
+  },
+  {
+   "word": "it's",
+   "start": 217.038,
+   "end": 217.333
+  },
+  {
+   "word": "twenty",
+   "start": 217.358,
+   "end": 217.752
+  },
+  {
+   "word": "one.",
+   "start": 217.786,
+   "end": 218.081
+  },
+  {
+   "word": "A",
+   "start": 218.287,
+   "end": 218.394
+  },
+  {
+   "word": "thicker",
+   "start": 218.404,
+   "end": 218.725
+  },
+  {
+   "word": "layer",
+   "start": 218.753,
+   "end": 219.004
+  },
+  {
+   "word": "puts",
+   "start": 219.025,
+   "end": 219.24
+  },
+  {
+   "word": "down",
+   "start": 219.258,
+   "end": 219.473
+  },
+  {
+   "word": "more",
+   "start": 219.492,
+   "end": 219.706
+  },
+  {
+   "word": "filament",
+   "start": 219.725,
+   "end": 220.082
+  },
+  {
+   "word": "for",
+   "start": 220.113,
+   "end": 220.292
+  },
+  {
+   "word": "every",
+   "start": 220.308,
+   "end": 220.558
+  },
+  {
+   "word": "millimeter",
+   "start": 220.58,
+   "end": 221.009
+  },
+  {
+   "word": "the",
+   "start": 221.046,
+   "end": 221.225
+  },
+  {
+   "word": "nozzle",
+   "start": 221.24,
+   "end": 221.526
+  },
+  {
+   "word": "moves.",
+   "start": 221.551,
+   "end": 221.837
+  },
+  {
+   "word": "So",
+   "start": 222.042,
+   "end": 222.189
+  },
+  {
+   "word": "once",
+   "start": 222.202,
+   "end": 222.424
+  },
+  {
+   "word": "the",
+   "start": 222.443,
+   "end": 222.627
+  },
+  {
+   "word": "printer",
+   "start": 222.643,
+   "end": 222.975
+  },
+  {
+   "word": "is",
+   "start": 223.004,
+   "end": 223.151
+  },
+  {
+   "word": "already",
+   "start": 223.164,
+   "end": 223.496
+  },
+  {
+   "word": "at",
+   "start": 223.525,
+   "end": 223.672
+  },
+  {
+   "word": "that",
+   "start": 223.685,
+   "end": 223.906
+  },
+  {
+   "word": "limit,",
+   "start": 223.926,
+   "end": 224.221
+  },
+  {
+   "word": "a",
+   "start": 224.246,
+   "end": 224.357
+  },
+  {
+   "word": "thicker",
+   "start": 224.367,
+   "end": 224.698
+  },
+  {
+   "word": "layer",
+   "start": 224.727,
+   "end": 224.985
+  },
+  {
+   "word": "just",
+   "start": 225.008,
+   "end": 225.229
+  },
+  {
+   "word": "makes",
+   "start": 225.248,
+   "end": 225.506
+  },
+  {
+   "word": "the",
+   "start": 225.529,
+   "end": 225.713
+  },
+  {
+   "word": "nozzle",
+   "start": 225.729,
+   "end": 226.024
+  },
+  {
+   "word": "move",
+   "start": 226.05,
+   "end": 226.271
+  },
+  {
+   "word": "slower.",
+   "start": 226.29,
+   "end": 226.622
+  },
+  {
+   "word": "It's",
+   "start": 226.831,
+   "end": 227.033
+  },
+  {
+   "word": "like",
+   "start": 227.051,
+   "end": 227.253
+  },
+  {
+   "word": "filling",
+   "start": 227.27,
+   "end": 227.573
+  },
+  {
+   "word": "buckets",
+   "start": 227.6,
+   "end": 227.903
+  },
+  {
+   "word": "from",
+   "start": 227.929,
+   "end": 228.131
+  },
+  {
+   "word": "a",
+   "start": 228.148,
+   "end": 228.249
+  },
+  {
+   "word": "tap",
+   "start": 228.258,
+   "end": 228.427
+  },
+  {
+   "word": "that's",
+   "start": 228.441,
+   "end": 228.711
+  },
+  {
+   "word": "already",
+   "start": 228.734,
+   "end": 229.037
+  },
+  {
+   "word": "turned",
+   "start": 229.063,
+   "end": 229.333
+  },
+  {
+   "word": "all",
+   "start": 229.356,
+   "end": 229.524
+  },
+  {
+   "word": "the",
+   "start": 229.539,
+   "end": 229.707
+  },
+  {
+   "word": "way",
+   "start": 229.722,
+   "end": 229.89
+  },
+  {
+   "word": "up.",
+   "start": 229.905,
+   "end": 230.073
+  },
+  {
+   "word": "A",
+   "start": 230.268,
+   "end": 230.379
+  },
+  {
+   "word": "bigger",
+   "start": 230.389,
+   "end": 230.686
+  },
+  {
+   "word": "bucket",
+   "start": 230.711,
+   "end": 231.008
+  },
+  {
+   "word": "doesn't",
+   "start": 231.034,
+   "end": 231.368
+  },
+  {
+   "word": "fill",
+   "start": 231.397,
+   "end": 231.619
+  },
+  {
+   "word": "any",
+   "start": 231.639,
+   "end": 231.824
+  },
+  {
+   "word": "faster.",
+   "start": 231.84,
+   "end": 232.174
+  },
+  {
+   "word": "It",
+   "start": 232.383,
+   "end": 232.559
+  },
+  {
+   "word": "just",
+   "start": 232.575,
+   "end": 232.84
+  },
+  {
+   "word": "takes",
+   "start": 232.863,
+   "end": 233.171
+  },
+  {
+   "word": "longer.",
+   "start": 233.198,
+   "end": 233.595
+  },
+  {
+   "word": "The",
+   "start": 233.81,
+   "end": 234.027
+  },
+  {
+   "word": "block",
+   "start": 234.046,
+   "end": 234.349
+  },
+  {
+   "word": "is",
+   "start": 234.376,
+   "end": 234.549
+  },
+  {
+   "word": "mostly",
+   "start": 234.564,
+   "end": 234.911
+  },
+  {
+   "word": "infill,",
+   "start": 234.941,
+   "end": 235.332
+  },
+  {
+   "word": "walls",
+   "start": 235.366,
+   "end": 235.669
+  },
+  {
+   "word": "and",
+   "start": 235.696,
+   "end": 235.913
+  },
+  {
+   "word": "solid",
+   "start": 235.931,
+   "end": 236.235
+  },
+  {
+   "word": "top",
+   "start": 236.262,
+   "end": 236.478
+  },
+  {
+   "word": "and",
+   "start": 236.497,
+   "end": 236.714
+  },
+  {
+   "word": "bottom,",
+   "start": 236.733,
+   "end": 237.123
+  },
+  {
+   "word": "and",
+   "start": 237.157,
+   "end": 237.374
+  },
+  {
+   "word": "those",
+   "start": 237.393,
+   "end": 237.697
+  },
+  {
+   "word": "print",
+   "start": 237.723,
+   "end": 238.027
+  },
+  {
+   "word": "fast.",
+   "start": 238.053,
+   "end": 238.357
+  },
+  {
+   "word": "At",
+   "start": 238.563,
+   "end": 238.701
+  },
+  {
+   "word": "point",
+   "start": 238.713,
+   "end": 238.953
+  },
+  {
+   "word": "two",
+   "start": 238.974,
+   "end": 239.146
+  },
+  {
+   "word": "they",
+   "start": 239.161,
+   "end": 239.368
+  },
+  {
+   "word": "were",
+   "start": 239.386,
+   "end": 239.592
+  },
+  {
+   "word": "already",
+   "start": 239.61,
+   "end": 239.92
+  },
+  {
+   "word": "close",
+   "start": 239.947,
+   "end": 240.188
+  },
+  {
+   "word": "to",
+   "start": 240.209,
+   "end": 240.346
+  },
+  {
+   "word": "the",
+   "start": 240.358,
+   "end": 240.53
+  },
+  {
+   "word": "limit,",
+   "start": 240.545,
+   "end": 240.82
+  },
+  {
+   "word": "and",
+   "start": 240.844,
+   "end": 241.016
+  },
+  {
+   "word": "at",
+   "start": 241.031,
+   "end": 241.169
+  },
+  {
+   "word": "point",
+   "start": 241.181,
+   "end": 241.422
+  },
+  {
+   "word": "two",
+   "start": 241.443,
+   "end": 241.615
+  },
+  {
+   "word": "eight",
+   "start": 241.63,
+   "end": 241.871
+  },
+  {
+   "word": "they",
+   "start": 241.892,
+   "end": 242.098
+  },
+  {
+   "word": "hit",
+   "start": 242.116,
+   "end": 242.288
+  },
+  {
+   "word": "it.",
+   "start": 242.303,
+   "end": 242.475
+  },
+  {
+   "word": "There's",
+   "start": 242.67,
+   "end": 243.005
+  },
+  {
+   "word": "a",
+   "start": 243.034,
+   "end": 243.145
+  },
+  {
+   "word": "second,",
+   "start": 243.155,
+   "end": 243.49
+  },
+  {
+   "word": "smaller",
+   "start": 243.519,
+   "end": 243.853
+  },
+  {
+   "word": "reason.",
+   "start": 243.882,
+   "end": 244.217
+  },
+  {
+   "word": "Top",
+   "start": 244.426,
+   "end": 244.614
+  },
+  {
+   "word": "and",
+   "start": 244.631,
+   "end": 244.819
+  },
+  {
+   "word": "bottom",
+   "start": 244.836,
+   "end": 245.137
+  },
+  {
+   "word": "skins",
+   "start": 245.163,
+   "end": 245.427
+  },
+  {
+   "word": "are",
+   "start": 245.45,
+   "end": 245.639
+  },
+  {
+   "word": "set",
+   "start": 245.655,
+   "end": 245.844
+  },
+  {
+   "word": "as",
+   "start": 245.86,
+   "end": 246.011
+  },
+  {
+   "word": "a",
+   "start": 246.024,
+   "end": 246.137
+  },
+  {
+   "word": "number",
+   "start": 246.147,
+   "end": 246.448
+  },
+  {
+   "word": "of",
+   "start": 246.474,
+   "end": 246.625
+  },
+  {
+   "word": "layers,",
+   "start": 246.638,
+   "end": 246.978
+  },
+  {
+   "word": "five",
+   "start": 247.007,
+   "end": 247.233
+  },
+  {
+   "word": "on",
+   "start": 247.253,
+   "end": 247.404
+  },
+  {
+   "word": "top",
+   "start": 247.417,
+   "end": 247.605
+  },
+  {
+   "word": "in",
+   "start": 247.622,
+   "end": 247.772
+  },
+  {
+   "word": "this",
+   "start": 247.785,
+   "end": 248.012
+  },
+  {
+   "word": "profile.",
+   "start": 248.031,
+   "end": 248.408
+  },
+  {
+   "word": "Thicker",
+   "start": 248.621,
+   "end": 248.964
+  },
+  {
+   "word": "layers",
+   "start": 248.993,
+   "end": 249.298
+  },
+  {
+   "word": "make",
+   "start": 249.325,
+   "end": 249.553
+  },
+  {
+   "word": "those",
+   "start": 249.573,
+   "end": 249.839
+  },
+  {
+   "word": "skins",
+   "start": 249.862,
+   "end": 250.129
+  },
+  {
+   "word": "thicker.",
+   "start": 250.152,
+   "end": 250.533
+  },
+  {
+   "word": "So",
+   "start": 250.746,
+   "end": 250.897
+  },
+  {
+   "word": "the",
+   "start": 250.91,
+   "end": 251.098
+  },
+  {
+   "word": "block",
+   "start": 251.114,
+   "end": 251.378
+  },
+  {
+   "word": "at",
+   "start": 251.4,
+   "end": 251.551
+  },
+  {
+   "word": "point",
+   "start": 251.564,
+   "end": 251.828
+  },
+  {
+   "word": "two",
+   "start": 251.85,
+   "end": 252.039
+  },
+  {
+   "word": "eight",
+   "start": 252.055,
+   "end": 252.318
+  },
+  {
+   "word": "actually",
+   "start": 252.341,
+   "end": 252.718
+  },
+  {
+   "word": "used",
+   "start": 252.75,
+   "end": 252.976
+  },
+  {
+   "word": "a",
+   "start": 252.996,
+   "end": 253.109
+  },
+  {
+   "word": "little",
+   "start": 253.119,
+   "end": 253.42
+  },
+  {
+   "word": "more",
+   "start": 253.446,
+   "end": 253.672
+  },
+  {
+   "word": "filament,",
+   "start": 253.691,
+   "end": 254.105
+  },
+  {
+   "word": "not",
+   "start": 254.141,
+   "end": 254.329
+  },
+  {
+   "word": "less.",
+   "start": 254.346,
+   "end": 254.609
+  },
+  {
+   "word": "The",
+   "start": 254.812,
+   "end": 255.018
+  },
+  {
+   "word": "dome",
+   "start": 255.036,
+   "end": 255.282
+  },
+  {
+   "word": "is",
+   "start": 255.304,
+   "end": 255.468
+  },
+  {
+   "word": "different.",
+   "start": 255.483,
+   "end": 255.976
+  },
+  {
+   "word": "Each",
+   "start": 256.199,
+   "end": 256.44
+  },
+  {
+   "word": "of",
+   "start": 256.461,
+   "end": 256.622
+  },
+  {
+   "word": "its",
+   "start": 256.636,
+   "end": 256.836
+  },
+  {
+   "word": "layers",
+   "start": 256.854,
+   "end": 257.175
+  },
+  {
+   "word": "is",
+   "start": 257.203,
+   "end": 257.364
+  },
+  {
+   "word": "small",
+   "start": 257.378,
+   "end": 257.659
+  },
+  {
+   "word": "and",
+   "start": 257.683,
+   "end": 257.884
+  },
+  {
+   "word": "only",
+   "start": 257.902,
+   "end": 258.143
+  },
+  {
+   "word": "takes",
+   "start": 258.164,
+   "end": 258.445
+  },
+  {
+   "word": "a",
+   "start": 258.469,
+   "end": 258.59
+  },
+  {
+   "word": "few",
+   "start": 258.6,
+   "end": 258.801
+  },
+  {
+   "word": "seconds.",
+   "start": 258.818,
+   "end": 259.22
+  },
+  {
+   "word": "The",
+   "start": 259.435,
+   "end": 259.625
+  },
+  {
+   "word": "filament",
+   "start": 259.642,
+   "end": 260.022
+  },
+  {
+   "word": "profile",
+   "start": 260.055,
+   "end": 260.397
+  },
+  {
+   "word": "makes",
+   "start": 260.427,
+   "end": 260.693
+  },
+  {
+   "word": "the",
+   "start": 260.716,
+   "end": 260.906
+  },
+  {
+   "word": "printer",
+   "start": 260.922,
+   "end": 261.264
+  },
+  {
+   "word": "spend",
+   "start": 261.294,
+   "end": 261.56
+  },
+  {
+   "word": "at",
+   "start": 261.583,
+   "end": 261.735
+  },
+  {
+   "word": "least",
+   "start": 261.749,
+   "end": 262.015
+  },
+  {
+   "word": "four",
+   "start": 262.038,
+   "end": 262.266
+  },
+  {
+   "word": "seconds",
+   "start": 262.286,
+   "end": 262.628
+  },
+  {
+   "word": "on",
+   "start": 262.658,
+   "end": 262.81
+  },
+  {
+   "word": "every",
+   "start": 262.823,
+   "end": 263.089
+  },
+  {
+   "word": "layer,",
+   "start": 263.112,
+   "end": 263.416
+  },
+  {
+   "word": "so",
+   "start": 263.443,
+   "end": 263.595
+  },
+  {
+   "word": "each",
+   "start": 263.608,
+   "end": 263.836
+  },
+  {
+   "word": "one",
+   "start": 263.856,
+   "end": 264.046
+  },
+  {
+   "word": "can",
+   "start": 264.062,
+   "end": 264.252
+  },
+  {
+   "word": "cool.",
+   "start": 264.269,
+   "end": 264.535
+  },
+  {
+   "word": "So",
+   "start": 264.738,
+   "end": 264.886
+  },
+  {
+   "word": "the",
+   "start": 264.899,
+   "end": 265.083
+  },
+  {
+   "word": "dome",
+   "start": 265.099,
+   "end": 265.321
+  },
+  {
+   "word": "never",
+   "start": 265.34,
+   "end": 265.599
+  },
+  {
+   "word": "came",
+   "start": 265.621,
+   "end": 265.843
+  },
+  {
+   "word": "near",
+   "start": 265.862,
+   "end": 266.084
+  },
+  {
+   "word": "the",
+   "start": 266.103,
+   "end": 266.288
+  },
+  {
+   "word": "flow",
+   "start": 266.304,
+   "end": 266.526
+  },
+  {
+   "word": "limit.",
+   "start": 266.545,
+   "end": 266.84
+  },
+  {
+   "word": "Its",
+   "start": 267.046,
+   "end": 267.24
+  },
+  {
+   "word": "time",
+   "start": 267.257,
+   "end": 267.489
+  },
+  {
+   "word": "depends",
+   "start": 267.509,
+   "end": 267.858
+  },
+  {
+   "word": "mostly",
+   "start": 267.888,
+   "end": 268.198
+  },
+  {
+   "word": "on",
+   "start": 268.225,
+   "end": 268.38
+  },
+  {
+   "word": "how",
+   "start": 268.393,
+   "end": 268.587
+  },
+  {
+   "word": "many",
+   "start": 268.604,
+   "end": 268.836
+  },
+  {
+   "word": "layers",
+   "start": 268.857,
+   "end": 269.167
+  },
+  {
+   "word": "it",
+   "start": 269.194,
+   "end": 269.349
+  },
+  {
+   "word": "has,",
+   "start": 269.362,
+   "end": 269.594
+  },
+  {
+   "word": "and",
+   "start": 269.615,
+   "end": 269.808
+  },
+  {
+   "word": "fewer",
+   "start": 269.825,
+   "end": 270.096
+  },
+  {
+   "word": "layers",
+   "start": 270.12,
+   "end": 270.43
+  },
+  {
+   "word": "saved",
+   "start": 270.457,
+   "end": 270.728
+  },
+  {
+   "word": "real",
+   "start": 270.752,
+   "end": 270.984
+  },
+  {
+   "word": "time.",
+   "start": 271.004,
+   "end": 271.275
+  },
+  {
+   "word": "I",
+   "start": 271.479,
+   "end": 271.636
+  },
+  {
+   "word": "also",
+   "start": 271.65,
+   "end": 271.964
+  },
+  {
+   "word": "tried",
+   "start": 271.992,
+   "end": 272.359
+  },
+  {
+   "word": "Bambu's",
+   "start": 272.391,
+   "end": 272.862
+  },
+  {
+   "word": "generic",
+   "start": 272.903,
+   "end": 273.375
+  },
+  {
+   "word": "PLA",
+   "start": 273.416,
+   "end": 273.678
+  },
+  {
+   "word": "profile.",
+   "start": 273.701,
+   "end": 274.225
+  },
+  {
+   "word": "Its",
+   "start": 274.451,
+   "end": 274.648
+  },
+  {
+   "word": "flow",
+   "start": 274.665,
+   "end": 274.901
+  },
+  {
+   "word": "limit",
+   "start": 274.922,
+   "end": 275.197
+  },
+  {
+   "word": "is",
+   "start": 275.221,
+   "end": 275.379
+  },
+  {
+   "word": "twelve",
+   "start": 275.393,
+   "end": 275.708
+  },
+  {
+   "word": "instead",
+   "start": 275.735,
+   "end": 276.089
+  },
+  {
+   "word": "of",
+   "start": 276.12,
+   "end": 276.278
+  },
+  {
+   "word": "twenty",
+   "start": 276.291,
+   "end": 276.606
+  },
+  {
+   "word": "one,",
+   "start": 276.634,
+   "end": 276.87
+  },
+  {
+   "word": "and",
+   "start": 276.89,
+   "end": 277.087
+  },
+  {
+   "word": "it",
+   "start": 277.104,
+   "end": 277.262
+  },
+  {
+   "word": "waits",
+   "start": 277.276,
+   "end": 277.551
+  },
+  {
+   "word": "longer",
+   "start": 277.575,
+   "end": 277.89
+  },
+  {
+   "word": "on",
+   "start": 277.918,
+   "end": 278.075
+  },
+  {
+   "word": "each",
+   "start": 278.089,
+   "end": 278.325
+  },
+  {
+   "word": "layer",
+   "start": 278.346,
+   "end": 278.621
+  },
+  {
+   "word": "to",
+   "start": 278.645,
+   "end": 278.803
+  },
+  {
+   "word": "cool.",
+   "start": 278.816,
+   "end": 279.092
+  },
+  {
+   "word": "Everything",
+   "start": 279.296,
+   "end": 279.768
+  },
+  {
+   "word": "got",
+   "start": 279.809,
+   "end": 280.005
+  },
+  {
+   "word": "slower.",
+   "start": 280.022,
+   "end": 280.376
+  },
+  {
+   "word": "At",
+   "start": 280.587,
+   "end": 280.733
+  },
+  {
+   "word": "point",
+   "start": 280.745,
+   "end": 281.0
+  },
+  {
+   "word": "two,",
+   "start": 281.022,
+   "end": 281.241
+  },
+  {
+   "word": "the",
+   "start": 281.26,
+   "end": 281.442
+  },
+  {
+   "word": "block",
+   "start": 281.457,
+   "end": 281.712
+  },
+  {
+   "word": "went",
+   "start": 281.734,
+   "end": 281.953
+  },
+  {
+   "word": "from",
+   "start": 281.972,
+   "end": 282.19
+  },
+  {
+   "word": "about",
+   "start": 282.209,
+   "end": 282.464
+  },
+  {
+   "word": "thirteen",
+   "start": 282.486,
+   "end": 282.85
+  },
+  {
+   "word": "minutes",
+   "start": 282.882,
+   "end": 283.21
+  },
+  {
+   "word": "to",
+   "start": 283.238,
+   "end": 283.384
+  },
+  {
+   "word": "almost",
+   "start": 283.396,
+   "end": 283.687
+  },
+  {
+   "word": "nineteen",
+   "start": 283.713,
+   "end": 284.077
+  },
+  {
+   "word": "and",
+   "start": 284.108,
+   "end": 284.29
+  },
+  {
+   "word": "a",
+   "start": 284.306,
+   "end": 284.416
+  },
+  {
+   "word": "half.",
+   "start": 284.425,
+   "end": 284.68
+  },
+  {
+   "word": "Point",
+   "start": 284.882,
+   "end": 285.133
+  },
+  {
+   "word": "two",
+   "start": 285.154,
+   "end": 285.334
+  },
+  {
+   "word": "eight",
+   "start": 285.349,
+   "end": 285.6
+  },
+  {
+   "word": "only",
+   "start": 285.622,
+   "end": 285.836
+  },
+  {
+   "word": "won",
+   "start": 285.855,
+   "end": 286.034
+  },
+  {
+   "word": "back",
+   "start": 286.05,
+   "end": 286.265
+  },
+  {
+   "word": "a",
+   "start": 286.283,
+   "end": 286.391
+  },
+  {
+   "word": "little",
+   "start": 286.4,
+   "end": 286.686
+  },
+  {
+   "word": "over",
+   "start": 286.711,
+   "end": 286.926
+  },
+  {
+   "word": "two",
+   "start": 286.945,
+   "end": 287.124
+  },
+  {
+   "word": "minutes",
+   "start": 287.14,
+   "end": 287.462
+  },
+  {
+   "word": "of",
+   "start": 287.49,
+   "end": 287.633
+  },
+  {
+   "word": "that.",
+   "start": 287.646,
+   "end": 287.896
+  },
+  {
+   "word": "So",
+   "start": 288.098,
+   "end": 288.236
+  },
+  {
+   "word": "the",
+   "start": 288.248,
+   "end": 288.42
+  },
+  {
+   "word": "filament",
+   "start": 288.435,
+   "end": 288.779
+  },
+  {
+   "word": "profile",
+   "start": 288.809,
+   "end": 289.119
+  },
+  {
+   "word": "changed",
+   "start": 289.146,
+   "end": 289.456
+  },
+  {
+   "word": "the",
+   "start": 289.483,
+   "end": 289.655
+  },
+  {
+   "word": "time",
+   "start": 289.67,
+   "end": 289.877
+  },
+  {
+   "word": "more",
+   "start": 289.895,
+   "end": 290.101
+  },
+  {
+   "word": "than",
+   "start": 290.119,
+   "end": 290.326
+  },
+  {
+   "word": "the",
+   "start": 290.344,
+   "end": 290.516
+  },
+  {
+   "word": "layer",
+   "start": 290.531,
+   "end": 290.772
+  },
+  {
+   "word": "height",
+   "start": 290.793,
+   "end": 291.068
+  },
+  {
+   "word": "did.",
+   "start": 291.092,
+   "end": 291.299
+  },
+  {
+   "word": "Check",
+   "start": 291.497,
+   "end": 291.734
+  },
+  {
+   "word": "your",
+   "start": 291.755,
+   "end": 291.959
+  },
+  {
+   "word": "print",
+   "start": 291.976,
+   "end": 292.214
+  },
+  {
+   "word": "time",
+   "start": 292.235,
+   "end": 292.438
+  },
+  {
+   "word": "in",
+   "start": 292.456,
+   "end": 292.591
+  },
+  {
+   "word": "the",
+   "start": 292.603,
+   "end": 292.773
+  },
+  {
+   "word": "preview",
+   "start": 292.788,
+   "end": 293.093
+  },
+  {
+   "word": "before",
+   "start": 293.12,
+   "end": 293.391
+  },
+  {
+   "word": "you",
+   "start": 293.415,
+   "end": 293.584
+  },
+  {
+   "word": "give",
+   "start": 293.599,
+   "end": 293.803
+  },
+  {
+   "word": "up",
+   "start": 293.82,
+   "end": 293.956
+  },
+  {
+   "word": "quality",
+   "start": 293.968,
+   "end": 294.273
+  },
+  {
+   "word": "for",
+   "start": 294.3,
+   "end": 294.469
+  },
+  {
+   "word": "speed.",
+   "start": 294.484,
+   "end": 294.755
+  },
+  {
+   "word": "And",
+   "start": 294.959,
+   "end": 295.151
+  },
+  {
+   "word": "there's",
+   "start": 295.167,
+   "end": 295.513
+  },
+  {
+   "word": "one",
+   "start": 295.543,
+   "end": 295.734
+  },
+  {
+   "word": "more",
+   "start": 295.751,
+   "end": 295.981
+  },
+  {
+   "word": "thing",
+   "start": 296.001,
+   "end": 296.27
+  },
+  {
+   "word": "thick",
+   "start": 296.293,
+   "end": 296.561
+  },
+  {
+   "word": "layers",
+   "start": 296.585,
+   "end": 296.892
+  },
+  {
+   "word": "change",
+   "start": 296.918,
+   "end": 297.225
+  },
+  {
+   "word": "that's",
+   "start": 297.252,
+   "end": 297.559
+  },
+  {
+   "word": "easy",
+   "start": 297.585,
+   "end": 297.815
+  },
+  {
+   "word": "to",
+   "start": 297.835,
+   "end": 297.989
+  },
+  {
+   "word": "miss.",
+   "start": 298.002,
+   "end": 298.271
+  },
+  {
+   "word": "That's",
+   "start": 298.474,
+   "end": 298.734
+  },
+  {
+   "word": "the",
+   "start": 298.757,
+   "end": 298.919
+  },
+  {
+   "word": "fit,",
+   "start": 298.934,
+   "end": 299.129
+  },
+  {
+   "word": "and",
+   "start": 299.146,
+   "end": 299.308
+  },
+  {
+   "word": "we'll",
+   "start": 299.322,
+   "end": 299.55
+  },
+  {
+   "word": "get",
+   "start": 299.57,
+   "end": 299.732
+  },
+  {
+   "word": "to",
+   "start": 299.747,
+   "end": 299.877
+  },
+  {
+   "word": "it",
+   "start": 299.888,
+   "end": 300.018
+  },
+  {
+   "word": "in",
+   "start": 300.029,
+   "end": 300.159
+  },
+  {
+   "word": "a",
+   "start": 300.171,
+   "end": 300.268
+  },
+  {
+   "word": "minute.",
+   "start": 300.277,
+   "end": 300.57
+  },
+  {
+   "word": "So",
+   "start": 300.775,
+   "end": 300.931
+  },
+  {
+   "word": "what",
+   "start": 300.944,
+   "end": 301.178
+  },
+  {
+   "word": "do",
+   "start": 301.198,
+   "end": 301.354
+  },
+  {
+   "word": "thin",
+   "start": 301.367,
+   "end": 301.601
+  },
+  {
+   "word": "layers",
+   "start": 301.621,
+   "end": 301.933
+  },
+  {
+   "word": "buy",
+   "start": 301.96,
+   "end": 302.154
+  },
+  {
+   "word": "you?",
+   "start": 302.171,
+   "end": 302.405
+  },
+  {
+   "word": "Mostly,",
+   "start": 302.605,
+   "end": 303.043
+  },
+  {
+   "word": "smoother",
+   "start": 303.081,
+   "end": 303.568
+  },
+  {
+   "word": "slopes",
+   "start": 303.611,
+   "end": 304.0
+  },
+  {
+   "word": "and",
+   "start": 304.034,
+   "end": 304.277
+  },
+  {
+   "word": "curves.",
+   "start": 304.299,
+   "end": 304.737
+  },
+  {
+   "word": "On",
+   "start": 304.955,
+   "end": 305.111
+  },
+  {
+   "word": "a",
+   "start": 305.125,
+   "end": 305.242
+  },
+  {
+   "word": "straight",
+   "start": 305.252,
+   "end": 305.642
+  },
+  {
+   "word": "wall,",
+   "start": 305.676,
+   "end": 305.949
+  },
+  {
+   "word": "every",
+   "start": 305.973,
+   "end": 306.246
+  },
+  {
+   "word": "layer",
+   "start": 306.27,
+   "end": 306.543
+  },
+  {
+   "word": "sits",
+   "start": 306.566,
+   "end": 306.801
+  },
+  {
+   "word": "right",
+   "start": 306.821,
+   "end": 307.094
+  },
+  {
+   "word": "on",
+   "start": 307.118,
+   "end": 307.274
+  },
+  {
+   "word": "top",
+   "start": 307.287,
+   "end": 307.482
+  },
+  {
+   "word": "of",
+   "start": 307.499,
+   "end": 307.655
+  },
+  {
+   "word": "the",
+   "start": 307.669,
+   "end": 307.864
+  },
+  {
+   "word": "one",
+   "start": 307.881,
+   "end": 308.076
+  },
+  {
+   "word": "below,",
+   "start": 308.093,
+   "end": 308.405
+  },
+  {
+   "word": "so",
+   "start": 308.432,
+   "end": 308.588
+  },
+  {
+   "word": "there's",
+   "start": 308.602,
+   "end": 308.953
+  },
+  {
+   "word": "no",
+   "start": 308.984,
+   "end": 309.14
+  },
+  {
+   "word": "staircase",
+   "start": 309.153,
+   "end": 309.582
+  },
+  {
+   "word": "at",
+   "start": 309.62,
+   "end": 309.776
+  },
+  {
+   "word": "any",
+   "start": 309.789,
+   "end": 309.984
+  },
+  {
+   "word": "height.",
+   "start": 310.001,
+   "end": 310.352
+  },
+  {
+   "word": "You'll",
+   "start": 310.563,
+   "end": 310.836
+  },
+  {
+   "word": "see",
+   "start": 310.86,
+   "end": 311.03
+  },
+  {
+   "word": "finer",
+   "start": 311.045,
+   "end": 311.284
+  },
+  {
+   "word": "lines",
+   "start": 311.305,
+   "end": 311.544
+  },
+  {
+   "word": "at",
+   "start": 311.564,
+   "end": 311.701
+  },
+  {
+   "word": "point",
+   "start": 311.713,
+   "end": 311.952
+  },
+  {
+   "word": "one",
+   "start": 311.972,
+   "end": 312.143
+  },
+  {
+   "word": "two",
+   "start": 312.158,
+   "end": 312.328
+  },
+  {
+   "word": "if",
+   "start": 312.343,
+   "end": 312.48
+  },
+  {
+   "word": "you",
+   "start": 312.492,
+   "end": 312.662
+  },
+  {
+   "word": "look",
+   "start": 312.677,
+   "end": 312.882
+  },
+  {
+   "word": "closely,",
+   "start": 312.899,
+   "end": 313.241
+  },
+  {
+   "word": "and",
+   "start": 313.27,
+   "end": 313.441
+  },
+  {
+   "word": "the",
+   "start": 313.456,
+   "end": 313.626
+  },
+  {
+   "word": "light",
+   "start": 313.641,
+   "end": 313.88
+  },
+  {
+   "word": "catches",
+   "start": 313.901,
+   "end": 314.208
+  },
+  {
+   "word": "them",
+   "start": 314.235,
+   "end": 314.439
+  },
+  {
+   "word": "a",
+   "start": 314.457,
+   "end": 314.559
+  },
+  {
+   "word": "bit",
+   "start": 314.568,
+   "end": 314.739
+  },
+  {
+   "word": "differently.",
+   "start": 314.754,
+   "end": 315.231
+  },
+  {
+   "word": "But",
+   "start": 315.453,
+   "end": 315.635
+  },
+  {
+   "word": "a",
+   "start": 315.651,
+   "end": 315.76
+  },
+  {
+   "word": "vertical",
+   "start": 315.77,
+   "end": 316.135
+  },
+  {
+   "word": "wall",
+   "start": 316.166,
+   "end": 316.385
+  },
+  {
+   "word": "still",
+   "start": 316.404,
+   "end": 316.659
+  },
+  {
+   "word": "looks",
+   "start": 316.681,
+   "end": 316.936
+  },
+  {
+   "word": "clean",
+   "start": 316.959,
+   "end": 317.214
+  },
+  {
+   "word": "at",
+   "start": 317.236,
+   "end": 317.382
+  },
+  {
+   "word": "point",
+   "start": 317.395,
+   "end": 317.65
+  },
+  {
+   "word": "two",
+   "start": 317.672,
+   "end": 317.854
+  },
+  {
+   "word": "eight.",
+   "start": 317.87,
+   "end": 318.162
+  },
+  {
+   "word": "Slopes",
+   "start": 318.367,
+   "end": 318.729
+  },
+  {
+   "word": "are",
+   "start": 318.76,
+   "end": 318.986
+  },
+  {
+   "word": "where",
+   "start": 319.006,
+   "end": 319.323
+  },
+  {
+   "word": "it",
+   "start": 319.35,
+   "end": 319.531
+  },
+  {
+   "word": "shows.",
+   "start": 319.547,
+   "end": 319.909
+  },
+  {
+   "word": "Every",
+   "start": 320.12,
+   "end": 320.403
+  },
+  {
+   "word": "time",
+   "start": 320.428,
+   "end": 320.67
+  },
+  {
+   "word": "the",
+   "start": 320.691,
+   "end": 320.893
+  },
+  {
+   "word": "shape",
+   "start": 320.911,
+   "end": 321.194
+  },
+  {
+   "word": "steps",
+   "start": 321.219,
+   "end": 321.502
+  },
+  {
+   "word": "in,",
+   "start": 321.526,
+   "end": 321.728
+  },
+  {
+   "word": "it",
+   "start": 321.746,
+   "end": 321.908
+  },
+  {
+   "word": "leaves",
+   "start": 321.922,
+   "end": 322.245
+  },
+  {
+   "word": "a",
+   "start": 322.273,
+   "end": 322.394
+  },
+  {
+   "word": "little",
+   "start": 322.405,
+   "end": 322.728
+  },
+  {
+   "word": "ledge.",
+   "start": 322.756,
+   "end": 323.08
+  },
+  {
+   "word": "On",
+   "start": 323.288,
+   "end": 323.442
+  },
+  {
+   "word": "a",
+   "start": 323.455,
+   "end": 323.571
+  },
+  {
+   "word": "forty",
+   "start": 323.581,
+   "end": 323.85
+  },
+  {
+   "word": "five",
+   "start": 323.873,
+   "end": 324.104
+  },
+  {
+   "word": "degree",
+   "start": 324.124,
+   "end": 324.432
+  },
+  {
+   "word": "slope,",
+   "start": 324.459,
+   "end": 324.767
+  },
+  {
+   "word": "each",
+   "start": 324.793,
+   "end": 325.024
+  },
+  {
+   "word": "ledge",
+   "start": 325.044,
+   "end": 325.314
+  },
+  {
+   "word": "sticks",
+   "start": 325.337,
+   "end": 325.645
+  },
+  {
+   "word": "out",
+   "start": 325.672,
+   "end": 325.864
+  },
+  {
+   "word": "about",
+   "start": 325.881,
+   "end": 326.15
+  },
+  {
+   "word": "as",
+   "start": 326.174,
+   "end": 326.327
+  },
+  {
+   "word": "far",
+   "start": 326.341,
+   "end": 326.533
+  },
+  {
+   "word": "as",
+   "start": 326.55,
+   "end": 326.704
+  },
+  {
+   "word": "the",
+   "start": 326.717,
+   "end": 326.91
+  },
+  {
+   "word": "layer",
+   "start": 326.926,
+   "end": 327.196
+  },
+  {
+   "word": "is",
+   "start": 327.219,
+   "end": 327.373
+  },
+  {
+   "word": "tall.",
+   "start": 327.386,
+   "end": 327.656
+  },
+  {
+   "word": "On",
+   "start": 327.859,
+   "end": 328.005
+  },
+  {
+   "word": "a",
+   "start": 328.018,
+   "end": 328.128
+  },
+  {
+   "word": "gentle",
+   "start": 328.137,
+   "end": 328.429
+  },
+  {
+   "word": "slope",
+   "start": 328.455,
+   "end": 328.711
+  },
+  {
+   "word": "near",
+   "start": 328.733,
+   "end": 328.952
+  },
+  {
+   "word": "the",
+   "start": 328.971,
+   "end": 329.154
+  },
+  {
+   "word": "top",
+   "start": 329.17,
+   "end": 329.353
+  },
+  {
+   "word": "of",
+   "start": 329.369,
+   "end": 329.515
+  },
+  {
+   "word": "a",
+   "start": 329.527,
+   "end": 329.637
+  },
+  {
+   "word": "dome,",
+   "start": 329.647,
+   "end": 329.903
+  },
+  {
+   "word": "the",
+   "start": 329.925,
+   "end": 330.108
+  },
+  {
+   "word": "ledges",
+   "start": 330.123,
+   "end": 330.416
+  },
+  {
+   "word": "get",
+   "start": 330.441,
+   "end": 330.624
+  },
+  {
+   "word": "much",
+   "start": 330.64,
+   "end": 330.859
+  },
+  {
+   "word": "wider.",
+   "start": 330.878,
+   "end": 331.171
+  },
+  {
+   "word": "Thinner",
+   "start": 331.376,
+   "end": 331.734
+  },
+  {
+   "word": "layers",
+   "start": 331.765,
+   "end": 332.083
+  },
+  {
+   "word": "make",
+   "start": 332.11,
+   "end": 332.349
+  },
+  {
+   "word": "every",
+   "start": 332.37,
+   "end": 332.648
+  },
+  {
+   "word": "one",
+   "start": 332.672,
+   "end": 332.871
+  },
+  {
+   "word": "of",
+   "start": 332.888,
+   "end": 333.047
+  },
+  {
+   "word": "those",
+   "start": 333.061,
+   "end": 333.339
+  },
+  {
+   "word": "ledges",
+   "start": 333.363,
+   "end": 333.681
+  },
+  {
+   "word": "smaller,",
+   "start": 333.709,
+   "end": 334.107
+  },
+  {
+   "word": "so",
+   "start": 334.141,
+   "end": 334.3
+  },
+  {
+   "word": "curves",
+   "start": 334.314,
+   "end": 334.632
+  },
+  {
+   "word": "look",
+   "start": 334.66,
+   "end": 334.898
+  },
+  {
+   "word": "smoother.",
+   "start": 334.919,
+   "end": 335.356
+  },
+  {
+   "word": "Flat",
+   "start": 335.574,
+   "end": 335.829
+  },
+  {
+   "word": "tops",
+   "start": 335.851,
+   "end": 336.106
+  },
+  {
+   "word": "don't",
+   "start": 336.128,
+   "end": 336.425
+  },
+  {
+   "word": "have",
+   "start": 336.451,
+   "end": 336.705
+  },
+  {
+   "word": "that",
+   "start": 336.727,
+   "end": 336.982
+  },
+  {
+   "word": "staircase.",
+   "start": 337.004,
+   "end": 337.514
+  },
+  {
+   "word": "If",
+   "start": 337.738,
+   "end": 337.907
+  },
+  {
+   "word": "yours",
+   "start": 337.921,
+   "end": 338.216
+  },
+  {
+   "word": "look",
+   "start": 338.242,
+   "end": 338.495
+  },
+  {
+   "word": "rough,",
+   "start": 338.517,
+   "end": 338.854
+  },
+  {
+   "word": "check",
+   "start": 338.884,
+   "end": 339.179
+  },
+  {
+   "word": "the",
+   "start": 339.204,
+   "end": 339.415
+  },
+  {
+   "word": "top",
+   "start": 339.433,
+   "end": 339.644
+  },
+  {
+   "word": "shell",
+   "start": 339.663,
+   "end": 339.958
+  },
+  {
+   "word": "and",
+   "start": 339.983,
+   "end": 340.194
+  },
+  {
+   "word": "the",
+   "start": 340.212,
+   "end": 340.423
+  },
+  {
+   "word": "flow",
+   "start": 340.441,
+   "end": 340.694
+  },
+  {
+   "word": "first.",
+   "start": 340.716,
+   "end": 341.054
+  },
+  {
+   "word": "Ironing",
+   "start": 341.263,
+   "end": 341.642
+  },
+  {
+   "word": "can",
+   "start": 341.675,
+   "end": 341.885
+  },
+  {
+   "word": "smooth",
+   "start": 341.904,
+   "end": 342.241
+  },
+  {
+   "word": "them",
+   "start": 342.27,
+   "end": 342.523
+  },
+  {
+   "word": "too,",
+   "start": 342.544,
+   "end": 342.797
+  },
+  {
+   "word": "but",
+   "start": 342.819,
+   "end": 343.03
+  },
+  {
+   "word": "it",
+   "start": 343.048,
+   "end": 343.216
+  },
+  {
+   "word": "adds",
+   "start": 343.231,
+   "end": 343.484
+  },
+  {
+   "word": "time.",
+   "start": 343.506,
+   "end": 343.8
+  },
+  {
+   "word": "And",
+   "start": 344.006,
+   "end": 344.168
+  },
+  {
+   "word": "if",
+   "start": 344.183,
+   "end": 344.313
+  },
+  {
+   "word": "only",
+   "start": 344.324,
+   "end": 344.519
+  },
+  {
+   "word": "part",
+   "start": 344.536,
+   "end": 344.731
+  },
+  {
+   "word": "of",
+   "start": 344.748,
+   "end": 344.878
+  },
+  {
+   "word": "your",
+   "start": 344.889,
+   "end": 345.084
+  },
+  {
+   "word": "model",
+   "start": 345.101,
+   "end": 345.328
+  },
+  {
+   "word": "has",
+   "start": 345.348,
+   "end": 345.511
+  },
+  {
+   "word": "curves,",
+   "start": 345.525,
+   "end": 345.817
+  },
+  {
+   "word": "you",
+   "start": 345.843,
+   "end": 346.005
+  },
+  {
+   "word": "don't",
+   "start": 346.019,
+   "end": 346.247
+  },
+  {
+   "word": "have",
+   "start": 346.267,
+   "end": 346.462
+  },
+  {
+   "word": "to",
+   "start": 346.479,
+   "end": 346.609
+  },
+  {
+   "word": "pick",
+   "start": 346.62,
+   "end": 346.815
+  },
+  {
+   "word": "one",
+   "start": 346.832,
+   "end": 346.994
+  },
+  {
+   "word": "height",
+   "start": 347.008,
+   "end": 347.268
+  },
+  {
+   "word": "for",
+   "start": 347.291,
+   "end": 347.453
+  },
+  {
+   "word": "the",
+   "start": 347.468,
+   "end": 347.63
+  },
+  {
+   "word": "whole",
+   "start": 347.644,
+   "end": 347.872
+  },
+  {
+   "word": "thing.",
+   "start": 347.891,
+   "end": 348.151
+  },
+  {
+   "word": "Adaptive",
+   "start": 348.354,
+   "end": 348.731
+  },
+  {
+   "word": "layer",
+   "start": 348.764,
+   "end": 349.028
+  },
+  {
+   "word": "height",
+   "start": 349.051,
+   "end": 349.353
+  },
+  {
+   "word": "uses",
+   "start": 349.379,
+   "end": 349.606
+  },
+  {
+   "word": "thinner",
+   "start": 349.625,
+   "end": 349.965
+  },
+  {
+   "word": "layers",
+   "start": 349.994,
+   "end": 350.296
+  },
+  {
+   "word": "at",
+   "start": 350.322,
+   "end": 350.473
+  },
+  {
+   "word": "the",
+   "start": 350.486,
+   "end": 350.675
+  },
+  {
+   "word": "heights",
+   "start": 350.691,
+   "end": 351.031
+  },
+  {
+   "word": "where",
+   "start": 351.06,
+   "end": 351.325
+  },
+  {
+   "word": "the",
+   "start": 351.348,
+   "end": 351.536
+  },
+  {
+   "word": "shape",
+   "start": 351.553,
+   "end": 351.817
+  },
+  {
+   "word": "needs",
+   "start": 351.84,
+   "end": 352.104
+  },
+  {
+   "word": "them,",
+   "start": 352.127,
+   "end": 352.391
+  },
+  {
+   "word": "and",
+   "start": 352.414,
+   "end": 352.602
+  },
+  {
+   "word": "thicker",
+   "start": 352.619,
+   "end": 352.958
+  },
+  {
+   "word": "layers",
+   "start": 352.988,
+   "end": 353.29
+  },
+  {
+   "word": "everywhere",
+   "start": 353.316,
+   "end": 353.769
+  },
+  {
+   "word": "else.",
+   "start": 353.808,
+   "end": 354.072
+  },
+  {
+   "word": "I",
+   "start": 354.275,
+   "end": 354.367
+  },
+  {
+   "word": "made",
+   "start": 354.375,
+   "end": 354.56
+  },
+  {
+   "word": "a",
+   "start": 354.576,
+   "end": 354.669
+  },
+  {
+   "word": "whole",
+   "start": 354.677,
+   "end": 354.892
+  },
+  {
+   "word": "video",
+   "start": 354.911,
+   "end": 355.126
+  },
+  {
+   "word": "on",
+   "start": 355.145,
+   "end": 355.268
+  },
+  {
+   "word": "it,",
+   "start": 355.279,
+   "end": 355.433
+  },
+  {
+   "word": "and",
+   "start": 355.446,
+   "end": 355.6
+  },
+  {
+   "word": "it's",
+   "start": 355.614,
+   "end": 355.798
+  },
+  {
+   "word": "linked",
+   "start": 355.815,
+   "end": 356.061
+  },
+  {
+   "word": "in",
+   "start": 356.082,
+   "end": 356.205
+  },
+  {
+   "word": "the",
+   "start": 356.216,
+   "end": 356.37
+  },
+  {
+   "word": "description.",
+   "start": 356.383,
+   "end": 356.815
+  },
+  {
+   "word": "You'll",
+   "start": 357.032,
+   "end": 357.291
+  },
+  {
+   "word": "hear",
+   "start": 357.314,
+   "end": 357.508
+  },
+  {
+   "word": "people",
+   "start": 357.525,
+   "end": 357.784
+  },
+  {
+   "word": "say",
+   "start": 357.806,
+   "end": 357.968
+  },
+  {
+   "word": "thin",
+   "start": 357.982,
+   "end": 358.177
+  },
+  {
+   "word": "layers",
+   "start": 358.193,
+   "end": 358.452
+  },
+  {
+   "word": "are",
+   "start": 358.475,
+   "end": 358.637
+  },
+  {
+   "word": "stronger,",
+   "start": 358.651,
+   "end": 359.007
+  },
+  {
+   "word": "and",
+   "start": 359.038,
+   "end": 359.2
+  },
+  {
+   "word": "you'll",
+   "start": 359.214,
+   "end": 359.473
+  },
+  {
+   "word": "hear",
+   "start": 359.496,
+   "end": 359.69
+  },
+  {
+   "word": "the",
+   "start": 359.707,
+   "end": 359.869
+  },
+  {
+   "word": "opposite.",
+   "start": 359.883,
+   "end": 360.239
+  },
+  {
+   "word": "Between",
+   "start": 360.45,
+   "end": 360.849
+  },
+  {
+   "word": "about",
+   "start": 360.884,
+   "end": 361.195
+  },
+  {
+   "word": "point",
+   "start": 361.222,
+   "end": 361.532
+  },
+  {
+   "word": "one",
+   "start": 361.559,
+   "end": 361.781
+  },
+  {
+   "word": "and",
+   "start": 361.8,
+   "end": 362.022
+  },
+  {
+   "word": "point",
+   "start": 362.042,
+   "end": 362.352
+  },
+  {
+   "word": "two,",
+   "start": 362.379,
+   "end": 362.646
+  },
+  {
+   "word": "tests",
+   "start": 362.669,
+   "end": 362.979
+  },
+  {
+   "word": "usually",
+   "start": 363.006,
+   "end": 363.406
+  },
+  {
+   "word": "find",
+   "start": 363.44,
+   "end": 363.707
+  },
+  {
+   "word": "only",
+   "start": 363.73,
+   "end": 363.996
+  },
+  {
+   "word": "small",
+   "start": 364.019,
+   "end": 364.33
+  },
+  {
+   "word": "differences.",
+   "start": 364.357,
+   "end": 364.978
+  },
+  {
+   "word": "But",
+   "start": 365.212,
+   "end": 365.427
+  },
+  {
+   "word": "very",
+   "start": 365.445,
+   "end": 365.703
+  },
+  {
+   "word": "thick",
+   "start": 365.725,
+   "end": 366.026
+  },
+  {
+   "word": "layers",
+   "start": 366.052,
+   "end": 366.395
+  },
+  {
+   "word": "can",
+   "start": 366.425,
+   "end": 366.64
+  },
+  {
+   "word": "bond",
+   "start": 366.659,
+   "end": 366.916
+  },
+  {
+   "word": "worse.",
+   "start": 366.939,
+   "end": 367.282
+  },
+  {
+   "word": "In",
+   "start": 367.492,
+   "end": 367.663
+  },
+  {
+   "word": "one",
+   "start": 367.678,
+   "end": 367.891
+  },
+  {
+   "word": "CNC",
+   "start": 367.909,
+   "end": 368.123
+  },
+  {
+   "word": "Kitchen",
+   "start": 368.141,
+   "end": 368.525
+  },
+  {
+   "word": "test,",
+   "start": 368.559,
+   "end": 368.857
+  },
+  {
+   "word": "point",
+   "start": 368.883,
+   "end": 369.182
+  },
+  {
+   "word": "three",
+   "start": 369.208,
+   "end": 369.507
+  },
+  {
+   "word": "layers",
+   "start": 369.533,
+   "end": 369.874
+  },
+  {
+   "word": "held",
+   "start": 369.904,
+   "end": 370.16
+  },
+  {
+   "word": "only",
+   "start": 370.182,
+   "end": 370.438
+  },
+  {
+   "word": "about",
+   "start": 370.46,
+   "end": 370.759
+  },
+  {
+   "word": "half",
+   "start": 370.785,
+   "end": 371.041
+  },
+  {
+   "word": "the",
+   "start": 371.063,
+   "end": 371.277
+  },
+  {
+   "word": "load",
+   "start": 371.295,
+   "end": 371.551
+  },
+  {
+   "word": "across",
+   "start": 371.574,
+   "end": 371.915
+  },
+  {
+   "word": "the",
+   "start": 371.945,
+   "end": 372.158
+  },
+  {
+   "word": "layers.",
+   "start": 372.177,
+   "end": 372.561
+  },
+  {
+   "word": "How",
+   "start": 372.774,
+   "end": 372.974
+  },
+  {
+   "word": "well",
+   "start": 372.991,
+   "end": 373.231
+  },
+  {
+   "word": "layers",
+   "start": 373.252,
+   "end": 373.572
+  },
+  {
+   "word": "stick",
+   "start": 373.6,
+   "end": 373.879
+  },
+  {
+   "word": "also",
+   "start": 373.904,
+   "end": 374.144
+  },
+  {
+   "word": "depends",
+   "start": 374.165,
+   "end": 374.524
+  },
+  {
+   "word": "on",
+   "start": 374.556,
+   "end": 374.716
+  },
+  {
+   "word": "temperature,",
+   "start": 374.729,
+   "end": 375.289
+  },
+  {
+   "word": "cooling",
+   "start": 375.338,
+   "end": 375.698
+  },
+  {
+   "word": "and",
+   "start": 375.729,
+   "end": 375.929
+  },
+  {
+   "word": "the",
+   "start": 375.946,
+   "end": 376.146
+  },
+  {
+   "word": "filament",
+   "start": 376.163,
+   "end": 376.563
+  },
+  {
+   "word": "itself.",
+   "start": 376.598,
+   "end": 376.958
+  },
+  {
+   "word": "And",
+   "start": 377.169,
+   "end": 377.339
+  },
+  {
+   "word": "the",
+   "start": 377.354,
+   "end": 377.523
+  },
+  {
+   "word": "biggest",
+   "start": 377.538,
+   "end": 377.844
+  },
+  {
+   "word": "win",
+   "start": 377.871,
+   "end": 378.04
+  },
+  {
+   "word": "is",
+   "start": 378.055,
+   "end": 378.191
+  },
+  {
+   "word": "turning",
+   "start": 378.203,
+   "end": 378.509
+  },
+  {
+   "word": "the",
+   "start": 378.535,
+   "end": 378.705
+  },
+  {
+   "word": "part",
+   "start": 378.72,
+   "end": 378.924
+  },
+  {
+   "word": "on",
+   "start": 378.941,
+   "end": 379.077
+  },
+  {
+   "word": "the",
+   "start": 379.089,
+   "end": 379.259
+  },
+  {
+   "word": "plate,",
+   "start": 379.274,
+   "end": 379.545
+  },
+  {
+   "word": "so",
+   "start": 379.569,
+   "end": 379.705
+  },
+  {
+   "word": "the",
+   "start": 379.717,
+   "end": 379.886
+  },
+  {
+   "word": "load",
+   "start": 379.901,
+   "end": 380.105
+  },
+  {
+   "word": "doesn't",
+   "start": 380.123,
+   "end": 380.429
+  },
+  {
+   "word": "pull",
+   "start": 380.455,
+   "end": 380.659
+  },
+  {
+   "word": "the",
+   "start": 380.677,
+   "end": 380.846
+  },
+  {
+   "word": "layers",
+   "start": 380.861,
+   "end": 381.133
+  },
+  {
+   "word": "apart.",
+   "start": 381.157,
+   "end": 381.428
+  },
+  {
+   "word": "After",
+   "start": 381.632,
+   "end": 381.883
+  },
+  {
+   "word": "that",
+   "start": 381.905,
+   "end": 382.12
+  },
+  {
+   "word": "come",
+   "start": 382.138,
+   "end": 382.353
+  },
+  {
+   "word": "more",
+   "start": 382.372,
+   "end": 382.587
+  },
+  {
+   "word": "walls",
+   "start": 382.606,
+   "end": 382.857
+  },
+  {
+   "word": "and",
+   "start": 382.878,
+   "end": 383.058
+  },
+  {
+   "word": "the",
+   "start": 383.073,
+   "end": 383.252
+  },
+  {
+   "word": "right",
+   "start": 383.268,
+   "end": 383.519
+  },
+  {
+   "word": "infill,",
+   "start": 383.541,
+   "end": 383.863
+  },
+  {
+   "word": "which",
+   "start": 383.891,
+   "end": 384.142
+  },
+  {
+   "word": "I",
+   "start": 384.164,
+   "end": 384.271
+  },
+  {
+   "word": "covered",
+   "start": 384.281,
+   "end": 384.603
+  },
+  {
+   "word": "in",
+   "start": 384.631,
+   "end": 384.775
+  },
+  {
+   "word": "an",
+   "start": 384.787,
+   "end": 384.93
+  },
+  {
+   "word": "earlier",
+   "start": 384.943,
+   "end": 385.265
+  },
+  {
+   "word": "video.",
+   "start": 385.293,
+   "end": 385.58
+  },
+  {
+   "word": "So",
+   "start": 385.785,
+   "end": 385.934
+  },
+  {
+   "word": "for",
+   "start": 385.947,
+   "end": 386.132
+  },
+  {
+   "word": "a",
+   "start": 386.148,
+   "end": 386.26
+  },
+  {
+   "word": "part",
+   "start": 386.27,
+   "end": 386.493
+  },
+  {
+   "word": "that",
+   "start": 386.512,
+   "end": 386.735
+  },
+  {
+   "word": "has",
+   "start": 386.754,
+   "end": 386.94
+  },
+  {
+   "word": "to",
+   "start": 386.956,
+   "end": 387.105
+  },
+  {
+   "word": "hold",
+   "start": 387.118,
+   "end": 387.341
+  },
+  {
+   "word": "weight,",
+   "start": 387.36,
+   "end": 387.695
+  },
+  {
+   "word": "stay",
+   "start": 387.724,
+   "end": 387.947
+  },
+  {
+   "word": "at",
+   "start": 387.966,
+   "end": 388.115
+  },
+  {
+   "word": "point",
+   "start": 388.127,
+   "end": 388.388
+  },
+  {
+   "word": "two",
+   "start": 388.41,
+   "end": 388.596
+  },
+  {
+   "word": "or",
+   "start": 388.612,
+   "end": 388.761
+  },
+  {
+   "word": "a",
+   "start": 388.774,
+   "end": 388.885
+  },
+  {
+   "word": "little",
+   "start": 388.895,
+   "end": 389.192
+  },
+  {
+   "word": "under.",
+   "start": 389.218,
+   "end": 389.515
+  },
+  {
+   "word": "Then",
+   "start": 389.721,
+   "end": 389.929
+  },
+  {
+   "word": "handle",
+   "start": 389.947,
+   "end": 390.223
+  },
+  {
+   "word": "the",
+   "start": 390.247,
+   "end": 390.42
+  },
+  {
+   "word": "rest",
+   "start": 390.435,
+   "end": 390.643
+  },
+  {
+   "word": "with",
+   "start": 390.661,
+   "end": 390.868
+  },
+  {
+   "word": "the",
+   "start": 390.886,
+   "end": 391.059
+  },
+  {
+   "word": "part's",
+   "start": 391.074,
+   "end": 391.351
+  },
+  {
+   "word": "direction",
+   "start": 391.375,
+   "end": 391.755
+  },
+  {
+   "word": "on",
+   "start": 391.789,
+   "end": 391.927
+  },
+  {
+   "word": "the",
+   "start": 391.939,
+   "end": 392.112
+  },
+  {
+   "word": "plate,",
+   "start": 392.127,
+   "end": 392.404
+  },
+  {
+   "word": "its",
+   "start": 392.428,
+   "end": 392.601
+  },
+  {
+   "word": "walls",
+   "start": 392.616,
+   "end": 392.858
+  },
+  {
+   "word": "and",
+   "start": 392.879,
+   "end": 393.052
+  },
+  {
+   "word": "its",
+   "start": 393.067,
+   "end": 393.24
+  },
+  {
+   "word": "infill.",
+   "start": 393.255,
+   "end": 393.566
+  },
+  {
+   "word": "And",
+   "start": 393.773,
+   "end": 393.941
+  },
+  {
+   "word": "if",
+   "start": 393.955,
+   "end": 394.09
+  },
+  {
+   "word": "it",
+   "start": 394.101,
+   "end": 394.235
+  },
+  {
+   "word": "really",
+   "start": 394.247,
+   "end": 394.516
+  },
+  {
+   "word": "matters,",
+   "start": 394.539,
+   "end": 394.875
+  },
+  {
+   "word": "print",
+   "start": 394.904,
+   "end": 395.139
+  },
+  {
+   "word": "one",
+   "start": 395.159,
+   "end": 395.327
+  },
+  {
+   "word": "and",
+   "start": 395.341,
+   "end": 395.509
+  },
+  {
+   "word": "test",
+   "start": 395.524,
+   "end": 395.725
+  },
+  {
+   "word": "it.",
+   "start": 395.743,
+   "end": 395.91
+  },
+  {
+   "word": "Here's",
+   "start": 396.105,
+   "end": 396.376
+  },
+  {
+   "word": "the",
+   "start": 396.4,
+   "end": 396.569
+  },
+  {
+   "word": "fit",
+   "start": 396.584,
+   "end": 396.753
+  },
+  {
+   "word": "thing",
+   "start": 396.768,
+   "end": 397.005
+  },
+  {
+   "word": "I",
+   "start": 397.026,
+   "end": 397.127
+  },
+  {
+   "word": "promised.",
+   "start": 397.136,
+   "end": 397.509
+  },
+  {
+   "word": "With",
+   "start": 397.721,
+   "end": 397.949
+  },
+  {
+   "word": "fixed",
+   "start": 397.968,
+   "end": 398.234
+  },
+  {
+   "word": "layers,",
+   "start": 398.257,
+   "end": 398.598
+  },
+  {
+   "word": "every",
+   "start": 398.628,
+   "end": 398.894
+  },
+  {
+   "word": "flat",
+   "start": 398.917,
+   "end": 399.144
+  },
+  {
+   "word": "surface",
+   "start": 399.164,
+   "end": 399.506
+  },
+  {
+   "word": "in",
+   "start": 399.535,
+   "end": 399.687
+  },
+  {
+   "word": "your",
+   "start": 399.7,
+   "end": 399.928
+  },
+  {
+   "word": "part",
+   "start": 399.948,
+   "end": 400.175
+  },
+  {
+   "word": "has",
+   "start": 400.195,
+   "end": 400.385
+  },
+  {
+   "word": "to",
+   "start": 400.401,
+   "end": 400.553
+  },
+  {
+   "word": "land",
+   "start": 400.566,
+   "end": 400.794
+  },
+  {
+   "word": "on",
+   "start": 400.814,
+   "end": 400.965
+  },
+  {
+   "word": "a",
+   "start": 400.978,
+   "end": 401.092
+  },
+  {
+   "word": "layer.",
+   "start": 401.102,
+   "end": 401.406
+  },
+  {
+   "word": "So",
+   "start": 401.612,
+   "end": 401.766
+  },
+  {
+   "word": "a",
+   "start": 401.779,
+   "end": 401.894
+  },
+  {
+   "word": "step",
+   "start": 401.904,
+   "end": 402.134
+  },
+  {
+   "word": "or",
+   "start": 402.154,
+   "end": 402.308
+  },
+  {
+   "word": "the",
+   "start": 402.321,
+   "end": 402.513
+  },
+  {
+   "word": "top",
+   "start": 402.53,
+   "end": 402.722
+  },
+  {
+   "word": "of",
+   "start": 402.739,
+   "end": 402.892
+  },
+  {
+   "word": "a",
+   "start": 402.906,
+   "end": 403.021
+  },
+  {
+   "word": "slot",
+   "start": 403.031,
+   "end": 403.261
+  },
+  {
+   "word": "can",
+   "start": 403.281,
+   "end": 403.473
+  },
+  {
+   "word": "shift",
+   "start": 403.49,
+   "end": 403.758
+  },
+  {
+   "word": "by",
+   "start": 403.782,
+   "end": 403.935
+  },
+  {
+   "word": "up",
+   "start": 403.949,
+   "end": 404.102
+  },
+  {
+   "word": "to",
+   "start": 404.116,
+   "end": 404.269
+  },
+  {
+   "word": "about",
+   "start": 404.283,
+   "end": 404.551
+  },
+  {
+   "word": "half",
+   "start": 404.575,
+   "end": 404.805
+  },
+  {
+   "word": "a",
+   "start": 404.825,
+   "end": 404.94
+  },
+  {
+   "word": "layer.",
+   "start": 404.95,
+   "end": 405.257
+  },
+  {
+   "word": "At",
+   "start": 405.464,
+   "end": 405.607
+  },
+  {
+   "word": "point",
+   "start": 405.619,
+   "end": 405.869
+  },
+  {
+   "word": "two",
+   "start": 405.891,
+   "end": 406.069
+  },
+  {
+   "word": "eight,",
+   "start": 406.085,
+   "end": 406.37
+  },
+  {
+   "word": "that's",
+   "start": 406.395,
+   "end": 406.681
+  },
+  {
+   "word": "about",
+   "start": 406.706,
+   "end": 406.956
+  },
+  {
+   "word": "a",
+   "start": 406.977,
+   "end": 407.084
+  },
+  {
+   "word": "seventh",
+   "start": 407.094,
+   "end": 407.415
+  },
+  {
+   "word": "of",
+   "start": 407.443,
+   "end": 407.586
+  },
+  {
+   "word": "a",
+   "start": 407.598,
+   "end": 407.705
+  },
+  {
+   "word": "millimeter.",
+   "start": 407.715,
+   "end": 408.179
+  },
+  {
+   "word": "That",
+   "start": 408.399,
+   "end": 408.618
+  },
+  {
+   "word": "won't",
+   "start": 408.637,
+   "end": 408.893
+  },
+  {
+   "word": "matter",
+   "start": 408.916,
+   "end": 409.208
+  },
+  {
+   "word": "much",
+   "start": 409.234,
+   "end": 409.453
+  },
+  {
+   "word": "side",
+   "start": 409.472,
+   "end": 409.692
+  },
+  {
+   "word": "to",
+   "start": 409.711,
+   "end": 409.857
+  },
+  {
+   "word": "side.",
+   "start": 409.87,
+   "end": 410.126
+  },
+  {
+   "word": "Most",
+   "start": 410.328,
+   "end": 410.586
+  },
+  {
+   "word": "lids",
+   "start": 410.609,
+   "end": 410.867
+  },
+  {
+   "word": "and",
+   "start": 410.889,
+   "end": 411.104
+  },
+  {
+   "word": "push",
+   "start": 411.123,
+   "end": 411.381
+  },
+  {
+   "word": "fits",
+   "start": 411.403,
+   "end": 411.662
+  },
+  {
+   "word": "depend",
+   "start": 411.684,
+   "end": 412.028
+  },
+  {
+   "word": "on",
+   "start": 412.058,
+   "end": 412.23
+  },
+  {
+   "word": "line",
+   "start": 412.245,
+   "end": 412.503
+  },
+  {
+   "word": "width",
+   "start": 412.526,
+   "end": 412.827
+  },
+  {
+   "word": "and",
+   "start": 412.853,
+   "end": 413.068
+  },
+  {
+   "word": "flow,",
+   "start": 413.087,
+   "end": 413.388
+  },
+  {
+   "word": "not",
+   "start": 413.414,
+   "end": 413.629
+  },
+  {
+   "word": "layer",
+   "start": 413.648,
+   "end": 413.949
+  },
+  {
+   "word": "height.",
+   "start": 413.975,
+   "end": 414.362
+  },
+  {
+   "word": "But",
+   "start": 414.576,
+   "end": 414.776
+  },
+  {
+   "word": "a",
+   "start": 414.793,
+   "end": 414.913
+  },
+  {
+   "word": "gap",
+   "start": 414.923,
+   "end": 415.123
+  },
+  {
+   "word": "above",
+   "start": 415.14,
+   "end": 415.42
+  },
+  {
+   "word": "or",
+   "start": 415.444,
+   "end": 415.604
+  },
+  {
+   "word": "below",
+   "start": 415.618,
+   "end": 415.897
+  },
+  {
+   "word": "a",
+   "start": 415.922,
+   "end": 416.041
+  },
+  {
+   "word": "part",
+   "start": 416.052,
+   "end": 416.291
+  },
+  {
+   "word": "is",
+   "start": 416.312,
+   "end": 416.472
+  },
+  {
+   "word": "different,",
+   "start": 416.486,
+   "end": 416.965
+  },
+  {
+   "word": "like",
+   "start": 417.007,
+   "end": 417.246
+  },
+  {
+   "word": "the",
+   "start": 417.267,
+   "end": 417.467
+  },
+  {
+   "word": "gap",
+   "start": 417.484,
+   "end": 417.684
+  },
+  {
+   "word": "in",
+   "start": 417.701,
+   "end": 417.861
+  },
+  {
+   "word": "a",
+   "start": 417.875,
+   "end": 417.995
+  },
+  {
+   "word": "print-in-place",
+   "start": 418.005,
+   "end": 418.644
+  },
+  {
+   "word": "hinge.",
+   "start": 418.7,
+   "end": 419.019
+  },
+  {
+   "word": "A",
+   "start": 419.227,
+   "end": 419.347
+  },
+  {
+   "word": "flat",
+   "start": 419.357,
+   "end": 419.596
+  },
+  {
+   "word": "gap",
+   "start": 419.617,
+   "end": 419.817
+  },
+  {
+   "word": "like",
+   "start": 419.834,
+   "end": 420.073
+  },
+  {
+   "word": "that",
+   "start": 420.094,
+   "end": 420.333
+  },
+  {
+   "word": "needs",
+   "start": 420.354,
+   "end": 420.633
+  },
+  {
+   "word": "at",
+   "start": 420.657,
+   "end": 420.817
+  },
+  {
+   "word": "least",
+   "start": 420.831,
+   "end": 421.11
+  },
+  {
+   "word": "one",
+   "start": 421.134,
+   "end": 421.334
+  },
+  {
+   "word": "full",
+   "start": 421.351,
+   "end": 421.59
+  },
+  {
+   "word": "layer",
+   "start": 421.611,
+   "end": 421.89
+  },
+  {
+   "word": "of",
+   "start": 421.915,
+   "end": 422.074
+  },
+  {
+   "word": "air.",
+   "start": 422.088,
+   "end": 422.327
+  },
+  {
+   "word": "At",
+   "start": 422.528,
+   "end": 422.689
+  },
+  {
+   "word": "point",
+   "start": 422.703,
+   "end": 422.984
+  },
+  {
+   "word": "two",
+   "start": 423.008,
+   "end": 423.209
+  },
+  {
+   "word": "eight,",
+   "start": 423.227,
+   "end": 423.548
+  },
+  {
+   "word": "the",
+   "start": 423.576,
+   "end": 423.777
+  },
+  {
+   "word": "gap",
+   "start": 423.794,
+   "end": 423.995
+  },
+  {
+   "word": "you",
+   "start": 424.012,
+   "end": 424.213
+  },
+  {
+   "word": "drew",
+   "start": 424.231,
+   "end": 424.472
+  },
+  {
+   "word": "can",
+   "start": 424.493,
+   "end": 424.693
+  },
+  {
+   "word": "come",
+   "start": 424.711,
+   "end": 424.952
+  },
+  {
+   "word": "out",
+   "start": 424.973,
+   "end": 425.174
+  },
+  {
+   "word": "tight",
+   "start": 425.191,
+   "end": 425.472
+  },
+  {
+   "word": "or",
+   "start": 425.497,
+   "end": 425.657
+  },
+  {
+   "word": "too",
+   "start": 425.671,
+   "end": 425.872
+  },
+  {
+   "word": "loose.",
+   "start": 425.89,
+   "end": 426.211
+  },
+  {
+   "word": "I",
+   "start": 426.419,
+   "end": 426.518
+  },
+  {
+   "word": "covered",
+   "start": 426.526,
+   "end": 426.822
+  },
+  {
+   "word": "that",
+   "start": 426.848,
+   "end": 427.046
+  },
+  {
+   "word": "in",
+   "start": 427.063,
+   "end": 427.194
+  },
+  {
+   "word": "the",
+   "start": 427.206,
+   "end": 427.37
+  },
+  {
+   "word": "print-in-place",
+   "start": 427.385,
+   "end": 427.911
+  },
+  {
+   "word": "hinges",
+   "start": 427.957,
+   "end": 428.22
+  },
+  {
+   "word": "video,",
+   "start": 428.243,
+   "end": 428.506
+  },
+  {
+   "word": "and",
+   "start": 428.529,
+   "end": 428.693
+  },
+  {
+   "word": "it's",
+   "start": 428.708,
+   "end": 428.905
+  },
+  {
+   "word": "linked",
+   "start": 428.922,
+   "end": 429.186
+  },
+  {
+   "word": "in",
+   "start": 429.208,
+   "end": 429.34
+  },
+  {
+   "word": "the",
+   "start": 429.352,
+   "end": 429.516
+  },
+  {
+   "word": "description.",
+   "start": 429.53,
+   "end": 429.991
+  },
+  {
+   "word": "Small",
+   "start": 430.211,
+   "end": 430.502
+  },
+  {
+   "word": "details",
+   "start": 430.527,
+   "end": 430.902
+  },
+  {
+   "word": "work",
+   "start": 430.934,
+   "end": 431.184
+  },
+  {
+   "word": "the",
+   "start": 431.206,
+   "end": 431.413
+  },
+  {
+   "word": "same",
+   "start": 431.432,
+   "end": 431.681
+  },
+  {
+   "word": "way.",
+   "start": 431.703,
+   "end": 431.952
+  },
+  {
+   "word": "A",
+   "start": 432.154,
+   "end": 432.272
+  },
+  {
+   "word": "detail",
+   "start": 432.282,
+   "end": 432.595
+  },
+  {
+   "word": "about",
+   "start": 432.623,
+   "end": 432.897
+  },
+  {
+   "word": "a",
+   "start": 432.921,
+   "end": 433.039
+  },
+  {
+   "word": "millimeter",
+   "start": 433.049,
+   "end": 433.519
+  },
+  {
+   "word": "tall,",
+   "start": 433.56,
+   "end": 433.834
+  },
+  {
+   "word": "like",
+   "start": 433.858,
+   "end": 434.094
+  },
+  {
+   "word": "raised",
+   "start": 434.114,
+   "end": 434.428
+  },
+  {
+   "word": "text",
+   "start": 434.455,
+   "end": 434.69
+  },
+  {
+   "word": "on",
+   "start": 434.71,
+   "end": 434.867
+  },
+  {
+   "word": "the",
+   "start": 434.881,
+   "end": 435.077
+  },
+  {
+   "word": "side",
+   "start": 435.094,
+   "end": 435.329
+  },
+  {
+   "word": "of",
+   "start": 435.35,
+   "end": 435.506
+  },
+  {
+   "word": "a",
+   "start": 435.52,
+   "end": 435.638
+  },
+  {
+   "word": "part,",
+   "start": 435.648,
+   "end": 435.922
+  },
+  {
+   "word": "gets",
+   "start": 435.946,
+   "end": 436.181
+  },
+  {
+   "word": "roughly",
+   "start": 436.202,
+   "end": 436.555
+  },
+  {
+   "word": "three",
+   "start": 436.585,
+   "end": 436.86
+  },
+  {
+   "word": "or",
+   "start": 436.883,
+   "end": 437.04
+  },
+  {
+   "word": "four",
+   "start": 437.054,
+   "end": 437.289
+  },
+  {
+   "word": "layers",
+   "start": 437.31,
+   "end": 437.623
+  },
+  {
+   "word": "at",
+   "start": 437.65,
+   "end": 437.807
+  },
+  {
+   "word": "point",
+   "start": 437.821,
+   "end": 438.095
+  },
+  {
+   "word": "two",
+   "start": 438.119,
+   "end": 438.315
+  },
+  {
+   "word": "eight.",
+   "start": 438.332,
+   "end": 438.646
+  },
+  {
+   "word": "At",
+   "start": 438.853,
+   "end": 439.03
+  },
+  {
+   "word": "point",
+   "start": 439.045,
+   "end": 439.355
+  },
+  {
+   "word": "one",
+   "start": 439.382,
+   "end": 439.603
+  },
+  {
+   "word": "two,",
+   "start": 439.623,
+   "end": 439.888
+  },
+  {
+   "word": "it",
+   "start": 439.911,
+   "end": 440.088
+  },
+  {
+   "word": "gets",
+   "start": 440.104,
+   "end": 440.369
+  },
+  {
+   "word": "about",
+   "start": 440.392,
+   "end": 440.702
+  },
+  {
+   "word": "eight.",
+   "start": 440.729,
+   "end": 441.083
+  },
+  {
+   "word": "Text",
+   "start": 441.294,
+   "end": 441.539
+  },
+  {
+   "word": "facing",
+   "start": 441.56,
+   "end": 441.887
+  },
+  {
+   "word": "straight",
+   "start": 441.915,
+   "end": 442.324
+  },
+  {
+   "word": "up",
+   "start": 442.359,
+   "end": 442.523
+  },
+  {
+   "word": "is",
+   "start": 442.537,
+   "end": 442.7
+  },
+  {
+   "word": "different.",
+   "start": 442.714,
+   "end": 443.204
+  },
+  {
+   "word": "Its",
+   "start": 443.427,
+   "end": 443.62
+  },
+  {
+   "word": "outline",
+   "start": 443.636,
+   "end": 443.983
+  },
+  {
+   "word": "depends",
+   "start": 444.014,
+   "end": 444.36
+  },
+  {
+   "word": "on",
+   "start": 444.391,
+   "end": 444.545
+  },
+  {
+   "word": "line",
+   "start": 444.558,
+   "end": 444.789
+  },
+  {
+   "word": "width,",
+   "start": 444.81,
+   "end": 445.118
+  },
+  {
+   "word": "so",
+   "start": 445.145,
+   "end": 445.299
+  },
+  {
+   "word": "thinner",
+   "start": 445.312,
+   "end": 445.659
+  },
+  {
+   "word": "layers",
+   "start": 445.689,
+   "end": 445.998
+  },
+  {
+   "word": "won't",
+   "start": 446.024,
+   "end": 446.294
+  },
+  {
+   "word": "make",
+   "start": 446.318,
+   "end": 446.549
+  },
+  {
+   "word": "it",
+   "start": 446.569,
+   "end": 446.723
+  },
+  {
+   "word": "much",
+   "start": 446.737,
+   "end": 446.968
+  },
+  {
+   "word": "crisper.",
+   "start": 446.988,
+   "end": 447.373
+  },
+  {
+   "word": "Overhangs",
+   "start": 447.587,
+   "end": 448.033
+  },
+  {
+   "word": "get",
+   "start": 448.072,
+   "end": 448.275
+  },
+  {
+   "word": "a",
+   "start": 448.292,
+   "end": 448.414
+  },
+  {
+   "word": "small",
+   "start": 448.425,
+   "end": 448.709
+  },
+  {
+   "word": "boost",
+   "start": 448.733,
+   "end": 449.017
+  },
+  {
+   "word": "from",
+   "start": 449.042,
+   "end": 449.285
+  },
+  {
+   "word": "thin",
+   "start": 449.307,
+   "end": 449.55
+  },
+  {
+   "word": "layers.",
+   "start": 449.571,
+   "end": 449.936
+  },
+  {
+   "word": "Each",
+   "start": 450.148,
+   "end": 450.378
+  },
+  {
+   "word": "layer",
+   "start": 450.398,
+   "end": 450.666
+  },
+  {
+   "word": "sticks",
+   "start": 450.689,
+   "end": 450.995
+  },
+  {
+   "word": "out",
+   "start": 451.022,
+   "end": 451.213
+  },
+  {
+   "word": "a",
+   "start": 451.23,
+   "end": 451.345
+  },
+  {
+   "word": "little",
+   "start": 451.355,
+   "end": 451.661
+  },
+  {
+   "word": "less",
+   "start": 451.687,
+   "end": 451.917
+  },
+  {
+   "word": "past",
+   "start": 451.937,
+   "end": 452.167
+  },
+  {
+   "word": "the",
+   "start": 452.187,
+   "end": 452.378
+  },
+  {
+   "word": "one",
+   "start": 452.395,
+   "end": 452.586
+  },
+  {
+   "word": "below,",
+   "start": 452.603,
+   "end": 452.909
+  },
+  {
+   "word": "so",
+   "start": 452.936,
+   "end": 453.089
+  },
+  {
+   "word": "a",
+   "start": 453.102,
+   "end": 453.217
+  },
+  {
+   "word": "borderline",
+   "start": 453.227,
+   "end": 453.686
+  },
+  {
+   "word": "overhang",
+   "start": 453.726,
+   "end": 454.109
+  },
+  {
+   "word": "can",
+   "start": 454.142,
+   "end": 454.334
+  },
+  {
+   "word": "come",
+   "start": 454.35,
+   "end": 454.58
+  },
+  {
+   "word": "out",
+   "start": 454.6,
+   "end": 454.791
+  },
+  {
+   "word": "cleaner.",
+   "start": 454.808,
+   "end": 455.191
+  },
+  {
+   "word": "It",
+   "start": 455.404,
+   "end": 455.535
+  },
+  {
+   "word": "won't",
+   "start": 455.546,
+   "end": 455.775
+  },
+  {
+   "word": "save",
+   "start": 455.794,
+   "end": 455.99
+  },
+  {
+   "word": "a",
+   "start": 456.007,
+   "end": 456.105
+  },
+  {
+   "word": "steep",
+   "start": 456.114,
+   "end": 456.343
+  },
+  {
+   "word": "one,",
+   "start": 456.362,
+   "end": 456.558
+  },
+  {
+   "word": "though.",
+   "start": 456.575,
+   "end": 456.869
+  },
+  {
+   "word": "Past",
+   "start": 457.075,
+   "end": 457.322
+  },
+  {
+   "word": "about",
+   "start": 457.343,
+   "end": 457.631
+  },
+  {
+   "word": "forty",
+   "start": 457.656,
+   "end": 457.944
+  },
+  {
+   "word": "five",
+   "start": 457.969,
+   "end": 458.216
+  },
+  {
+   "word": "degrees,",
+   "start": 458.237,
+   "end": 458.648
+  },
+  {
+   "word": "you'll",
+   "start": 458.684,
+   "end": 459.013
+  },
+  {
+   "word": "usually",
+   "start": 459.042,
+   "end": 459.412
+  },
+  {
+   "word": "still",
+   "start": 459.444,
+   "end": 459.732
+  },
+  {
+   "word": "want",
+   "start": 459.757,
+   "end": 460.004
+  },
+  {
+   "word": "supports.",
+   "start": 460.025,
+   "end": 460.478
+  },
+  {
+   "word": "And",
+   "start": 460.697,
+   "end": 460.871
+  },
+  {
+   "word": "if",
+   "start": 460.886,
+   "end": 461.025
+  },
+  {
+   "word": "you",
+   "start": 461.037,
+   "end": 461.211
+  },
+  {
+   "word": "change",
+   "start": 461.227,
+   "end": 461.505
+  },
+  {
+   "word": "layer",
+   "start": 461.529,
+   "end": 461.773
+  },
+  {
+   "word": "height",
+   "start": 461.794,
+   "end": 462.072
+  },
+  {
+   "word": "on",
+   "start": 462.097,
+   "end": 462.236
+  },
+  {
+   "word": "a",
+   "start": 462.248,
+   "end": 462.352
+  },
+  {
+   "word": "print",
+   "start": 462.362,
+   "end": 462.605
+  },
+  {
+   "word": "with",
+   "start": 462.626,
+   "end": 462.835
+  },
+  {
+   "word": "supports,",
+   "start": 462.853,
+   "end": 463.236
+  },
+  {
+   "word": "check",
+   "start": 463.269,
+   "end": 463.513
+  },
+  {
+   "word": "the",
+   "start": 463.534,
+   "end": 463.708
+  },
+  {
+   "word": "support",
+   "start": 463.723,
+   "end": 464.037
+  },
+  {
+   "word": "gap",
+   "start": 464.064,
+   "end": 464.238
+  },
+  {
+   "word": "too.",
+   "start": 464.253,
+   "end": 464.462
+  },
+  {
+   "word": "A",
+   "start": 464.66,
+   "end": 464.771
+  },
+  {
+   "word": "good",
+   "start": 464.781,
+   "end": 465.004
+  },
+  {
+   "word": "gap",
+   "start": 465.023,
+   "end": 465.209
+  },
+  {
+   "word": "is",
+   "start": 465.225,
+   "end": 465.373
+  },
+  {
+   "word": "about",
+   "start": 465.386,
+   "end": 465.646
+  },
+  {
+   "word": "half",
+   "start": 465.669,
+   "end": 465.892
+  },
+  {
+   "word": "a",
+   "start": 465.911,
+   "end": 466.022
+  },
+  {
+   "word": "layer",
+   "start": 466.032,
+   "end": 466.292
+  },
+  {
+   "word": "to",
+   "start": 466.314,
+   "end": 466.463
+  },
+  {
+   "word": "one",
+   "start": 466.476,
+   "end": 466.662
+  },
+  {
+   "word": "full",
+   "start": 466.678,
+   "end": 466.9
+  },
+  {
+   "word": "layer,",
+   "start": 466.92,
+   "end": 467.217
+  },
+  {
+   "word": "so",
+   "start": 467.243,
+   "end": 467.391
+  },
+  {
+   "word": "a",
+   "start": 467.404,
+   "end": 467.515
+  },
+  {
+   "word": "gap",
+   "start": 467.525,
+   "end": 467.711
+  },
+  {
+   "word": "that",
+   "start": 467.727,
+   "end": 467.95
+  },
+  {
+   "word": "worked",
+   "start": 467.969,
+   "end": 468.266
+  },
+  {
+   "word": "at",
+   "start": 468.292,
+   "end": 468.44
+  },
+  {
+   "word": "point",
+   "start": 468.453,
+   "end": 468.713
+  },
+  {
+   "word": "two",
+   "start": 468.736,
+   "end": 468.921
+  },
+  {
+   "word": "can",
+   "start": 468.937,
+   "end": 469.123
+  },
+  {
+   "word": "act",
+   "start": 469.139,
+   "end": 469.325
+  },
+  {
+   "word": "differently",
+   "start": 469.341,
+   "end": 469.824
+  },
+  {
+   "word": "at",
+   "start": 469.866,
+   "end": 470.014
+  },
+  {
+   "word": "point",
+   "start": 470.027,
+   "end": 470.287
+  },
+  {
+   "word": "two",
+   "start": 470.309,
+   "end": 470.495
+  },
+  {
+   "word": "eight.",
+   "start": 470.511,
+   "end": 470.808
+  },
+  {
+   "word": "My",
+   "start": 471.014,
+   "end": 471.176
+  },
+  {
+   "word": "supports",
+   "start": 471.19,
+   "end": 471.595
+  },
+  {
+   "word": "video",
+   "start": 471.63,
+   "end": 471.913
+  },
+  {
+   "word": "goes",
+   "start": 471.938,
+   "end": 472.181
+  },
+  {
+   "word": "into",
+   "start": 472.202,
+   "end": 472.445
+  },
+  {
+   "word": "it.",
+   "start": 472.466,
+   "end": 472.668
+  },
+  {
+   "word": "So",
+   "start": 472.866,
+   "end": 473.022
+  },
+  {
+   "word": "here's",
+   "start": 473.036,
+   "end": 473.349
+  },
+  {
+   "word": "my",
+   "start": 473.376,
+   "end": 473.533
+  },
+  {
+   "word": "pick",
+   "start": 473.546,
+   "end": 473.781
+  },
+  {
+   "word": "for",
+   "start": 473.801,
+   "end": 473.997
+  },
+  {
+   "word": "each",
+   "start": 474.014,
+   "end": 474.249
+  },
+  {
+   "word": "job.",
+   "start": 474.269,
+   "end": 474.504
+  },
+  {
+   "word": "Point",
+   "start": 474.704,
+   "end": 474.964
+  },
+  {
+   "word": "two",
+   "start": 474.987,
+   "end": 475.173
+  },
+  {
+   "word": "is",
+   "start": 475.189,
+   "end": 475.338
+  },
+  {
+   "word": "my",
+   "start": 475.351,
+   "end": 475.499
+  },
+  {
+   "word": "starting",
+   "start": 475.512,
+   "end": 475.884
+  },
+  {
+   "word": "point",
+   "start": 475.917,
+   "end": 476.177
+  },
+  {
+   "word": "for",
+   "start": 476.2,
+   "end": 476.386
+  },
+  {
+   "word": "most",
+   "start": 476.402,
+   "end": 476.625
+  },
+  {
+   "word": "things.",
+   "start": 476.644,
+   "end": 476.979
+  },
+  {
+   "word": "Brackets,",
+   "start": 477.188,
+   "end": 477.778
+  },
+  {
+   "word": "boxes,",
+   "start": 477.83,
+   "end": 478.259
+  },
+  {
+   "word": "organizers,",
+   "start": 478.296,
+   "end": 478.994
+  },
+  {
+   "word": "everyday",
+   "start": 479.055,
+   "end": 479.592
+  },
+  {
+   "word": "parts.",
+   "start": 479.638,
+   "end": 480.068
+  },
+  {
+   "word": "It's",
+   "start": 480.285,
+   "end": 480.52
+  },
+  {
+   "word": "the",
+   "start": 480.54,
+   "end": 480.736
+  },
+  {
+   "word": "default",
+   "start": 480.753,
+   "end": 481.105
+  },
+  {
+   "word": "on",
+   "start": 481.136,
+   "end": 481.292
+  },
+  {
+   "word": "Bambu's",
+   "start": 481.306,
+   "end": 481.658
+  },
+  {
+   "word": "printers,",
+   "start": 481.689,
+   "end": 482.119
+  },
+  {
+   "word": "it",
+   "start": 482.156,
+   "end": 482.313
+  },
+  {
+   "word": "looks",
+   "start": 482.326,
+   "end": 482.6
+  },
+  {
+   "word": "good,",
+   "start": 482.624,
+   "end": 482.898
+  },
+  {
+   "word": "and",
+   "start": 482.922,
+   "end": 483.118
+  },
+  {
+   "word": "it's",
+   "start": 483.135,
+   "end": 483.369
+  },
+  {
+   "word": "quick.",
+   "start": 483.39,
+   "end": 483.703
+  },
+  {
+   "word": "Use",
+   "start": 483.91,
+   "end": 484.124
+  },
+  {
+   "word": "point",
+   "start": 484.142,
+   "end": 484.442
+  },
+  {
+   "word": "one",
+   "start": 484.468,
+   "end": 484.682
+  },
+  {
+   "word": "two",
+   "start": 484.7,
+   "end": 484.914
+  },
+  {
+   "word": "for",
+   "start": 484.933,
+   "end": 485.146
+  },
+  {
+   "word": "prints",
+   "start": 485.165,
+   "end": 485.507
+  },
+  {
+   "word": "people",
+   "start": 485.537,
+   "end": 485.879
+  },
+  {
+   "word": "will",
+   "start": 485.909,
+   "end": 486.165
+  },
+  {
+   "word": "look",
+   "start": 486.187,
+   "end": 486.444
+  },
+  {
+   "word": "at",
+   "start": 486.466,
+   "end": 486.637
+  },
+  {
+   "word": "closely.",
+   "start": 486.652,
+   "end": 487.08
+  },
+  {
+   "word": "Figures,",
+   "start": 487.297,
+   "end": 487.762
+  },
+  {
+   "word": "miniatures,",
+   "start": 487.803,
+   "end": 488.408
+  },
+  {
+   "word": "busts,",
+   "start": 488.46,
+   "end": 488.832
+  },
+  {
+   "word": "anything",
+   "start": 488.865,
+   "end": 489.33
+  },
+  {
+   "word": "with",
+   "start": 489.37,
+   "end": 489.65
+  },
+  {
+   "word": "gentle",
+   "start": 489.674,
+   "end": 490.046
+  },
+  {
+   "word": "curves",
+   "start": 490.078,
+   "end": 490.451
+  },
+  {
+   "word": "or",
+   "start": 490.483,
+   "end": 490.669
+  },
+  {
+   "word": "small",
+   "start": 490.685,
+   "end": 491.011
+  },
+  {
+   "word": "details",
+   "start": 491.039,
+   "end": 491.458
+  },
+  {
+   "word": "on",
+   "start": 491.494,
+   "end": 491.68
+  },
+  {
+   "word": "its",
+   "start": 491.697,
+   "end": 491.929
+  },
+  {
+   "word": "sides.",
+   "start": 491.949,
+   "end": 492.322
+  },
+  {
+   "word": "You'll",
+   "start": 492.534,
+   "end": 492.802
+  },
+  {
+   "word": "pay",
+   "start": 492.825,
+   "end": 492.993
+  },
+  {
+   "word": "for",
+   "start": 493.007,
+   "end": 493.175
+  },
+  {
+   "word": "it",
+   "start": 493.189,
+   "end": 493.323
+  },
+  {
+   "word": "in",
+   "start": 493.335,
+   "end": 493.469
+  },
+  {
+   "word": "time,",
+   "start": 493.48,
+   "end": 493.715
+  },
+  {
+   "word": "so",
+   "start": 493.735,
+   "end": 493.869
+  },
+  {
+   "word": "save",
+   "start": 493.881,
+   "end": 494.082
+  },
+  {
+   "word": "it",
+   "start": 494.099,
+   "end": 494.233
+  },
+  {
+   "word": "for",
+   "start": 494.245,
+   "end": 494.412
+  },
+  {
+   "word": "the",
+   "start": 494.427,
+   "end": 494.594
+  },
+  {
+   "word": "parts",
+   "start": 494.609,
+   "end": 494.843
+  },
+  {
+   "word": "where",
+   "start": 494.863,
+   "end": 495.098
+  },
+  {
+   "word": "it",
+   "start": 495.118,
+   "end": 495.252
+  },
+  {
+   "word": "shows.",
+   "start": 495.264,
+   "end": 495.532
+  },
+  {
+   "word": "And",
+   "start": 495.735,
+   "end": 495.914
+  },
+  {
+   "word": "if",
+   "start": 495.929,
+   "end": 496.072
+  },
+  {
+   "word": "you",
+   "start": 496.084,
+   "end": 496.263
+  },
+  {
+   "word": "print",
+   "start": 496.279,
+   "end": 496.529
+  },
+  {
+   "word": "in",
+   "start": 496.55,
+   "end": 496.693
+  },
+  {
+   "word": "several",
+   "start": 496.706,
+   "end": 497.027
+  },
+  {
+   "word": "colors,",
+   "start": 497.055,
+   "end": 497.376
+  },
+  {
+   "word": "every",
+   "start": 497.404,
+   "end": 497.654
+  },
+  {
+   "word": "layer",
+   "start": 497.676,
+   "end": 497.926
+  },
+  {
+   "word": "with",
+   "start": 497.948,
+   "end": 498.162
+  },
+  {
+   "word": "two",
+   "start": 498.181,
+   "end": 498.359
+  },
+  {
+   "word": "colors",
+   "start": 498.375,
+   "end": 498.661
+  },
+  {
+   "word": "means",
+   "start": 498.685,
+   "end": 498.935
+  },
+  {
+   "word": "filament",
+   "start": 498.957,
+   "end": 499.314
+  },
+  {
+   "word": "swaps.",
+   "start": 499.345,
+   "end": 499.631
+  },
+  {
+   "word": "So",
+   "start": 499.836,
+   "end": 500.013
+  },
+  {
+   "word": "thin",
+   "start": 500.028,
+   "end": 500.293
+  },
+  {
+   "word": "layers",
+   "start": 500.316,
+   "end": 500.669
+  },
+  {
+   "word": "mean",
+   "start": 500.699,
+   "end": 500.964
+  },
+  {
+   "word": "more",
+   "start": 500.987,
+   "end": 501.252
+  },
+  {
+   "word": "swaps,",
+   "start": 501.275,
+   "end": 501.628
+  },
+  {
+   "word": "more",
+   "start": 501.659,
+   "end": 501.923
+  },
+  {
+   "word": "waste",
+   "start": 501.946,
+   "end": 502.255
+  },
+  {
+   "word": "and",
+   "start": 502.282,
+   "end": 502.503
+  },
+  {
+   "word": "a",
+   "start": 502.522,
+   "end": 502.654
+  },
+  {
+   "word": "much",
+   "start": 502.666,
+   "end": 502.931
+  },
+  {
+   "word": "longer",
+   "start": 502.954,
+   "end": 503.307
+  },
+  {
+   "word": "print.",
+   "start": 503.337,
+   "end": 503.69
+  },
+  {
+   "word": "Use",
+   "start": 503.901,
+   "end": 504.103
+  },
+  {
+   "word": "point",
+   "start": 504.121,
+   "end": 504.404
+  },
+  {
+   "word": "two",
+   "start": 504.429,
+   "end": 504.631
+  },
+  {
+   "word": "eight",
+   "start": 504.648,
+   "end": 504.932
+  },
+  {
+   "word": "for",
+   "start": 504.956,
+   "end": 505.158
+  },
+  {
+   "word": "big,",
+   "start": 505.176,
+   "end": 505.419
+  },
+  {
+   "word": "plain",
+   "start": 505.44,
+   "end": 505.723
+  },
+  {
+   "word": "parts",
+   "start": 505.748,
+   "end": 506.031
+  },
+  {
+   "word": "where",
+   "start": 506.055,
+   "end": 506.339
+  },
+  {
+   "word": "looks",
+   "start": 506.363,
+   "end": 506.646
+  },
+  {
+   "word": "don't",
+   "start": 506.671,
+   "end": 506.954
+  },
+  {
+   "word": "matter",
+   "start": 506.979,
+   "end": 507.302
+  },
+  {
+   "word": "much,",
+   "start": 507.331,
+   "end": 507.614
+  },
+  {
+   "word": "and",
+   "start": 507.638,
+   "end": 507.841
+  },
+  {
+   "word": "for",
+   "start": 507.858,
+   "end": 508.06
+  },
+  {
+   "word": "a",
+   "start": 508.078,
+   "end": 508.199
+  },
+  {
+   "word": "quick",
+   "start": 508.21,
+   "end": 508.493
+  },
+  {
+   "word": "first",
+   "start": 508.518,
+   "end": 508.801
+  },
+  {
+   "word": "test",
+   "start": 508.825,
+   "end": 509.068
+  },
+  {
+   "word": "print.",
+   "start": 509.089,
+   "end": 509.413
+  },
+  {
+   "word": "Just",
+   "start": 509.621,
+   "end": 509.823
+  },
+  {
+   "word": "skip",
+   "start": 509.84,
+   "end": 510.042
+  },
+  {
+   "word": "it",
+   "start": 510.06,
+   "end": 510.194
+  },
+  {
+   "word": "for",
+   "start": 510.206,
+   "end": 510.374
+  },
+  {
+   "word": "parts",
+   "start": 510.388,
+   "end": 510.624
+  },
+  {
+   "word": "that",
+   "start": 510.644,
+   "end": 510.846
+  },
+  {
+   "word": "have",
+   "start": 510.863,
+   "end": 511.065
+  },
+  {
+   "word": "to",
+   "start": 511.083,
+   "end": 511.217
+  },
+  {
+   "word": "hold",
+   "start": 511.229,
+   "end": 511.431
+  },
+  {
+   "word": "weight.",
+   "start": 511.448,
+   "end": 511.751
+  },
+  {
+   "word": "And",
+   "start": 511.957,
+   "end": 512.163
+  },
+  {
+   "word": "check",
+   "start": 512.181,
+   "end": 512.468
+  },
+  {
+   "word": "the",
+   "start": 512.493,
+   "end": 512.699
+  },
+  {
+   "word": "preview",
+   "start": 512.717,
+   "end": 513.087
+  },
+  {
+   "word": "first.",
+   "start": 513.119,
+   "end": 513.448
+  },
+  {
+   "word": "If",
+   "start": 513.657,
+   "end": 513.808
+  },
+  {
+   "word": "the",
+   "start": 513.821,
+   "end": 514.01
+  },
+  {
+   "word": "part",
+   "start": 514.027,
+   "end": 514.253
+  },
+  {
+   "word": "is",
+   "start": 514.273,
+   "end": 514.424
+  },
+  {
+   "word": "mostly",
+   "start": 514.437,
+   "end": 514.74
+  },
+  {
+   "word": "infill",
+   "start": 514.766,
+   "end": 515.068
+  },
+  {
+   "word": "and",
+   "start": 515.095,
+   "end": 515.283
+  },
+  {
+   "word": "walls,",
+   "start": 515.3,
+   "end": 515.602
+  },
+  {
+   "word": "your",
+   "start": 515.628,
+   "end": 515.855
+  },
+  {
+   "word": "printer",
+   "start": 515.875,
+   "end": 516.215
+  },
+  {
+   "word": "may",
+   "start": 516.245,
+   "end": 516.433
+  },
+  {
+   "word": "already",
+   "start": 516.45,
+   "end": 516.79
+  },
+  {
+   "word": "be",
+   "start": 516.82,
+   "end": 516.971
+  },
+  {
+   "word": "close",
+   "start": 516.984,
+   "end": 517.248
+  },
+  {
+   "word": "to",
+   "start": 517.271,
+   "end": 517.422
+  },
+  {
+   "word": "its",
+   "start": 517.436,
+   "end": 517.625
+  },
+  {
+   "word": "flow",
+   "start": 517.641,
+   "end": 517.868
+  },
+  {
+   "word": "limit.",
+   "start": 517.887,
+   "end": 518.19
+  },
+  {
+   "word": "Then",
+   "start": 518.396,
+   "end": 518.613
+  },
+  {
+   "word": "point",
+   "start": 518.632,
+   "end": 518.885
+  },
+  {
+   "word": "two",
+   "start": 518.907,
+   "end": 519.088
+  },
+  {
+   "word": "eight",
+   "start": 519.104,
+   "end": 519.357
+  },
+  {
+   "word": "might",
+   "start": 519.379,
+   "end": 519.632
+  },
+  {
+   "word": "not",
+   "start": 519.654,
+   "end": 519.835
+  },
+  {
+   "word": "save",
+   "start": 519.851,
+   "end": 520.068
+  },
+  {
+   "word": "you",
+   "start": 520.086,
+   "end": 520.267
+  },
+  {
+   "word": "much,",
+   "start": 520.283,
+   "end": 520.536
+  },
+  {
+   "word": "and",
+   "start": 520.558,
+   "end": 520.739
+  },
+  {
+   "word": "point",
+   "start": 520.755,
+   "end": 521.008
+  },
+  {
+   "word": "two",
+   "start": 521.03,
+   "end": 521.211
+  },
+  {
+   "word": "four",
+   "start": 521.226,
+   "end": 521.443
+  },
+  {
+   "word": "is",
+   "start": 521.462,
+   "end": 521.607
+  },
+  {
+   "word": "a",
+   "start": 521.62,
+   "end": 521.728
+  },
+  {
+   "word": "good",
+   "start": 521.737,
+   "end": 521.954
+  },
+  {
+   "word": "middle",
+   "start": 521.973,
+   "end": 522.263
+  },
+  {
+   "word": "step.",
+   "start": 522.288,
+   "end": 522.541
+  },
+  {
+   "word": "And",
+   "start": 522.743,
+   "end": 522.955
+  },
+  {
+   "word": "for",
+   "start": 522.974,
+   "end": 523.186
+  },
+  {
+   "word": "parts",
+   "start": 523.204,
+   "end": 523.501
+  },
+  {
+   "word": "with",
+   "start": 523.527,
+   "end": 523.782
+  },
+  {
+   "word": "a",
+   "start": 523.804,
+   "end": 523.931
+  },
+  {
+   "word": "gap",
+   "start": 523.942,
+   "end": 524.155
+  },
+  {
+   "word": "above",
+   "start": 524.173,
+   "end": 524.47
+  },
+  {
+   "word": "or",
+   "start": 524.496,
+   "end": 524.666
+  },
+  {
+   "word": "below,",
+   "start": 524.68,
+   "end": 525.02
+  },
+  {
+   "word": "like",
+   "start": 525.049,
+   "end": 525.304
+  },
+  {
+   "word": "print-in-place",
+   "start": 525.326,
+   "end": 526.005
+  },
+  {
+   "word": "hinges,",
+   "start": 526.064,
+   "end": 526.446
+  },
+  {
+   "word": "stay",
+   "start": 526.479,
+   "end": 526.734
+  },
+  {
+   "word": "at",
+   "start": 526.756,
+   "end": 526.926
+  },
+  {
+   "word": "point",
+   "start": 526.941,
+   "end": 527.238
+  },
+  {
+   "word": "two",
+   "start": 527.264,
+   "end": 527.476
+  },
+  {
+   "word": "or",
+   "start": 527.494,
+   "end": 527.664
+  },
+  {
+   "word": "thinner.",
+   "start": 527.679,
+   "end": 528.103
+  },
+  {
+   "word": "That",
+   "start": 528.32,
+   "end": 528.532
+  },
+  {
+   "word": "way,",
+   "start": 528.55,
+   "end": 528.762
+  },
+  {
+   "word": "the",
+   "start": 528.781,
+   "end": 528.957
+  },
+  {
+   "word": "heights",
+   "start": 528.972,
+   "end": 529.29
+  },
+  {
+   "word": "land",
+   "start": 529.318,
+   "end": 529.53
+  },
+  {
+   "word": "closer",
+   "start": 529.548,
+   "end": 529.831
+  },
+  {
+   "word": "to",
+   "start": 529.855,
+   "end": 529.996
+  },
+  {
+   "word": "where",
+   "start": 530.009,
+   "end": 530.256
+  },
+  {
+   "word": "you",
+   "start": 530.277,
+   "end": 530.454
+  },
+  {
+   "word": "drew",
+   "start": 530.469,
+   "end": 530.681
+  },
+  {
+   "word": "them.",
+   "start": 530.699,
+   "end": 530.947
+  },
+  {
+   "word": "You",
+   "start": 531.148,
+   "end": 531.308
+  },
+  {
+   "word": "can",
+   "start": 531.322,
+   "end": 531.483
+  },
+  {
+   "word": "compare",
+   "start": 531.497,
+   "end": 531.786
+  },
+  {
+   "word": "print",
+   "start": 531.811,
+   "end": 532.036
+  },
+  {
+   "word": "times",
+   "start": 532.055,
+   "end": 532.28
+  },
+  {
+   "word": "without",
+   "start": 532.299,
+   "end": 532.588
+  },
+  {
+   "word": "printing",
+   "start": 532.613,
+   "end": 532.934
+  },
+  {
+   "word": "anything.",
+   "start": 532.962,
+   "end": 533.315
+  },
+  {
+   "word": "Load",
+   "start": 533.526,
+   "end": 533.76
+  },
+  {
+   "word": "a",
+   "start": 533.78,
+   "end": 533.897
+  },
+  {
+   "word": "part",
+   "start": 533.907,
+   "end": 534.141
+  },
+  {
+   "word": "you",
+   "start": 534.161,
+   "end": 534.356
+  },
+  {
+   "word": "print",
+   "start": 534.373,
+   "end": 534.646
+  },
+  {
+   "word": "often.",
+   "start": 534.669,
+   "end": 534.981
+  },
+  {
+   "word": "Slice",
+   "start": 535.188,
+   "end": 535.463
+  },
+  {
+   "word": "it",
+   "start": 535.487,
+   "end": 535.645
+  },
+  {
+   "word": "at",
+   "start": 535.658,
+   "end": 535.816
+  },
+  {
+   "word": "point",
+   "start": 535.83,
+   "end": 536.105
+  },
+  {
+   "word": "two",
+   "start": 536.129,
+   "end": 536.326
+  },
+  {
+   "word": "and",
+   "start": 536.343,
+   "end": 536.54
+  },
+  {
+   "word": "write",
+   "start": 536.557,
+   "end": 536.832
+  },
+  {
+   "word": "down",
+   "start": 536.856,
+   "end": 537.092
+  },
+  {
+   "word": "the",
+   "start": 537.113,
+   "end": 537.309
+  },
+  {
+   "word": "time.",
+   "start": 537.327,
+   "end": 537.602
+  },
+  {
+   "word": "Then",
+   "start": 537.806,
+   "end": 538.054
+  },
+  {
+   "word": "change",
+   "start": 538.075,
+   "end": 538.405
+  },
+  {
+   "word": "only",
+   "start": 538.434,
+   "end": 538.681
+  },
+  {
+   "word": "the",
+   "start": 538.703,
+   "end": 538.909
+  },
+  {
+   "word": "layer",
+   "start": 538.927,
+   "end": 539.216
+  },
+  {
+   "word": "height",
+   "start": 539.241,
+   "end": 539.571
+  },
+  {
+   "word": "to",
+   "start": 539.6,
+   "end": 539.765
+  },
+  {
+   "word": "point",
+   "start": 539.779,
+   "end": 540.068
+  },
+  {
+   "word": "one",
+   "start": 540.093,
+   "end": 540.299
+  },
+  {
+   "word": "two",
+   "start": 540.317,
+   "end": 540.523
+  },
+  {
+   "word": "and",
+   "start": 540.541,
+   "end": 540.748
+  },
+  {
+   "word": "slice",
+   "start": 540.766,
+   "end": 541.054
+  },
+  {
+   "word": "again,",
+   "start": 541.079,
+   "end": 541.409
+  },
+  {
+   "word": "then",
+   "start": 541.438,
+   "end": 541.686
+  },
+  {
+   "word": "point",
+   "start": 541.707,
+   "end": 541.996
+  },
+  {
+   "word": "two",
+   "start": 542.021,
+   "end": 542.227
+  },
+  {
+   "word": "eight.",
+   "start": 542.245,
+   "end": 542.575
+  },
+  {
+   "word": "If",
+   "start": 542.784,
+   "end": 542.923
+  },
+  {
+   "word": "the",
+   "start": 542.935,
+   "end": 543.108
+  },
+  {
+   "word": "point",
+   "start": 543.123,
+   "end": 543.365
+  },
+  {
+   "word": "two",
+   "start": 543.386,
+   "end": 543.56
+  },
+  {
+   "word": "eight",
+   "start": 543.575,
+   "end": 543.817
+  },
+  {
+   "word": "time",
+   "start": 543.838,
+   "end": 544.046
+  },
+  {
+   "word": "is",
+   "start": 544.064,
+   "end": 544.203
+  },
+  {
+   "word": "barely",
+   "start": 544.215,
+   "end": 544.492
+  },
+  {
+   "word": "shorter,",
+   "start": 544.516,
+   "end": 544.862
+  },
+  {
+   "word": "the",
+   "start": 544.892,
+   "end": 545.065
+  },
+  {
+   "word": "thicker",
+   "start": 545.08,
+   "end": 545.392
+  },
+  {
+   "word": "layers",
+   "start": 545.419,
+   "end": 545.696
+  },
+  {
+   "word": "aren't",
+   "start": 545.72,
+   "end": 545.998
+  },
+  {
+   "word": "buying",
+   "start": 546.022,
+   "end": 546.299
+  },
+  {
+   "word": "you",
+   "start": 546.323,
+   "end": 546.496
+  },
+  {
+   "word": "much",
+   "start": 546.511,
+   "end": 546.719
+  },
+  {
+   "word": "on",
+   "start": 546.737,
+   "end": 546.875
+  },
+  {
+   "word": "that",
+   "start": 546.887,
+   "end": 547.095
+  },
+  {
+   "word": "part,",
+   "start": 547.113,
+   "end": 547.356
+  },
+  {
+   "word": "and",
+   "start": 547.377,
+   "end": 547.55
+  },
+  {
+   "word": "you're",
+   "start": 547.565,
+   "end": 547.842
+  },
+  {
+   "word": "probably",
+   "start": 547.866,
+   "end": 548.213
+  },
+  {
+   "word": "better",
+   "start": 548.243,
+   "end": 548.52
+  },
+  {
+   "word": "off",
+   "start": 548.544,
+   "end": 548.717
+  },
+  {
+   "word": "staying",
+   "start": 548.732,
+   "end": 549.044
+  },
+  {
+   "word": "at",
+   "start": 549.071,
+   "end": 549.21
+  },
+  {
+   "word": "point",
+   "start": 549.222,
+   "end": 549.464
+  },
+  {
+   "word": "two.",
+   "start": 549.485,
+   "end": 549.693
+  },
+  {
+   "word": "If",
+   "start": 549.891,
+   "end": 550.069
+  },
+  {
+   "word": "you",
+   "start": 550.085,
+   "end": 550.308
+  },
+  {
+   "word": "do",
+   "start": 550.327,
+   "end": 550.505
+  },
+  {
+   "word": "want",
+   "start": 550.521,
+   "end": 550.788
+  },
+  {
+   "word": "to",
+   "start": 550.812,
+   "end": 550.99
+  },
+  {
+   "word": "print",
+   "start": 551.005,
+   "end": 551.318
+  },
+  {
+   "word": "something,",
+   "start": 551.345,
+   "end": 551.88
+  },
+  {
+   "word": "try",
+   "start": 551.926,
+   "end": 552.149
+  },
+  {
+   "word": "a",
+   "start": 552.168,
+   "end": 552.302
+  },
+  {
+   "word": "small",
+   "start": 552.314,
+   "end": 552.626
+  },
+  {
+   "word": "dome",
+   "start": 552.653,
+   "end": 552.92
+  },
+  {
+   "word": "or",
+   "start": 552.944,
+   "end": 553.122
+  },
+  {
+   "word": "a",
+   "start": 553.138,
+   "end": 553.271
+  },
+  {
+   "word": "figure's",
+   "start": 553.283,
+   "end": 553.729
+  },
+  {
+   "word": "head",
+   "start": 553.767,
+   "end": 554.035
+  },
+  {
+   "word": "at",
+   "start": 554.058,
+   "end": 554.237
+  },
+  {
+   "word": "point",
+   "start": 554.252,
+   "end": 554.564
+  },
+  {
+   "word": "one",
+   "start": 554.591,
+   "end": 554.814
+  },
+  {
+   "word": "two",
+   "start": 554.834,
+   "end": 555.056
+  },
+  {
+   "word": "and",
+   "start": 555.076,
+   "end": 555.299
+  },
+  {
+   "word": "point",
+   "start": 555.318,
+   "end": 555.63
+  },
+  {
+   "word": "two.",
+   "start": 555.657,
+   "end": 555.925
+  },
+  {
+   "word": "Hold",
+   "start": 556.128,
+   "end": 556.353
+  },
+  {
+   "word": "them",
+   "start": 556.373,
+   "end": 556.598
+  },
+  {
+   "word": "side",
+   "start": 556.618,
+   "end": 556.843
+  },
+  {
+   "word": "by",
+   "start": 556.863,
+   "end": 557.013
+  },
+  {
+   "word": "side",
+   "start": 557.026,
+   "end": 557.252
+  },
+  {
+   "word": "under",
+   "start": 557.271,
+   "end": 557.534
+  },
+  {
+   "word": "a",
+   "start": 557.557,
+   "end": 557.67
+  },
+  {
+   "word": "lamp,",
+   "start": 557.679,
+   "end": 557.942
+  },
+  {
+   "word": "with",
+   "start": 557.965,
+   "end": 558.191
+  },
+  {
+   "word": "the",
+   "start": 558.21,
+   "end": 558.398
+  },
+  {
+   "word": "light",
+   "start": 558.414,
+   "end": 558.677
+  },
+  {
+   "word": "coming",
+   "start": 558.7,
+   "end": 559.001
+  },
+  {
+   "word": "in",
+   "start": 559.027,
+   "end": 559.177
+  },
+  {
+   "word": "from",
+   "start": 559.19,
+   "end": 559.415
+  },
+  {
+   "word": "the",
+   "start": 559.435,
+   "end": 559.623
+  },
+  {
+   "word": "side.",
+   "start": 559.639,
+   "end": 559.902
+  },
+  {
+   "word": "That's",
+   "start": 560.105,
+   "end": 560.345
+  },
+  {
+   "word": "where",
+   "start": 560.365,
+   "end": 560.575
+  },
+  {
+   "word": "you'll",
+   "start": 560.593,
+   "end": 560.833
+  },
+  {
+   "word": "see",
+   "start": 560.853,
+   "end": 561.003
+  },
+  {
+   "word": "the",
+   "start": 561.016,
+   "end": 561.166
+  },
+  {
+   "word": "difference.",
+   "start": 561.179,
+   "end": 561.568
+  },
+  {
+   "word": "So,",
+   "start": 561.782,
+   "end": 561.989
+  },
+  {
+   "word": "back",
+   "start": 562.008,
+   "end": 562.256
+  },
+  {
+   "word": "to",
+   "start": 562.278,
+   "end": 562.444
+  },
+  {
+   "word": "that",
+   "start": 562.459,
+   "end": 562.708
+  },
+  {
+   "word": "block.",
+   "start": 562.729,
+   "end": 563.061
+  },
+  {
+   "word": "Point",
+   "start": 563.27,
+   "end": 563.502
+  },
+  {
+   "word": "two",
+   "start": 563.522,
+   "end": 563.688
+  },
+  {
+   "word": "eight",
+   "start": 563.703,
+   "end": 563.935
+  },
+  {
+   "word": "saved",
+   "start": 563.955,
+   "end": 564.187
+  },
+  {
+   "word": "less",
+   "start": 564.208,
+   "end": 564.407
+  },
+  {
+   "word": "than",
+   "start": 564.424,
+   "end": 564.623
+  },
+  {
+   "word": "a",
+   "start": 564.64,
+   "end": 564.74
+  },
+  {
+   "word": "minute",
+   "start": 564.749,
+   "end": 565.014
+  },
+  {
+   "word": "because",
+   "start": 565.037,
+   "end": 565.336
+  },
+  {
+   "word": "the",
+   "start": 565.362,
+   "end": 565.527
+  },
+  {
+   "word": "block",
+   "start": 565.542,
+   "end": 565.774
+  },
+  {
+   "word": "was",
+   "start": 565.794,
+   "end": 565.96
+  },
+  {
+   "word": "already",
+   "start": 565.975,
+   "end": 566.273
+  },
+  {
+   "word": "close",
+   "start": 566.299,
+   "end": 566.531
+  },
+  {
+   "word": "to",
+   "start": 566.552,
+   "end": 566.684
+  },
+  {
+   "word": "the",
+   "start": 566.696,
+   "end": 566.862
+  },
+  {
+   "word": "flow",
+   "start": 566.876,
+   "end": 567.075
+  },
+  {
+   "word": "limit",
+   "start": 567.093,
+   "end": 567.325
+  },
+  {
+   "word": "at",
+   "start": 567.345,
+   "end": 567.478
+  },
+  {
+   "word": "point",
+   "start": 567.489,
+   "end": 567.721
+  },
+  {
+   "word": "two.",
+   "start": 567.742,
+   "end": 567.941
+  },
+  {
+   "word": "Thicker",
+   "start": 568.138,
+   "end": 568.458
+  },
+  {
+   "word": "layers",
+   "start": 568.486,
+   "end": 568.77
+  },
+  {
+   "word": "mostly",
+   "start": 568.795,
+   "end": 569.079
+  },
+  {
+   "word": "meant",
+   "start": 569.104,
+   "end": 569.352
+  },
+  {
+   "word": "the",
+   "start": 569.374,
+   "end": 569.552
+  },
+  {
+   "word": "nozzle",
+   "start": 569.567,
+   "end": 569.851
+  },
+  {
+   "word": "had",
+   "start": 569.876,
+   "end": 570.054
+  },
+  {
+   "word": "to",
+   "start": 570.069,
+   "end": 570.211
+  },
+  {
+   "word": "move",
+   "start": 570.224,
+   "end": 570.437
+  },
+  {
+   "word": "slower.",
+   "start": 570.455,
+   "end": 570.775
+  },
+  {
+   "word": "And",
+   "start": 570.983,
+   "end": 571.155
+  },
+  {
+   "word": "they",
+   "start": 571.17,
+   "end": 571.376
+  },
+  {
+   "word": "made",
+   "start": 571.394,
+   "end": 571.601
+  },
+  {
+   "word": "the",
+   "start": 571.619,
+   "end": 571.791
+  },
+  {
+   "word": "solid",
+   "start": 571.806,
+   "end": 572.047
+  },
+  {
+   "word": "top",
+   "start": 572.068,
+   "end": 572.24
+  },
+  {
+   "word": "and",
+   "start": 572.255,
+   "end": 572.427
+  },
+  {
+   "word": "bottom",
+   "start": 572.442,
+   "end": 572.717
+  },
+  {
+   "word": "thicker,",
+   "start": 572.741,
+   "end": 573.085
+  },
+  {
+   "word": "which",
+   "start": 573.115,
+   "end": 573.356
+  },
+  {
+   "word": "added",
+   "start": 573.377,
+   "end": 573.617
+  },
+  {
+   "word": "a",
+   "start": 573.638,
+   "end": 573.742
+  },
+  {
+   "word": "bit",
+   "start": 573.751,
+   "end": 573.923
+  },
+  {
+   "word": "of",
+   "start": 573.938,
+   "end": 574.075
+  },
+  {
+   "word": "filament",
+   "start": 574.087,
+   "end": 574.431
+  },
+  {
+   "word": "back.",
+   "start": 574.461,
+   "end": 574.702
+  },
+  {
+   "word": "Thinner",
+   "start": 574.903,
+   "end": 575.325
+  },
+  {
+   "word": "layers",
+   "start": 575.362,
+   "end": 575.737
+  },
+  {
+   "word": "cost",
+   "start": 575.77,
+   "end": 576.051
+  },
+  {
+   "word": "time",
+   "start": 576.076,
+   "end": 576.357
+  },
+  {
+   "word": "on",
+   "start": 576.381,
+   "end": 576.569
+  },
+  {
+   "word": "every",
+   "start": 576.585,
+   "end": 576.914
+  },
+  {
+   "word": "part.",
+   "start": 576.942,
+   "end": 577.27
+  },
+  {
+   "word": "Thicker",
+   "start": 577.479,
+   "end": 577.781
+  },
+  {
+   "word": "layers",
+   "start": 577.807,
+   "end": 578.075
+  },
+  {
+   "word": "save",
+   "start": 578.098,
+   "end": 578.299
+  },
+  {
+   "word": "the",
+   "start": 578.317,
+   "end": 578.485
+  },
+  {
+   "word": "most",
+   "start": 578.499,
+   "end": 578.7
+  },
+  {
+   "word": "when",
+   "start": 578.718,
+   "end": 578.919
+  },
+  {
+   "word": "the",
+   "start": 578.936,
+   "end": 579.104
+  },
+  {
+   "word": "printer",
+   "start": 579.119,
+   "end": 579.42
+  },
+  {
+   "word": "isn't",
+   "start": 579.446,
+   "end": 579.681
+  },
+  {
+   "word": "already",
+   "start": 579.701,
+   "end": 580.003
+  },
+  {
+   "word": "near",
+   "start": 580.029,
+   "end": 580.23
+  },
+  {
+   "word": "that",
+   "start": 580.248,
+   "end": 580.449
+  },
+  {
+   "word": "limit.",
+   "start": 580.467,
+   "end": 580.735
+  },
+  {
+   "word": "So",
+   "start": 580.938,
+   "end": 581.081
+  },
+  {
+   "word": "the",
+   "start": 581.094,
+   "end": 581.273
+  },
+  {
+   "word": "preview",
+   "start": 581.288,
+   "end": 581.611
+  },
+  {
+   "word": "is",
+   "start": 581.639,
+   "end": 581.782
+  },
+  {
+   "word": "worth",
+   "start": 581.795,
+   "end": 582.046
+  },
+  {
+   "word": "checking",
+   "start": 582.067,
+   "end": 582.426
+  },
+  {
+   "word": "every",
+   "start": 582.457,
+   "end": 582.708
+  },
+  {
+   "word": "time.",
+   "start": 582.729,
+   "end": 582.98
+  },
+  {
+   "word": "What",
+   "start": 583.182,
+   "end": 583.38
+  },
+  {
+   "word": "layer",
+   "start": 583.398,
+   "end": 583.629
+  },
+  {
+   "word": "height",
+   "start": 583.649,
+   "end": 583.914
+  },
+  {
+   "word": "do",
+   "start": 583.937,
+   "end": 584.069
+  },
+  {
+   "word": "you",
+   "start": 584.081,
+   "end": 584.246
+  },
+  {
+   "word": "print",
+   "start": 584.26,
+   "end": 584.492
+  },
+  {
+   "word": "at",
+   "start": 584.512,
+   "end": 584.644
+  },
+  {
+   "word": "most,",
+   "start": 584.656,
+   "end": 584.887
+  },
+  {
+   "word": "and",
+   "start": 584.907,
+   "end": 585.073
+  },
+  {
+   "word": "have",
+   "start": 585.087,
+   "end": 585.285
+  },
+  {
+   "word": "you",
+   "start": 585.303,
+   "end": 585.468
+  },
+  {
+   "word": "tried",
+   "start": 585.482,
+   "end": 585.714
+  },
+  {
+   "word": "going",
+   "start": 585.734,
+   "end": 585.965
+  },
+  {
+   "word": "thicker?",
+   "start": 585.986,
+   "end": 586.316
+  },
+  {
+   "word": "Tell",
+   "start": 586.525,
+   "end": 586.727
+  },
+  {
+   "word": "me",
+   "start": 586.744,
+   "end": 586.879
+  },
+  {
+   "word": "in",
+   "start": 586.89,
+   "end": 587.025
+  },
+  {
+   "word": "the",
+   "start": 587.036,
+   "end": 587.205
+  },
+  {
+   "word": "comments.",
+   "start": 587.219,
+   "end": 587.589
+  },
+  {
+   "word": "If",
+   "start": 587.801,
+   "end": 587.945
+  },
+  {
+   "word": "this",
+   "start": 587.957,
+   "end": 588.173
+  },
+  {
+   "word": "helped,",
+   "start": 588.192,
+   "end": 588.515
+  },
+  {
+   "word": "give",
+   "start": 588.543,
+   "end": 588.759
+  },
+  {
+   "word": "it",
+   "start": 588.778,
+   "end": 588.922
+  },
+  {
+   "word": "a",
+   "start": 588.934,
+   "end": 589.042
+  },
+  {
+   "word": "like.",
+   "start": 589.051,
+   "end": 589.303
+  },
+  {
+   "word": "Share",
+   "start": 589.505,
+   "end": 589.734
+  },
+  {
+   "word": "it",
+   "start": 589.754,
+   "end": 589.885
+  },
+  {
+   "word": "with",
+   "start": 589.896,
+   "end": 590.092
+  },
+  {
+   "word": "a",
+   "start": 590.109,
+   "end": 590.207
+  },
+  {
+   "word": "friend",
+   "start": 590.216,
+   "end": 590.477
+  },
+  {
+   "word": "who",
+   "start": 590.5,
+   "end": 590.664
+  },
+  {
+   "word": "prints",
+   "start": 590.678,
+   "end": 590.939
+  },
+  {
+   "word": "everything",
+   "start": 590.962,
+   "end": 591.355
+  },
+  {
+   "word": "at",
+   "start": 591.389,
+   "end": 591.519
+  },
+  {
+   "word": "point",
+   "start": 591.531,
+   "end": 591.76
+  },
+  {
+   "word": "two",
+   "start": 591.78,
+   "end": 591.943
+  },
+  {
+   "word": "eight,",
+   "start": 591.957,
+   "end": 592.219
+  },
+  {
+   "word": "and",
+   "start": 592.242,
+   "end": 592.405
+  },
+  {
+   "word": "subscribe",
+   "start": 592.419,
+   "end": 592.779
+  },
+  {
+   "word": "for",
+   "start": 592.81,
+   "end": 592.974
+  },
+  {
+   "word": "more",
+   "start": 592.988,
+   "end": 593.184
+  },
+  {
+   "word": "simple",
+   "start": 593.201,
+   "end": 593.463
+  },
+  {
+   "word": "answers",
+   "start": 593.486,
+   "end": 593.78
+  },
+  {
+   "word": "to",
+   "start": 593.805,
+   "end": 593.936
+  },
+  {
+   "word": "the",
+   "start": 593.948,
+   "end": 594.111
+  },
+  {
+   "word": "settings",
+   "start": 594.125,
+   "end": 594.452
+  },
+  {
+   "word": "in",
+   "start": 594.481,
+   "end": 594.612
+  },
+  {
+   "word": "your",
+   "start": 594.623,
+   "end": 594.819
+  },
+  {
+   "word": "slicer.",
+   "start": 594.836,
+   "end": 595.13
+  }
+ ]
+}

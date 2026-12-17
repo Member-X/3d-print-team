@@ -1,0 +1,644 @@
+1
+00:00:00,000 --> 00:00:04,623
+Bambu's new P3C can swap between up to seven print heads in about six seconds.
+
+2
+00:00:04,803 --> 00:00:08,704
+And the five-tool version costs less than half as much as their big tool changer.
+
+3
+00:00:08,884 --> 00:00:14,492
+Then you go to load your filament, and you find out you push every spool into the built-in AMS by hand.
+
+4
+00:00:14,672 --> 00:00:18,743
+That's one of ten things I'd want to know before spending eleven hundred dollars on this printer.
+
+5
+00:00:18,923 --> 00:00:20,502
+Some are good news, some aren't.
+
+6
+00:00:20,682 --> 00:00:24,245
+The P3C came out on November twenty-fourth, twenty twenty-six.
+
+7
+00:00:24,425 --> 00:00:27,820
+It's an enclosed printer with the same bed size as the P2S.
+
+8
+00:00:28,000 --> 00:00:32,472
+But instead of one nozzle fed by a filament changer, it has a rack of separate print heads.
+
+9
+00:00:32,653 --> 00:00:34,533
+Bambu calls them PrintTools.
+
+10
+00:00:34,713 --> 00:00:39,791
+By the end, I'll tell you who this printer is actually for, and who'd be better off saving a few hundred dollars.
+
+11
+00:00:39,971 --> 00:00:42,410
+That's where the price really has to earn its keep.
+
+12
+00:00:42,590 --> 00:00:43,328
+Fact one.
+
+13
+00:00:43,508 --> 00:00:47,259
+The P3C has seven tool slots, and five tools come in the box.
+
+14
+00:00:47,439 --> 00:00:51,558
+Each tool has its own hot end, its own heater and its own filament path.
+
+15
+00:00:51,738 --> 00:00:54,572
+A single toolhead parks one tool and picks up the next.
+
+16
+00:00:54,752 --> 00:01:01,507
+That matters because on a single-nozzle filament changer, every color change pushes the old color out of the same nozzle before the new one can print.
+
+17
+00:01:01,687 --> 00:01:05,024
+Here, the next color is already sitting in its own nozzle, ready to go.
+
+18
+00:01:05,204 --> 00:01:06,589
+It helps with supports too.
+
+19
+00:01:06,769 --> 00:01:12,388
+You can put a support filament in its own tool, so supports peel off cleanly without a long purge every time.
+
+20
+00:01:12,568 --> 00:01:16,865
+The five standard tools all have zero point four millimeter hardened steel nozzles.
+
+21
+00:01:17,045 --> 00:01:21,962
+Bambu designed them around five colors: cyan, magenta, yellow, black and white.
+
+22
+00:01:22,142 --> 00:01:28,386
+Load its PLA Palette filaments in those colors, sold separately, and it fakes extra shades by layering them on top of each other.
+
+23
+00:01:28,566 --> 00:01:30,275
+The colors don't blend in the nozzle.
+
+24
+00:01:30,455 --> 00:01:36,115
+They're stacked in thin layers, and reviewers found that looks best on the sides of a print, less so on flat tops.
+
+25
+00:01:36,295 --> 00:01:37,866
+Fact two is the price.
+
+26
+00:01:38,046 --> 00:01:44,626
+The basic P3C Combo is eleven hundred and forty-nine dollars in the US, or nine hundred and ninety-nine pounds in the UK.
+
+27
+00:01:44,806 --> 00:01:48,927
+That gets you the printer, the five tools and the new AMS 3P filament unit.
+
+28
+00:01:49,107 --> 00:01:55,504
+One heads-up from Bambu's store: the printer and the AMS ship in separate boxes, and they may not arrive on the same day.
+
+29
+00:01:55,684 --> 00:02:01,976
+If you want all seven slots filled, the Multi-Colorist Combo adds two more standard tools for twelve hundred and sixty-nine dollars.
+
+30
+00:02:02,156 --> 00:02:04,827
+That's an early bird price that ends on December third.
+
+31
+00:02:05,007 --> 00:02:10,572
+For TPU, the Multi-Material Combo includes the thicker TPU tool, at twelve ninety-nine.
+
+32
+00:02:10,752 --> 00:02:13,049
+The biggest bundle is sixteen ninety-nine.
+
+33
+00:02:13,229 --> 00:02:19,876
+It adds the TPU tool, Bambu's color mixing filaments, the E1 air purifier and a rolling stand.
+
+34
+00:02:20,056 --> 00:02:25,856
+A single extra tool is about a hundred dollars at regular price, and there are launch discounts, so check before you buy.
+
+35
+00:02:26,036 --> 00:02:31,005
+For comparison, Bambu's bigger tool changer, the H3C, is twenty-four hundred and ninety-nine.
+
+36
+00:02:31,185 --> 00:02:37,482
+So the five-tool P3C really is less than half the price, and filling all seven slots takes it just over half.
+
+37
+00:02:37,662 --> 00:02:41,331
+The H3C does have a bigger build area and a heated chamber, though.
+
+38
+00:02:41,511 --> 00:02:43,522
+You'll see what else you give up in a few minutes.
+
+39
+00:02:43,702 --> 00:02:47,000
+Fact three is the big one, and it surprises a lot of Bambu owners.
+
+40
+00:02:47,180 --> 00:02:49,942
+The AMS 3P doesn't feed filament by itself.
+
+41
+00:02:50,122 --> 00:02:51,470
+There's no feed motor in it.
+
+42
+00:02:51,650 --> 00:02:59,905
+The original AMS, the AMS Lite, the AMS 2 Pro and the AMS 3H all pull filament in on their own.
+
+43
+00:03:00,085 --> 00:03:01,735
+On the P3C, you push it.
+
+44
+00:03:01,915 --> 00:03:05,694
+You start loading on the screen and push the filament down the tube toward the right tool.
+
+45
+00:03:05,874 --> 00:03:09,758
+Then you wait for that tool to heat, and push the last bit until the gears grab it.
+
+46
+00:03:09,938 --> 00:03:12,422
+The printer purges, and you move to the next spool.
+
+47
+00:03:12,602 --> 00:03:14,473
+Unloading isn't automatic either.
+
+48
+00:03:14,653 --> 00:03:17,459
+You pull about half a meter of filament back out by hand.
+
+49
+00:03:17,639 --> 00:03:23,534
+CNC Kitchen says swapping all seven spools takes a good five minutes, and you need to stay next to the printer the whole time.
+
+50
+00:03:23,714 --> 00:03:26,693
+Bambu says there's no official add-on to make it automatic.
+
+51
+00:03:26,873 --> 00:03:30,307
+If you change colors a lot between prints, think hard about this one.
+
+52
+00:03:30,487 --> 00:03:31,281
+Fact four.
+
+53
+00:03:31,461 --> 00:03:34,431
+Out of the box, the AMS 3P doesn't dry filament.
+
+54
+00:03:34,611 --> 00:03:40,914
+It keeps seven spools in a sealed box with desiccant, and it shows the temperature and humidity in the app, but it doesn't heat them.
+
+55
+00:03:41,094 --> 00:03:47,897
+Bambu has announced a dryer module for about a hundred and sixty dollars, but it isn't out yet, and Bambu hasn't shared much about how it works.
+
+56
+00:03:48,077 --> 00:03:54,372
+The spec sheet says it dries two spools at a time, up to a hundred and sixty-seven Fahrenheit, that's seventy-five Celsius.
+
+57
+00:03:54,552 --> 00:03:57,859
+The AMS 2 Pro in the P2S Combo dries four.
+
+58
+00:03:58,039 --> 00:04:00,876
+PETG and TPU both soak up moisture.
+
+59
+00:04:01,056 --> 00:04:06,996
+So if you print a lot of them, plan on a separate dryer for damp spools, and follow the filament maker's drying advice.
+
+60
+00:04:07,176 --> 00:04:09,431
+Afterwards, keep them sealed with desiccant.
+
+61
+00:04:09,611 --> 00:04:12,616
+Fact five is where the P3C earns its price.
+
+62
+00:04:12,796 --> 00:04:18,369
+Bambu quotes three point four seconds for the tool change itself, and as little as six before printing starts again.
+
+63
+00:04:18,549 --> 00:04:24,631
+CNC Kitchen measured six to seven seconds, and Fauxhammer found Bambu's number about right, so that claim holds up.
+
+64
+00:04:24,811 --> 00:04:28,241
+It's quick because the next tool heats up while the current one is still printing.
+
+65
+00:04:28,421 --> 00:04:35,267
+On a single-nozzle printer, one color change can take a lot longer than that, because the printer has to cut the filament, pull it back and purge.
+
+66
+00:04:35,447 --> 00:04:39,640
+And stick around for fact ten, because it catches out people who already own an AMS.
+
+67
+00:04:39,820 --> 00:04:40,701
+Fact six.
+
+68
+00:04:40,881 --> 00:04:46,404
+Because each color has its own nozzle, the P3C doesn't flush a big blob of filament on every change.
+
+69
+00:04:46,584 --> 00:04:49,922
+It still prints a small prime tower to get each nozzle flowing again.
+
+70
+00:04:50,102 --> 00:04:53,450
+CNC Kitchen worked it out at about fifty milligrams per change.
+
+71
+00:04:53,630 --> 00:04:56,739
+That's around fifty grams of filament for a thousand tool changes.
+
+72
+00:04:56,919 --> 00:05:00,407
+A single-nozzle printer has to flush much more on every change.
+
+73
+00:05:00,587 --> 00:05:06,467
+In one especially wasteful test, Fabbaloo printed an eleven gram multicolor model on a P2S with its AMS.
+
+74
+00:05:06,647 --> 00:05:09,986
+All those flushes added up to a hundred and sixteen grams of waste.
+
+75
+00:05:10,166 --> 00:05:14,096
+Not every job is that bad, but it shows what purging through one nozzle can do.
+
+76
+00:05:14,276 --> 00:05:19,176
+You can turn the prime tower off, but CNC Kitchen got small holes where the new color started.
+
+77
+00:05:19,356 --> 00:05:22,207
+Their tower also got knocked over once and ruined a print.
+
+78
+00:05:22,387 --> 00:05:27,494
+So keep the tower on to start with, and check where it sits and how well it sticks, especially on tall prints.
+
+79
+00:05:27,674 --> 00:05:28,506
+Fact seven.
+
+80
+00:05:28,686 --> 00:05:34,568
+The build volume is two fifty-six by two fifty-six by two sixty millimeters, about ten inches each way.
+
+81
+00:05:34,748 --> 00:05:38,266
+That's the same print area as a P2S, and four millimeters taller.
+
+82
+00:05:38,446 --> 00:05:40,283
+The catch is the height of the whole thing.
+
+83
+00:05:40,463 --> 00:05:46,961
+The AMS 3P sits on top, and together they stand about ninety-four centimeters tall, roughly thirty-seven inches.
+
+84
+00:05:47,141 --> 00:05:52,944
+Bambu recommends about four feet of height, just over a meter twenty, so you can open the lid and change spools.
+
+85
+00:05:53,124 --> 00:05:58,067
+The printer and AMS weigh twenty-six and a half kilos together, around fifty-eight pounds.
+
+86
+00:05:58,247 --> 00:05:59,683
+One more size detail.
+
+87
+00:05:59,863 --> 00:06:05,176
+The AMS 3P takes spools just under eight inches across and fifty to sixty-eight millimeters wide.
+
+88
+00:06:05,356 --> 00:06:09,980
+Most standard one kilo spools fit, but check the size, because weight alone doesn't tell you.
+
+89
+00:06:10,160 --> 00:06:12,370
+Bigger spools go on an external holder.
+
+90
+00:06:12,550 --> 00:06:13,387
+Fact eight.
+
+91
+00:06:13,567 --> 00:06:21,725
+The nozzles reach five hundred and seventy-two Fahrenheit, that's three hundred Celsius, and the bed reaches two hundred and thirty Fahrenheit, a hundred and ten Celsius.
+
+92
+00:06:21,905 --> 00:06:23,384
+There's no heater for the chamber.
+
+93
+00:06:23,564 --> 00:06:26,057
+CNC Kitchen printed ASA for an hour.
+
+94
+00:06:26,237 --> 00:06:32,665
+Just from the bed's heat, the chamber reached about a hundred and thirteen to a hundred and twenty-two Fahrenheit, forty-five to fifty Celsius.
+
+95
+00:06:32,845 --> 00:06:40,235
+Bambu lists ABS, ASA, nylon and polycarbonate as supported, and CNC Kitchen printed ASA without trouble.
+
+96
+00:06:40,415 --> 00:06:46,930
+How-To Geek felt the unheated chamber makes it less than ideal for those, so keep your nylon dry and expect some tuning.
+
+97
+00:06:47,110 --> 00:06:52,454
+Bambu's filament list on the product page goes further, up to PPA, a high temperature nylon.
+
+98
+00:06:52,634 --> 00:06:54,620
+Reviewers are less sure about that one.
+
+99
+00:06:54,800 --> 00:06:57,692
+CNC Kitchen wouldn't recommend it without a heated chamber.
+
+100
+00:06:57,872 --> 00:07:06,973
+The H3C heats its chamber to a hundred and forty-nine Fahrenheit, sixty-five Celsius, and its nozzles reach six hundred and sixty-two Fahrenheit, three fifty Celsius.
+
+101
+00:07:07,153 --> 00:07:10,597
+If that kind of filament is why you're buying, look at the H3C.
+
+102
+00:07:10,777 --> 00:07:16,935
+The good news is that every nozzle is hardened steel, so carbon fiber and glass filled filaments won't wear them out quickly.
+
+103
+00:07:17,115 --> 00:07:20,276
+Just check each filament's temperature and nozzle size needs.
+
+104
+00:07:20,456 --> 00:07:25,212
+There's a built-in filter too, an H11 particle filter plus activated carbon.
+
+105
+00:07:25,392 --> 00:07:28,729
+It cuts down smells and particles, but it doesn't catch everything.
+
+106
+00:07:28,909 --> 00:07:36,969
+So for ABS and ASA, keep the room well ventilated, ideally with exhaust to the outdoors, and follow the filament maker's safety advice.
+
+107
+00:07:37,149 --> 00:07:43,323
+Bambu also sells the E1, a separate air purifier that connects with a hose, for about two hundred dollars.
+
+108
+00:07:43,503 --> 00:07:46,477
+Fact nine is good news if you like flexible prints.
+
+109
+00:07:46,657 --> 00:07:50,229
+The new FlexFeed extruder handles soft TPU really well.
+
+110
+00:07:50,409 --> 00:07:57,987
+Bambu says it can print TPU as soft as seventy-five A, using the thicker two point eight five millimeter filament and the optional TPU tool.
+
+111
+00:07:58,167 --> 00:08:02,909
+With that tool, CNC Kitchen printed an even softer sixty A with very little effort.
+
+112
+00:08:03,089 --> 00:08:08,232
+If you're new to TPU, my video on printing it without ruining your plate is linked in the description.
+
+113
+00:08:08,412 --> 00:08:14,208
+The two empty slots can take extra tools, like that TPU tool, or Bambu's CraftTools for cutting and drawing.
+
+114
+00:08:14,388 --> 00:08:19,815
+The AMS 3P also has five bypass ports for feeding TPU straight through to the tools.
+
+115
+00:08:19,995 --> 00:08:23,209
+That opens up prints that mix hard and soft parts in one go.
+
+116
+00:08:23,389 --> 00:08:28,044
+Think of a phone case with a grippy edge, or a model hand with rigid bones and bendy joints.
+
+117
+00:08:28,224 --> 00:08:29,109
+Fact ten.
+
+118
+00:08:29,289 --> 00:08:35,677
+Maybe you already own an AMS, like an original AMS, an AMS 2 Pro or an AMS HT.
+
+119
+00:08:35,857 --> 00:08:38,751
+You can connect up to four of them through a separate filament buffer.
+
+120
+00:08:38,931 --> 00:08:44,585
+Bambu says that gets you up to twenty-two spools with all seven tools fitted, or twenty with the standard five.
+
+121
+00:08:44,765 --> 00:08:48,774
+But all of those older AMS units feed tool one, and only tool one.
+
+122
+00:08:48,954 --> 00:08:52,444
+Bambu hasn't explained yet how switching between those spools will work.
+
+123
+00:08:52,624 --> 00:08:55,690
+All we know is that they need that buffer and they all feed tool one.
+
+124
+00:08:55,870 --> 00:09:00,859
+Because they all share that one nozzle, I wouldn't expect the six-second, low-waste swaps there.
+
+125
+00:09:01,039 --> 00:09:03,590
+Those come from switching between the separate tools.
+
+126
+00:09:03,770 --> 00:09:07,969
+Before the verdict, a few smaller things that didn't make the top ten but might matter to you.
+
+127
+00:09:08,149 --> 00:09:09,248
+Setup is quick.
+
+128
+00:09:09,428 --> 00:09:13,055
+CNC Kitchen had it unboxed and assembled in about twenty minutes.
+
+129
+00:09:13,235 --> 00:09:17,478
+Then the printer spent about forty-five minutes calibrating itself before the first print.
+
+130
+00:09:17,658 --> 00:09:22,417
+It lines up every tool and measures each nozzle's offset so the colors land in the right place.
+
+131
+00:09:22,597 --> 00:09:25,947
+The basic combo doesn't come with any filament, though, not even a sample.
+
+132
+00:09:26,127 --> 00:09:28,162
+So order some with it, or you'll be waiting.
+
+133
+00:09:28,342 --> 00:09:35,541
+It has Wi-Fi six, and older Wi-Fi networks work too, but there's no Ethernet port, which some people in workshops and offices will miss.
+
+134
+00:09:35,721 --> 00:09:40,603
+You can still print over your local network with LAN mode, or from a USB stick, without the cloud.
+
+135
+00:09:40,783 --> 00:09:46,440
+There's a ten eighty p camera for watching prints, but the print head doesn't have its own camera like the H3C does.
+
+136
+00:09:46,620 --> 00:09:49,502
+So the printer can't check its own motion tuning with a camera.
+
+137
+00:09:49,682 --> 00:09:51,568
+It uses calibration prints instead.
+
+138
+00:09:51,748 --> 00:09:55,373
+Bambu rates it at about two hundred and ten watts while printing PLA.
+
+139
+00:09:55,553 --> 00:09:58,346
+CNC Kitchen measured less, about a hundred and forty.
+
+140
+00:09:58,526 --> 00:10:04,400
+CNC Kitchen also measured about sixteen watts sitting idle, so switch it off if it'll sit unused for days.
+
+141
+00:10:04,580 --> 00:10:10,883
+And if you use Bambu filament, the RFID tags tell the AMS 3P what's loaded and the spool's starting weight.
+
+142
+00:10:11,063 --> 00:10:15,171
+With other brands you enter those details yourself, which fits with the hands-on loading.
+
+143
+00:10:15,351 --> 00:10:22,440
+You can also use other slicers like PrusaSlicer or Cura with standard G-code, though some of the newer features only work in Bambu Studio.
+
+144
+00:10:22,620 --> 00:10:24,739
+And it isn't the only tool changer around.
+
+145
+00:10:24,919 --> 00:10:33,210
+CNC Kitchen points to Snapmaker's U1, with four tools for around seven hundred dollars, and Prusa's CORE One INDX, with eight tools, for quite a bit more.
+
+146
+00:10:33,390 --> 00:10:37,098
+It's also brand new, so nobody has long-term reliability data yet.
+
+147
+00:10:37,278 --> 00:10:38,652
+So, the question from the start.
+
+148
+00:10:38,832 --> 00:10:40,776
+Who is the P3C actually for?
+
+149
+00:10:40,956 --> 00:10:47,403
+My take: if you regularly print in lots of colors, or you want to mix soft TPU with rigid filaments, it's a great deal.
+
+150
+00:10:47,583 --> 00:10:51,646
+You get fast swaps and very little waste for less than half the price of the H3C.
+
+151
+00:10:51,826 --> 00:10:57,664
+CNC Kitchen's verdict was close to that, pointing to five to seven colors or very soft TPU.
+
+152
+00:10:57,844 --> 00:11:03,517
+If you mostly print one or two colors of PLA or PETG, it's a lot of money for features you won't use.
+
+153
+00:11:03,697 --> 00:11:09,584
+A P2S Combo with an AMS 2 Pro costs around seven to eight hundred dollars, less on sale.
+
+154
+00:11:09,764 --> 00:11:12,918
+It loads filament by itself and dries four spools.
+
+155
+00:11:13,098 --> 00:11:14,934
+Or look at Bambu's X2D.
+
+156
+00:11:15,114 --> 00:11:20,272
+It has two nozzles, so you can keep two filaments loaded at once, like a color and a support material.
+
+157
+00:11:20,452 --> 00:11:25,579
+It launched at six hundred and forty-nine dollars, or eight ninety-nine with an AMS 2 Pro.
+
+158
+00:11:25,759 --> 00:11:32,342
+And if you change spools all the time, picture yourself standing at the printer for five minutes, pushing filament down tubes, before you decide.
+
+159
+00:11:32,522 --> 00:11:36,011
+Would hand loading put you off, or is six-second color changing worth it?
+
+160
+00:11:36,191 --> 00:11:37,250
+Tell me in the comments.
+
+161
+00:11:37,430 --> 00:11:43,758
+If this helped, give it a like, share it with someone who's eyeing a P3C, and subscribe for more straight answers on 3D printing.
+

@@ -1,0 +1,15 @@
+{
+ "slot": 53.860000000000014,
+ "marks": [
+  {
+   "phrase": "Export the part and the rib together",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "leave automatic supports off",
+   "target": 5.72,
+   "actual": 5.72
+  }
+ ]
+}

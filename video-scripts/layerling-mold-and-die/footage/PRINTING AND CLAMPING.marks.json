@@ -1,0 +1,70 @@
+{
+ "slot": 56.69,
+ "marks": [
+  {
+   "phrase": "parting face up",
+   "target": 1.56,
+   "actual": 1.56
+  },
+  {
+   "phrase": "check your slicer",
+   "target": 8.41,
+   "actual": 8.41
+  },
+  {
+   "phrase": "Closed round the master",
+   "target": 14.11,
+   "actual": 14.12
+  },
+  {
+   "phrase": "switch it back",
+   "target": 15.79,
+   "actual": 17.77
+  },
+  {
+   "phrase": "five millimeters by default",
+   "target": 18.27,
+   "actual": 20.19
+  },
+  {
+   "phrase": "below three",
+   "target": 20.01,
+   "actual": 22.36
+  },
+  {
+   "phrase": "three walls",
+   "target": 26.19,
+   "actual": 27.21
+  },
+  {
+   "phrase": "Clamp ears",
+   "target": 32.29,
+   "actual": 32.29
+  },
+  {
+   "phrase": "bolt holes straight",
+   "target": 33.73,
+   "actual": 34.33
+  },
+  {
+   "phrase": "rubber bands",
+   "target": 37.6,
+   "actual": 37.61
+  },
+  {
+   "phrase": "sealing lip",
+   "target": 39.22,
+   "actual": 39.99
+  },
+  {
+   "phrase": "two tenths of a millimeter",
+   "target": 47.11,
+   "actual": 47.12
+  },
+  {
+   "phrase": "fit test from the lids",
+   "target": 52.32,
+   "actual": 52.32
+  }
+ ]
+}

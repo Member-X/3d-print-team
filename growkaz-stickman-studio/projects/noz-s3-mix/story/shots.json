@@ -1,0 +1,253 @@
+{
+ "title": "Nozzle Short 3",
+ "duration": 60.361,
+ "shots": [
+  {
+   "id": "c001",
+   "start": 0,
+   "end": 8.32,
+   "line": "I built a detail test into this phone stand. There's a row of grooves from four tenths of a millimeter up to one point six, and raised lettering on the front.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c002",
+   "start": 8.32,
+   "end": 10.474,
+   "line": "Then I printed it with two nozzles.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c003",
+   "start": 10.474,
+   "end": 17.62,
+   "line": "Before printing, I ran Print check in Layerling, which is free and runs in your browser. It highlights walls thinner than two lines of your nozzle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c004",
+   "start": 17.62,
+   "end": 27.741,
+   "line": "With a 0.4, nothing showed up. Switch it to 0.8, and the lettering and the edges of the narrowest grooves light up. A flagged wall can still print, so I printed both to see.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c005",
+   "start": 27.741,
+   "end": 33.096,
+   "line": "Here's the standard 0.4 next to a 0.8 High Flow, each with Bambu's profile.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c006",
+   "start": 33.096,
+   "end": 42.346,
+   "line": "On the 0.4, all six grooves are clean, square slots. On the 0.8, they're all still there, but the narrowest is barely a line and the edges are rough.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c007",
+   "start": 42.346,
+   "end": 45.68,
+   "line": "Its lettering is softer too, but it still holds a phone fine.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c008",
+   "start": 45.68,
+   "end": 51.425,
+   "line": "The 0.8 profile also uses twice the layer height, so you can see little steps on the leaning rails.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c009",
+   "start": 51.425,
+   "end": 55.177,
+   "line": "So check thin walls and the slicer preview before you swap nozzles.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c010",
+   "start": 55.177,
+   "end": 60.361,
+   "line": "How much time it saved is in the full video on the channel. Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

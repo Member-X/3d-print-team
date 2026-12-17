@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:02,928
+Does a 0.8 nozzle really cut your print time in half?
+
+2
+00:00:03,108 --> 00:00:08,508
+I sliced two very different phone stands to find out, and got almost exactly the same answer twice.
+
+3
+00:00:08,688 --> 00:00:15,244
+Same printer, same filament, a standard 0.4 against a 0.8 High Flow, each with Bambu's profile.
+
+4
+00:00:15,424 --> 00:00:18,960
+The ribbed stand went from two hours thirteen to an hour thirteen.
+
+5
+00:00:19,140 --> 00:00:22,771
+The chunky truss went from just under two hours to an hour and three.
+
+6
+00:00:22,951 --> 00:00:25,059
+Both about forty five percent less.
+
+7
+00:00:25,239 --> 00:00:27,059
+So, a bit under half.
+
+8
+00:00:27,239 --> 00:00:29,900
+Bambu Studio's Line type view shows why.
+
+9
+00:00:30,080 --> 00:00:33,107
+On the truss, infill time dropped by about three quarters.
+
+10
+00:00:33,287 --> 00:00:38,140
+But the walls only took about forty percent less time, because the 0.8's walls are twice as thick.
+
+11
+00:00:38,320 --> 00:00:40,613
+And walls are the biggest share of this stand.
+
+12
+00:00:40,793 --> 00:00:42,613
+Mine's a High Flow hot end, too.
+
+13
+00:00:42,793 --> 00:00:45,056
+A standard 0.8 saves less.
+
+14
+00:00:45,236 --> 00:00:47,169
+Then I printed the truss both ways.
+
+15
+00:00:47,349 --> 00:00:50,089
+The 0.4 took two hours and three minutes.
+
+16
+00:00:50,269 --> 00:00:52,758
+The 0.8 took an hour and six minutes.
+
+17
+00:00:52,938 --> 00:00:56,701
+The filament it cost and the detail close-ups are in the full video on the channel.
+
+18
+00:00:56,881 --> 00:00:58,903
+Like, share and subscribe for more.
+

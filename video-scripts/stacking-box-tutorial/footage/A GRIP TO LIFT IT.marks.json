@@ -1,0 +1,35 @@
+{
+ "slot": 26.159999999999997,
+ "marks": [
+  {
+   "phrase": "hard to pull apart",
+   "target": 2.36,
+   "actual": 2.36
+  },
+  {
+   "phrase": "I switch on Grip recess",
+   "target": 4.36,
+   "actual": 10.07
+  },
+  {
+   "phrase": "cuts a notch",
+   "target": 7.05,
+   "actual": 13.27
+  },
+  {
+   "phrase": "thirty millimeters wide",
+   "target": 11.39,
+   "actual": 32.44
+  },
+  {
+   "phrase": "slopes at forty-five",
+   "target": 16.71,
+   "actual": 35.92
+  },
+  {
+   "phrase": "more than one side",
+   "target": 22.21,
+   "actual": 37.73
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "slot": 37.45000000000002,
+ "marks": [
+  {
+   "phrase": "Room in the slot",
+   "target": 2.5,
+   "actual": 2.5
+  },
+  {
+   "phrase": "make it bigger",
+   "target": 10.55,
+   "actual": 10.56
+  },
+  {
+   "phrase": "make it smaller",
+   "target": 12.51,
+   "actual": 15.11
+  },
+  {
+   "phrase": "A printed board",
+   "target": 13.63,
+   "actual": 19.52
+  },
+  {
+   "phrase": "The second is supports",
+   "target": 19,
+   "actual": 22.69
+  },
+  {
+   "phrase": "The lips",
+   "target": 21,
+   "actual": 27.49
+  },
+  {
+   "phrase": "pins reach out",
+   "target": 25.31,
+   "actual": 27.49
+  },
+  {
+   "phrase": "check your slicer",
+   "target": 27.58,
+   "actual": 27.58
+  }
+ ]
+}

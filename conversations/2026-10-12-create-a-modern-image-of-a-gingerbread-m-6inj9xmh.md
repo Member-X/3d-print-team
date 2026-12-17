@@ -4,7 +4,7 @@ agent: sub:meigen-ai-design/image-generator
 title: Create a modern image of a gingerbread man that can be turned into a c
 project: Urban Ornaments
 status: approved
-updated: 2026-11-07T21:18:09.892Z
+updated: 2026-12-13T19:27:48.247Z
 ---
 
 # Create a modern image of a gingerbread man that can be turned into a c

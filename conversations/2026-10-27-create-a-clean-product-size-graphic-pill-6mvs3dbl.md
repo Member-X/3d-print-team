@@ -4,7 +4,7 @@ agent: codex
 title: Create a clean product size graphic (Pillow only, run with python -I, 
 project: Grinch Pole Ornament
 status: archived
-updated: 2026-11-07T21:18:09.896Z
+updated: 2026-12-13T19:27:48.251Z
 ---
 
 # Create a clean product size graphic (Pillow only, run with python -I, 

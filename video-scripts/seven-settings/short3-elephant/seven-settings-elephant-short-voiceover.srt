@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:01,793
+Does your lid catch right at the bottom edge?
+
+2
+00:00:01,973 --> 00:00:06,049
+There's a Bambu Studio setting for that, and on many Bambu printers it's already on.
+
+3
+00:00:06,229 --> 00:00:10,342
+The first layer gets pressed onto the plate, so it spreads out a little wider than the rest.
+
+4
+00:00:10,522 --> 00:00:12,342
+That's called elephant foot.
+
+5
+00:00:12,522 --> 00:00:18,271
+It's why a box can be slightly wider at the very bottom, and why a lid or peg can catch right at its bottom edge.
+
+6
+00:00:18,451 --> 00:00:22,244
+Elephant foot compensation shrinks the first layer a touch to make up for it.
+
+7
+00:00:22,424 --> 00:00:26,352
+You'll find it with Advanced or Develop mode on, under Quality, then Precision.
+
+8
+00:00:26,532 --> 00:00:31,685
+In the standard profiles for most Bambu printers it's already set, at less than two tenths of a millimeter.
+
+9
+00:00:31,865 --> 00:00:33,864
+On the A1 mini, it's zero.
+
+10
+00:00:34,044 --> 00:00:38,204
+If a lid or a peg only catches at the very bottom edge, this is the number to look at.
+
+11
+00:00:38,384 --> 00:00:41,640
+Try a slightly bigger number, in small steps, and print a test.
+
+12
+00:00:41,820 --> 00:00:45,841
+It's the bonus setting in my seven settings video, and the full video is on the channel.
+
+13
+00:00:46,021 --> 00:00:47,841
+Like, share and subscribe.
+

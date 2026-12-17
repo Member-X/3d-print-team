@@ -4,7 +4,7 @@ agent: 3d-director
 title: I want to start a faceless video production company. I have a YouTube 
 project: Faceless Channel
 status: open
-updated: 2026-11-08T03:23:02.518Z
+updated: 2026-12-13T19:27:48.253Z
 ---
 
 # I want to start a faceless video production company. I have a YouTube 

@@ -1,0 +1,347 @@
+{
+ "title": "I Sliced 12 Infill Patterns Short",
+ "duration": 59.401,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.918,
+   "line": "I sliced the same block in Bambu Studio with twelve different infill patterns.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 3.918,
+   "end": 7.48,
+   "line": "Same printer profile, same settings, twenty percent infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 7.48,
+   "end": 9.138,
+   "line": "Here's what the estimates showed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 9.138,
+   "end": 15.529,
+   "line": "Most came out at about twenty minutes. Grid, rectilinear, triangles, cubic, even concentric.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 15.529,
+   "end": 19.912,
+   "line": "Adaptive cubic was a touch quicker, and it used less filament than plain cubic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 19.912,
+   "end": 26.308,
+   "line": "Three were slower. Cross hatch took about twenty-four minutes, gyroid about twenty-eight, and honeycomb about thirty.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 26.308,
+   "end": 28.983,
+   "line": "Those curves and turns can hold the nozzle back.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 28.983,
+   "end": 30.642,
+   "line": "Lightning was the surprise.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 30.642,
+   "end": 36.581,
+   "line": "It used about half the filament of grid, seven grams instead of thirteen, but the estimate was about the same time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s10",
+   "start": 36.581,
+   "end": 42.391,
+   "line": "On a block this small, every layer gets a minimum time to cool, and the walls and solid layers take time too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s11",
+   "start": 42.391,
+   "end": 46.744,
+   "line": "Lightning is mainly there to hold up the top surfaces, not to reinforce the part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s12",
+   "start": 46.744,
+   "end": 48.677,
+   "line": "And this is one small block.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s13",
+   "start": 48.677,
+   "end": 52.427,
+   "line": "A bulkier part spends more time on infill, so the gaps can grow.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s14",
+   "start": 52.427,
+   "end": 54.181,
+   "line": "Check your own slicer's estimate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s15",
+   "start": 54.181,
+   "end": 56.916,
+   "line": "The full video covers how to choose a pattern for the job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s16",
+   "start": 56.916,
+   "end": 59.401,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 19.912,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 19.912,
+   "end": 48.677,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 48.677,
+   "end": 59.401,
+   "mood": "hopeful",
+   "intensity": 0.55
+  }
+ ],
+ "sfx": []
+}

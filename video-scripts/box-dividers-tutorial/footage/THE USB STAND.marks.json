@@ -1,0 +1,100 @@
+{
+ "slot": 84.42000000000002,
+ "marks": [
+  {
+   "phrase": "My stick is about",
+   "target": 5.37,
+   "actual": 5.38
+  },
+  {
+   "phrase": "I make a box the size",
+   "target": 12.74,
+   "actual": 12.74
+  },
+  {
+   "phrase": "Layerling adds point three",
+   "target": 15.44,
+   "actual": 15.45
+  },
+  {
+   "phrase": "Still, test one slot",
+   "target": 21.47,
+   "actual": 21.48
+  },
+  {
+   "phrase": "The stand is a box",
+   "target": 25.39,
+   "actual": 25.39
+  },
+  {
+   "phrase": "I stand the stick on its end",
+   "target": 30.92,
+   "actual": 30.92
+  },
+  {
+   "phrase": "go down to Shaped pocket",
+   "target": 34.75,
+   "actual": 36.03
+  },
+  {
+   "phrase": "I pick the stick",
+   "target": 36.93,
+   "actual": 38.07
+  },
+  {
+   "phrase": "click Shaped pocket for this part",
+   "target": 38.44,
+   "actual": 39.58
+  },
+  {
+   "phrase": "That's too deep",
+   "target": 45.55,
+   "actual": 45.56
+  },
+  {
+   "phrase": "So I set Depth",
+   "target": 47.6,
+   "actual": 47.6
+  },
+  {
+   "phrase": "Then I move the stand-in",
+   "target": 54.63,
+   "actual": 54.63
+  },
+  {
+   "phrase": "make the next pocket",
+   "target": 56.22,
+   "actual": 56.22
+  },
+  {
+   "phrase": "Each new pocket starts",
+   "target": 57.38,
+   "actual": 57.38
+  },
+  {
+   "phrase": "Eight slots",
+   "target": 61.41,
+   "actual": 61.41
+  },
+  {
+   "phrase": "And a row of thinner slots",
+   "target": 64.11,
+   "actual": 64.12
+  },
+  {
+   "phrase": "Their depth gets set",
+   "target": 70.65,
+   "actual": 70.65
+  },
+  {
+   "phrase": "Filling height sets",
+   "target": 74.02,
+   "actual": 74.03
+  },
+  {
+   "phrase": "delete the stand-ins",
+   "target": 81.78,
+   "actual": 81.78
+  }
+ ]
+}

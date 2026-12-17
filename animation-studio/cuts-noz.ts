@@ -1,0 +1,1 @@
+import { NOZ_CUTS, NOZ_RATES } from './src/nozzle/NozLong'; import fs from 'node:fs'; fs.writeFileSync('H:/ClaudeStuff/3d-print-team/video-scripts/nozzle-04-vs-08/noz_cuts.json', JSON.stringify(NOZ_CUTS)); console.log(NOZ_CUTS.length, JSON.stringify(NOZ_RATES));

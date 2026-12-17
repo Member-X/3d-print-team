@@ -1,0 +1,854 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.475,
+  "text": "I designed two very different phone stands."
+ },
+ {
+  "i": 1,
+  "start": 2.655,
+  "end": 6.41,
+  "text": "One has a back made of thin ribs, and the other is built from chunky bars."
+ },
+ {
+  "i": 2,
+  "start": 6.59,
+  "end": 14.058,
+  "text": "I sliced each one twice, once with a standard 0.4 hot end and once with a 0.8 High Flow, using Bambu's profile for each."
+ },
+ {
+  "i": 3,
+  "start": 14.238,
+  "end": 16.219,
+  "text": "I expected very different savings."
+ },
+ {
+  "i": 4,
+  "start": 16.399,
+  "end": 21.61,
+  "text": "Instead, the slicer said the big nozzle would save about forty five percent on both, roughly an hour each."
+ },
+ {
+  "i": 5,
+  "start": 21.79,
+  "end": 25.99,
+  "text": "The slicer's own breakdown shows why, and it tells you which parts are worth swapping for."
+ },
+ {
+  "i": 6,
+  "start": 26.17,
+  "end": 30.058,
+  "text": "I built both stands in Layerling, a free CAD program that runs in your browser."
+ },
+ {
+  "i": 7,
+  "start": 30.238,
+  "end": 32.221,
+  "text": "Each one has a detail test built in."
+ },
+ {
+  "i": 8,
+  "start": 32.401,
+  "end": 40.665,
+  "text": "By the end you'll know what the slicer predicted for both, how long the second stand really took, what the bigger nozzle cost in filament, and which details it couldn't keep up with."
+ },
+ {
+  "i": 9,
+  "start": 40.845,
+  "end": 44.51,
+  "text": "The first stand has a back made from one wide panel, built with a Loft."
+ },
+ {
+  "i": 10,
+  "start": 44.69,
+  "end": 50.937,
+  "text": "A loft joins one outline to another, and you can add sections in between, each one moved a little forward or back."
+ },
+ {
+  "i": 11,
+  "start": 51.117,
+  "end": 52.937,
+  "text": "Nine of them give the panel a wave."
+ },
+ {
+  "i": 12,
+  "start": 53.117,
+  "end": 61.276,
+  "text": "Then I cut twenty five thin slots into the top of it, using Pattern, so the top two thirds turns into a comb of ribs, each about one point four millimeters thick."
+ },
+ {
+  "i": 13,
+  "start": 61.456,
+  "end": 65.247,
+  "text": "It looks great on screen, but those ribs turned out to be a poor shape to print."
+ },
+ {
+  "i": 14,
+  "start": 65.427,
+  "end": 71.69,
+  "text": "Every layer up there is two dozen tiny separate strips, so the nozzle keeps stopping, moving across and starting again."
+ },
+ {
+  "i": 15,
+  "start": 71.87,
+  "end": 78.713,
+  "text": "My 0.4 print strung between the ribs, even after I dried the filament, and the tall thin ribs moved as the nozzle went past."
+ },
+ {
+  "i": 16,
+  "start": 78.893,
+  "end": 80.713,
+  "text": "So I designed a second stand."
+ },
+ {
+  "i": 17,
+  "start": 80.893,
+  "end": 83.521,
+  "text": "The second stand is a truss, like a little bridge."
+ },
+ {
+  "i": 18,
+  "start": 83.701,
+  "end": 85.902,
+  "text": "Two side frames, joined by cross bars."
+ },
+ {
+  "i": 19,
+  "start": 86.082,
+  "end": 91.372,
+  "text": "Every bar is about seven millimeters thick and joined at both ends, so nothing thin stands on its own."
+ },
+ {
+  "i": 20,
+  "start": 91.552,
+  "end": 93.372,
+  "text": "Most of it is plain boxes."
+ },
+ {
+  "i": 21,
+  "start": 93.552,
+  "end": 99.494,
+  "text": "For the two rails the phone leans on, I shifted the top of the box back, so they lean back twenty two degrees from upright."
+ },
+ {
+  "i": 22,
+  "start": 99.674,
+  "end": 101.494,
+  "text": "The diagonals are done the same way."
+ },
+ {
+  "i": 23,
+  "start": 101.674,
+  "end": 105.196,
+  "text": "Two seats hold the bottom of the phone, with a gap between them for the charging plug."
+ },
+ {
+  "i": 24,
+  "start": 105.376,
+  "end": 112.348,
+  "text": "Each seat sits on a solid wedge at forty five degrees, and every bar that crosses open air has a pointed arch or a sloped corner under it."
+ },
+ {
+  "i": 25,
+  "start": 112.528,
+  "end": 114.69,
+  "text": "So the whole stand prints without supports."
+ },
+ {
+  "i": 26,
+  "start": 114.87,
+  "end": 117.297,
+  "text": "The detail test is on the front and the sides."
+ },
+ {
+  "i": 27,
+  "start": 117.477,
+  "end": 123.605,
+  "text": "The lip has a raised \"0.4\" on one half and \"0.8\" on the other, about seven millimeters tall."
+ },
+ {
+  "i": 28,
+  "start": 123.785,
+  "end": 129.712,
+  "text": "And on the outside of each base rail there's a row of grooves, from four tenths of a millimeter wide up to one point six."
+ },
+ {
+  "i": 29,
+  "start": 129.892,
+  "end": 133.644,
+  "text": "Narrow grooves are a good test, because a wide nozzle tends to fill them in."
+ },
+ {
+  "i": 30,
+  "start": 133.824,
+  "end": 138.579,
+  "text": "Before printing, I added a model of a phone to the design, for display and to check the fit."
+ },
+ {
+  "i": 31,
+  "start": 138.759,
+  "end": 143.337,
+  "text": "It's the size of a Pixel in a case, with a USB-C plug about twenty two millimeters long."
+ },
+ {
+  "i": 32,
+  "start": 143.517,
+  "end": 146.958,
+  "text": "Check clearance showed no unwanted overlaps around the seats and rails."
+ },
+ {
+  "i": 33,
+  "start": 147.138,
+  "end": 149.418,
+  "text": "The real phone still gets a fit test at the end."
+ },
+ {
+  "i": 34,
+  "start": 149.598,
+  "end": 151.418,
+  "text": "The cable was the real problem."
+ },
+ {
+  "i": 35,
+  "start": 151.598,
+  "end": 155.942,
+  "text": "In my first version, the end of the plug sat only about fourteen millimeters above the desk."
+ },
+ {
+  "i": 36,
+  "start": 156.122,
+  "end": 158.933,
+  "text": "That looked far too tight for a charging cable to curve."
+ },
+ {
+  "i": 37,
+  "start": 159.113,
+  "end": 165.061,
+  "text": "A cable that's forced into a tight bend pushes back on the plug, and that can strain the port or lift the phone."
+ },
+ {
+  "i": 38,
+  "start": 165.241,
+  "end": 168.759,
+  "text": "So I raised the seats fifteen millimeters, to leave more room under the plug."
+ },
+ {
+  "i": 39,
+  "start": 168.939,
+  "end": 173.56,
+  "text": "Then I cut a small arch into each low cross bar, so the cable can run straight out the back."
+ },
+ {
+  "i": 40,
+  "start": 173.74,
+  "end": 175.723,
+  "text": "Print check in Layerling has a nozzle setting."
+ },
+ {
+  "i": 41,
+  "start": 175.903,
+  "end": 178.613,
+  "text": "It highlights walls thinner than two lines of that nozzle."
+ },
+ {
+  "i": 42,
+  "start": 178.793,
+  "end": 182.005,
+  "text": "A flagged wall might still print fine, but it shows you where to look."
+ },
+ {
+  "i": 43,
+  "start": 182.185,
+  "end": 191.667,
+  "text": "On the wave stand, set to 0.8, almost the whole comb lights up, about fifteen thousand square millimeters, because every rib is thinner than two lines of a 0.8."
+ },
+ {
+  "i": 44,
+  "start": 191.847,
+  "end": 195.688,
+  "text": "On the truss, the 0.4 gives no thin-wall warnings at all."
+ },
+ {
+  "i": 45,
+  "start": 195.868,
+  "end": 202.22,
+  "text": "Switch it to 0.8, and only the lettering and the edges of the narrowest grooves show up, under a hundred square millimeters."
+ },
+ {
+  "i": 46,
+  "start": 202.4,
+  "end": 205.432,
+  "text": "So for detail, the truss looks like the better fit for a big nozzle."
+ },
+ {
+  "i": 47,
+  "start": 205.612,
+  "end": 207.499,
+  "text": "Speed turned out to be a different story."
+ },
+ {
+  "i": 48,
+  "start": 207.679,
+  "end": 209.84,
+  "text": "So why is a bigger nozzle faster at all?"
+ },
+ {
+  "i": 49,
+  "start": 210.02,
+  "end": 212.825,
+  "text": "It's about how much filament goes down with every move."
+ },
+ {
+  "i": 50,
+  "start": 213.005,
+  "end": 220.076,
+  "text": "On a Bambu printer, a 0.4 nozzle lays a line a bit over four tenths of a millimeter wide, at a layer height of two tenths."
+ },
+ {
+  "i": 51,
+  "start": 220.256,
+  "end": 225.275,
+  "text": "Bambu's 0.8 profile lays a line about twice as wide, with layers twice as thick."
+ },
+ {
+  "i": 52,
+  "start": 225.455,
+  "end": 230.897,
+  "text": "Twice as wide times twice as tall is about four times the filament in every millimeter of line."
+ },
+ {
+  "i": 53,
+  "start": 231.077,
+  "end": 237.874,
+  "text": "That can make a part print a lot faster, but the final time also depends on the walls, the moves, and how much filament the profile adds."
+ },
+ {
+  "i": 54,
+  "start": 238.054,
+  "end": 240.991,
+  "text": "And the hot end can only melt so much filament per second."
+ },
+ {
+  "i": 55,
+  "start": 241.171,
+  "end": 243.974,
+  "text": "Slicers call that the maximum volumetric speed."
+ },
+ {
+  "i": 56,
+  "start": 244.154,
+  "end": 249.539,
+  "text": "Push four times the filament through every millimeter, and the head has to slow down to stay under that limit."
+ },
+ {
+  "i": 57,
+  "start": 249.719,
+  "end": 254.121,
+  "text": "High Flow hot ends are built to melt more, and the 0.8 I used is one of them."
+ },
+ {
+  "i": 58,
+  "start": 254.301,
+  "end": 260.605,
+  "text": "In my nozzle sizes video, a 0.6 only cut the print time by about a fifth, because my printer is already fast."
+ },
+ {
+  "i": 59,
+  "start": 260.785,
+  "end": 265.216,
+  "text": "This time it's a bigger nozzle and a High Flow hot end, so let's see what that buys."
+ },
+ {
+  "i": 60,
+  "start": 265.396,
+  "end": 267.216,
+  "text": "Here are the estimates."
+ },
+ {
+  "i": 61,
+  "start": 267.396,
+  "end": 271.106,
+  "text": "Each one includes about seven minutes of preparation, heating and calibrating."
+ },
+ {
+  "i": 62,
+  "start": 271.286,
+  "end": 277.216,
+  "text": "The wave stand: two hours thirteen with the 0.4, an hour thirteen with the 0.8."
+ },
+ {
+  "i": 63,
+  "start": 277.396,
+  "end": 279.216,
+  "text": "That's an hour saved."
+ },
+ {
+  "i": 64,
+  "start": 279.396,
+  "end": 285.069,
+  "text": "The truss: just under two hours with the 0.4, and an hour and three with the 0.8."
+ },
+ {
+  "i": 65,
+  "start": 285.249,
+  "end": 287.069,
+  "text": "That's fifty four minutes saved."
+ },
+ {
+  "i": 66,
+  "start": 287.249,
+  "end": 291.503,
+  "text": "Two completely different shapes, and both came out at about forty five percent less time."
+ },
+ {
+  "i": 67,
+  "start": 291.683,
+  "end": 295.436,
+  "text": "Leave out the prep, and the printing itself is close to twice as fast on both."
+ },
+ {
+  "i": 68,
+  "start": 295.616,
+  "end": 298.59,
+  "text": "That's a big win, but a long way short of four times."
+ },
+ {
+  "i": 69,
+  "start": 298.77,
+  "end": 300.744,
+  "text": "Bambu Studio can show you why."
+ },
+ {
+  "i": 70,
+  "start": 300.924,
+  "end": 305.521,
+  "text": "Set the color scheme to Line type, and it lists how long each kind of line takes."
+ },
+ {
+  "i": 71,
+  "start": 305.701,
+  "end": 311.361,
+  "text": "On the truss, the walls take about forty eight minutes with the 0.4, and thirty with the 0.8."
+ },
+ {
+  "i": 72,
+  "start": 311.541,
+  "end": 313.605,
+  "text": "That's only about forty percent less time."
+ },
+ {
+  "i": 73,
+  "start": 313.785,
+  "end": 318.704,
+  "text": "Both profiles trace two walls round every bar, and the 0.8's walls are twice as thick."
+ },
+ {
+  "i": 74,
+  "start": 318.884,
+  "end": 322.719,
+  "text": "So they need about seventy percent more filament, and that eats most of the gain."
+ },
+ {
+  "i": 75,
+  "start": 322.899,
+  "end": 326.512,
+  "text": "Travel, the moves between bars, drops by about a third."
+ },
+ {
+  "i": 76,
+  "start": 326.692,
+  "end": 329.394,
+  "text": "The big win is the infill inside the bars."
+ },
+ {
+  "i": 77,
+  "start": 329.574,
+  "end": 332.543,
+  "text": "It falls from about twenty five minutes to just over six."
+ },
+ {
+  "i": 78,
+  "start": 332.723,
+  "end": 334.543,
+  "text": "That's about three quarters less."
+ },
+ {
+  "i": 79,
+  "start": 334.723,
+  "end": 339.794,
+  "text": "But on a stand made of bars, walls and travel are most of the job, so the total lands near half."
+ },
+ {
+  "i": 80,
+  "start": 339.974,
+  "end": 345.68,
+  "text": "I didn't break down the wave, but its thin ribs are mostly wall as well, so landing in the same place isn't a surprise."
+ },
+ {
+  "i": 81,
+  "start": 345.86,
+  "end": 349.159,
+  "text": "So the more of your part is infill, the more a big nozzle should save."
+ },
+ {
+  "i": 82,
+  "start": 349.339,
+  "end": 352.83,
+  "text": "On wall-heavy parts like these two, expect something nearer half."
+ },
+ {
+  "i": 83,
+  "start": 353.01,
+  "end": 354.83,
+  "text": "Now the filament."
+ },
+ {
+  "i": 84,
+  "start": 355.01,
+  "end": 359.129,
+  "text": "On the wave, the slicer said the 0.8 would use about eighteen grams more."
+ },
+ {
+  "i": 85,
+  "start": 359.309,
+  "end": 365.801,
+  "text": "On the truss, about twenty grams more, fifty grams with the 0.4 and seventy one with the 0.8."
+ },
+ {
+  "i": 86,
+  "start": 365.981,
+  "end": 369.183,
+  "text": "That's about forty percent more filament for the exact same stand."
+ },
+ {
+  "i": 87,
+  "start": 369.363,
+  "end": 371.183,
+  "text": "Most of it goes into the walls."
+ },
+ {
+  "i": 88,
+  "start": 371.363,
+  "end": 377.715,
+  "text": "Two walls with a 0.4 are under a millimeter thick, and two walls with a 0.8 are about one point six."
+ },
+ {
+  "i": 89,
+  "start": 377.895,
+  "end": 382.476,
+  "text": "On a bar that's only seven millimeters wide, those thicker walls take up a big share of it."
+ },
+ {
+  "i": 90,
+  "start": 382.656,
+  "end": 386.441,
+  "text": "The 0.8 profile's thicker top and bottom layers add some too."
+ },
+ {
+  "i": 91,
+  "start": 386.621,
+  "end": 391.682,
+  "text": "In money it's small on one print, eighty cents against a dollar thirteen at my filament price."
+ },
+ {
+  "i": 92,
+  "start": 391.862,
+  "end": 395.983,
+  "text": "But with these settings, the 0.8 uses more filament on every part like this."
+ },
+ {
+  "i": 93,
+  "start": 396.163,
+  "end": 398.365,
+  "text": "Then I printed the truss with both nozzles."
+ },
+ {
+  "i": 94,
+  "start": 398.545,
+  "end": 401.256,
+  "text": "The 0.4 took two hours and three minutes."
+ },
+ {
+  "i": 95,
+  "start": 401.436,
+  "end": 404.183,
+  "text": "The 0.8 took an hour and six minutes."
+ },
+ {
+  "i": 96,
+  "start": 404.363,
+  "end": 410.069,
+  "text": "Both ran a few minutes over the slicer's estimate, six on the 0.4 and three on the 0.8."
+ },
+ {
+  "i": 97,
+  "start": 410.249,
+  "end": 413.492,
+  "text": "So the real saving was fifty seven minutes, a bit under half."
+ },
+ {
+  "i": 98,
+  "start": 413.672,
+  "end": 419.815,
+  "text": "For the record, the wave stand with the 0.4 took two hours and eighteen minutes, five minutes over its estimate."
+ },
+ {
+  "i": 99,
+  "start": 419.995,
+  "end": 422.151,
+  "text": "Here's what the big nozzle gave up on the truss."
+ },
+ {
+  "i": 100,
+  "start": 422.331,
+  "end": 426.396,
+  "text": "On the 0.4 stand, all six grooves are clean, square slots."
+ },
+ {
+  "i": 101,
+  "start": 426.576,
+  "end": 432.88,
+  "text": "On the 0.8, all six are still there, but the narrowest one is barely more than a line, and every groove has rough edges."
+ },
+ {
+  "i": 102,
+  "start": 433.06,
+  "end": 436.549,
+  "text": "The raised lettering on the lip is sharper on the 0.4 too."
+ },
+ {
+  "i": 103,
+  "start": 436.729,
+  "end": 442.299,
+  "text": "Overall the 0.8 print is still tidy, just a little softer, and neither one strung between its bars."
+ },
+ {
+  "i": 104,
+  "start": 442.479,
+  "end": 444.299,
+  "text": "The layer lines show too."
+ },
+ {
+  "i": 105,
+  "start": 444.479,
+  "end": 449.816,
+  "text": "On the 0.8 print they're twice as tall, so you can see little steps on the leaning rails and diagonals."
+ },
+ {
+  "i": 106,
+  "start": 449.996,
+  "end": 452.503,
+  "text": "To be fair to the big nozzle, it still does the job."
+ },
+ {
+  "i": 107,
+  "start": 452.683,
+  "end": 456.428,
+  "text": "The phone sits securely in both, and the cable runs out through the arch at the back."
+ },
+ {
+  "i": 108,
+  "start": 456.608,
+  "end": 458.434,
+  "text": "In the hand, they both feel solid."
+ },
+ {
+  "i": 109,
+  "start": 458.614,
+  "end": 463.309,
+  "text": "The 0.8 doesn't have the crisp detail, but for a phone stand it's perfectly serviceable."
+ },
+ {
+  "i": 110,
+  "start": 463.489,
+  "end": 470.795,
+  "text": "In my nozzle sizes video, I covered CNC Kitchen's tests, which put stronger big nozzle parts down mostly to more filament in the walls."
+ },
+ {
+  "i": 111,
+  "start": 470.975,
+  "end": 473.139,
+  "text": "This one has about twenty extra grams."
+ },
+ {
+  "i": 112,
+  "start": 473.319,
+  "end": 475.293,
+  "text": "So when is the 0.8 worth it?"
+ },
+ {
+  "i": 113,
+  "start": 475.473,
+  "end": 481.459,
+  "text": "It's worth trying on chunky parts with lots of infill, and on quick prototypes, especially when fine detail doesn't matter."
+ },
+ {
+  "i": 114,
+  "start": 481.639,
+  "end": 486.122,
+  "text": "Think bins, planters and blocky brackets, where you want something in your hand fast."
+ },
+ {
+  "i": 115,
+  "start": 486.302,
+  "end": 490.498,
+  "text": "On wall-heavy parts like these stands, plan on saving a bit under half the time."
+ },
+ {
+  "i": 116,
+  "start": 490.678,
+  "end": 494.469,
+  "text": "Keep the 0.4 for small parts, lettering and thin features."
+ },
+ {
+  "i": 117,
+  "start": 494.649,
+  "end": 500.861,
+  "text": "And if a design has walls under about one point six millimeters, look at the slicer preview before you print it with a 0.8."
+ },
+ {
+  "i": 118,
+  "start": 501.041,
+  "end": 502.861,
+  "text": "The High Flow matters too."
+ },
+ {
+  "i": 119,
+  "start": 503.041,
+  "end": 505.786,
+  "text": "I sliced the truss with a standard 0.8 as well."
+ },
+ {
+  "i": 120,
+  "start": 505.966,
+  "end": 510.395,
+  "text": "It came out at an hour and twelve minutes of printing, against fifty six with the High Flow."
+ },
+ {
+  "i": 121,
+  "start": 510.575,
+  "end": 518.195,
+  "text": "In Bambu's PLA profiles, the High Flow is allowed to melt about twice as much filament per second, so a standard 0.8 saves less."
+ },
+ {
+  "i": 122,
+  "start": 518.375,
+  "end": 524.852,
+  "text": "Both 0.8 hot ends Bambu sells for this printer are hardened steel, which resists abrasive fillers like carbon fiber."
+ },
+ {
+  "i": 123,
+  "start": 525.032,
+  "end": 529.692,
+  "text": "Still, check your filament's compatibility with your exact hot end, especially with High Flow."
+ },
+ {
+  "i": 124,
+  "start": 529.872,
+  "end": 532.356,
+  "text": "If you do swap, a few things are worth knowing."
+ },
+ {
+  "i": 125,
+  "start": 532.536,
+  "end": 534.356,
+  "text": "First, safety."
+ },
+ {
+  "i": 126,
+  "start": 534.536,
+  "end": 537.705,
+  "text": "Unload the filament and let the hot end cool to room temperature."
+ },
+ {
+  "i": 127,
+  "start": 537.885,
+  "end": 542.812,
+  "text": "Then switch off and unplug the printer before you touch it, and follow the hot end guide for your printer."
+ },
+ {
+  "i": 128,
+  "start": 542.992,
+  "end": 545.16,
+  "text": "Next, tell the printer and the slicer."
+ },
+ {
+  "i": 129,
+  "start": 545.34,
+  "end": 548.823,
+  "text": "Set the new nozzle on the printer's screen, including whether it's High Flow."
+ },
+ {
+  "i": 130,
+  "start": 549.003,
+  "end": 555.127,
+  "text": "In Bambu Studio, pick the printer with that nozzle, set the High Flow option there too, and use a print profile made for it."
+ },
+ {
+  "i": 131,
+  "start": 555.307,
+  "end": 557.327,
+  "text": "Otherwise the time estimate won't match."
+ },
+ {
+  "i": 132,
+  "start": 557.507,
+  "end": 561.078,
+  "text": "Then run a flow dynamics calibration, so the first print comes out right."
+ },
+ {
+  "i": 133,
+  "start": 561.258,
+  "end": 564.457,
+  "text": "If you're torn between the two, there's also the 0.6."
+ },
+ {
+  "i": 134,
+  "start": 564.637,
+  "end": 569.656,
+  "text": "Like I said in the nozzle sizes video, if you only buy one extra, make it a 0.6."
+ },
+ {
+  "i": 135,
+  "start": 569.836,
+  "end": 575.272,
+  "text": "So two very different stands, and the slicer said the 0.8 would save about forty five percent on both."
+ },
+ {
+  "i": 136,
+  "start": 575.452,
+  "end": 579.161,
+  "text": "When I printed the truss, the real saving came out the same, just under half."
+ },
+ {
+  "i": 137,
+  "start": 579.341,
+  "end": 582.94,
+  "text": "The walls hold it back, and the infill is where a big nozzle wins."
+ },
+ {
+  "i": 138,
+  "start": 583.12,
+  "end": 586.872,
+  "text": "Check the Line type breakdown on your own part, and you'll know before you swap."
+ },
+ {
+  "i": 139,
+  "start": 587.052,
+  "end": 589.029,
+  "text": "What would you print with a 0.8?"
+ },
+ {
+  "i": 140,
+  "start": 589.209,
+  "end": 591.029,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 141,
+  "start": 591.209,
+  "end": 597.313,
+  "text": "If this helped, give it a like, share it with someone who's thinking about a bigger nozzle, and subscribe for more designs you can make in Layerling."
+ }
+]

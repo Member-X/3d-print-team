@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 0.978,
+  "text": "Less than a minute."
+ },
+ {
+  "i": 1,
+  "start": 1.158,
+  "end": 7.42,
+  "text": "That's all point two eight millimeter layers saved on this plain block, out of thirteen, in Bambu Studio's estimate."
+ },
+ {
+  "i": 2,
+  "start": 7.6,
+  "end": 10.848,
+  "text": "On a small dome, the same change cut almost a quarter of the time."
+ },
+ {
+  "i": 3,
+  "start": 11.028,
+  "end": 13.412,
+  "text": "The block ran into a limit the dome never reached."
+ },
+ {
+  "i": 4,
+  "start": 13.592,
+  "end": 16.627,
+  "text": "Every filament profile has a max volumetric speed."
+ },
+ {
+  "i": 5,
+  "start": 16.807,
+  "end": 19.825,
+  "text": "It's how much filament the hot end is allowed to melt each second."
+ },
+ {
+  "i": 6,
+  "start": 20.005,
+  "end": 24.037,
+  "text": "For Bambu's PLA Basic, it's twenty one cubic millimeters a second."
+ },
+ {
+  "i": 7,
+  "start": 24.217,
+  "end": 29.753,
+  "text": "A thicker layer puts down more filament per millimeter, so once you hit that limit, the nozzle just moves slower."
+ },
+ {
+  "i": 8,
+  "start": 29.933,
+  "end": 34.631,
+  "text": "The block is mostly infill and walls, and at point two those were already running at that limit."
+ },
+ {
+  "i": 9,
+  "start": 34.811,
+  "end": 38.65,
+  "text": "Its top and bottom skins also got thicker, so it used a little more filament."
+ },
+ {
+  "i": 10,
+  "start": 38.83,
+  "end": 44.592,
+  "text": "The dome's small layers print slowly so each one can cool, so it never hit the limit, and fewer layers saved time."
+ },
+ {
+  "i": 11,
+  "start": 44.772,
+  "end": 48.354,
+  "text": "Slice your part at both heights and check the time before you give up quality."
+ },
+ {
+  "i": 12,
+  "start": 48.534,
+  "end": 50.514,
+  "text": "The full layer height test is on the channel."
+ },
+ {
+  "i": 13,
+  "start": 50.694,
+  "end": 52.544,
+  "text": "Like, share and subscribe."
+ }
+]

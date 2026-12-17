@@ -1,0 +1,15 @@
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: 1920, height: 1080, screen: { width: 3000, height: 3000 } });
+await lay.call("layerling_create_shape", { kind: "cylinder", width: 30, depth: 30, height: 20 });
+const id = (await lay.call("layerling_list_objects")).objects.at(-1).id;
+await lay.call("layerling_select_objects", { ids: [id] }); await sleep(500);
+await page.locator('button[title^="Mold"]').first().click(); await sleep(1500);
+const all = page.getByRole("button", { name: /^Two-part mold/ });
+console.log("role count", await all.count());
+for (let i = 0; i < await all.count(); i++) console.log(i, await all.nth(i).isVisible(), JSON.stringify(await all.nth(i).boundingBox()));
+const css = page.locator("button", { hasText: "Two-part mold" });
+console.log("css count", await css.count(), await css.first().isVisible().catch((e) => e.message));
+console.log(await page.evaluate(() => [...document.querySelectorAll("button")].filter((b) => /Two-part/.test(b.textContent)).map((b) => b.outerHTML.slice(0, 200))));
+console.log("label", await page.locator("label", { hasText: "Find the parting" }).count());
+await browser.close(); lay.close();

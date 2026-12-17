@@ -1,0 +1,18 @@
+[00:00.00 -> 00:03.84] I sliced the same block in Bambu Studio with twelve different infill patterns.
+[00:04.02 -> 00:07.40] Same printer profile, same settings, twenty percent infill.
+[00:07.58 -> 00:09.06] Here's what the estimates showed.
+[00:09.24 -> 00:11.17] Most came out at about twenty minutes.
+[00:11.35 -> 00:15.45] Grid, rectilinear, triangles, cubic, even concentric.
+[00:15.63 -> 00:19.83] Adaptive cubic was a touch quicker, and it used less filament than plain cubic.
+[00:20.01 -> 00:20.90] Three were slower.
+[00:21.08 -> 00:26.23] Cross hatch took about twenty-four minutes, gyroid about twenty-eight, and honeycomb about thirty.
+[00:26.41 -> 00:28.90] Those curves and turns can hold the nozzle back.
+[00:29.08 -> 00:30.56] Lightning was the surprise.
+[00:30.74 -> 00:36.50] It used about half the filament of grid, seven grams instead of thirteen, but the estimate was about the same time.
+[00:36.68 -> 00:42.31] On a block this small, every layer gets a minimum time to cool, and the walls and solid layers take time too.
+[00:42.49 -> 00:46.66] Lightning is mainly there to hold up the top surfaces, not to reinforce the part.
+[00:46.84 -> 00:48.60] And this is one small block.
+[00:48.78 -> 00:52.35] A bulkier part spends more time on infill, so the gaps can grow.
+[00:52.53 -> 00:54.10] Check your own slicer's estimate.
+[00:54.28 -> 00:56.84] The full video covers how to choose a pattern for the job.
+[00:57.02 -> 00:59.22] Like, share and subscribe for more.

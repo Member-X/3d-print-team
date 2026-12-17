@@ -1,0 +1,23 @@
+import fs from "node:fs";
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const OUT = process.argv[2]; const W = 1920, H = 1080;
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: W, height: H });
+const vis = (root) => page.evaluate((root) => { const r = document.querySelector(root) || document.body; const out = []; r.querySelectorAll("label,button,select,h2,h3,input[type=file],p.hint,small").forEach((e) => { if (!e.offsetParent && e.type !== "file") return; const s = (e.innerText || e.getAttribute("aria-label") || e.type || "").trim().replace(/\s+/g, " "); if (s && s.length < 90) out.push(e.tagName.toLowerCase() + ":" + s); }); return [...new Set(out)].join(" | "); }, root);
+const sb = page.locator('[data-group="shapes"] button, [data-group="shape"] button').filter({ visible: true }).first();
+if (await sb.count()) await sb.click(); else await page.mouse.click(209, 47); await sleep(1200);
+const ti = page.getByRole("button", { name: /^Tool insert/ }).filter({ visible: true }).first(); await ti.scrollIntoViewIfNeeded(); await ti.click(); await sleep(2500);
+await page.screenshot({ path: `${OUT}/p7-a.png` });
+const dlg = await page.evaluate(() => { const d = [...document.querySelectorAll("[role=dialog], .tool-insert-panel, aside, section")].filter((e) => e.offsetParent && /Make insert/.test(e.innerText)); return d.map((e) => e.tagName + "." + e.className).slice(0, 3); });
+console.log("DLG", dlg);
+console.log("A", (await vis("body")).split(" | ").filter((s) => !/Clipboard|Undo|Redo|History|Boolean|Mirror|Snap|Zoom|Lay flat|Align|Drop to|Center|Hide|Show|Section|Tape|Note|Protractor|Detail|Orthographic|workplane|Sketch|Look straight|Pin this|Search|Home|3D EDITOR|SKETCH|BOTTOM|TOP|FRONT|BACK|RIGHT|LEFT|view|Print|Check|Punch|Hull|Group|Bundle|Ungroup|Cut out|Loft|Pattern|Face|Split|Flexi|Support|Stencil|Cookie|Mold|Chamfer|Fillet|Hollow|Lid|Cable|Offset|Delete face|Simplify|Make exact|Surface|Paint|Build|File:|Workspace|focus|Add shape|object list/.test(s)).join(" | ").slice(0, 3000));
+const inp = page.locator("input[type=file]"); console.log("file inputs", await inp.count());
+for (let i = 0; i < await inp.count(); i++) console.log(" accept", await inp.nth(i).getAttribute("accept"));
+const [fc] = await Promise.all([page.waitForEvent("filechooser"), page.getByRole("button", { name: /^Choose a photo/ }).filter({ visible: true }).first().click()]);
+await fc.setFiles("H:/ClaudeStuff/3d-print-team/video-scripts/layerling-updates-dec/assets/tools-on-letter.jpg"); await sleep(5000);
+await page.screenshot({ path: `${OUT}/p7-b.png` });
+const ps = page.locator("select").filter({ hasText: /Letter/ }).first(); console.log("paper select", await ps.count());
+if (await ps.count()) { await ps.selectOption({ label: await ps.locator("option", { hasText: /^Letter/ }).first().innerText() }); await sleep(4000); }
+await page.screenshot({ path: `${OUT}/p7-c.png` });
+console.log("C", (await vis("body")).split(" | ").filter((s) => /label:|select:|button:(?!.*(Zoom|view))/.test(s)).slice(-70).join(" | ").slice(0, 3500));
+await browser.close(); lay.close();

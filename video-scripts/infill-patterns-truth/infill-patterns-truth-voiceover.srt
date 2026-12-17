@@ -1,0 +1,564 @@
+1
+00:00:00,000 --> 00:00:03,964
+Ask online which infill pattern is strongest and you'll get a flood of answers.
+
+2
+00:00:04,144 --> 00:00:07,542
+Gyroid, cubic, honeycomb, triangles.
+
+3
+00:00:07,722 --> 00:00:09,749
+People argue about it like it's a football team.
+
+4
+00:00:09,929 --> 00:00:13,367
+The funny thing is that each of those answers can be right, for a different job.
+
+5
+00:00:13,547 --> 00:00:18,482
+A pattern that holds up well when a weight presses on it can do much less when the same part bends.
+
+6
+00:00:18,662 --> 00:00:22,873
+So the useful question is how the part gets loaded, and the pattern follows from that.
+
+7
+00:00:23,053 --> 00:00:27,210
+In this video we'll go through the patterns your slicer offers and what each one is good at.
+
+8
+00:00:27,390 --> 00:00:32,637
+That covers the straight-line ones, the column ones, the three-dimensional ones and a couple of specialists.
+
+9
+00:00:32,817 --> 00:00:34,577
+You'll also get a quick way to pick.
+
+10
+00:00:34,757 --> 00:00:40,278
+And at the end I'll come back to one part, a wall-mounted shelf bracket, and tell you which pattern I'd give it and why.
+
+11
+00:00:40,458 --> 00:00:41,811
+One thing before we start.
+
+12
+00:00:41,991 --> 00:00:44,112
+Infill is the inside of the print.
+
+13
+00:00:44,292 --> 00:00:47,753
+If you haven't seen the walls versus infill video, it's linked in the description.
+
+14
+00:00:47,933 --> 00:00:52,503
+The short version is that walls and top layers usually do more for strength than infill does.
+
+15
+00:00:52,683 --> 00:00:56,614
+So think of everything in this video as the next step after you've sorted your walls.
+
+16
+00:00:56,794 --> 00:01:00,237
+To compare patterns fairly, you have to know what you're asking them to do.
+
+17
+00:01:00,417 --> 00:01:02,571
+Most loads come down to a few kinds.
+
+18
+00:01:02,751 --> 00:01:07,380
+The first is squeezing, a weight pressing on the part, like the feet under a heavy planter.
+
+19
+00:01:07,560 --> 00:01:12,990
+The second is bending, where one end is held and the other end gets pushed, like a hook or a bracket.
+
+20
+00:01:13,170 --> 00:01:17,505
+Bending puts most of the stress in the outer skin, which is why walls matter so much there.
+
+21
+00:01:17,685 --> 00:01:20,659
+The third is a straight pull along the part, like a strap.
+
+22
+00:01:20,839 --> 00:01:26,265
+And then there are parts that get dropped and knocked around from all sides, like a phone stand that lives in a bag.
+
+23
+00:01:26,445 --> 00:01:27,932
+One more thing to keep in mind.
+
+24
+00:01:28,112 --> 00:01:31,049
+The printer builds the infill in layers, from the bed up.
+
+25
+00:01:31,229 --> 00:01:37,391
+So the direction that counts is how the load lines up with those layers, which isn't always the way the part sits once you use it.
+
+26
+00:01:37,571 --> 00:01:40,008
+Patterns also come in two rough families.
+
+27
+00:01:40,188 --> 00:01:46,206
+Some, like grid and triangles, stack the same shape up the part, so they build straight columns from the bottom to the top.
+
+28
+00:01:46,386 --> 00:01:52,141
+Others, like cubic and gyroid, change shape as they go up and build a lattice that leans in more than one direction.
+
+29
+00:01:52,321 --> 00:01:53,808
+Let's start with the plain ones.
+
+30
+00:01:53,988 --> 00:01:57,735
+Cura calls it lines and PrusaSlicer calls it rectilinear.
+
+31
+00:01:57,915 --> 00:02:02,166
+It lays straight lines in one direction, then turns them ninety degrees on the next layer.
+
+32
+00:02:02,346 --> 00:02:05,335
+Grid puts both directions on the same layer, so they cross.
+
+33
+00:02:05,515 --> 00:02:09,214
+Both print fast, because the nozzle mostly moves in long straight runs.
+
+34
+00:02:09,394 --> 00:02:12,058
+And a printed line is strongest along its own length.
+
+35
+00:02:12,238 --> 00:02:17,066
+The catch is that the normal version alternates, so half the layers always run the other way.
+
+36
+00:02:17,246 --> 00:02:25,056
+If you want every layer lined up with one pull, PrusaSlicer, Bambu Studio and Orca have a pattern called aligned rectilinear that does exactly that.
+
+37
+00:02:25,236 --> 00:02:28,031
+Most slicers also let you rotate the infill angle.
+
+38
+00:02:28,211 --> 00:02:30,914
+Check a few layers in the preview to see what you actually got.
+
+39
+00:02:31,094 --> 00:02:33,435
+Grid has the problem I mentioned in the walls video.
+
+40
+00:02:33,615 --> 00:02:38,766
+Where lines cross on the same layer, filament piles up a little, and the nozzle can catch on the bumps.
+
+41
+00:02:38,946 --> 00:02:42,769
+That's annoying on a fast printer, and it can knock a tall, thin part loose.
+
+42
+00:02:42,949 --> 00:02:46,021
+So lines and grid are good for quick prints and simple parts.
+
+43
+00:02:46,201 --> 00:02:49,033
+Triangles and honeycomb both stack into tall columns.
+
+44
+00:02:49,213 --> 00:02:53,874
+When the squeeze runs along those columns, they hold up well, much like pillars holding up a building.
+
+45
+00:02:54,054 --> 00:02:55,491
+Triangles have another trick.
+
+46
+00:02:55,671 --> 00:03:02,687
+A triangle resists changing shape within its own layer, so triangle infill helps flat parts stay stiff sideways, like a base plate.
+
+47
+00:03:02,867 --> 00:03:05,921
+The thin printed sides can still bend, so it isn't magic.
+
+48
+00:03:06,101 --> 00:03:06,974
+And there's a catch.
+
+49
+00:03:07,154 --> 00:03:12,450
+Triangle lines cross on the same layer just like grid, three at a time, so they build up bumps too.
+
+50
+00:03:12,630 --> 00:03:17,157
+If your slicer has tri-hexagon, it shifts the lines so they don't all meet at one point.
+
+51
+00:03:17,337 --> 00:03:20,038
+Honeycomb is the one that looks the most impressive in the preview.
+
+52
+00:03:20,218 --> 00:03:21,827
+It does make strong columns.
+
+53
+00:03:22,007 --> 00:03:23,162
+The cost is time.
+
+54
+00:03:23,342 --> 00:03:29,422
+The nozzle changes direction constantly to trace all those hexagons, so honeycomb is one of the slowest patterns you can pick.
+
+55
+00:03:29,602 --> 00:03:35,620
+For a lot of everyday parts, triangles or grid at a slightly higher percentage will do a similar job in less time.
+
+56
+00:03:35,800 --> 00:03:38,411
+Compare the time estimate in your slicer and see.
+
+57
+00:03:38,591 --> 00:03:42,252
+What none of these patterns can do is stop a part from splitting between layers.
+
+58
+00:03:42,432 --> 00:03:48,874
+That weak spot is in the bond between the layers themselves, and no infill pattern fixes it, including the ones coming up next.
+
+59
+00:03:49,054 --> 00:03:52,889
+As the walls video showed, that comes down to how you turn the part on the plate.
+
+60
+00:03:53,069 --> 00:03:55,861
+Now the three-dimensional patterns, starting with cubic.
+
+61
+00:03:56,041 --> 00:03:58,489
+Picture a stack of cubes tipped up on one corner.
+
+62
+00:03:58,669 --> 00:04:04,743
+Each layer slices through those tilted cubes at a slightly different spot, so the lines shift as the print grows.
+
+63
+00:04:04,923 --> 00:04:09,725
+The result is a lattice that braces the part from all three directions, instead of just along one.
+
+64
+00:04:09,905 --> 00:04:13,712
+That makes cubic a good all-rounder for parts that get pushed from different sides.
+
+65
+00:04:13,892 --> 00:04:18,187
+It prints in straight lines, so it's fairly quick, though its lines do cross like grid.
+
+66
+00:04:18,367 --> 00:04:20,394
+Cubic also has cousins worth knowing.
+
+67
+00:04:20,574 --> 00:04:23,821
+PrusaSlicer, Bambu Studio and Orca have adaptive cubic.
+
+68
+00:04:24,001 --> 00:04:29,300
+It keeps the cubes small near the outside of the part and makes them bigger in the middle, where they do less work.
+
+69
+00:04:29,480 --> 00:04:32,223
+Cura has a similar idea called cubic subdivision.
+
+70
+00:04:32,403 --> 00:04:36,112
+You keep the dense support near the walls and save filament and time in the center.
+
+71
+00:04:36,292 --> 00:04:39,379
+Next up is gyroid, the pattern a lot of people swear by.
+
+72
+00:04:39,559 --> 00:04:41,001
+Gyroid is the wavy one.
+
+73
+00:04:41,181 --> 00:04:44,296
+It's based on a shape mathematicians call a minimal surface.
+
+74
+00:04:44,476 --> 00:04:47,804
+In a print, it shows up as smooth curves that shift on every layer.
+
+75
+00:04:47,984 --> 00:04:54,023
+Like cubic, it braces the part in all three directions, so it's a balanced choice when you can't predict how the part will get loaded.
+
+76
+00:04:54,203 --> 00:04:58,317
+A printed gyroid part is still weakest across its layers, though, like any print.
+
+77
+00:04:58,497 --> 00:05:00,377
+It also has two practical perks.
+
+78
+00:05:00,557 --> 00:05:05,994
+Its lines don't cross each other within a layer, so you don't get the buildup you see at grid or triangle crossings.
+
+79
+00:05:06,174 --> 00:05:12,250
+And the spaces inside connect up, so air or liquid can pass through them, as long as there's a way in and out.
+
+80
+00:05:12,430 --> 00:05:14,263
+So is gyroid the strongest?
+
+81
+00:05:14,443 --> 00:05:15,959
+There's no universal winner.
+
+82
+00:05:16,139 --> 00:05:22,126
+In a lot of tests gyroid scores near the top when a part gets loaded from more than one direction, but it doesn't win them all.
+
+83
+00:05:22,306 --> 00:05:27,061
+One study that squeezed small PLA cubes found a pattern called octet ahead of gyroid.
+
+84
+00:05:27,241 --> 00:05:30,683
+In other tests, honeycomb came out ahead on pulling and impact.
+
+85
+00:05:30,863 --> 00:05:33,746
+And lines lined up with a pull can carry that pull very well.
+
+86
+00:05:33,926 --> 00:05:38,374
+The curves can also print a little slower on some printers, since the nozzle is always turning.
+
+87
+00:05:38,554 --> 00:05:46,252
+Newer versions of Bambu Studio and Orca also list cross hatch, and a couple of wavy patterns called T-P-M-S that are gyroid's relatives.
+
+88
+00:05:46,432 --> 00:05:49,085
+The same question about the load decides whether to use them.
+
+89
+00:05:49,265 --> 00:05:51,847
+The last two patterns have more specialized jobs.
+
+90
+00:05:52,027 --> 00:05:57,280
+Concentric copies the outline of the part inward, ring after ring, like the growth rings in a tree.
+
+91
+00:05:57,460 --> 00:06:02,749
+It's popular for flexible filament like TPU, for things like a soft phone case or a squishy foot.
+
+92
+00:06:02,929 --> 00:06:07,187
+It can also do surprisingly well in a rigid part when the load runs along the rings.
+
+93
+00:06:07,367 --> 00:06:12,700
+Push across them, though, and nothing inside ties one ring to the next, so the walls end up doing the work.
+
+94
+00:06:12,880 --> 00:06:14,576
+Lightning is the other extreme.
+
+95
+00:06:14,756 --> 00:06:18,316
+It only grows little branches where the top surface needs something to sit on.
+
+96
+00:06:18,496 --> 00:06:22,748
+That saves a lot of filament inside the part, and often a lot of time, depending on the shape.
+
+97
+00:06:22,928 --> 00:06:27,464
+It's a great pick for a figurine or a display model, where the shell is strong enough on its own.
+
+98
+00:06:27,644 --> 00:06:31,125
+Just don't count on it to reinforce anything, because there's very little inside.
+
+99
+00:06:31,305 --> 00:06:33,592
+So how much does the pattern really change?
+
+100
+00:06:33,772 --> 00:06:37,157
+In a lot of studies, infill percentage turned out to be the bigger factor.
+
+101
+00:06:37,337 --> 00:06:38,357
+But not in all of them.
+
+102
+00:06:38,537 --> 00:06:42,296
+In one compression test, twenty percent grid beat forty percent gyroid.
+
+103
+00:06:42,476 --> 00:06:46,149
+So a pattern change can matter, and a higher percentage isn't always the answer.
+
+104
+00:06:46,329 --> 00:06:49,220
+You also don't have to use one setting for the whole part.
+
+105
+00:06:49,400 --> 00:06:56,877
+Most slicers let you drop a modifier shape onto one area, like the corner of a bracket or the space around a screw, and give just that spot more infill.
+
+106
+00:06:57,057 --> 00:06:59,267
+The rest of the part stays light and quick.
+
+107
+00:06:59,447 --> 00:07:02,975
+Results change with the filament, the printer and the test itself.
+
+108
+00:07:03,155 --> 00:07:08,817
+So treat any single chart you see online as one data point, and that goes for any chart I show you too.
+
+109
+00:07:08,997 --> 00:07:14,245
+If a part really matters, print a few of each version and test them the same way, under a load like the real one.
+
+110
+00:07:14,425 --> 00:07:16,312
+And wear safety glasses when you break them.
+
+111
+00:07:16,492 --> 00:07:18,852
+The quick way to pick comes down to one question.
+
+112
+00:07:19,032 --> 00:07:20,465
+How does the part get loaded?
+
+113
+00:07:20,645 --> 00:07:26,673
+If it's squeezed along the build direction, like feet, risers and stands printed upright, start with a column pattern.
+
+114
+00:07:26,853 --> 00:07:29,283
+Triangles or grid are quicker than honeycomb.
+
+115
+00:07:29,463 --> 00:07:32,854
+If it bends, sort the walls and the way it sits on the plate first.
+
+116
+00:07:33,034 --> 00:07:34,206
+Then pick the infill.
+
+117
+00:07:34,386 --> 00:07:38,820
+If it gets loaded from different directions, or you're not sure, use gyroid or cubic.
+
+118
+00:07:39,000 --> 00:07:42,232
+If it's a pull in one known direction, try aligned lines.
+
+119
+00:07:42,412 --> 00:07:46,176
+If the part is soft TPU, try concentric or gyroid.
+
+120
+00:07:46,356 --> 00:07:49,874
+And if nothing pushes on it at all, use lightning and save the filament.
+
+121
+00:07:50,054 --> 00:07:51,722
+So, the shelf bracket from the start.
+
+122
+00:07:51,902 --> 00:07:54,892
+It's screwed to a wall, and the shelf presses down on its arm.
+
+123
+00:07:55,072 --> 00:07:57,773
+That looks like weight pressing down, but look at where it's held.
+
+124
+00:07:57,953 --> 00:08:01,594
+The arm is fixed at one end and loaded along its length, so it bends.
+
+125
+00:08:01,774 --> 00:08:03,898
+Bending is a job for walls first.
+
+126
+00:08:04,078 --> 00:08:07,470
+I'd print it on its side, so every layer is a full L shape.
+
+127
+00:08:07,650 --> 00:08:10,659
+Then I'd give it four walls and an extra top and bottom layer.
+
+128
+00:08:10,839 --> 00:08:14,590
+For the inside, I'd use gyroid or cubic at around twenty percent.
+
+129
+00:08:14,770 --> 00:08:17,743
+A bracket also gets knocked and twisted as you load the shelf.
+
+130
+00:08:17,923 --> 00:08:20,586
+That lines up with the starting settings from the walls video.
+
+131
+00:08:20,766 --> 00:08:23,526
+I'd print it in PETG, like in the filament video.
+
+132
+00:08:23,706 --> 00:08:26,999
+Treat those as a starting point for a prototype, not a load rating.
+
+133
+00:08:27,179 --> 00:08:32,792
+The shape, the screws and the wall fixings all matter, and plastic can slowly creep under a steady load.
+
+134
+00:08:32,972 --> 00:08:35,264
+So use a printed bracket for light things only.
+
+135
+00:08:35,444 --> 00:08:37,412
+Don't hang anything heavy or dangerous on it.
+
+136
+00:08:37,592 --> 00:08:41,852
+And go easy on the screws, because on its side the screw holes run along the layers.
+
+137
+00:08:42,032 --> 00:08:44,523
+If you take one thing from this, make it the question.
+
+138
+00:08:44,703 --> 00:08:47,535
+Before you pick a pattern, ask how the part gets loaded.
+
+139
+00:08:47,715 --> 00:08:51,822
+Which infill pattern do you use for almost everything, and has it ever let you down?
+
+140
+00:08:52,002 --> 00:08:53,020
+Tell me in the comments.
+
+141
+00:08:53,200 --> 00:08:58,695
+If this helped, give it a like, share it with someone who's still arguing about gyroid, and subscribe for the next one.
+

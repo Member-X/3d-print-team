@@ -1,0 +1,35 @@
+{
+ "slot": 28.590000000000032,
+ "marks": [
+  {
+   "phrase": "five organizers",
+   "target": 0.29,
+   "actual": 0.31
+  },
+  {
+   "phrase": "Even grid when",
+   "target": 2.69,
+   "actual": 2.7
+  },
+  {
+   "phrase": "By hand for exact",
+   "target": 4.4,
+   "actual": 4.4
+  },
+  {
+   "phrase": "shaped pockets",
+   "target": 6.98,
+   "actual": 6.98
+  },
+  {
+   "phrase": "a lid for each compartment",
+   "target": 9,
+   "actual": 9
+  },
+  {
+   "phrase": "What would you sort first",
+   "target": 12.81,
+   "actual": 12.82
+  }
+ ]
+}

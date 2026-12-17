@@ -1,0 +1,40 @@
+{
+ "slot": 37.35,
+ "marks": [
+  {
+   "phrase": "Two boxes, both",
+   "target": 2.4,
+   "actual": 2.42
+  },
+  {
+   "phrase": "check yours",
+   "target": 6.98,
+   "actual": 6.99
+  },
+  {
+   "phrase": "forty-five millimeters tall",
+   "target": 11.42,
+   "actual": 11.43
+  },
+  {
+   "phrase": "thirty tall",
+   "target": 15.46,
+   "actual": 15.47
+  },
+  {
+   "phrase": "stacking foot",
+   "target": 19.05,
+   "actual": 19.06
+  },
+  {
+   "phrase": "Then a lid",
+   "target": 23.06,
+   "actual": 23.06
+  },
+  {
+   "phrase": "plain one with straight walls",
+   "target": 30.33,
+   "actual": 30.34
+  }
+ ]
+}

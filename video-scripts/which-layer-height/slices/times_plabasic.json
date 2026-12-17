@@ -1,0 +1,86 @@
+[
+ {
+  "model": "dome",
+  "layer": "0.08",
+  "time": "29m 53s",
+  "grams": "6.79",
+  "layers": 373
+ },
+ {
+  "model": "dome",
+  "layer": "0.12",
+  "time": "20m 22s",
+  "grams": "6.81",
+  "layers": 249
+ },
+ {
+  "model": "dome",
+  "layer": "0.16",
+  "time": "15m 43s",
+  "grams": "6.85",
+  "layers": 187
+ },
+ {
+  "model": "dome",
+  "layer": "0.2",
+  "time": "12m 50s",
+  "grams": "6.72",
+  "layers": 150
+ },
+ {
+  "model": "dome",
+  "layer": "0.24",
+  "time": "11m 2s",
+  "grams": "6.81",
+  "layers": 125
+ },
+ {
+  "model": "dome",
+  "layer": "0.28",
+  "time": "9m 47s",
+  "grams": "6.90",
+  "layers": 107
+ },
+ {
+  "model": "block",
+  "layer": "0.08",
+  "time": "28m 38s",
+  "grams": "11.92",
+  "layers": 249
+ },
+ {
+  "model": "block",
+  "layer": "0.12",
+  "time": "21m 0s",
+  "grams": "11.82",
+  "layers": 166
+ },
+ {
+  "model": "block",
+  "layer": "0.16",
+  "time": "16m 44s",
+  "grams": "11.80",
+  "layers": 125
+ },
+ {
+  "model": "block",
+  "layer": "0.2",
+  "time": "13m 14s",
+  "grams": "11.56",
+  "layers": 100
+ },
+ {
+  "model": "block",
+  "layer": "0.24",
+  "time": "12m 54s",
+  "grams": "11.88",
+  "layers": 84
+ },
+ {
+  "model": "block",
+  "layer": "0.28",
+  "time": "12m 19s",
+  "grams": "12.29",
+  "layers": 72
+ }
+]

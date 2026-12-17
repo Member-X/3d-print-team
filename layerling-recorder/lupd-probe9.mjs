@@ -1,0 +1,13 @@
+import fs from "node:fs";
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const OUT = process.argv[2];
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: 1600, height: 1000 });
+const objs = async () => (await lay.call("layerling_list_objects")).objects;
+await lay.call("layerling_create_shape", { kind: "cylinder", name: "Coaster", width: 100, depth: 100, height: 8, color: "#a16207" });
+const id = (await objs()).at(-1).id;
+const r = await lay.call("layerling_texture_surface", { id, pattern: "image", image: "treeRings", depth: 1.2, topFree: 0 }).catch((e) => String(e));
+console.log(JSON.stringify(r).slice(0, 300));
+const res = await lay.rpc("tools/call", { name: "layerling_capture_image", arguments: { ...lay.editor, face: "front-right-top", clean: true, plate: false } });
+const im = res.result?.content?.find((c) => c.type === "image"); if (im) fs.writeFileSync(`${OUT}/rings.png`, Buffer.from(im.data, "base64"));
+await browser.close(); lay.close();

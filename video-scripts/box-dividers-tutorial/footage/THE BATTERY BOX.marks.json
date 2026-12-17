@@ -1,0 +1,145 @@
+{
+ "slot": 117.92999999999995,
+ "marks": [
+  {
+   "phrase": "An AA is about",
+   "target": 3.3,
+   "actual": 3.31
+  },
+  {
+   "phrase": "A triple A",
+   "target": 7.6,
+   "actual": 7.6
+  },
+  {
+   "phrase": "A nine volt",
+   "target": 10.85,
+   "actual": 10.86
+  },
+  {
+   "phrase": "so the box is sixty-five",
+   "target": 18.26,
+   "actual": 18.26
+  },
+  {
+   "phrase": "switch straight to By hand",
+   "target": 22.28,
+   "actual": 24.11
+  },
+  {
+   "phrase": "click Remove all walls",
+   "target": 23.76,
+   "actual": 25.88
+  },
+  {
+   "phrase": "I add walls",
+   "target": 26.71,
+   "actual": 31.59
+  },
+  {
+   "phrase": "Thirty-two millimeters for the AAs",
+   "target": 29.29,
+   "actual": 35.21
+  },
+  {
+   "phrase": "Twenty-four for the triple As",
+   "target": 32.5,
+   "actual": 35.21
+  },
+  {
+   "phrase": "Thirty for the nine volts",
+   "target": 34.5,
+   "actual": 38.19
+  },
+  {
+   "phrase": "the last lane for coin cells",
+   "target": 36.72,
+   "actual": 41.04
+  },
+  {
+   "phrase": "Flush dividers this time",
+   "target": 39.78,
+   "actual": 42.25
+  },
+  {
+   "phrase": "Now the lid",
+   "target": 44.07,
+   "actual": 48.73
+  },
+  {
+   "phrase": "In the Lid panel",
+   "target": 46.05,
+   "actual": 51.76
+  },
+  {
+   "phrase": "One per compartment",
+   "target": 49.35,
+   "actual": 53.86
+  },
+  {
+   "phrase": "I add a hinge at the back",
+   "target": 53.36,
+   "actual": 56.99
+  },
+  {
+   "phrase": "set to Outside",
+   "target": 54.98,
+   "actual": 59.34
+  },
+  {
+   "phrase": "I set the pin to three",
+   "target": 58.9,
+   "actual": 62.24
+  },
+  {
+   "phrase": "Print the pin too",
+   "target": 61.03,
+   "actual": 64.77
+  },
+  {
+   "phrase": "Under Labels for the compartments",
+   "target": 68.01,
+   "actual": 68.01
+  },
+  {
+   "phrase": "type AA",
+   "target": 71.66,
+   "actual": 71.67
+  },
+  {
+   "phrase": "They're cut into the lids",
+   "target": 74.4,
+   "actual": 81.68
+  },
+  {
+   "phrase": "Now you open just",
+   "target": 78.98,
+   "actual": 86.34
+  },
+  {
+   "phrase": "Keep nine volts",
+   "target": 85.57,
+   "actual": 88.34
+  },
+  {
+   "phrase": "On a plain copy",
+   "target": 95.19,
+   "actual": 95.19
+  },
+  {
+   "phrase": "Lift the insert out",
+   "target": 105.82,
+   "actual": 108.07
+  },
+  {
+   "phrase": "Its outer wall stops",
+   "target": 108.75,
+   "actual": 110.29
+  },
+  {
+   "phrase": "Scoops and shaped pockets",
+   "target": 113.37,
+   "actual": 113.38
+  }
+ ]
+}

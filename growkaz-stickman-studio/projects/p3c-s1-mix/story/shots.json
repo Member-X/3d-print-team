@@ -1,0 +1,215 @@
+{
+ "title": "p3c-s1-mix",
+ "duration": 47.396,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 4.018,
+   "line": "Bambu's new P3C can change colors in as little as six seconds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 4.018,
+   "end": 8.034,
+   "line": "But its new AMS 3P makes you push every spool in by hand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 8.034,
+   "end": 10.287,
+   "line": "There's no loading motor in the AMS.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 10.287,
+   "end": 18.021,
+   "line": "You start loading on the screen and push the filament down the tube toward the right tool. Then you wait for it to heat, and push the last bit until the gears grab it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 18.021,
+   "end": 24.031,
+   "line": "Unloading isn't automatic either. After the printer cuts the filament, you pull about half a meter back out by hand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 24.031,
+   "end": 29.699,
+   "line": "The original AMS, the AMS Lite and the AMS 2 Pro all pull filament in on their own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 29.699,
+   "end": 38.88,
+   "line": "CNC Kitchen says swapping all seven spools on the P3C takes a good five minutes, standing next to it. And Bambu says there's no official add-on to make it automatic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 38.88,
+   "end": 42.896,
+   "line": "If you change colors a lot between prints, think about that before you buy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 42.896,
+   "end": 45.474,
+   "line": "All ten things I'd check are in the full video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b010",
+   "start": 45.474,
+   "end": 47.396,
+   "line": "Like, share and subscribe.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 47.396,
+   "mood": "playful",
+   "intensity": 0.36
+  }
+ ],
+ "sfx": []
+}

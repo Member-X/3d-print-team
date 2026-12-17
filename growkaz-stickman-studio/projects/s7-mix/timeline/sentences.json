@@ -1,0 +1,944 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.054,
+  "text": "It's easy to stick with the default settings."
+ },
+ {
+  "i": 1,
+  "start": 2.234,
+  "end": 4.13,
+  "text": "And honestly, they're a good starting point."
+ },
+ {
+  "i": 2,
+  "start": 4.31,
+  "end": 8.796,
+  "text": "But there are a handful of settings, a click or two away, that fix things the defaults can't."
+ },
+ {
+  "i": 3,
+  "start": 8.976,
+  "end": 14.548,
+  "text": "Like a seam that runs down the front of your print, a rough flat top, or a bolt that won't go through its hole."
+ },
+ {
+  "i": 4,
+  "start": 14.728,
+  "end": 18.936,
+  "text": "In this video, we'll go through seven settings in Bambu Studio that are worth knowing."
+ },
+ {
+  "i": 5,
+  "start": 19.116,
+  "end": 22.906,
+  "text": "For each one you'll see what it does, where to find it, and when to leave it alone."
+ },
+ {
+  "i": 6,
+  "start": 23.086,
+  "end": 25.236,
+  "text": "I'll show the sliced toolpaths for each setting."
+ },
+ {
+  "i": 7,
+  "start": 25.416,
+  "end": 30.246,
+  "text": "They show what the printer is told to do, but the real finish and fit still need a printed test."
+ },
+ {
+  "i": 8,
+  "start": 30.426,
+  "end": 35.481,
+  "text": "These settings are in OrcaSlicer too, often under the same names, and PrusaSlicer has most of them."
+ },
+ {
+  "i": 9,
+  "start": 35.661,
+  "end": 37.481,
+  "text": "Quick tip before we start."
+ },
+ {
+  "i": 10,
+  "start": 37.661,
+  "end": 43.669,
+  "text": "Several of these settings only show up in Advanced mode, so flip the Advanced switch at the top of the print settings panel first."
+ },
+ {
+  "i": 11,
+  "start": 43.849,
+  "end": 50.798,
+  "text": "Otherwise you'll go looking for them and they won't be there, unless you've turned on Develop mode in the preferences, which shows everything and greys that switch out."
+ },
+ {
+  "i": 12,
+  "start": 50.978,
+  "end": 54.282,
+  "text": "Defaults can also change a little between printers and presets."
+ },
+ {
+  "i": 13,
+  "start": 54.462,
+  "end": 55.219,
+  "text": "One more thing."
+ },
+ {
+  "i": 14,
+  "start": 55.399,
+  "end": 62.501,
+  "text": "In the same section as number five, there's a setting that's already active on most Bambu printers, and it helps with a problem you might not even know you had."
+ },
+ {
+  "i": 15,
+  "start": 62.681,
+  "end": 64.475,
+  "text": "By the end, you'll know what it is."
+ },
+ {
+  "i": 16,
+  "start": 64.655,
+  "end": 67.206,
+  "text": "Every wall loop has to start and stop somewhere."
+ },
+ {
+  "i": 17,
+  "start": 67.386,
+  "end": 74.854,
+  "text": "Where it starts, there's a tiny bump or gap, and when those line up layer after layer, you get a seam: a thin line running up the side of the print."
+ },
+ {
+  "i": 18,
+  "start": 75.034,
+  "end": 77.151,
+  "text": "You'll find it under Quality, then Seam."
+ },
+ {
+  "i": 19,
+  "start": 77.331,
+  "end": 82.283,
+  "text": "The default is Aligned, which tries to stack the seam in one tidy line, often in a corner."
+ },
+ {
+  "i": 20,
+  "start": 82.463,
+  "end": 85.66,
+  "text": "Back favors the back of the build plate, so turn your model to suit."
+ },
+ {
+  "i": 21,
+  "start": 85.84,
+  "end": 89.265,
+  "text": "It's great for anything with an obvious front, like a figure or a sign."
+ },
+ {
+  "i": 22,
+  "start": 89.445,
+  "end": 95.75,
+  "text": "Nearest still looks for a corner to hide the seam in, but if there isn't one, it puts the seam wherever the nozzle is closest, which saves travel."
+ },
+ {
+  "i": 23,
+  "start": 95.93,
+  "end": 98.909,
+  "text": "And Random scatters it all over, so there's no single line."
+ },
+ {
+  "i": 24,
+  "start": 99.089,
+  "end": 102.336,
+  "text": "The catch is that you get small bumps all over the surface instead."
+ },
+ {
+  "i": 25,
+  "start": 102.516,
+  "end": 106.529,
+  "text": "Newer versions of Bambu Studio also have a scarf seam, and it's usually off."
+ },
+ {
+  "i": 26,
+  "start": 106.709,
+  "end": 112.921,
+  "text": "Instead of starting the loop at full height, it ramps the start in and overlaps the end, a bit like a scarf joint in woodwork."
+ },
+ {
+  "i": 27,
+  "start": 113.101,
+  "end": 115.997,
+  "text": "Normally it's set for each filament, in the filament settings."
+ },
+ {
+  "i": 28,
+  "start": 116.177,
+  "end": 123.877,
+  "text": "To switch it on for one print, go to the same Seam section, tick Override filament scarf seam setting, then set Scarf seam type to Contour."
+ },
+ {
+  "i": 29,
+  "start": 124.057,
+  "end": 127.575,
+  "text": "On smooth, curved walls, it can make the seam much harder to see."
+ },
+ {
+  "i": 30,
+  "start": 127.755,
+  "end": 131.135,
+  "text": "It won't make it vanish on every print, so try it on a round box first."
+ },
+ {
+  "i": 31,
+  "start": 131.315,
+  "end": 134.516,
+  "text": "And if you want full control, Bambu Studio lets you paint the seam."
+ },
+ {
+  "i": 32,
+  "start": 134.696,
+  "end": 141.593,
+  "text": "Pick the seam painting tool, brush a line onto the model where you want the seam, like an inside corner or the back edge, and the slicer puts it there."
+ },
+ {
+  "i": 33,
+  "start": 141.773,
+  "end": 143.593,
+  "text": "Next up, ironing."
+ },
+ {
+  "i": 34,
+  "start": 143.773,
+  "end": 148.883,
+  "text": "A flat top surface is made of lines laid side by side, and you can see and feel every one of them."
+ },
+ {
+  "i": 35,
+  "start": 149.063,
+  "end": 154.409,
+  "text": "Ironing sends the hot nozzle back over the top layer, very slowly, while it pushes out just a little filament."
+ },
+ {
+  "i": 36,
+  "start": 154.589,
+  "end": 157.626,
+  "text": "On most Bambu printers, that's set to ten percent flow."
+ },
+ {
+  "i": 37,
+  "start": 157.806,
+  "end": 160.516,
+  "text": "A few, like the P3C, use a bit more."
+ },
+ {
+  "i": 38,
+  "start": 160.696,
+  "end": 164.597,
+  "text": "That fills the tiny valleys between the lines and smooths the surface out."
+ },
+ {
+  "i": 39,
+  "start": 164.777,
+  "end": 167.668,
+  "text": "It's under Quality, then Ironing, and it's off by default."
+ },
+ {
+  "i": 40,
+  "start": 167.848,
+  "end": 170.728,
+  "text": "Topmost surface irons the highest top of each object."
+ },
+ {
+  "i": 41,
+  "start": 170.908,
+  "end": 173.984,
+  "text": "Top surfaces irons every flat area that faces up."
+ },
+ {
+  "i": 42,
+  "start": 174.164,
+  "end": 178.336,
+  "text": "On a sign, a coaster or the lid of a box, the difference can be really obvious."
+ },
+ {
+  "i": 43,
+  "start": 178.516,
+  "end": 180.336,
+  "text": "There are two catches."
+ },
+ {
+  "i": 44,
+  "start": 180.516,
+  "end": 184.856,
+  "text": "It adds time, because the nozzle has to cover the whole top again at a slow speed."
+ },
+ {
+  "i": 45,
+  "start": 185.036,
+  "end": 187.951,
+  "text": "And it works best on flat tops that sit level with the plate."
+ },
+ {
+  "i": 46,
+  "start": 188.131,
+  "end": 195.371,
+  "text": "On a curved or sloped top, it can touch the tiny steps between layers, but it can't smooth out the curve, so it mostly adds time."
+ },
+ {
+  "i": 47,
+  "start": 195.551,
+  "end": 197.618,
+  "text": "It does nothing for the sides of the print either."
+ },
+ {
+  "i": 48,
+  "start": 197.798,
+  "end": 203.904,
+  "text": "On some printers, long ironing passes can also lead to a clog, so if that happens, turn it back off for big tops."
+ },
+ {
+  "i": 49,
+  "start": 204.084,
+  "end": 206.433,
+  "text": "Ironing also can't rescue a bad top layer."
+ },
+ {
+  "i": 50,
+  "start": 206.613,
+  "end": 209.806,
+  "text": "If the top already has gaps or pillowing, sort that first."
+ },
+ {
+  "i": 51,
+  "start": 209.986,
+  "end": 211.806,
+  "text": "That's actually our next setting."
+ },
+ {
+  "i": 52,
+  "start": 211.986,
+  "end": 215.058,
+  "text": "This one fixes a problem lots of people blame on their printer."
+ },
+ {
+  "i": 53,
+  "start": 215.238,
+  "end": 220.573,
+  "text": "You print a box with low infill, and the top comes out with little bumps and gaps, almost like a quilt."
+ },
+ {
+  "i": 54,
+  "start": 220.753,
+  "end": 222.573,
+  "text": "That's called pillowing."
+ },
+ {
+  "i": 55,
+  "start": 222.753,
+  "end": 225.868,
+  "text": "The first top layers have to bridge across the gaps in the infill below."
+ },
+ {
+  "i": 56,
+  "start": 226.048,
+  "end": 229.658,
+  "text": "They can sag, curl or leave holes before the later layers cover them."
+ },
+ {
+  "i": 57,
+  "start": 229.838,
+  "end": 231.868,
+  "text": "The fix is often just more top layers."
+ },
+ {
+  "i": 58,
+  "start": 232.048,
+  "end": 234.761,
+  "text": "It's under Strength, in the top and bottom shell section."
+ },
+ {
+  "i": 59,
+  "start": 234.941,
+  "end": 240.738,
+  "text": "Bambu's zero point two millimeter standard profile uses five top layers, or one millimeter, whichever is thicker."
+ },
+ {
+  "i": 60,
+  "start": 240.918,
+  "end": 243.117,
+  "text": "If you see pillowing, try six or seven."
+ },
+ {
+  "i": 61,
+  "start": 243.297,
+  "end": 246.47,
+  "text": "Each extra layer gets one more chance to cover the one before it."
+ },
+ {
+  "i": 62,
+  "start": 246.65,
+  "end": 250.675,
+  "text": "Raising the infill a little can help as well, because the gaps under the top get smaller."
+ },
+ {
+  "i": 63,
+  "start": 250.855,
+  "end": 254.243,
+  "text": "And check your cooling, because those first bridging lines need air to set."
+ },
+ {
+  "i": 64,
+  "start": 254.423,
+  "end": 256.905,
+  "text": "If your tops already look clean, leave it alone."
+ },
+ {
+  "i": 65,
+  "start": 257.085,
+  "end": 259.418,
+  "text": "Extra top layers cost filament and time."
+ },
+ {
+  "i": 66,
+  "start": 259.598,
+  "end": 264.333,
+  "text": "If you saw my walls versus infill video, you'll know top layers matter for strength as well."
+ },
+ {
+  "i": 67,
+  "start": 264.513,
+  "end": 266.333,
+  "text": "It's linked in the description."
+ },
+ {
+  "i": 68,
+  "start": 266.513,
+  "end": 269.183,
+  "text": "So far that's seams, ironing and top layers."
+ },
+ {
+  "i": 69,
+  "start": 269.363,
+  "end": 273.746,
+  "text": "Next, we'll look at thin details, fit, texture, and printing several parts at once."
+ },
+ {
+  "i": 70,
+  "start": 273.926,
+  "end": 275.816,
+  "text": "Number four is the wall generator."
+ },
+ {
+  "i": 71,
+  "start": 275.996,
+  "end": 279.165,
+  "text": "It's under Quality, and Bambu Studio's default is Classic."
+ },
+ {
+  "i": 72,
+  "start": 279.345,
+  "end": 282.69,
+  "text": "Classic uses fixed line widths for the outer and inner walls."
+ },
+ {
+  "i": 73,
+  "start": 282.87,
+  "end": 284.69,
+  "text": "That works well on most parts."
+ },
+ {
+  "i": 74,
+  "start": 284.87,
+  "end": 293.263,
+  "text": "But on thin features, like small lettering, a thin rib or a sharp point, those fixed lines don't fit neatly, and the slicer leaves gaps or tiny filler lines."
+ },
+ {
+  "i": 75,
+  "start": 293.443,
+  "end": 296.315,
+  "text": "Arachne can change the width of each line to fit the space."
+ },
+ {
+  "i": 76,
+  "start": 296.495,
+  "end": 298.899,
+  "text": "Where a wall gets thin, the lines get thinner."
+ },
+ {
+  "i": 77,
+  "start": 299.079,
+  "end": 301.014,
+  "text": "Where it gets wide, they get wider."
+ },
+ {
+  "i": 78,
+  "start": 301.194,
+  "end": 303.933,
+  "text": "So thin details come out more solid and more complete."
+ },
+ {
+  "i": 79,
+  "start": 304.113,
+  "end": 307.236,
+  "text": "It's especially good for text and small, detailed parts."
+ },
+ {
+  "i": 80,
+  "start": 307.416,
+  "end": 309.236,
+  "text": "You can see it for yourself in the preview."
+ },
+ {
+  "i": 81,
+  "start": 309.416,
+  "end": 314.266,
+  "text": "Switch the view to line width, and Arachne's walls show up in different colors where the width changes."
+ },
+ {
+  "i": 82,
+  "start": 314.446,
+  "end": 316.266,
+  "text": "It isn't better for everything."
+ },
+ {
+  "i": 83,
+  "start": 316.446,
+  "end": 320.284,
+  "text": "Some people find Classic gives more even outer walls on simple boxy parts."
+ },
+ {
+  "i": 84,
+  "start": 320.464,
+  "end": 326.812,
+  "text": "So a good rule is Classic for plain shapes, and Arachne when the preview shows gaps or missing bits in thin areas."
+ },
+ {
+  "i": 85,
+  "start": 326.992,
+  "end": 330.55,
+  "text": "Have you ever printed something with a hole for a bolt, and the bolt wouldn't go in?"
+ },
+ {
+  "i": 86,
+  "start": 330.73,
+  "end": 333.97,
+  "text": "Holes in printed parts often come out a little smaller than designed."
+ },
+ {
+  "i": 87,
+  "start": 334.15,
+  "end": 336.179,
+  "text": "Part of the reason is the file itself."
+ },
+ {
+  "i": 88,
+  "start": 336.359,
+  "end": 344.484,
+  "text": "An STL file can't store a perfect circle, so a round hole is made of lots of short straight edges, and those edges sit just inside the real circle."
+ },
+ {
+  "i": 89,
+  "start": 344.664,
+  "end": 348.777,
+  "text": "Add a little shrinking as the filament cools, and a bolt that should slide in gets stuck."
+ },
+ {
+  "i": 90,
+  "start": 348.957,
+  "end": 353.654,
+  "text": "Bambu Studio has a setting for exactly this: X-Y hole compensation."
+ },
+ {
+  "i": 91,
+  "start": 353.834,
+  "end": 357.629,
+  "text": "It's under Quality, in the Precision section, and it's set to zero by default."
+ },
+ {
+  "i": 92,
+  "start": 357.809,
+  "end": 360.487,
+  "text": "A positive number pushes the edge of each hole outward."
+ },
+ {
+  "i": 93,
+  "start": 360.667,
+  "end": 364.128,
+  "text": "It works on every side, so the hole gets about twice that much wider."
+ },
+ {
+  "i": 94,
+  "start": 364.308,
+  "end": 367.01,
+  "text": "Try zero point zero five millimeters first."
+ },
+ {
+  "i": 95,
+  "start": 367.19,
+  "end": 370.386,
+  "text": "That adds about zero point one to the width of a round hole."
+ },
+ {
+  "i": 96,
+  "start": 370.566,
+  "end": 374.123,
+  "text": "Then print a small test piece with your bolt or pin, and adjust from there."
+ },
+ {
+  "i": 97,
+  "start": 374.303,
+  "end": 376.123,
+  "text": "One catch."
+ },
+ {
+  "i": 98,
+  "start": 376.303,
+  "end": 381.501,
+  "text": "It works on holes that run up through the layers, like one pointing straight up as the part sits on the plate."
+ },
+ {
+  "i": 99,
+  "start": 381.681,
+  "end": 385.614,
+  "text": "A hole lying on its side usually won't change, so don't think the setting is broken."
+ },
+ {
+  "i": 100,
+  "start": 385.794,
+  "end": 388.493,
+  "text": "Right next to it is X-Y contour compensation."
+ },
+ {
+  "i": 101,
+  "start": 388.673,
+  "end": 391.019,
+  "text": "It does the same job for the outside of the part."
+ },
+ {
+  "i": 102,
+  "start": 391.199,
+  "end": 397.82,
+  "text": "Use it carefully, because it changes the size of the whole outside, so a part that fits into something else can end up too big or too small."
+ },
+ {
+  "i": 103,
+  "start": 398.0,
+  "end": 401.759,
+  "text": "And if you design your own parts, the better fix is to add the gap in the model."
+ },
+ {
+  "i": 104,
+  "start": 401.939,
+  "end": 406.469,
+  "text": "My lid video shows how much gap to leave for a lid that fits, and it's linked in the description."
+ },
+ {
+  "i": 105,
+  "start": 406.649,
+  "end": 408.475,
+  "text": "Number six is just fun."
+ },
+ {
+  "i": 106,
+  "start": 408.655,
+  "end": 416.136,
+  "text": "Fuzzy skin makes the nozzle wobble in and out as it prints the outer wall, so the surface comes out rough, a bit like felt or a stone texture."
+ },
+ {
+  "i": 107,
+  "start": 416.316,
+  "end": 421.699,
+  "text": "It hides layer lines really well, and it gives things like handles, pots and phone stands a grippy feel."
+ },
+ {
+  "i": 108,
+  "start": 421.879,
+  "end": 423.956,
+  "text": "It's under Others, and it's off by default."
+ },
+ {
+  "i": 109,
+  "start": 424.136,
+  "end": 429.604,
+  "text": "You can choose Contour, which only does the outside, or Contour and hole, or All walls."
+ },
+ {
+  "i": 110,
+  "start": 429.784,
+  "end": 432.711,
+  "text": "Thickness sets how far the nozzle moves in and out."
+ },
+ {
+  "i": 111,
+  "start": 432.891,
+  "end": 435.241,
+  "text": "The default is zero point three millimeters."
+ },
+ {
+  "i": 112,
+  "start": 435.421,
+  "end": 437.987,
+  "text": "Point distance sets how far apart the bumps are."
+ },
+ {
+  "i": 113,
+  "start": 438.167,
+  "end": 440.77,
+  "text": "Keep it off any surface that has to fit something else."
+ },
+ {
+  "i": 114,
+  "start": 440.95,
+  "end": 445.505,
+  "text": "A fuzzy outer wall is bumpier, so a lid or a peg that fitted before can stop fitting."
+ },
+ {
+  "i": 115,
+  "start": 445.685,
+  "end": 449.614,
+  "text": "And it only changes the walls, so flat tops and bottoms keep their normal finish."
+ },
+ {
+  "i": 116,
+  "start": 449.794,
+  "end": 452.688,
+  "text": "Last up, a handy option for printing several parts."
+ },
+ {
+  "i": 117,
+  "start": 452.868,
+  "end": 457.171,
+  "text": "When you print several parts on one plate, Bambu Studio's default is By layer."
+ },
+ {
+  "i": 118,
+  "start": 457.351,
+  "end": 461.5,
+  "text": "It prints layer one of every part, then layer two of every part, and so on."
+ },
+ {
+  "i": 119,
+  "start": 461.68,
+  "end": 466.154,
+  "text": "That's fine, but the nozzle travels between parts on every layer, which can leave strings."
+ },
+ {
+  "i": 120,
+  "start": 466.334,
+  "end": 469.367,
+  "text": "And if one part fails, the mess can knock the others over."
+ },
+ {
+  "i": 121,
+  "start": 469.547,
+  "end": 473.714,
+  "text": "Picture four small figures on one plate, with a string between every one of them."
+ },
+ {
+  "i": 122,
+  "start": 473.894,
+  "end": 479.508,
+  "text": "Switch Print sequence to By object, under Others, and it prints one whole part, then moves on to the next."
+ },
+ {
+  "i": 123,
+  "start": 479.688,
+  "end": 483.539,
+  "text": "There's less travel between parts, and one failure doesn't have to ruin the whole plate."
+ },
+ {
+  "i": 124,
+  "start": 483.719,
+  "end": 485.539,
+  "text": "There's a limit, though."
+ },
+ {
+  "i": 125,
+  "start": 485.719,
+  "end": 490.924,
+  "text": "The whole toolhead, and the parts of the printer around it, have to move past the parts that are already finished."
+ },
+ {
+  "i": 126,
+  "start": 491.104,
+  "end": 494.814,
+  "text": "So the parts need space between them, and only the last one can be really tall."
+ },
+ {
+  "i": 127,
+  "start": 494.994,
+  "end": 496.814,
+  "text": "How tall depends on your printer."
+ },
+ {
+  "i": 128,
+  "start": 496.994,
+  "end": 503.092,
+  "text": "Pick the right printer in Bambu Studio, spread the parts out, and fix every clearance warning it shows you before you print."
+ },
+ {
+  "i": 129,
+  "start": 503.272,
+  "end": 505.352,
+  "text": "So what about the setting that's already active?"
+ },
+ {
+  "i": 130,
+  "start": 505.532,
+  "end": 510.15,
+  "text": "It's elephant foot compensation, in the same Precision section as hole compensation."
+ },
+ {
+  "i": 131,
+  "start": 510.33,
+  "end": 514.539,
+  "text": "The first layer gets pressed onto the plate, so it spreads out a little wider than the rest."
+ },
+ {
+  "i": 132,
+  "start": 514.719,
+  "end": 518.848,
+  "text": "That's elephant foot, and it's why a box can be slightly wider at the very bottom."
+ },
+ {
+  "i": 133,
+  "start": 519.028,
+  "end": 522.012,
+  "text": "This setting shrinks the first layer a touch to make up for it."
+ },
+ {
+  "i": 134,
+  "start": 522.192,
+  "end": 526.165,
+  "text": "On most Bambu printers it's already on, at less than two tenths of a millimeter."
+ },
+ {
+  "i": 135,
+  "start": 526.345,
+  "end": 529.01,
+  "text": "The A1 mini is the one that has it set to zero."
+ },
+ {
+  "i": 136,
+  "start": 529.19,
+  "end": 532.683,
+  "text": "If your lid catches only at the bottom edge, this is the number to look at."
+ },
+ {
+  "i": 137,
+  "start": 532.863,
+  "end": 537.164,
+  "text": "My seven print fails video covers the other fixes for it, and it's linked below too."
+ },
+ {
+  "i": 138,
+  "start": 537.344,
+  "end": 539.164,
+  "text": "So that's seven settings."
+ },
+ {
+  "i": 139,
+  "start": 539.344,
+  "end": 542.148,
+  "text": "Seam position and the scarf seam for a cleaner side."
+ },
+ {
+  "i": 140,
+  "start": 542.328,
+  "end": 544.148,
+  "text": "Ironing for flat tops."
+ },
+ {
+  "i": 141,
+  "start": 544.328,
+  "end": 546.148,
+  "text": "More top layers for pillowing."
+ },
+ {
+  "i": 142,
+  "start": 546.328,
+  "end": 548.148,
+  "text": "Arachne for thin details."
+ },
+ {
+  "i": 143,
+  "start": 548.328,
+  "end": 550.676,
+  "text": "Hole compensation for parts that have to fit."
+ },
+ {
+  "i": 144,
+  "start": 550.856,
+  "end": 552.704,
+  "text": "Fuzzy skin for texture and grip."
+ },
+ {
+  "i": 145,
+  "start": 552.884,
+  "end": 555.326,
+  "text": "And print by object when the parts have enough room."
+ },
+ {
+  "i": 146,
+  "start": 555.506,
+  "end": 562.577,
+  "text": "I left out supports and wall count on purpose, because each of those has its own video on the channel, and brims came up in the seven print fails video."
+ },
+ {
+  "i": 147,
+  "start": 562.757,
+  "end": 564.643,
+  "text": "None of these need to be on all the time."
+ },
+ {
+  "i": 148,
+  "start": 564.823,
+  "end": 569.792,
+  "text": "Change one, check the slicer preview, and print a small test before you trust it on a big print."
+ },
+ {
+  "i": 149,
+  "start": 569.972,
+  "end": 573.263,
+  "text": "Save the ones you like as your own preset, so you don't have to set them again."
+ },
+ {
+  "i": 150,
+  "start": 573.443,
+  "end": 575.886,
+  "text": "Some of these can be changed for just one part, too."
+ },
+ {
+  "i": 151,
+  "start": 576.066,
+  "end": 580.726,
+  "text": "Select a part in the object list, right-click it and add a setting just for that part."
+ },
+ {
+  "i": 152,
+  "start": 580.906,
+  "end": 584.384,
+  "text": "So one part can get fuzzy skin and the lid next to it stays smooth."
+ },
+ {
+  "i": 153,
+  "start": 584.564,
+  "end": 587.364,
+  "text": "Print sequence is different, because it applies to the whole plate."
+ },
+ {
+  "i": 154,
+  "start": 587.544,
+  "end": 589.364,
+  "text": "Which of these are you trying first?"
+ },
+ {
+  "i": 155,
+  "start": 589.544,
+  "end": 591.363,
+  "text": "Let me know in the comments."
+ },
+ {
+  "i": 156,
+  "start": 591.543,
+  "end": 596.834,
+  "text": "And if this helped, give it a like, share it with someone who still prints everything on the defaults, and subscribe for more."
+ }
+]

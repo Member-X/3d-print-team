@@ -1,0 +1,21 @@
+// Probe for the "Where's the fit test" Short: portrait editor with bigger UI, find gear / Workplane / Printer play.
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const OUT = "C:/Users/steve/AppData/Local/Temp/claude/231bb4ad4a36b687/1c97ff31-355f-4cfd-ba8d-438e2d5c4b2f/scratchpad/fitwhere";
+import fs from "node:fs"; fs.mkdirSync(OUT, { recursive: true });
+const [W, H, S] = (process.argv[2] || "720x1280x1.5").split("x").map(Number);
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: W, height: H, scale: S, screen: { width: 3000, height: 3000 } });
+const shot = (n) => page.screenshot({ path: `${OUT}/${n}.png` });
+await shot("p1-editor");
+const gear = page.locator('button[aria-label="Workspace settings"]');
+console.log("gears", await gear.count());
+for (let i = 0; i < await gear.count(); i++) console.log(i, await gear.nth(i).isVisible(), JSON.stringify(await gear.nth(i).boundingBox()));
+const g = gear.filter({ visible: true }).first();
+await g.click(); await sleep(900); await shot("p2-settings");
+const wp = page.getByRole("button", { name: "Workplane", exact: true }).or(page.getByRole("tab", { name: "Workplane", exact: true }));
+console.log("workplane", await wp.count());
+await wp.first().click(); await sleep(700); await shot("p3-workplane");
+const pp = page.locator(".workspace-printer-play");
+await pp.scrollIntoViewIfNeeded(); await sleep(500); await shot("p4-printerplay");
+console.log("pp box", JSON.stringify(await pp.boundingBox()));
+await browser.close(); lay.close(); process.exit(0);

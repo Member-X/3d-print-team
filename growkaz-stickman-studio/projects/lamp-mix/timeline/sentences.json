@@ -1,0 +1,1142 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.538,
+  "text": "This mini lamp has a shade full of crescent moons, and the light inside is a small LED you can buy as a kit."
+ },
+ {
+  "i": 1,
+  "start": 5.718,
+  "end": 10.417,
+  "text": "I designed the base and the shade with four tools in a free CAD program that runs in your browser."
+ },
+ {
+  "i": 2,
+  "start": 10.597,
+  "end": 14.84,
+  "text": "One of those tools wouldn't do what I first asked it to, so I'll show you the workaround too."
+ },
+ {
+  "i": 3,
+  "start": 15.02,
+  "end": 17.91,
+  "text": "Today we're building it in Layerling, start to finish."
+ },
+ {
+  "i": 4,
+  "start": 18.09,
+  "end": 22.712,
+  "text": "A base that holds the light and hides the cable, and a shade with moon-shaped holes."
+ },
+ {
+  "i": 5,
+  "start": 22.892,
+  "end": 26.314,
+  "text": "Along the way you'll learn Loft, Cut out, Hull and Punch."
+ },
+ {
+  "i": 6,
+  "start": 26.494,
+  "end": 28.94,
+  "text": "Those four cover a lot of everyday design."
+ },
+ {
+  "i": 7,
+  "start": 29.12,
+  "end": 36.335,
+  "text": "Shapes that change from one outline to another, pockets for parts you bought, slots and smooth joins, and patterns cut straight through a wall."
+ },
+ {
+  "i": 8,
+  "start": 36.515,
+  "end": 38.989,
+  "text": "Layerling is free, and the link is in the description."
+ },
+ {
+  "i": 9,
+  "start": 39.169,
+  "end": 43.695,
+  "text": "Later on, I'll show you where Loft hit its limits in my tests, and what I did instead."
+ },
+ {
+  "i": 10,
+  "start": 43.875,
+  "end": 46.313,
+  "text": "Everything starts with the part you're designing around."
+ },
+ {
+  "i": 11,
+  "start": 46.493,
+  "end": 48.602,
+  "text": "This is Bambu Lab's LED Lamp Kit."
+ },
+ {
+  "i": 12,
+  "start": 48.782,
+  "end": 54.53,
+  "text": "It's a five volt, three watt light with a cable about one point four meters long, that's about fifty six inches."
+ },
+ {
+  "i": 13,
+  "start": 54.71,
+  "end": 56.614,
+  "text": "The light itself is a flat disc."
+ },
+ {
+  "i": 14,
+  "start": 56.794,
+  "end": 60.729,
+  "text": "Mine measures about fifty nine and a half millimeters across and eight point three thick."
+ },
+ {
+  "i": 15,
+  "start": 60.909,
+  "end": 64.667,
+  "text": "Listings don't all agree on the size, so measure yours before you design."
+ },
+ {
+  "i": 16,
+  "start": 64.847,
+  "end": 69.109,
+  "text": "It sticks down with an adhesive pad on the back, so there are no screw holes to line up."
+ },
+ {
+  "i": 17,
+  "start": 69.289,
+  "end": 74.185,
+  "text": "The cable comes out of the side edge, runs to a little button box, and ends in a USB plug."
+ },
+ {
+  "i": 18,
+  "start": 74.365,
+  "end": 75.779,
+  "text": "That gives us three jobs."
+ },
+ {
+  "i": 19,
+  "start": 75.959,
+  "end": 77.4,
+  "text": "A pocket the light sits in."
+ },
+ {
+  "i": 20,
+  "start": 77.58,
+  "end": 81.012,
+  "text": "A way for the cable to get out underneath without the lamp rocking on the table."
+ },
+ {
+  "i": 21,
+  "start": 81.192,
+  "end": 83.626,
+  "text": "And a shade that drops on and lifts off again."
+ },
+ {
+  "i": 22,
+  "start": 83.806,
+  "end": 85.065,
+  "text": "First, the base."
+ },
+ {
+  "i": 23,
+  "start": 85.245,
+  "end": 87.99,
+  "text": "A plain cylinder would work, but it looks like a hockey puck."
+ },
+ {
+  "i": 24,
+  "start": 88.17,
+  "end": 91.494,
+  "text": "I want a wide, steady foot that rises into the shape of the shade."
+ },
+ {
+  "i": 25,
+  "start": 91.674,
+  "end": 93.029,
+  "text": "That's what Loft is for."
+ },
+ {
+  "i": 26,
+  "start": 93.209,
+  "end": 96.913,
+  "text": "A loft joins one outline at the bottom to a different outline at the top."
+ },
+ {
+  "i": 27,
+  "start": 97.093,
+  "end": 99.014,
+  "text": "Drop a Loft shape onto the workplane."
+ },
+ {
+  "i": 28,
+  "start": 99.194,
+  "end": 103.349,
+  "text": "Set the bottom outline to Circle, one hundred and ten millimeters wide and long."
+ },
+ {
+  "i": 29,
+  "start": 103.529,
+  "end": 107.373,
+  "text": "Set the top outline to Polygon with eight corners, eighty two millimeters."
+ },
+ {
+  "i": 30,
+  "start": 107.553,
+  "end": 108.945,
+  "text": "Make it twenty four tall."
+ },
+ {
+  "i": 31,
+  "start": 109.125,
+  "end": 110.918,
+  "text": "Next, Smooth transition."
+ },
+ {
+  "i": 32,
+  "start": 111.098,
+  "end": 114.036,
+  "text": "At zero the sides run straight, like a cone."
+ },
+ {
+  "i": 33,
+  "start": 114.216,
+  "end": 118.963,
+  "text": "At one hundred they leave both ends straight up and curve in between, like a hose adapter."
+ },
+ {
+  "i": 34,
+  "start": 119.143,
+  "end": 123.708,
+  "text": "I'm using sixty percent, which gives the foot a soft flare, a bit like the bottom of a candlestick."
+ },
+ {
+  "i": 35,
+  "start": 123.888,
+  "end": 126.471,
+  "text": "On top of the loft go two flat octagons."
+ },
+ {
+  "i": 36,
+  "start": 126.651,
+  "end": 129.318,
+  "text": "The first is the same eighty two millimeters, six tall."
+ },
+ {
+  "i": 37,
+  "start": 129.498,
+  "end": 131.436,
+  "text": "That's the ledge the shade stands on."
+ },
+ {
+  "i": 38,
+  "start": 131.616,
+  "end": 133.953,
+  "text": "The second is smaller and sits on top of that."
+ },
+ {
+  "i": 39,
+  "start": 134.133,
+  "end": 137.478,
+  "text": "It's a ring the shade slips over, so it can't slide off the base."
+ },
+ {
+  "i": 40,
+  "start": 137.658,
+  "end": 143.03,
+  "text": "The shade wall will be two millimeters thick, so the inside of the shade is about seventy eight across the points."
+ },
+ {
+  "i": 41,
+  "start": 143.21,
+  "end": 146.653,
+  "text": "Take a little off for play, and the ring ends up seventy six point six."
+ },
+ {
+  "i": 42,
+  "start": 146.833,
+  "end": 152.359,
+  "text": "That leaves a few tenths of a millimeter of room at the bottom, and a bit less at the top, because the shade tapers."
+ },
+ {
+  "i": 43,
+  "start": 152.539,
+  "end": 156.521,
+  "text": "Treat it as a starting gap, because every printer and filament is a little different."
+ },
+ {
+  "i": 44,
+  "start": 156.701,
+  "end": 161.865,
+  "text": "If you want to find your own number, my lids video walks through a quick fit test, and it's linked in the description."
+ },
+ {
+  "i": 45,
+  "start": 162.045,
+  "end": 164.569,
+  "text": "Group the loft and the two octagons into one body."
+ },
+ {
+  "i": 46,
+  "start": 164.749,
+  "end": 165.78,
+  "text": "Now for the light."
+ },
+ {
+  "i": 47,
+  "start": 165.96,
+  "end": 170.024,
+  "text": "I make a stand-in for it, a cylinder fifty nine and a half across and nine tall."
+ },
+ {
+  "i": 48,
+  "start": 170.204,
+  "end": 172.468,
+  "text": "That's the light plus a little for the adhesive pad."
+ },
+ {
+  "i": 49,
+  "start": 172.648,
+  "end": 175.187,
+  "text": "Lift it so its top lines up with the top of the ring."
+ },
+ {
+  "i": 50,
+  "start": 175.367,
+  "end": 178.565,
+  "text": "Select the stand-in, then the base, and pick Cut out."
+ },
+ {
+  "i": 51,
+  "start": 178.745,
+  "end": 181.13,
+  "text": "The stand-in is the Part, and it stays."
+ },
+ {
+  "i": 52,
+  "start": 181.31,
+  "end": 183.163,
+  "text": "The base is the Body to cut."
+ },
+ {
+  "i": 53,
+  "start": 183.343,
+  "end": 186.876,
+  "text": "Clearance sets how much bigger the hole is than the part, on every side."
+ },
+ {
+  "i": 54,
+  "start": 187.056,
+  "end": 191.902,
+  "text": "I'm using zero point four millimeters, because a pocket this wide is easier to fit with a bit of room."
+ },
+ {
+  "i": 55,
+  "start": 192.082,
+  "end": 195.01,
+  "text": "Click Cut out, and the base gets a pocket the shape of the light."
+ },
+ {
+  "i": 56,
+  "start": 195.19,
+  "end": 200.279,
+  "text": "The clearance goes all the way round, the bottom too, so the light ends up sitting just below the rim."
+ },
+ {
+  "i": 57,
+  "start": 200.459,
+  "end": 201.269,
+  "text": "I like that."
+ },
+ {
+  "i": 58,
+  "start": 201.449,
+  "end": 203.195,
+  "text": "It hides the silver edge a little."
+ },
+ {
+  "i": 59,
+  "start": 203.375,
+  "end": 206.904,
+  "text": "The stand-in stays where it was, so you can hide it or move it out of the way."
+ },
+ {
+  "i": 60,
+  "start": 207.084,
+  "end": 207.976,
+  "text": "Now the cable."
+ },
+ {
+  "i": 61,
+  "start": 208.156,
+  "end": 210.64,
+  "text": "It has to go down through the base, so it needs a hole."
+ },
+ {
+  "i": 62,
+  "start": 210.82,
+  "end": 213.16,
+  "text": "The plug and the button box both have to fit through it."
+ },
+ {
+  "i": 63,
+  "start": 213.34,
+  "end": 220.365,
+  "text": "On my kit the button box is fifteen point eight millimeters wide and fourteen point seven thick, and the plug is fourteen point three."
+ },
+ {
+  "i": 64,
+  "start": 220.545,
+  "end": 224.718,
+  "text": "So I made a hole seventeen by sixteen, with rounded corners, at the back of the pocket floor."
+ },
+ {
+  "i": 65,
+  "start": 224.898,
+  "end": 226.828,
+  "text": "That leaves about a millimeter to spare."
+ },
+ {
+  "i": 66,
+  "start": 227.008,
+  "end": 229.975,
+  "text": "Measure your own kit, because they may not all be the same."
+ },
+ {
+  "i": 67,
+  "start": 230.155,
+  "end": 233.675,
+  "text": "Then the cable needs a path under the base, so the lamp doesn't sit on it."
+ },
+ {
+  "i": 68,
+  "start": 233.855,
+  "end": 235.256,
+  "text": "This is where Hull comes in."
+ },
+ {
+  "i": 69,
+  "start": 235.436,
+  "end": 239.469,
+  "text": "Hull wraps everything you select in one smooth shape, as if you'd shrink-wrapped it."
+ },
+ {
+  "i": 70,
+  "start": 239.649,
+  "end": 245.783,
+  "text": "Make a round hole three point seven millimeters across and four point two tall, sitting on the workplane, inside the drop hole."
+ },
+ {
+  "i": 71,
+  "start": 245.963,
+  "end": 248.085,
+  "text": "Make a second one at the back edge of the base."
+ },
+ {
+  "i": 72,
+  "start": 248.265,
+  "end": 249.936,
+  "text": "Select both and click Hull."
+ },
+ {
+  "i": 73,
+  "start": 250.116,
+  "end": 252.821,
+  "text": "With two circles, you get a long slot with round ends."
+ },
+ {
+  "i": 74,
+  "start": 253.001,
+  "end": 256.073,
+  "text": "And because both circles were holes, the slot is a hole too."
+ },
+ {
+  "i": 75,
+  "start": 256.253,
+  "end": 260.362,
+  "text": "Group it with the base, and you get a channel along the bottom, from the drop hole out to the back."
+ },
+ {
+  "i": 76,
+  "start": 260.542,
+  "end": 265.388,
+  "text": "My cable is three millimeters thick, so it sits just inside the channel, and the base still sits flat."
+ },
+ {
+  "i": 77,
+  "start": 265.568,
+  "end": 266.584,
+  "text": "One last touch."
+ },
+ {
+  "i": 78,
+  "start": 266.764,
+  "end": 269.801,
+  "text": "A cable in an open channel can drop out when you pick the lamp up."
+ },
+ {
+  "i": 79,
+  "start": 269.981,
+  "end": 276.082,
+  "text": "So I added three pairs of little bumps along the bottom edge of the channel, each two millimeters wide and one point four tall."
+ },
+ {
+  "i": 80,
+  "start": 276.262,
+  "end": 280.192,
+  "text": "Each pair leaves a gap of two point eight millimeters, a bit less than the cable."
+ },
+ {
+  "i": 81,
+  "start": 280.372,
+  "end": 284.082,
+  "text": "The cable squeezes past them when you press it in, and then it stays put."
+ },
+ {
+  "i": 82,
+  "start": 284.262,
+  "end": 287.653,
+  "text": "Add the bumps after you've grouped the holes, so the holes don't cut them away."
+ },
+ {
+  "i": 83,
+  "start": 287.833,
+  "end": 289.64,
+  "text": "One more thing before the base is done."
+ },
+ {
+  "i": 84,
+  "start": 289.82,
+  "end": 293.34,
+  "text": "Turn it twenty two and a half degrees, so a flat side faces the front."
+ },
+ {
+  "i": 85,
+  "start": 293.52,
+  "end": 296.668,
+  "text": "We'll turn the shade the same way in a minute, and the two have to match."
+ },
+ {
+  "i": 86,
+  "start": 296.848,
+  "end": 301.87,
+  "text": "If only one of them is turned, the corners of the ring land on the flat sides of the shade, and it won't go on."
+ },
+ {
+  "i": 87,
+  "start": 302.05,
+  "end": 303.285,
+  "text": "That's the whole base."
+ },
+ {
+  "i": 88,
+  "start": 303.465,
+  "end": 308.66,
+  "text": "A lofted foot, a seat for the shade, a pocket for the light, and a hole and a channel for the cable."
+ },
+ {
+  "i": 89,
+  "start": 308.84,
+  "end": 310.72,
+  "text": "I'll get it printing while we make the shade."
+ },
+ {
+  "i": 90,
+  "start": 310.9,
+  "end": 312.327,
+  "text": "The shade is another loft."
+ },
+ {
+  "i": 91,
+  "start": 312.507,
+  "end": 317.95,
+  "text": "Bottom outline: Polygon, eight corners, eighty two millimeters, so it matches the ledge."
+ },
+ {
+  "i": 92,
+  "start": 318.13,
+  "end": 321.376,
+  "text": "Top outline: the same octagon, but sixty six millimeters."
+ },
+ {
+  "i": 93,
+  "start": 321.556,
+  "end": 323.018,
+  "text": "Height one hundred and forty."
+ },
+ {
+  "i": 94,
+  "start": 323.198,
+  "end": 325.217,
+  "text": "That gives a gentle taper toward the top."
+ },
+ {
+  "i": 95,
+  "start": 325.397,
+  "end": 327.085,
+  "text": "Set the wall to two millimeters."
+ },
+ {
+  "i": 96,
+  "start": 327.265,
+  "end": 329.879,
+  "text": "The loft becomes a tube, open at both ends."
+ },
+ {
+  "i": 97,
+  "start": 330.059,
+  "end": 332.591,
+  "text": "The open top lets light wash up onto the ceiling."
+ },
+ {
+  "i": 98,
+  "start": 332.771,
+  "end": 337.526,
+  "text": "Lift it so it stands on the ledge, then turn it twenty two and a half degrees, the same as the base."
+ },
+ {
+  "i": 99,
+  "start": 337.706,
+  "end": 341.289,
+  "text": "Now a flat face points straight at you, and that matters for the punching."
+ },
+ {
+  "i": 100,
+  "start": 341.469,
+  "end": 342.72,
+  "text": "Now the moons."
+ },
+ {
+  "i": 101,
+  "start": 342.9,
+  "end": 346.738,
+  "text": "Layerling has a Crescent shape in its library, so that's the obvious place to start."
+ },
+ {
+  "i": 102,
+  "start": 346.918,
+  "end": 349.44,
+  "text": "Before you punch it into the whole shade, test it."
+ },
+ {
+  "i": 103,
+  "start": 349.62,
+  "end": 353.322,
+  "text": "Stand up a small box, two millimeters thick, and punch the crescent through it."
+ },
+ {
+  "i": 104,
+  "start": 353.502,
+  "end": 357.154,
+  "text": "Then open the visibility menu and turn on Show overhangs."
+ },
+ {
+  "i": 105,
+  "start": 357.334,
+  "end": 360.684,
+  "text": "It paints red anywhere the printer would have to lay filament over thin air."
+ },
+ {
+  "i": 106,
+  "start": 360.864,
+  "end": 364.307,
+  "text": "That's anything leaning out more than about forty five degrees from straight up."
+ },
+ {
+  "i": 107,
+  "start": 364.487,
+  "end": 366.197,
+  "text": "That matters a lot on a lamp shade."
+ },
+ {
+  "i": 108,
+  "start": 366.377,
+  "end": 370.528,
+  "text": "Every hole in a standing wall has a top edge, and the printer has to build across it."
+ },
+ {
+  "i": 109,
+  "start": 370.708,
+  "end": 373.171,
+  "text": "The flatter that edge is, the more it can droop."
+ },
+ {
+  "i": 110,
+  "start": 373.351,
+  "end": 379.925,
+  "text": "The hole from the built-in crescent has a shallow, almost flat stretch across the top, and at every tilt I tried, the red stayed."
+ },
+ {
+  "i": 111,
+  "start": 380.105,
+  "end": 382.365,
+  "text": "So I made my own moon from two circles."
+ },
+ {
+  "i": 112,
+  "start": 382.545,
+  "end": 387.711,
+  "text": "Drop a cylinder twelve millimeters across, stand it up so it faces the shade, and move it out in front."
+ },
+ {
+  "i": 113,
+  "start": 387.891,
+  "end": 391.792,
+  "text": "Then make a bigger cylinder, about twenty one and a half across, and set it to Hole."
+ },
+ {
+  "i": 114,
+  "start": 391.972,
+  "end": 397.481,
+  "text": "Slide it about nine and a half millimeters to the right and two up, so it bites most of the first circle away."
+ },
+ {
+  "i": 115,
+  "start": 397.661,
+  "end": 399.516,
+  "text": "Group the two, and you've got a crescent."
+ },
+ {
+  "i": 116,
+  "start": 399.696,
+  "end": 405.03,
+  "text": "That small tilt on the bite leaves only about four millimeters of top edge that's flatter than the printer likes."
+ },
+ {
+  "i": 117,
+  "start": 405.21,
+  "end": 409.789,
+  "text": "A gap that short is easy for the printer to bridge, so the moons should print without supports."
+ },
+ {
+  "i": 118,
+  "start": 409.969,
+  "end": 411.637,
+  "text": "You'll see how they came out in a minute."
+ },
+ {
+  "i": 119,
+  "start": 411.817,
+  "end": 416.989,
+  "text": "For a plain round hole, Layerling has a Teardrop hole shape that does the same job with a pointed top."
+ },
+ {
+  "i": 120,
+  "start": 417.169,
+  "end": 421.521,
+  "text": "I went deeper on overhangs and bridges in my supports video, and it's linked in the description."
+ },
+ {
+  "i": 121,
+  "start": 421.701,
+  "end": 423.726,
+  "text": "One moon isn't much of a night sky."
+ },
+ {
+  "i": 122,
+  "start": 423.906,
+  "end": 428.661,
+  "text": "Use Pattern to repeat it in a row going up: seven moons, seventeen millimeters apart."
+ },
+ {
+  "i": 123,
+  "start": 428.841,
+  "end": 433.011,
+  "text": "Copy that column and move it twelve millimeters to the side and eight and a half up."
+ },
+ {
+  "i": 124,
+  "start": 433.191,
+  "end": 435.995,
+  "text": "Then delete its top moon, so it stays clear of the rim."
+ },
+ {
+  "i": 125,
+  "start": 436.175,
+  "end": 436.966,
+  "text": "Group them all."
+ },
+ {
+  "i": 126,
+  "start": 437.146,
+  "end": 439.042,
+  "text": "Thirteen moons, ready to punch."
+ },
+ {
+  "i": 127,
+  "start": 439.222,
+  "end": 442.054,
+  "text": "Select the moons, then the shade, and open Punch."
+ },
+ {
+  "i": 128,
+  "start": 442.234,
+  "end": 447.496,
+  "text": "Punch takes the outline of the first object, seen along one direction, and cuts it straight through the other."
+ },
+ {
+  "i": 129,
+  "start": 447.676,
+  "end": 449.711,
+  "text": "The moons don't even have to touch the shade."
+ },
+ {
+  "i": 130,
+  "start": 449.891,
+  "end": 453.586,
+  "text": "Set the direction to Y, which runs front to back, and click Punch."
+ },
+ {
+  "i": 131,
+  "start": 453.766,
+  "end": 454.734,
+  "text": "Now look at the back."
+ },
+ {
+  "i": 132,
+  "start": 454.914,
+  "end": 458.215,
+  "text": "Punch goes all the way through, so the back face got the same moons."
+ },
+ {
+  "i": 133,
+  "start": 458.395,
+  "end": 460.118,
+  "text": "Two faces done with one click."
+ },
+ {
+  "i": 134,
+  "start": 460.298,
+  "end": 464.235,
+  "text": "Turn the moons to face the side, set the direction to X, and punch again."
+ },
+ {
+  "i": 135,
+  "start": 464.415,
+  "end": 465.66,
+  "text": "That's four faces."
+ },
+ {
+  "i": 136,
+  "start": 465.84,
+  "end": 469.5,
+  "text": "Then turn the shade forty five degrees and punch both directions once more."
+ },
+ {
+  "i": 137,
+  "start": 469.68,
+  "end": 471.651,
+  "text": "All eight faces now have moons."
+ },
+ {
+  "i": 138,
+  "start": 471.831,
+  "end": 474.998,
+  "text": "The moons stay exactly as they were, so hide them when you're done."
+ },
+ {
+  "i": 139,
+  "start": 475.178,
+  "end": 476.385,
+  "text": "Then run Print check."
+ },
+ {
+  "i": 140,
+  "start": 476.565,
+  "end": 482.995,
+  "text": "It looks for thin walls, floating parts and broken surfaces before you waste any filament, and it lists the overhangs too."
+ },
+ {
+  "i": 141,
+  "start": 483.175,
+  "end": 485.793,
+  "text": "All that's left is a little red at the top of each moon."
+ },
+ {
+  "i": 142,
+  "start": 485.973,
+  "end": 489.354,
+  "text": "It's only a few millimeters long, short enough for the printer to bridge."
+ },
+ {
+  "i": 143,
+  "start": 489.534,
+  "end": 491.931,
+  "text": "Give it one more look in your slicer before you print."
+ },
+ {
+  "i": 144,
+  "start": 492.111,
+  "end": 493.501,
+  "text": "Now the part I promised."
+ },
+ {
+  "i": 145,
+  "start": 493.681,
+  "end": 496.735,
+  "text": "My first plan was a six-sided shade that turned round at the top."
+ },
+ {
+  "i": 146,
+  "start": 496.915,
+  "end": 500.472,
+  "text": "In the version of Layerling I used, three things went wrong in my tests."
+ },
+ {
+  "i": 147,
+  "start": 500.652,
+  "end": 502.078,
+  "text": "First, the hexagon."
+ },
+ {
+  "i": 148,
+  "start": 502.258,
+  "end": 505.114,
+  "text": "A loft sizes its polygon by the box around it."
+ },
+ {
+  "i": 149,
+  "start": 505.294,
+  "end": 508.035,
+  "text": "A regular hexagon is a bit wider one way than the other."
+ },
+ {
+  "i": 150,
+  "start": 508.215,
+  "end": 512.004,
+  "text": "When I set the box to match that, the loft stopped working with the other tools."
+ },
+ {
+  "i": 151,
+  "start": 512.184,
+  "end": 514.663,
+  "text": "An octagon fits a square box, so it was happy."
+ },
+ {
+  "i": 152,
+  "start": 514.843,
+  "end": 519.492,
+  "text": "Second, going from a polygon to a circle with a wall on it left gaps in the surface."
+ },
+ {
+  "i": 153,
+  "start": 519.672,
+  "end": 522.507,
+  "text": "Third, when I added a twist, the cuts failed again."
+ },
+ {
+  "i": 154,
+  "start": 522.687,
+  "end": 525.622,
+  "text": "So I kept the shade octagon to octagon with a plain taper."
+ },
+ {
+  "i": 155,
+  "start": 525.802,
+  "end": 529.885,
+  "text": "The round-to-octagon change went on the base instead, where the loft is solid."
+ },
+ {
+  "i": 156,
+  "start": 530.065,
+  "end": 533.902,
+  "text": "If you need a round, curvy shade, the Vase shape might be a better fit."
+ },
+ {
+  "i": 157,
+  "start": 534.082,
+  "end": 537.073,
+  "text": "I used it in my plant pot video, and it's linked in the description."
+ },
+ {
+  "i": 158,
+  "start": 537.253,
+  "end": 541.371,
+  "text": "The lesson: after you make a loft, run Print check or try one quick cut."
+ },
+ {
+  "i": 159,
+  "start": 541.551,
+  "end": 545.114,
+  "text": "If it fails, simplify the loft before you build anything on top of it."
+ },
+ {
+  "i": 160,
+  "start": 545.294,
+  "end": 546.791,
+  "text": "Export both parts."
+ },
+ {
+  "i": 161,
+  "start": 546.971,
+  "end": 552.96,
+  "text": "I printed them in PLA on a zero point two millimeter standard profile, with two walls and fifteen percent infill."
+ },
+ {
+  "i": 162,
+  "start": 553.14,
+  "end": 554.663,
+  "text": "No supports on either part."
+ },
+ {
+  "i": 163,
+  "start": 554.843,
+  "end": 556.511,
+  "text": "The base prints flat on its foot."
+ },
+ {
+  "i": 164,
+  "start": 556.691,
+  "end": 562.437,
+  "text": "The pocket is open at the top, and the channel's roof is under four millimeters across, short enough for the printer to bridge."
+ },
+ {
+  "i": 165,
+  "start": 562.617,
+  "end": 563.971,
+  "text": "It took a bit over an hour."
+ },
+ {
+  "i": 166,
+  "start": 564.151,
+  "end": 568.683,
+  "text": "Print the shade in white or a pale color, so light shows through the walls as well as the moons."
+ },
+ {
+  "i": 167,
+  "start": 568.863,
+  "end": 573.926,
+  "text": "Try a short test if you're not sure, because a two millimeter wall glows more in some filaments than others."
+ },
+ {
+  "i": 168,
+  "start": 574.106,
+  "end": 578.266,
+  "text": "It stands upright with no supports, and on my printer it took a bit over two hours."
+ },
+ {
+  "i": 169,
+  "start": 578.446,
+  "end": 580.83,
+  "text": "The moons printed clean, straight up the wall."
+ },
+ {
+  "i": 170,
+  "start": 581.01,
+  "end": 582.545,
+  "text": "Assembly takes about a minute."
+ },
+ {
+  "i": 171,
+  "start": 582.725,
+  "end": 585.517,
+  "text": "Drop the plug down through the hole, then the button box."
+ },
+ {
+  "i": 172,
+  "start": 585.697,
+  "end": 590.139,
+  "text": "Pull the cable through underneath and press it into the channel, from the hole out to the back."
+ },
+ {
+  "i": 173,
+  "start": 590.319,
+  "end": 592.429,
+  "text": "It clicks past the bumps and stays there."
+ },
+ {
+  "i": 174,
+  "start": 592.609,
+  "end": 595.581,
+  "text": "Peel the backing off the pad, and press the light into the pocket."
+ },
+ {
+  "i": 175,
+  "start": 595.761,
+  "end": 597.153,
+  "text": "Drop the shade over the ring."
+ },
+ {
+  "i": 176,
+  "start": 597.333,
+  "end": 601.642,
+  "text": "Then plug it into a five volt USB charger with a full-size USB port."
+ },
+ {
+  "i": 177,
+  "start": 601.822,
+  "end": 603.216,
+  "text": "A quick note on heat."
+ },
+ {
+  "i": 178,
+  "start": 603.396,
+  "end": 609.16,
+  "text": "Even a small LED makes some heat, so after it's been on for a while, feel the base and the shade near the light."
+ },
+ {
+  "i": 179,
+  "start": 609.34,
+  "end": 614.449,
+  "text": "PLA can start to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius."
+ },
+ {
+  "i": 180,
+  "start": 614.629,
+  "end": 618.927,
+  "text": "So stick with a small LED like this one, and don't put a hot bulb in a printed shade."
+ },
+ {
+  "i": 181,
+  "start": 619.107,
+  "end": 620.355,
+  "text": "Then turn the lights off."
+ },
+ {
+  "i": 182,
+  "start": 620.535,
+  "end": 627.651,
+  "text": "Loft for shapes that change, Cut out for pockets that fit, Hull for slots and smooth joins, and Punch for patterns straight through a wall."
+ },
+ {
+  "i": 183,
+  "start": 627.831,
+  "end": 634.101,
+  "text": "This is a mini lamp, about seventeen centimeters tall, that's just under seven inches, so it fits on a desk or a nightstand."
+ },
+ {
+  "i": 184,
+  "start": 634.281,
+  "end": 635.277,
+  "text": "Now it's your turn."
+ },
+ {
+  "i": 185,
+  "start": 635.457,
+  "end": 640.499,
+  "text": "Design your own mini lamp, with a different base, a different shade, whatever you like, and share it."
+ },
+ {
+  "i": 186,
+  "start": 640.679,
+  "end": 642.717,
+  "text": "Post a link in the comments so we can all see it."
+ },
+ {
+  "i": 187,
+  "start": 642.897,
+  "end": 644.383,
+  "text": "What would you punch into yours?"
+ },
+ {
+  "i": 188,
+  "start": 644.563,
+  "end": 646.63,
+  "text": "Stars, hearts, your initials?"
+ },
+ {
+  "i": 189,
+  "start": 646.81,
+  "end": 652.8,
+  "text": "If this helped, give it a like, share it with someone who'd want a lamp like this, and subscribe for more free design builds."
+ }
+]

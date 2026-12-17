@@ -4,7 +4,7 @@ agent: codex
 title: Can you make an STL based off this image that will be a plant holder. 
 project: Plantee
 status: open
-updated: 2026-11-07T21:18:09.892Z
+updated: 2026-12-13T19:27:48.245Z
 ---
 
 # Can you make an STL based off this image that will be a plant holder. 

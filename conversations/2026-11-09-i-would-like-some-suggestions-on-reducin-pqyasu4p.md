@@ -3,7 +3,7 @@ thread: pqyasu4p
 agent: 3d-director
 title: I would like some suggestions on reducing the amount of time it takes 
 status: open
-updated: 2026-11-10T17:52:37.493Z
+updated: 2026-12-13T19:27:48.254Z
 ---
 
 # I would like some suggestions on reducing the amount of time it takes 
@@ -193,3 +193,138 @@ I've asked the modeler for a status update and resumed it. I don't have its answ
 Its earlier session ended before it finished, so I've told it to continue where it left off. I also told it not to ask for the STL, as you said.
 
 I'll report back when it answers, including any decision it needs from you, such as how the sign meets the pole.
+
+## You · 2026-11-13 16:26
+
+I'm looking at grinch_signs_v1.blend. can the modeler correct the painting where the snow meets the sign. I try to color it manually and the signs color got on the snow and vice versa, they should be to entirely distinct colors
+
+## Director · 2026-11-13 16:26
+
+Okay, I'm handing the colour seam fix to the team.
+
+## You · 2026-11-13 16:26
+
+Ask the 3d-blender-modeler to fix the colour boundary in outputs\Grinch_Pole\grinch_signs_v1.blend, where the white snow cap meets each coloured sign body. Paint from the sign colour currently lands on the snow and paint from the snow lands on the sign, so the two regions need to be fully separate, non-overlapping regions with no shared colour at the seam, so the boss can paint each one manually without bleed. This adds to the ongoing Grinch Pole sign rebuild, so keep the existing constraints: four arrow signs with the raised text removed, snow cap and body as one part, flat-printable with no supports, brown and PETG white dropped, glue-on pole connector at each sign's pole end, Bambu P2S with 0.4 mm nozzle, each sign well under 100k faces, two colour-grouped plates each needing 2 colours if possible, deliverables as 3MF files and a notes file in outputs\Grinch_Pole\, and do not share the STL yet.
+
+## Director · 2026-11-13 16:33
+
+Delegation check: `3d-blender-modeler` has finished, so I'm relaying its results and the questions it raised.
+
+The four text-free signs are rebuilt, and the colour seam is fixed. Bambu Studio hasn't sliced either plate file yet, so the time and filament figures below are estimates.
+
+**Seam fix**
+- **Cause:** the colour bleeding came from the original mesh. It had 9,071 triangles along the snow edge carrying mixed, half-painted colour.
+- **Fix in the plate files:** snow and body are now separate closed parts of one sign, each assigned to its own filament slot. There's nothing to paint by hand, so nothing can bleed.
+- **Fix in the .blend:** I also had it make a joined version with a hard edge exactly on the seam and separate body and white materials. It checked numerically that no triangle crosses the seam and that no face has the wrong colour, on all four signs.
+- **Backup:** the original .blend is saved as `grinch_signs_v1_backup_01.blend`.
+
+**The signs**
+- **Size:** each is about 25–29 × 71–73 mm and 8.2–9.0 mm tall.
+- **Mesh:** each sign is about 32,000 faces, down from 364,000 for all four. Shapes moved by at most 0.17 mm.
+- **Colours:** brown and PETG white are gone, and PLA white is the only white.
+- **Orientation:** each sign lies flat on its back with the snow up, and no supports are needed. Only the tops of the snow lumps print white, because the white starts above 6.6 mm. Their sides print in the sign colour.
+- **Plates:** Plate A has both greens plus white, with 1 colour change. Plate B has red, pink and white, set to print one sign at a time, with 3 changes.
+  - Plate B needs the signs about 110 mm apart, and Bambu turns off the prime tower in that mode.
+  - Both plates use 0.20 mm layers, flush multiplier 0.6 and outer wall 100 mm/s.
+- **Estimate:** about 2–2.7 hours and 25–32 g in total, down from about 10 hours and 159 g.
+
+**Pole connection**
+- **Measured from the pole:** each pole piece is a half-log, 105.2 mm long, with a flat face 14.3 mm wide. It has a small square peg and a matching pocket about 64 mm apart.
+- **How the signs attach:** the signs keep the original joint, so each sign's flat back glues onto the pole's flat face. The glue area is about 150–300 mm² per sign.
+- **Kappa Lane:** it gets a new pocket for the pole's peg, with 0.2 mm clearance.
+- **Catalina Drive:** its peg was on the bed side and had to go, so it has no locating feature.
+
+**Decisions for you**
+1. **Pole joint:** is gluing each sign's flat back to the half-log's flat face right? A saddle at the sign's pole end would be a different design.
+2. **Second pole copy:** Plate 3 has two identical half-logs. What is the second one for? Nothing on the sign fronts mates with it.
+3. **Catalina Drive placement:** with no peg, it gets placed by eye. The gap to The Pink Pearl at the pole line is about 3.75 mm.
+4. **Snow look:** do you want whiter snow sides? Starting the white 1–2 mm lower would do it, for about 5–10 extra colour changes per sign.
+
+**Next step:** please slice both plate files and send me the times and filament numbers.
+
+**Files** are in `outputs\Grinch_Pole\`:
+- `Grinch_Signs_PlateA_Green+White_v1.3mf`
+- `Grinch_Signs_PlateB_Red+Pink+White_v1.3mf`
+- `grinch_signs_v1.blend`
+- `grinch_signs_v1_backup_01.blend`
+- `notes.md`
+
+I haven't shared the STL, as you asked.
+
+## You · 2026-11-13 17:08
+
+I can manually correct the painting from the 3mf files you've listed. Where is the post? let me see the post base and loop
+
+## Director · 2026-11-13 17:08
+
+I'm handing this to the team so they can show you the post base and loop.
+
+## You · 2026-11-13 17:08
+
+Show the pole post base and loop for the Grinch Pole signs, so the boss can see where the post is and how the loop sits. Use the Pole plate in Grinch_Pole_-_Kappa_Signs.gcode.3mf in outputs\Grinch_Pole\, and the rebuilt sign files there. Each pole piece is a half-log 105.2 mm long with a flat face 14.3 mm wide, with a small square peg and matching pocket about 64 mm apart. Kappa Lane has a new pocket for the peg with 0.2 mm clearance, and Catalina Drive has no locating feature because its peg was removed. Provide a clear view or render of the post base and loop, with a short note on where the post sits relative to each sign.
+
+## Director · 2026-11-13 17:11 (problem)
+
+You've hit your weekly limit · resets 8pm (America/New_York)
+
+## You · 2026-11-14 07:51
+
+export all the pieces so I can do a test print
+
+## Director · 2026-11-14 07:51
+
+I'm handing the export to the team so you get every piece ready for a test print.
+
+## You · 2026-11-14 07:51
+
+Export every piece of the rebuilt Grinch Pole signs in outputs\Grinch_Pole\ as print-ready 3MF files for a Bambu P2S with a 0.4 mm nozzle, so the boss can do a test print. Include Plate A (both greens plus white, 1 colour change) and Plate B (red, pink and white, one sign at a time, 3 changes, about 110 mm apart with the prime tower off), plus the individual sign parts (body and white snow cap as one part per sign, brown and PETG white dropped, flat on the back with snow up, no supports) and the pole pieces from the Pole plate in Grinch_Pole_-_Kappa_Signs.gcode.3mf (half-log, 105.2 mm long, 14.3 mm flat face, square peg and pocket about 64 mm apart; Kappa Lane has a new peg pocket with 0.2 mm clearance; Catalina Drive has no locating feature). Do not share the STL. Note in the output which items the pole-joint decision still affects, and state any pieces that could not be exported.
+
+## Director · 2026-11-14 07:58
+
+Delegation check: `3d-blender-modeler` has finished the export, so I'm relaying its results.
+
+All 8 test-print files are exported, and each one passed a read-back check for watertightness, parts, filament slots, and fitting on the bed. Nothing failed to export, and nothing has been sliced, so time and filament are still estimates.
+
+**Don't print the v1 plates in the parent folder.** Before exporting, the modeler found that the signs it built earlier wouldn't sit flat on the post. The post's flat face has raised bumps and an end collar, which would clash with the flat sign backs by up to 3.8 mm (measured). It cut matching recesses into each sign back, with 0.2 mm clearance, and the re-check shows no overlap. The snow seam is still clean. The fixed signs are v2.
+
+**Files in `outputs\Grinch_Pole\test_print\`:**
+
+| File | Contents |
+|---|---|
+| `Grinch_Signs_PlateA_Green+White_v2.3mf` | Catalina Drive and PRETTYVILLE, 1 colour change |
+| `Grinch_Signs_PlateB_Red+Pink+White_v2.3mf` | Kappa Lane and The Pink Pearl, about 110 mm apart, 3 changes, prime tower off |
+| `Sign_Kappa_Lane_red+white_v2.3mf` | Kappa Lane alone |
+| `Sign_PRETTYVILLE_green+white_v2.3mf` | PRETTYVILLE alone |
+| `Sign_The_Pink_Pearl_pink+white_v2.3mf` | The Pink Pearl alone |
+| `Sign_Catalina_Drive_green+white_v2.3mf` | Catalina Drive alone |
+| `Grinch_Pole_Post_two_halves_original_v1.3mf` | Both half-log post pieces |
+| `Grinch_Pole_Base_and_Cap_original_v1.3mf` | 2 bases and 2 caps |
+
+- **Signs:** the signs and plates use 0.20 mm layers, supports off, flush multiplier 0.6 and outer wall 100 mm/s. There is no brown or PETG white anywhere.
+- **Post, base and cap:** these are copied from your original project. The post pieces were moved onto one bed and keep the original settings (0.16 mm layers, supports on). The half-logs print rounded side down and need supports.
+
+**Where the post sits:** the four signs sit side by side on the post's flat face, and the post runs across the middle of every arrow. It sticks out 8–10 mm past the outer signs.
+
+| Sign | Position along the post |
+|---|---|
+| Kappa Lane | -43 to -18 mm (its new pocket takes the post's peg) |
+| PRETTYVILLE | -22 to +2 mm |
+| The Pink Pearl | 0 to +26 mm |
+| Catalina Drive | +19 to +45 mm (over the post's pocket) |
+
+The peg and pocket are 65.8 mm apart, not the rougher 64 mm I quoted before.
+
+**The loop:** it's a ring on top of each cap, about 4 mm across and running horizontally. It's the only loop or hole in the model, so the finished piece is a hanging ornament. The base is a snow cloud with a square post sticking up from it.
+
+**Decisions still open:**
+1. **Pole joint:** do you want the signs glued flat onto the post's face? If not, all four back recesses and Kappa Lane's new pocket change.
+2. **Catalina Drive:** its peg was removed, but the recess cut left a small diamond key that drops about 0.5 mm into the post's pocket. It helps a little but is weak.
+3. **Second post piece:** nothing on the sign fronts mates with it. Is it a back half, a second post, or a spare?
+
+**Views** are in `outputs\Grinch_Pole\screenshots\`:
+- `post_1_pole_piece_peg_and_pocket.png`
+- `post_2_base_and_cap_with_hanging_loop.png`
+- `post_3a_signs_on_post_front_view.png`
+- `post_3b_sign_backs_glue_zones_view_from_behind.png`
+
+`notes.md` is updated with the file list and measurements. The .blend was backed up first, as `grinch_signs_v1_backup_02.blend`, and I haven't shared the STL.

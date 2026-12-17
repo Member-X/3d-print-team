@@ -1,0 +1,968 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.623,
+  "text": "Bambu's new P3C can swap between up to seven print heads in about six seconds."
+ },
+ {
+  "i": 1,
+  "start": 4.803,
+  "end": 8.704,
+  "text": "And the five-tool version costs less than half as much as their big tool changer."
+ },
+ {
+  "i": 2,
+  "start": 8.884,
+  "end": 14.492,
+  "text": "Then you go to load your filament, and you find out you push every spool into the built-in AMS by hand."
+ },
+ {
+  "i": 3,
+  "start": 14.672,
+  "end": 18.743,
+  "text": "That's one of ten things I'd want to know before spending eleven hundred dollars on this printer."
+ },
+ {
+  "i": 4,
+  "start": 18.923,
+  "end": 20.502,
+  "text": "Some are good news, some aren't."
+ },
+ {
+  "i": 5,
+  "start": 20.682,
+  "end": 24.245,
+  "text": "The P3C came out on November twenty-fourth, twenty twenty-six."
+ },
+ {
+  "i": 6,
+  "start": 24.425,
+  "end": 27.82,
+  "text": "It's an enclosed printer with the same bed size as the P2S."
+ },
+ {
+  "i": 7,
+  "start": 28.0,
+  "end": 32.472,
+  "text": "But instead of one nozzle fed by a filament changer, it has a rack of separate print heads."
+ },
+ {
+  "i": 8,
+  "start": 32.653,
+  "end": 34.533,
+  "text": "Bambu calls them PrintTools."
+ },
+ {
+  "i": 9,
+  "start": 34.713,
+  "end": 39.791,
+  "text": "By the end, I'll tell you who this printer is actually for, and who'd be better off saving a few hundred dollars."
+ },
+ {
+  "i": 10,
+  "start": 39.971,
+  "end": 42.41,
+  "text": "That's where the price really has to earn its keep."
+ },
+ {
+  "i": 11,
+  "start": 42.59,
+  "end": 43.328,
+  "text": "Fact one."
+ },
+ {
+  "i": 12,
+  "start": 43.508,
+  "end": 47.259,
+  "text": "The P3C has seven tool slots, and five tools come in the box."
+ },
+ {
+  "i": 13,
+  "start": 47.439,
+  "end": 51.558,
+  "text": "Each tool has its own hot end, its own heater and its own filament path."
+ },
+ {
+  "i": 14,
+  "start": 51.738,
+  "end": 54.572,
+  "text": "A single toolhead parks one tool and picks up the next."
+ },
+ {
+  "i": 15,
+  "start": 54.752,
+  "end": 61.507,
+  "text": "That matters because on a single-nozzle filament changer, every color change pushes the old color out of the same nozzle before the new one can print."
+ },
+ {
+  "i": 16,
+  "start": 61.687,
+  "end": 65.024,
+  "text": "Here, the next color is already sitting in its own nozzle, ready to go."
+ },
+ {
+  "i": 17,
+  "start": 65.204,
+  "end": 66.589,
+  "text": "It helps with supports too."
+ },
+ {
+  "i": 18,
+  "start": 66.769,
+  "end": 72.388,
+  "text": "You can put a support filament in its own tool, so supports peel off cleanly without a long purge every time."
+ },
+ {
+  "i": 19,
+  "start": 72.568,
+  "end": 76.865,
+  "text": "The five standard tools all have zero point four millimeter hardened steel nozzles."
+ },
+ {
+  "i": 20,
+  "start": 77.045,
+  "end": 81.962,
+  "text": "Bambu designed them around five colors: cyan, magenta, yellow, black and white."
+ },
+ {
+  "i": 21,
+  "start": 82.142,
+  "end": 88.386,
+  "text": "Load its PLA Palette filaments in those colors, sold separately, and it fakes extra shades by layering them on top of each other."
+ },
+ {
+  "i": 22,
+  "start": 88.566,
+  "end": 90.275,
+  "text": "The colors don't blend in the nozzle."
+ },
+ {
+  "i": 23,
+  "start": 90.455,
+  "end": 96.115,
+  "text": "They're stacked in thin layers, and reviewers found that looks best on the sides of a print, less so on flat tops."
+ },
+ {
+  "i": 24,
+  "start": 96.295,
+  "end": 97.866,
+  "text": "Fact two is the price."
+ },
+ {
+  "i": 25,
+  "start": 98.046,
+  "end": 104.626,
+  "text": "The basic P3C Combo is eleven hundred and forty-nine dollars in the US, or nine hundred and ninety-nine pounds in the UK."
+ },
+ {
+  "i": 26,
+  "start": 104.806,
+  "end": 108.927,
+  "text": "That gets you the printer, the five tools and the new AMS 3P filament unit."
+ },
+ {
+  "i": 27,
+  "start": 109.107,
+  "end": 115.504,
+  "text": "One heads-up from Bambu's store: the printer and the AMS ship in separate boxes, and they may not arrive on the same day."
+ },
+ {
+  "i": 28,
+  "start": 115.684,
+  "end": 121.976,
+  "text": "If you want all seven slots filled, the Multi-Colorist Combo adds two more standard tools for twelve hundred and sixty-nine dollars."
+ },
+ {
+  "i": 29,
+  "start": 122.156,
+  "end": 124.827,
+  "text": "That's an early bird price that ends on December third."
+ },
+ {
+  "i": 30,
+  "start": 125.007,
+  "end": 130.572,
+  "text": "For TPU, the Multi-Material Combo includes the thicker TPU tool, at twelve ninety-nine."
+ },
+ {
+  "i": 31,
+  "start": 130.752,
+  "end": 133.049,
+  "text": "The biggest bundle is sixteen ninety-nine."
+ },
+ {
+  "i": 32,
+  "start": 133.229,
+  "end": 139.876,
+  "text": "It adds the TPU tool, Bambu's color mixing filaments, the E1 air purifier and a rolling stand."
+ },
+ {
+  "i": 33,
+  "start": 140.056,
+  "end": 145.856,
+  "text": "A single extra tool is about a hundred dollars at regular price, and there are launch discounts, so check before you buy."
+ },
+ {
+  "i": 34,
+  "start": 146.036,
+  "end": 151.005,
+  "text": "For comparison, Bambu's bigger tool changer, the H3C, is twenty-four hundred and ninety-nine."
+ },
+ {
+  "i": 35,
+  "start": 151.185,
+  "end": 157.482,
+  "text": "So the five-tool P3C really is less than half the price, and filling all seven slots takes it just over half."
+ },
+ {
+  "i": 36,
+  "start": 157.662,
+  "end": 161.331,
+  "text": "The H3C does have a bigger build area and a heated chamber, though."
+ },
+ {
+  "i": 37,
+  "start": 161.511,
+  "end": 163.522,
+  "text": "You'll see what else you give up in a few minutes."
+ },
+ {
+  "i": 38,
+  "start": 163.702,
+  "end": 167.0,
+  "text": "Fact three is the big one, and it surprises a lot of Bambu owners."
+ },
+ {
+  "i": 39,
+  "start": 167.18,
+  "end": 169.942,
+  "text": "The AMS 3P doesn't feed filament by itself."
+ },
+ {
+  "i": 40,
+  "start": 170.122,
+  "end": 171.47,
+  "text": "There's no feed motor in it."
+ },
+ {
+  "i": 41,
+  "start": 171.65,
+  "end": 179.905,
+  "text": "The original AMS, the AMS Lite, the AMS 2 Pro and the AMS 3H all pull filament in on their own."
+ },
+ {
+  "i": 42,
+  "start": 180.085,
+  "end": 181.735,
+  "text": "On the P3C, you push it."
+ },
+ {
+  "i": 43,
+  "start": 181.915,
+  "end": 185.694,
+  "text": "You start loading on the screen and push the filament down the tube toward the right tool."
+ },
+ {
+  "i": 44,
+  "start": 185.874,
+  "end": 189.758,
+  "text": "Then you wait for that tool to heat, and push the last bit until the gears grab it."
+ },
+ {
+  "i": 45,
+  "start": 189.938,
+  "end": 192.422,
+  "text": "The printer purges, and you move to the next spool."
+ },
+ {
+  "i": 46,
+  "start": 192.602,
+  "end": 194.473,
+  "text": "Unloading isn't automatic either."
+ },
+ {
+  "i": 47,
+  "start": 194.653,
+  "end": 197.459,
+  "text": "You pull about half a meter of filament back out by hand."
+ },
+ {
+  "i": 48,
+  "start": 197.639,
+  "end": 203.534,
+  "text": "CNC Kitchen says swapping all seven spools takes a good five minutes, and you need to stay next to the printer the whole time."
+ },
+ {
+  "i": 49,
+  "start": 203.714,
+  "end": 206.693,
+  "text": "Bambu says there's no official add-on to make it automatic."
+ },
+ {
+  "i": 50,
+  "start": 206.873,
+  "end": 210.307,
+  "text": "If you change colors a lot between prints, think hard about this one."
+ },
+ {
+  "i": 51,
+  "start": 210.487,
+  "end": 211.281,
+  "text": "Fact four."
+ },
+ {
+  "i": 52,
+  "start": 211.461,
+  "end": 214.431,
+  "text": "Out of the box, the AMS 3P doesn't dry filament."
+ },
+ {
+  "i": 53,
+  "start": 214.611,
+  "end": 220.914,
+  "text": "It keeps seven spools in a sealed box with desiccant, and it shows the temperature and humidity in the app, but it doesn't heat them."
+ },
+ {
+  "i": 54,
+  "start": 221.094,
+  "end": 227.897,
+  "text": "Bambu has announced a dryer module for about a hundred and sixty dollars, but it isn't out yet, and Bambu hasn't shared much about how it works."
+ },
+ {
+  "i": 55,
+  "start": 228.077,
+  "end": 234.372,
+  "text": "The spec sheet says it dries two spools at a time, up to a hundred and sixty-seven Fahrenheit, that's seventy-five Celsius."
+ },
+ {
+  "i": 56,
+  "start": 234.552,
+  "end": 237.859,
+  "text": "The AMS 2 Pro in the P2S Combo dries four."
+ },
+ {
+  "i": 57,
+  "start": 238.039,
+  "end": 240.876,
+  "text": "PETG and TPU both soak up moisture."
+ },
+ {
+  "i": 58,
+  "start": 241.056,
+  "end": 246.996,
+  "text": "So if you print a lot of them, plan on a separate dryer for damp spools, and follow the filament maker's drying advice."
+ },
+ {
+  "i": 59,
+  "start": 247.176,
+  "end": 249.431,
+  "text": "Afterwards, keep them sealed with desiccant."
+ },
+ {
+  "i": 60,
+  "start": 249.611,
+  "end": 252.616,
+  "text": "Fact five is where the P3C earns its price."
+ },
+ {
+  "i": 61,
+  "start": 252.796,
+  "end": 258.369,
+  "text": "Bambu quotes three point four seconds for the tool change itself, and as little as six before printing starts again."
+ },
+ {
+  "i": 62,
+  "start": 258.549,
+  "end": 264.631,
+  "text": "CNC Kitchen measured six to seven seconds, and Fauxhammer found Bambu's number about right, so that claim holds up."
+ },
+ {
+  "i": 63,
+  "start": 264.811,
+  "end": 268.241,
+  "text": "It's quick because the next tool heats up while the current one is still printing."
+ },
+ {
+  "i": 64,
+  "start": 268.421,
+  "end": 275.267,
+  "text": "On a single-nozzle printer, one color change can take a lot longer than that, because the printer has to cut the filament, pull it back and purge."
+ },
+ {
+  "i": 65,
+  "start": 275.447,
+  "end": 279.64,
+  "text": "And stick around for fact ten, because it catches out people who already own an AMS."
+ },
+ {
+  "i": 66,
+  "start": 279.82,
+  "end": 280.701,
+  "text": "Fact six."
+ },
+ {
+  "i": 67,
+  "start": 280.881,
+  "end": 286.404,
+  "text": "Because each color has its own nozzle, the P3C doesn't flush a big blob of filament on every change."
+ },
+ {
+  "i": 68,
+  "start": 286.584,
+  "end": 289.922,
+  "text": "It still prints a small prime tower to get each nozzle flowing again."
+ },
+ {
+  "i": 69,
+  "start": 290.102,
+  "end": 293.45,
+  "text": "CNC Kitchen worked it out at about fifty milligrams per change."
+ },
+ {
+  "i": 70,
+  "start": 293.63,
+  "end": 296.739,
+  "text": "That's around fifty grams of filament for a thousand tool changes."
+ },
+ {
+  "i": 71,
+  "start": 296.919,
+  "end": 300.407,
+  "text": "A single-nozzle printer has to flush much more on every change."
+ },
+ {
+  "i": 72,
+  "start": 300.587,
+  "end": 306.467,
+  "text": "In one especially wasteful test, Fabbaloo printed an eleven gram multicolor model on a P2S with its AMS."
+ },
+ {
+  "i": 73,
+  "start": 306.647,
+  "end": 309.986,
+  "text": "All those flushes added up to a hundred and sixteen grams of waste."
+ },
+ {
+  "i": 74,
+  "start": 310.166,
+  "end": 314.096,
+  "text": "Not every job is that bad, but it shows what purging through one nozzle can do."
+ },
+ {
+  "i": 75,
+  "start": 314.276,
+  "end": 319.176,
+  "text": "You can turn the prime tower off, but CNC Kitchen got small holes where the new color started."
+ },
+ {
+  "i": 76,
+  "start": 319.356,
+  "end": 322.207,
+  "text": "Their tower also got knocked over once and ruined a print."
+ },
+ {
+  "i": 77,
+  "start": 322.387,
+  "end": 327.494,
+  "text": "So keep the tower on to start with, and check where it sits and how well it sticks, especially on tall prints."
+ },
+ {
+  "i": 78,
+  "start": 327.674,
+  "end": 328.506,
+  "text": "Fact seven."
+ },
+ {
+  "i": 79,
+  "start": 328.686,
+  "end": 334.568,
+  "text": "The build volume is two fifty-six by two fifty-six by two sixty millimeters, about ten inches each way."
+ },
+ {
+  "i": 80,
+  "start": 334.748,
+  "end": 338.266,
+  "text": "That's the same print area as a P2S, and four millimeters taller."
+ },
+ {
+  "i": 81,
+  "start": 338.446,
+  "end": 340.283,
+  "text": "The catch is the height of the whole thing."
+ },
+ {
+  "i": 82,
+  "start": 340.463,
+  "end": 346.961,
+  "text": "The AMS 3P sits on top, and together they stand about ninety-four centimeters tall, roughly thirty-seven inches."
+ },
+ {
+  "i": 83,
+  "start": 347.141,
+  "end": 352.944,
+  "text": "Bambu recommends about four feet of height, just over a meter twenty, so you can open the lid and change spools."
+ },
+ {
+  "i": 84,
+  "start": 353.124,
+  "end": 358.067,
+  "text": "The printer and AMS weigh twenty-six and a half kilos together, around fifty-eight pounds."
+ },
+ {
+  "i": 85,
+  "start": 358.247,
+  "end": 359.683,
+  "text": "One more size detail."
+ },
+ {
+  "i": 86,
+  "start": 359.863,
+  "end": 365.176,
+  "text": "The AMS 3P takes spools just under eight inches across and fifty to sixty-eight millimeters wide."
+ },
+ {
+  "i": 87,
+  "start": 365.356,
+  "end": 369.98,
+  "text": "Most standard one kilo spools fit, but check the size, because weight alone doesn't tell you."
+ },
+ {
+  "i": 88,
+  "start": 370.16,
+  "end": 372.37,
+  "text": "Bigger spools go on an external holder."
+ },
+ {
+  "i": 89,
+  "start": 372.55,
+  "end": 373.387,
+  "text": "Fact eight."
+ },
+ {
+  "i": 90,
+  "start": 373.567,
+  "end": 381.725,
+  "text": "The nozzles reach five hundred and seventy-two Fahrenheit, that's three hundred Celsius, and the bed reaches two hundred and thirty Fahrenheit, a hundred and ten Celsius."
+ },
+ {
+  "i": 91,
+  "start": 381.905,
+  "end": 383.384,
+  "text": "There's no heater for the chamber."
+ },
+ {
+  "i": 92,
+  "start": 383.564,
+  "end": 386.057,
+  "text": "CNC Kitchen printed ASA for an hour."
+ },
+ {
+  "i": 93,
+  "start": 386.237,
+  "end": 392.665,
+  "text": "Just from the bed's heat, the chamber reached about a hundred and thirteen to a hundred and twenty-two Fahrenheit, forty-five to fifty Celsius."
+ },
+ {
+  "i": 94,
+  "start": 392.845,
+  "end": 400.235,
+  "text": "Bambu lists ABS, ASA, nylon and polycarbonate as supported, and CNC Kitchen printed ASA without trouble."
+ },
+ {
+  "i": 95,
+  "start": 400.415,
+  "end": 406.93,
+  "text": "How-To Geek felt the unheated chamber makes it less than ideal for those, so keep your nylon dry and expect some tuning."
+ },
+ {
+  "i": 96,
+  "start": 407.11,
+  "end": 412.454,
+  "text": "Bambu's filament list on the product page goes further, up to PPA, a high temperature nylon."
+ },
+ {
+  "i": 97,
+  "start": 412.634,
+  "end": 414.62,
+  "text": "Reviewers are less sure about that one."
+ },
+ {
+  "i": 98,
+  "start": 414.8,
+  "end": 417.692,
+  "text": "CNC Kitchen wouldn't recommend it without a heated chamber."
+ },
+ {
+  "i": 99,
+  "start": 417.872,
+  "end": 426.973,
+  "text": "The H3C heats its chamber to a hundred and forty-nine Fahrenheit, sixty-five Celsius, and its nozzles reach six hundred and sixty-two Fahrenheit, three fifty Celsius."
+ },
+ {
+  "i": 100,
+  "start": 427.153,
+  "end": 430.597,
+  "text": "If that kind of filament is why you're buying, look at the H3C."
+ },
+ {
+  "i": 101,
+  "start": 430.777,
+  "end": 436.935,
+  "text": "The good news is that every nozzle is hardened steel, so carbon fiber and glass filled filaments won't wear them out quickly."
+ },
+ {
+  "i": 102,
+  "start": 437.115,
+  "end": 440.276,
+  "text": "Just check each filament's temperature and nozzle size needs."
+ },
+ {
+  "i": 103,
+  "start": 440.456,
+  "end": 445.212,
+  "text": "There's a built-in filter too, an H11 particle filter plus activated carbon."
+ },
+ {
+  "i": 104,
+  "start": 445.392,
+  "end": 448.729,
+  "text": "It cuts down smells and particles, but it doesn't catch everything."
+ },
+ {
+  "i": 105,
+  "start": 448.909,
+  "end": 456.969,
+  "text": "So for ABS and ASA, keep the room well ventilated, ideally with exhaust to the outdoors, and follow the filament maker's safety advice."
+ },
+ {
+  "i": 106,
+  "start": 457.149,
+  "end": 463.323,
+  "text": "Bambu also sells the E1, a separate air purifier that connects with a hose, for about two hundred dollars."
+ },
+ {
+  "i": 107,
+  "start": 463.503,
+  "end": 466.477,
+  "text": "Fact nine is good news if you like flexible prints."
+ },
+ {
+  "i": 108,
+  "start": 466.657,
+  "end": 470.229,
+  "text": "The new FlexFeed extruder handles soft TPU really well."
+ },
+ {
+  "i": 109,
+  "start": 470.409,
+  "end": 477.987,
+  "text": "Bambu says it can print TPU as soft as seventy-five A, using the thicker two point eight five millimeter filament and the optional TPU tool."
+ },
+ {
+  "i": 110,
+  "start": 478.167,
+  "end": 482.909,
+  "text": "With that tool, CNC Kitchen printed an even softer sixty A with very little effort."
+ },
+ {
+  "i": 111,
+  "start": 483.089,
+  "end": 488.232,
+  "text": "If you're new to TPU, my video on printing it without ruining your plate is linked in the description."
+ },
+ {
+  "i": 112,
+  "start": 488.412,
+  "end": 494.208,
+  "text": "The two empty slots can take extra tools, like that TPU tool, or Bambu's CraftTools for cutting and drawing."
+ },
+ {
+  "i": 113,
+  "start": 494.388,
+  "end": 499.815,
+  "text": "The AMS 3P also has five bypass ports for feeding TPU straight through to the tools."
+ },
+ {
+  "i": 114,
+  "start": 499.995,
+  "end": 503.209,
+  "text": "That opens up prints that mix hard and soft parts in one go."
+ },
+ {
+  "i": 115,
+  "start": 503.389,
+  "end": 508.044,
+  "text": "Think of a phone case with a grippy edge, or a model hand with rigid bones and bendy joints."
+ },
+ {
+  "i": 116,
+  "start": 508.224,
+  "end": 509.109,
+  "text": "Fact ten."
+ },
+ {
+  "i": 117,
+  "start": 509.289,
+  "end": 515.677,
+  "text": "Maybe you already own an AMS, like an original AMS, an AMS 2 Pro or an AMS HT."
+ },
+ {
+  "i": 118,
+  "start": 515.857,
+  "end": 518.751,
+  "text": "You can connect up to four of them through a separate filament buffer."
+ },
+ {
+  "i": 119,
+  "start": 518.931,
+  "end": 524.585,
+  "text": "Bambu says that gets you up to twenty-two spools with all seven tools fitted, or twenty with the standard five."
+ },
+ {
+  "i": 120,
+  "start": 524.765,
+  "end": 528.774,
+  "text": "But all of those older AMS units feed tool one, and only tool one."
+ },
+ {
+  "i": 121,
+  "start": 528.954,
+  "end": 532.444,
+  "text": "Bambu hasn't explained yet how switching between those spools will work."
+ },
+ {
+  "i": 122,
+  "start": 532.624,
+  "end": 535.69,
+  "text": "All we know is that they need that buffer and they all feed tool one."
+ },
+ {
+  "i": 123,
+  "start": 535.87,
+  "end": 540.859,
+  "text": "Because they all share that one nozzle, I wouldn't expect the six-second, low-waste swaps there."
+ },
+ {
+  "i": 124,
+  "start": 541.039,
+  "end": 543.59,
+  "text": "Those come from switching between the separate tools."
+ },
+ {
+  "i": 125,
+  "start": 543.77,
+  "end": 547.969,
+  "text": "Before the verdict, a few smaller things that didn't make the top ten but might matter to you."
+ },
+ {
+  "i": 126,
+  "start": 548.149,
+  "end": 549.248,
+  "text": "Setup is quick."
+ },
+ {
+  "i": 127,
+  "start": 549.428,
+  "end": 553.055,
+  "text": "CNC Kitchen had it unboxed and assembled in about twenty minutes."
+ },
+ {
+  "i": 128,
+  "start": 553.235,
+  "end": 557.478,
+  "text": "Then the printer spent about forty-five minutes calibrating itself before the first print."
+ },
+ {
+  "i": 129,
+  "start": 557.658,
+  "end": 562.417,
+  "text": "It lines up every tool and measures each nozzle's offset so the colors land in the right place."
+ },
+ {
+  "i": 130,
+  "start": 562.597,
+  "end": 565.947,
+  "text": "The basic combo doesn't come with any filament, though, not even a sample."
+ },
+ {
+  "i": 131,
+  "start": 566.127,
+  "end": 568.162,
+  "text": "So order some with it, or you'll be waiting."
+ },
+ {
+  "i": 132,
+  "start": 568.342,
+  "end": 575.541,
+  "text": "It has Wi-Fi six, and older Wi-Fi networks work too, but there's no Ethernet port, which some people in workshops and offices will miss."
+ },
+ {
+  "i": 133,
+  "start": 575.721,
+  "end": 580.603,
+  "text": "You can still print over your local network with LAN mode, or from a USB stick, without the cloud."
+ },
+ {
+  "i": 134,
+  "start": 580.783,
+  "end": 586.44,
+  "text": "There's a ten eighty p camera for watching prints, but the print head doesn't have its own camera like the H3C does."
+ },
+ {
+  "i": 135,
+  "start": 586.62,
+  "end": 589.502,
+  "text": "So the printer can't check its own motion tuning with a camera."
+ },
+ {
+  "i": 136,
+  "start": 589.682,
+  "end": 591.568,
+  "text": "It uses calibration prints instead."
+ },
+ {
+  "i": 137,
+  "start": 591.748,
+  "end": 595.373,
+  "text": "Bambu rates it at about two hundred and ten watts while printing PLA."
+ },
+ {
+  "i": 138,
+  "start": 595.553,
+  "end": 598.346,
+  "text": "CNC Kitchen measured less, about a hundred and forty."
+ },
+ {
+  "i": 139,
+  "start": 598.526,
+  "end": 604.4,
+  "text": "CNC Kitchen also measured about sixteen watts sitting idle, so switch it off if it'll sit unused for days."
+ },
+ {
+  "i": 140,
+  "start": 604.58,
+  "end": 610.883,
+  "text": "And if you use Bambu filament, the RFID tags tell the AMS 3P what's loaded and the spool's starting weight."
+ },
+ {
+  "i": 141,
+  "start": 611.063,
+  "end": 615.171,
+  "text": "With other brands you enter those details yourself, which fits with the hands-on loading."
+ },
+ {
+  "i": 142,
+  "start": 615.351,
+  "end": 622.44,
+  "text": "You can also use other slicers like PrusaSlicer or Cura with standard G-code, though some of the newer features only work in Bambu Studio."
+ },
+ {
+  "i": 143,
+  "start": 622.62,
+  "end": 624.739,
+  "text": "And it isn't the only tool changer around."
+ },
+ {
+  "i": 144,
+  "start": 624.919,
+  "end": 633.21,
+  "text": "CNC Kitchen points to Snapmaker's U1, with four tools for around seven hundred dollars, and Prusa's CORE One INDX, with eight tools, for quite a bit more."
+ },
+ {
+  "i": 145,
+  "start": 633.39,
+  "end": 637.098,
+  "text": "It's also brand new, so nobody has long-term reliability data yet."
+ },
+ {
+  "i": 146,
+  "start": 637.278,
+  "end": 638.652,
+  "text": "So, the question from the start."
+ },
+ {
+  "i": 147,
+  "start": 638.832,
+  "end": 640.776,
+  "text": "Who is the P3C actually for?"
+ },
+ {
+  "i": 148,
+  "start": 640.956,
+  "end": 647.403,
+  "text": "My take: if you regularly print in lots of colors, or you want to mix soft TPU with rigid filaments, it's a great deal."
+ },
+ {
+  "i": 149,
+  "start": 647.583,
+  "end": 651.646,
+  "text": "You get fast swaps and very little waste for less than half the price of the H3C."
+ },
+ {
+  "i": 150,
+  "start": 651.826,
+  "end": 657.664,
+  "text": "CNC Kitchen's verdict was close to that, pointing to five to seven colors or very soft TPU."
+ },
+ {
+  "i": 151,
+  "start": 657.844,
+  "end": 663.517,
+  "text": "If you mostly print one or two colors of PLA or PETG, it's a lot of money for features you won't use."
+ },
+ {
+  "i": 152,
+  "start": 663.697,
+  "end": 669.584,
+  "text": "A P2S Combo with an AMS 2 Pro costs around seven to eight hundred dollars, less on sale."
+ },
+ {
+  "i": 153,
+  "start": 669.764,
+  "end": 672.918,
+  "text": "It loads filament by itself and dries four spools."
+ },
+ {
+  "i": 154,
+  "start": 673.098,
+  "end": 674.934,
+  "text": "Or look at Bambu's X2D."
+ },
+ {
+  "i": 155,
+  "start": 675.114,
+  "end": 680.272,
+  "text": "It has two nozzles, so you can keep two filaments loaded at once, like a color and a support material."
+ },
+ {
+  "i": 156,
+  "start": 680.452,
+  "end": 685.579,
+  "text": "It launched at six hundred and forty-nine dollars, or eight ninety-nine with an AMS 2 Pro."
+ },
+ {
+  "i": 157,
+  "start": 685.759,
+  "end": 692.342,
+  "text": "And if you change spools all the time, picture yourself standing at the printer for five minutes, pushing filament down tubes, before you decide."
+ },
+ {
+  "i": 158,
+  "start": 692.522,
+  "end": 696.011,
+  "text": "Would hand loading put you off, or is six-second color changing worth it?"
+ },
+ {
+  "i": 159,
+  "start": 696.191,
+  "end": 697.25,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 160,
+  "start": 697.43,
+  "end": 703.758,
+  "text": "If this helped, give it a like, share it with someone who's eyeing a P3C, and subscribe for more straight answers on 3D printing."
+ }
+]

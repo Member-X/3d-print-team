@@ -1,0 +1,45 @@
+{
+ "slot": 41.33,
+ "marks": [
+  {
+   "phrase": "Those cones are keys",
+   "target": 1.7,
+   "actual": 1.7
+  },
+  {
+   "phrase": "One key is smaller",
+   "target": 6.9,
+   "actual": 6.91
+  },
+  {
+   "phrase": "funnel and a channel",
+   "target": 11.37,
+   "actual": 11.38
+  },
+  {
+   "phrase": "The thin holes are vents",
+   "target": 15.42,
+   "actual": 15.43
+  },
+  {
+   "phrase": "little slots",
+   "target": 22.88,
+   "actual": 22.89
+  },
+  {
+   "phrase": "switch any of these off",
+   "target": 28.33,
+   "actual": 28.33
+  },
+  {
+   "phrase": "click right on the master",
+   "target": 33.44,
+   "actual": 33.45
+  },
+  {
+   "phrase": "Take away a vent",
+   "target": 36.54,
+   "actual": 39
+  }
+ ]
+}

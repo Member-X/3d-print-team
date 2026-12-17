@@ -1,0 +1,60 @@
+{
+ "slot": 49.870000000000005,
+ "marks": [
+  {
+   "phrase": "Rib height starts halfway",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "A taller rib",
+   "target": 1.91,
+   "actual": 2.56
+  },
+  {
+   "phrase": "Bridges every sets",
+   "target": 5.89,
+   "actual": 6.96
+  },
+  {
+   "phrase": "Under More settings",
+   "target": 10.06,
+   "actual": 10.07
+  },
+  {
+   "phrase": "point eight millimeters",
+   "target": 18.01,
+   "actual": 18.01
+  },
+  {
+   "phrase": "gap at the bridge ends",
+   "target": 23.31,
+   "actual": 23.31
+  },
+  {
+   "phrase": "At zero",
+   "target": 24.64,
+   "actual": 24.8
+  },
+  {
+   "phrase": "Set a small gap",
+   "target": 27.58,
+   "actual": 27.6
+  },
+  {
+   "phrase": "widen Gap to the part",
+   "target": 38.77,
+   "actual": 38.78
+  },
+  {
+   "phrase": "Bundle with the part",
+   "target": 43.51,
+   "actual": 43.51
+  },
+  {
+   "phrase": "move together",
+   "target": 46.72,
+   "actual": 49.05
+  }
+ ]
+}

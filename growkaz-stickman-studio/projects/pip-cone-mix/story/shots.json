@@ -1,0 +1,201 @@
+{
+ "title": "pip-cone-mix",
+ "duration": 60.236,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 6.575,
+   "line": "This hinge is designed to print already assembled, lying flat, with no pin and no supports. Here's how it holds together.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 6.575,
+   "end": 13.541,
+   "line": "It's the Hinge shape in Layerling, a free CAD program that runs in your browser. Its default style prints a pin right through the knuckles.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 13.541,
+   "end": 16.604,
+   "line": "Switch Style to With cones, and the pin disappears.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 16.604,
+   "end": 30.41,
+   "line": "Every other knuckle has cones pointing into its neighbors, and those cones nest into matching recesses, holding the two sides together. The cones slope at forty-five degrees from straight up, so they build out gradually without supports, and there's no long pin bridge to sag.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 30.41,
+   "end": 37.726,
+   "line": "Clearance starts at zero point four millimeters on each side. It doesn't follow the fit test number from the lids video, because these knuckles print together.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 37.726,
+   "end": 43.507,
+   "line": "Once it cools, bend it gently to free it. If it still won't turn, add a little clearance and print it again.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 43.507,
+   "end": 52.29,
+   "line": "The lid hinge from the lids video uses a separate filament pin, so you can take it apart. The cone hinge saves fitting that pin, but it only works if the gap is right.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 52.29,
+   "end": 57.917,
+   "line": "The full video explains these joints, the gaps they need, and how to test them, with a flexi fish built in Layerling.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 57.917,
+   "end": 60.236,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 30.41,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 30.41,
+   "end": 60.236,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,583 @@
+1
+00:00:00,000 --> 00:00:02,663
+This is a stack of two organizer boxes.
+
+2
+00:00:03,543 --> 00:00:09,802
+Each one has its own compartments, the top one has a lid with latches, and two clips on the sides link the boxes together.
+
+3
+00:00:10,682 --> 00:00:13,155
+The whole set is designed to print without supports.
+
+4
+00:00:14,035 --> 00:00:19,452
+And I'm going to build all of it, click by click, in Layerling, which is free and runs right in your browser.
+
+5
+00:00:20,332 --> 00:00:24,035
+By the end, you'll be able to make your own version for whatever you need to sort.
+
+6
+00:00:24,215 --> 00:00:26,035
+Okay, so here's the plan.
+
+7
+00:00:26,915 --> 00:00:29,887
+Two boxes, both a hundred and twenty by eighty millimeters.
+
+8
+00:00:30,067 --> 00:00:34,087
+That fits most printer beds, but check yours, because the clips stick out a little past that.
+
+9
+00:00:34,967 --> 00:00:38,946
+The bottom one is forty-five millimeters tall, with four big compartments.
+
+10
+00:00:39,126 --> 00:00:41,829
+The top one is thirty tall, with six small ones.
+
+11
+00:00:42,709 --> 00:00:46,693
+Every box gets a stacking foot, so it sits in the box below and can't slide off.
+
+12
+00:00:47,573 --> 00:00:51,231
+Then a lid for the top box, and finally the clips that link the two boxes.
+
+13
+00:00:52,111 --> 00:00:53,931
+One tip before we start.
+
+14
+00:00:54,111 --> 00:00:56,313
+Keep the box a plain one with straight walls.
+
+15
+00:00:56,493 --> 00:01:01,383
+The stacking foot needs the bottom to be as wide as the top, or one box won't drop into the next.
+
+16
+00:01:01,563 --> 00:01:03,383
+Let's start with the bottom box.
+
+17
+00:01:04,263 --> 00:01:06,923
+I drag a box onto the workplane, and type the size.
+
+18
+00:01:07,103 --> 00:01:10,212
+A hundred and twenty wide, eighty deep, forty-five tall.
+
+19
+00:01:11,092 --> 00:01:14,124
+I'll make it blue so it's easy to tell the two boxes apart later.
+
+20
+00:01:15,004 --> 00:01:17,016
+Now, with the box selected, I click Hollow.
+
+21
+00:01:17,896 --> 00:01:19,960
+This panel does most of the work in this video.
+
+22
+00:01:20,840 --> 00:01:22,739
+Wall thickness, two millimeters.
+
+23
+00:01:22,919 --> 00:01:25,279
+That's a good starting point for a box this size.
+
+24
+00:01:25,459 --> 00:01:30,622
+Layerling will stack thinner walls too, down to point eight, and it warns you if a wall is too thin.
+
+25
+00:01:31,502 --> 00:01:35,029
+Open sides stays on Top, so it's a box and not a sealed block.
+
+26
+00:01:35,909 --> 00:01:38,935
+If I clicked Hollow right now, I'd get a plain open box.
+
+27
+00:01:39,115 --> 00:01:40,934
+But we're not done with this panel yet.
+
+28
+00:01:44,614 --> 00:01:46,434
+Next, I click Stackable.
+
+29
+00:01:47,314 --> 00:01:49,514
+That turns the bottom of the box into a foot.
+
+30
+00:01:49,694 --> 00:01:57,003
+The foot is a little narrower than the box, by the wall's thickness plus a quarter of a millimeter on each side, so it drops into the opening of the box underneath.
+
+31
+00:01:57,883 --> 00:01:59,869
+Foot height, I'll set four millimeters.
+
+32
+00:02:00,049 --> 00:02:02,985
+A deeper foot holds the boxes together better from the sides.
+
+33
+00:02:03,865 --> 00:02:05,685
+Watch the preview.
+
+34
+00:02:05,865 --> 00:02:10,029
+Above the foot, the wall widens back out to full size at forty-five degrees.
+
+35
+00:02:10,909 --> 00:02:12,729
+That slope is there for printing.
+
+36
+00:02:12,909 --> 00:02:18,717
+A slope of forty-five degrees can usually print on its own, so the box stands upright on its foot without supports.
+
+37
+00:02:18,897 --> 00:02:22,102
+Check your slicer's preview, since every printer is a bit different.
+
+38
+00:02:22,982 --> 00:02:25,653
+There's also Hollow foot, if you want to save a bit of filament.
+
+39
+00:02:25,833 --> 00:02:28,400
+I'll leave it off here, so the floor stays nice and solid.
+
+40
+00:02:32,080 --> 00:02:35,655
+When boxes sit inside each other, they can be a little hard to pull apart.
+
+41
+00:02:36,535 --> 00:02:38,355
+So I switch on Grip recess.
+
+42
+00:02:39,235 --> 00:02:42,299
+That cuts a notch into the bottom edge of the box, in the middle of the front.
+
+43
+00:02:43,179 --> 00:02:47,212
+I'll make it thirty millimeters wide, which is room for your fingertips to lift the box.
+
+44
+00:02:48,092 --> 00:02:52,793
+The top of the notch slopes at forty-five degrees too, so it's also made to print without supports.
+
+45
+00:02:53,673 --> 00:02:55,943
+You can put grips on more than one side if you like.
+
+46
+00:02:56,123 --> 00:02:58,057
+For this box, the front is enough.
+
+47
+00:02:58,237 --> 00:03:00,057
+Now for the compartments.
+
+48
+00:03:04,437 --> 00:03:07,138
+A little higher up in the same panel, there's Dividers.
+
+49
+00:03:08,018 --> 00:03:10,499
+On Even grid, you just say how many walls you want.
+
+50
+00:03:11,379 --> 00:03:13,578
+One divider across, and one along.
+
+51
+00:03:13,758 --> 00:03:15,604
+That's four equal compartments.
+
+52
+00:03:16,484 --> 00:03:18,636
+They're one point two millimeters thick to start with.
+
+53
+00:03:19,516 --> 00:03:21,336
+And this is a nice detail.
+
+54
+00:03:21,516 --> 00:03:27,676
+Because this box is stackable, Layerling stops the dividers just below the rim, so the foot of the next box has room to drop in.
+
+55
+00:03:28,556 --> 00:03:32,216
+If you want them even lower, so things can lean over, just pull the height down.
+
+56
+00:03:33,096 --> 00:03:36,739
+And if equal compartments don't suit what you're storing, switch to By hand.
+
+57
+00:03:36,919 --> 00:03:42,535
+Then you click to add each wall wherever you need it, like one long slot for a screwdriver next to a few small ones.
+
+58
+00:03:43,415 --> 00:03:46,147
+Okay, now I click Hollow, and there's the first box.
+
+59
+00:03:46,327 --> 00:03:49,041
+The second box goes the same way, so this part is quick.
+
+60
+00:03:53,421 --> 00:03:56,864
+A new box, a hundred and twenty by eighty again, but only thirty tall.
+
+61
+00:03:57,044 --> 00:03:58,864
+Orange this time.
+
+62
+00:03:59,744 --> 00:04:05,081
+Hollow, two millimeter wall, Stackable with a four millimeter foot, and the same thirty millimeter grip.
+
+63
+00:04:05,961 --> 00:04:09,847
+Because the foot is the same on both boxes, either one can go on top of the other.
+
+64
+00:04:10,027 --> 00:04:13,421
+You can add a third or a fourth box later, and they'll all fit.
+
+65
+00:04:14,301 --> 00:04:16,468
+For this one, I want small compartments.
+
+66
+00:04:16,648 --> 00:04:19,820
+Two dividers across and one along, so that's six.
+
+67
+00:04:20,700 --> 00:04:23,466
+Good for screws, nuts, washers, that kind of thing.
+
+68
+00:04:24,346 --> 00:04:26,556
+Click Hollow, and we've got box number two.
+
+69
+00:04:27,436 --> 00:04:31,882
+Stick around, because at the end there's a small trick with the side clips that took me a minute to spot.
+
+70
+00:04:35,562 --> 00:04:37,382
+Let's check that they really stack.
+
+71
+00:04:38,262 --> 00:04:44,652
+I lift the orange box over the blue one, using the Z field under Position, which is just the height the box floats above the workplane.
+
+72
+00:04:45,532 --> 00:04:49,516
+Forty-five minus the four millimeter foot gives about forty-one millimeters.
+
+73
+00:04:50,396 --> 00:04:52,216
+And there it is.
+
+74
+00:04:52,396 --> 00:04:56,325
+The foot sits down inside the blue box, and the slope rests on its rim.
+
+75
+00:04:57,205 --> 00:05:01,680
+If I cut through it with Section view, you can see the foot inside, with a little gap all around.
+
+76
+00:05:01,860 --> 00:05:07,338
+That gap is the clearance, a quarter of a millimeter on each side, so the foot can slide in after printing.
+
+77
+00:05:08,218 --> 00:05:13,846
+Whether it feels snug or loose depends on your printer, so a quick test print of one corner is never a bad idea.
+
+78
+00:05:14,026 --> 00:05:15,846
+The top box needs a lid.
+
+79
+00:05:20,226 --> 00:05:22,574
+With the orange box selected, I click Lid.
+
+80
+00:05:23,454 --> 00:05:25,274
+Type, Push in.
+
+81
+00:05:25,454 --> 00:05:28,249
+That's a plate with a plug underneath that goes into the opening.
+
+82
+00:05:29,129 --> 00:05:30,949
+Now I click Stacking top.
+
+83
+00:05:31,829 --> 00:05:36,493
+That gives the lid a tray on top, with a rim, so another stackable box can stand on it.
+
+84
+00:05:36,673 --> 00:05:38,493
+The stack can keep growing.
+
+85
+00:05:39,373 --> 00:05:43,800
+And because the dividers stop just below the rim, the lid's plug comes down to just above them.
+
+86
+00:05:43,980 --> 00:05:47,227
+So when it's closed, screws and nuts stay in their own compartment.
+
+87
+00:05:48,107 --> 00:05:49,927
+Then Latches.
+
+88
+00:05:50,107 --> 00:05:52,997
+Two on the front, and I click Latches on the back too.
+
+89
+00:05:53,877 --> 00:05:56,273
+These work like the clip on a camera's battery door.
+
+90
+00:05:56,453 --> 00:06:00,885
+Each clip hangs from a pin on the lid, swings down, and snaps over a pin on the box.
+
+91
+00:06:01,765 --> 00:06:03,585
+Next, the fit.
+
+92
+00:06:03,765 --> 00:06:06,754
+That's the gap between the lid's plug and the box's walls.
+
+93
+00:06:06,934 --> 00:06:09,521
+Normal is two-tenths of a millimeter on each side.
+
+94
+00:06:09,701 --> 00:06:13,348
+If you've run Layerling's fit test, it starts from your own number instead.
+
+95
+00:06:14,228 --> 00:06:16,048
+Click Make lid.
+
+96
+00:06:16,928 --> 00:06:22,956
+The lid prints upright, standing on its plug, and the clips print lying on their side, so again, no supports needed.
+
+97
+00:06:23,836 --> 00:06:28,416
+By the way, if you just want a simple lid without latches, the Hollow panel has a shortcut too.
+
+98
+00:06:28,596 --> 00:06:32,802
+Matching stacking lid makes a flat lid with the same foot as the box, in one click.
+
+99
+00:06:36,482 --> 00:06:38,302
+Now the side clips.
+
+100
+00:06:39,182 --> 00:06:44,289
+The feet stop the boxes from sliding around, but if you lift the top box, the bottom one stays behind.
+
+101
+00:06:45,169 --> 00:06:46,989
+So let's link them.
+
+102
+00:06:47,869 --> 00:06:50,298
+In the shape library, there's a shape called Latch.
+
+103
+00:06:51,178 --> 00:06:54,713
+I'll set it to Pins and clip, and drag it onto the right side of the stack.
+
+104
+00:06:55,593 --> 00:06:57,492
+Where it goes is the important part.
+
+105
+00:06:57,672 --> 00:07:00,750
+The seam between the two boxes has to run between the two pins.
+
+106
+00:07:00,930 --> 00:07:03,856
+One pin on the blue box, one pin on the orange box.
+
+107
+00:07:04,736 --> 00:07:09,002
+Pin spacing, twenty-four millimeters, so each pin sits well clear of the seam.
+
+108
+00:07:09,882 --> 00:07:11,752
+Now here's the small trick I promised.
+
+109
+00:07:11,932 --> 00:07:16,691
+The Latch shape is made for a lid that prints upside down, so its top pin is built the other way up.
+
+110
+00:07:16,871 --> 00:07:20,577
+Our orange box prints the right way up, so that top pin would hang in the air.
+
+111
+00:07:21,457 --> 00:07:23,277
+The fix is easy.
+
+112
+00:07:23,457 --> 00:07:27,431
+Separate Parts splits the latch into its pin, its other pin, and the clip.
+
+113
+00:07:27,611 --> 00:07:32,316
+I delete the top pin, copy the bottom one, and move the copy up twenty-four millimeters.
+
+114
+00:07:33,196 --> 00:07:39,123
+Then I group the lower pin with the blue box, and the upper pin with the orange box, and do the same on the left side.
+
+115
+00:07:40,003 --> 00:07:46,848
+Now the little supports that hold each pin slope into the wall at forty-five degrees from underneath, so they print fine on an upright wall.
+
+116
+00:07:47,028 --> 00:07:49,965
+Before printing, I run Check clearance with the stack put together.
+
+117
+00:07:53,645 --> 00:07:56,041
+It shows where parts overlap or sit close.
+
+118
+00:07:56,221 --> 00:08:00,822
+There are no overlaps, only the small gaps we planned, like the quarter millimeter round the foot.
+
+119
+00:08:01,702 --> 00:08:03,522
+Then the parts go on the plate.
+
+120
+00:08:04,402 --> 00:08:06,933
+The boxes print upright, standing on their feet.
+
+121
+00:08:07,113 --> 00:08:08,933
+The lid prints upright too.
+
+122
+00:08:09,113 --> 00:08:10,933
+And the clips lie on their side.
+
+123
+00:08:11,813 --> 00:08:18,824
+Layerling's rough estimate for the whole set is about a hundred and ninety grams of PLA, with two wall lines in the slicer and fifteen percent infill.
+
+124
+00:08:19,004 --> 00:08:20,937
+Your slicer will give you a closer number.
+
+125
+00:08:21,817 --> 00:08:23,637
+One slicer setting to check.
+
+126
+00:08:23,817 --> 00:08:28,443
+The first layer of a print often squishes out a little wider, which is called elephant's foot.
+
+127
+00:08:28,623 --> 00:08:32,107
+With only a quarter millimeter to spare, that can stop the boxes from stacking.
+
+128
+00:08:32,287 --> 00:08:36,675
+Most slicers have an elephant foot compensation setting that pulls the first layer back in.
+
+129
+00:08:37,555 --> 00:08:44,265
+Once it's printed, snap each lid clip onto its lid pin, put the lid on, swing the clips down and click them over the box pins.
+
+130
+00:08:45,145 --> 00:08:46,965
+The side clips go the same way.
+
+131
+00:08:47,145 --> 00:08:51,977
+Snap each one onto the orange box's pin, then swing it down over the blue box's pin.
+
+132
+00:08:52,857 --> 00:08:55,009
+To open any clip, pull its tab.
+
+133
+00:08:55,889 --> 00:09:01,004
+If the boxes are full of heavy stuff, carry the stack from underneath until you know how well your clips hold.
+
+134
+00:09:04,684 --> 00:09:06,504
+And that's the whole build.
+
+135
+00:09:07,384 --> 00:09:09,204
+You can change pretty much everything.
+
+136
+00:09:10,084 --> 00:09:11,904
+Make a third box.
+
+137
+00:09:12,084 --> 00:09:15,594
+Make one deeper for tools, or shallower for small electronics parts.
+
+138
+00:09:16,474 --> 00:09:20,668
+Turn on Dividers as a loose insert, and the dividers become a tray you can lift out.
+
+139
+00:09:21,548 --> 00:09:24,899
+Or give the bottom box a lid as well, if you ever want to use it on its own.
+
+140
+00:09:25,779 --> 00:09:32,577
+If you want to see all the other kinds of latches, like sliders and draw latches, I made a whole video on lids, and it's linked in the description.
+
+141
+00:09:32,757 --> 00:09:34,577
+So what would you sort in yours?
+
+142
+00:09:34,757 --> 00:09:36,735
+Screws, beads, fishing gear?
+
+143
+00:09:36,915 --> 00:09:38,735
+Let me know in the comments.
+
+144
+00:09:39,615 --> 00:09:43,455
+If this helped, give it a like and share it with someone who's drowning in little parts.
+
+145
+00:09:44,335 --> 00:09:47,949
+And subscribe for more free CAD projects you can build and print yourself.
+
+146
+00:09:48,829 --> 00:09:50,649
+See you in the next one.

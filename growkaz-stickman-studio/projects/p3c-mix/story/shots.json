@@ -1,0 +1,1680 @@
+{
+ "title": "Bambu P3C 10 Things Before You Buy",
+ "duration": 703.938,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 4.703,
+   "line": "Bambu's new P3C can swap between up to seven print heads in about six seconds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 4.703,
+   "end": 8.784,
+   "line": "And the five-tool version costs less than half as much as their big tool changer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 8.784,
+   "end": 14.572,
+   "line": "Then you go to load your filament, and you find out you push every spool into the built-in AMS by hand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 14.572,
+   "end": 20.582,
+   "line": "That's one of ten things I'd want to know before spending eleven hundred dollars on this printer. Some are good news, some aren't.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 20.582,
+   "end": 24.325,
+   "line": "The P3C came out on November twenty-fourth, twenty twenty-six.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 24.325,
+   "end": 27.9,
+   "line": "It's an enclosed printer with the same bed size as the P2S.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 27.9,
+   "end": 34.613,
+   "line": "But instead of one nozzle fed by a filament changer, it has a rack of separate print heads. Bambu calls them PrintTools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 34.613,
+   "end": 42.49,
+   "line": "By the end, I'll tell you who this printer is actually for, and who'd be better off saving a few hundred dollars. That's where the price really has to earn its keep.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 42.49,
+   "end": 43.408,
+   "line": "Fact one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b010",
+   "start": 43.408,
+   "end": 51.638,
+   "line": "The P3C has seven tool slots, and five tools come in the box. Each tool has its own hot end, its own heater and its own filament path.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b011",
+   "start": 51.638,
+   "end": 54.652,
+   "line": "A single toolhead parks one tool and picks up the next.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b012",
+   "start": 54.652,
+   "end": 65.104,
+   "line": "That matters because on a single-nozzle filament changer, every color change pushes the old color out of the same nozzle before the new one can print. Here, the next color is already sitting in its own nozzle, ready to go.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b013",
+   "start": 65.104,
+   "end": 72.468,
+   "line": "It helps with supports too. You can put a support filament in its own tool, so supports peel off cleanly without a long purge every time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b014",
+   "start": 72.468,
+   "end": 76.945,
+   "line": "The five standard tools all have zero point four millimeter hardened steel nozzles.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b015",
+   "start": 76.945,
+   "end": 88.466,
+   "line": "Bambu designed them around five colors: cyan, magenta, yellow, black and white. Load its PLA Palette filaments in those colors, sold separately, and it fakes extra shades by layering them on top of each other.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b016",
+   "start": 88.466,
+   "end": 96.195,
+   "line": "The colors don't blend in the nozzle. They're stacked in thin layers, and reviewers found that looks best on the sides of a print, less so on flat tops.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b017",
+   "start": 96.195,
+   "end": 97.946,
+   "line": "Fact two is the price.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b018",
+   "start": 97.946,
+   "end": 109.007,
+   "line": "The basic P3C Combo is eleven hundred and forty-nine dollars in the US, or nine hundred and ninety-nine pounds in the UK. That gets you the printer, the five tools and the new AMS 3P filament unit.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b019",
+   "start": 109.007,
+   "end": 115.584,
+   "line": "One heads-up from Bambu's store: the printer and the AMS ship in separate boxes, and they may not arrive on the same day.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b020",
+   "start": 115.584,
+   "end": 139.956,
+   "line": "If you want all seven slots filled, the Multi-Colorist Combo adds two more standard tools for twelve hundred and sixty-nine dollars. That's an early bird price that ends on December third. For TPU, the Multi-Material Combo includes the thicker TPU tool, at twelve ninety-nine. The biggest bundle is sixteen ninety-nine. It adds the TPU tool, Bambu's color mixing filaments, the E1 air purifier and a rolling stand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b021",
+   "start": 139.956,
+   "end": 145.936,
+   "line": "A single extra tool is about a hundred dollars at regular price, and there are launch discounts, so check before you buy.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b022",
+   "start": 145.936,
+   "end": 163.602,
+   "line": "For comparison, Bambu's bigger tool changer, the H3C, is twenty-four hundred and ninety-nine. So the five-tool P3C really is less than half the price, and filling all seven slots takes it just over half. The H3C does have a bigger build area and a heated chamber, though. You'll see what else you give up in a few minutes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b023",
+   "start": 163.602,
+   "end": 167.08,
+   "line": "Fact three is the big one, and it surprises a lot of Bambu owners.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b024",
+   "start": 167.08,
+   "end": 171.55,
+   "line": "The AMS 3P doesn't feed filament by itself. There's no feed motor in it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b025",
+   "start": 171.55,
+   "end": 181.815,
+   "line": "The original AMS, the AMS Lite, the AMS 2 Pro and the AMS 3H all pull filament in on their own. On the P3C, you push it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b026",
+   "start": 181.815,
+   "end": 192.502,
+   "line": "You start loading on the screen and push the filament down the tube toward the right tool. Then you wait for that tool to heat, and push the last bit until the gears grab it. The printer purges, and you move to the next spool.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b027",
+   "start": 192.502,
+   "end": 197.539,
+   "line": "Unloading isn't automatic either. You pull about half a meter of filament back out by hand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b028",
+   "start": 197.539,
+   "end": 210.387,
+   "line": "CNC Kitchen says swapping all seven spools takes a good five minutes, and you need to stay next to the printer the whole time. Bambu says there's no official add-on to make it automatic. If you change colors a lot between prints, think hard about this one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b029",
+   "start": 210.387,
+   "end": 211.361,
+   "line": "Fact four.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b030",
+   "start": 211.361,
+   "end": 220.994,
+   "line": "Out of the box, the AMS 3P doesn't dry filament. It keeps seven spools in a sealed box with desiccant, and it shows the temperature and humidity in the app, but it doesn't heat them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b031",
+   "start": 220.994,
+   "end": 234.452,
+   "line": "Bambu has announced a dryer module for about a hundred and sixty dollars, but it isn't out yet, and Bambu hasn't shared much about how it works. The spec sheet says it dries two spools at a time, up to a hundred and sixty-seven Fahrenheit, that's seventy-five Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b032",
+   "start": 234.452,
+   "end": 237.939,
+   "line": "The AMS 2 Pro in the P2S Combo dries four.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b033",
+   "start": 237.939,
+   "end": 249.511,
+   "line": "PETG and TPU both soak up moisture. So if you print a lot of them, plan on a separate dryer for damp spools, and follow the filament maker's drying advice. Afterwards, keep them sealed with desiccant.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b034",
+   "start": 249.511,
+   "end": 252.696,
+   "line": "Fact five is where the P3C earns its price.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b035",
+   "start": 252.696,
+   "end": 264.711,
+   "line": "Bambu quotes three point four seconds for the tool change itself, and as little as six before printing starts again. CNC Kitchen measured six to seven seconds, and Fauxhammer found Bambu's number about right, so that claim holds up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b036",
+   "start": 264.711,
+   "end": 275.347,
+   "line": "It's quick because the next tool heats up while the current one is still printing. On a single-nozzle printer, one color change can take a lot longer than that, because the printer has to cut the filament, pull it back and purge.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b037",
+   "start": 275.347,
+   "end": 279.72,
+   "line": "And stick around for fact ten, because it catches out people who already own an AMS.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b038",
+   "start": 279.72,
+   "end": 280.781,
+   "line": "Fact six.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b039",
+   "start": 280.781,
+   "end": 290.002,
+   "line": "Because each color has its own nozzle, the P3C doesn't flush a big blob of filament on every change. It still prints a small prime tower to get each nozzle flowing again.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b040",
+   "start": 290.002,
+   "end": 296.819,
+   "line": "CNC Kitchen worked it out at about fifty milligrams per change. That's around fifty grams of filament for a thousand tool changes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b041",
+   "start": 296.819,
+   "end": 314.176,
+   "line": "A single-nozzle printer has to flush much more on every change. In one especially wasteful test, Fabbaloo printed an eleven gram multicolor model on a P2S with its AMS. All those flushes added up to a hundred and sixteen grams of waste. Not every job is that bad, but it shows what purging through one nozzle can do.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b042",
+   "start": 314.176,
+   "end": 327.574,
+   "line": "You can turn the prime tower off, but CNC Kitchen got small holes where the new color started. Their tower also got knocked over once and ruined a print. So keep the tower on to start with, and check where it sits and how well it sticks, especially on tall prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b043",
+   "start": 327.574,
+   "end": 328.586,
+   "line": "Fact seven.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b044",
+   "start": 328.586,
+   "end": 338.346,
+   "line": "The build volume is two fifty-six by two fifty-six by two sixty millimeters, about ten inches each way. That's the same print area as a P2S, and four millimeters taller.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b045",
+   "start": 338.346,
+   "end": 358.147,
+   "line": "The catch is the height of the whole thing. The AMS 3P sits on top, and together they stand about ninety-four centimeters tall, roughly thirty-seven inches. Bambu recommends about four feet of height, just over a meter twenty, so you can open the lid and change spools. The printer and AMS weigh twenty-six and a half kilos together, around fifty-eight pounds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b046",
+   "start": 358.147,
+   "end": 372.45,
+   "line": "One more size detail. The AMS 3P takes spools just under eight inches across and fifty to sixty-eight millimeters wide. Most standard one kilo spools fit, but check the size, because weight alone doesn't tell you. Bigger spools go on an external holder.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b047",
+   "start": 372.45,
+   "end": 373.467,
+   "line": "Fact eight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b048",
+   "start": 373.467,
+   "end": 392.745,
+   "line": "The nozzles reach five hundred and seventy-two Fahrenheit, that's three hundred Celsius, and the bed reaches two hundred and thirty Fahrenheit, a hundred and ten Celsius. There's no heater for the chamber. CNC Kitchen printed ASA for an hour. Just from the bed's heat, the chamber reached about a hundred and thirteen to a hundred and twenty-two Fahrenheit, forty-five to fifty Celsius.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b049",
+   "start": 392.745,
+   "end": 407.01,
+   "line": "Bambu lists ABS, ASA, nylon and polycarbonate as supported, and CNC Kitchen printed ASA without trouble. How-To Geek felt the unheated chamber makes it less than ideal for those, so keep your nylon dry and expect some tuning.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b050",
+   "start": 407.01,
+   "end": 417.772,
+   "line": "Bambu's filament list on the product page goes further, up to PPA, a high temperature nylon. Reviewers are less sure about that one. CNC Kitchen wouldn't recommend it without a heated chamber.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b051",
+   "start": 417.772,
+   "end": 430.677,
+   "line": "The H3C heats its chamber to a hundred and forty-nine Fahrenheit, sixty-five Celsius, and its nozzles reach six hundred and sixty-two Fahrenheit, three fifty Celsius. If that kind of filament is why you're buying, look at the H3C.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b052",
+   "start": 430.677,
+   "end": 440.356,
+   "line": "The good news is that every nozzle is hardened steel, so carbon fiber and glass filled filaments won't wear them out quickly. Just check each filament's temperature and nozzle size needs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b053",
+   "start": 440.356,
+   "end": 457.049,
+   "line": "There's a built-in filter too, an H11 particle filter plus activated carbon. It cuts down smells and particles, but it doesn't catch everything. So for ABS and ASA, keep the room well ventilated, ideally with exhaust to the outdoors, and follow the filament maker's safety advice.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b054",
+   "start": 457.049,
+   "end": 463.403,
+   "line": "Bambu also sells the E1, a separate air purifier that connects with a hose, for about two hundred dollars.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b055",
+   "start": 463.403,
+   "end": 466.557,
+   "line": "Fact nine is good news if you like flexible prints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b056",
+   "start": 466.557,
+   "end": 488.312,
+   "line": "The new FlexFeed extruder handles soft TPU really well. Bambu says it can print TPU as soft as seventy-five A, using the thicker two point eight five millimeter filament and the optional TPU tool. With that tool, CNC Kitchen printed an even softer sixty A with very little effort. If you're new to TPU, my video on printing it without ruining your plate is linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b057",
+   "start": 488.312,
+   "end": 499.895,
+   "line": "The two empty slots can take extra tools, like that TPU tool, or Bambu's CraftTools for cutting and drawing. The AMS 3P also has five bypass ports for feeding TPU straight through to the tools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b058",
+   "start": 499.895,
+   "end": 508.124,
+   "line": "That opens up prints that mix hard and soft parts in one go. Think of a phone case with a grippy edge, or a model hand with rigid bones and bendy joints.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b059",
+   "start": 508.124,
+   "end": 509.189,
+   "line": "Fact ten.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b060",
+   "start": 509.189,
+   "end": 524.665,
+   "line": "Maybe you already own an AMS, like an original AMS, an AMS 2 Pro or an AMS HT. You can connect up to four of them through a separate filament buffer. Bambu says that gets you up to twenty-two spools with all seven tools fitted, or twenty with the standard five.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b061",
+   "start": 524.665,
+   "end": 535.77,
+   "line": "But all of those older AMS units feed tool one, and only tool one. Bambu hasn't explained yet how switching between those spools will work. All we know is that they need that buffer and they all feed tool one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b062",
+   "start": 535.77,
+   "end": 543.67,
+   "line": "Because they all share that one nozzle, I wouldn't expect the six-second, low-waste swaps there. Those come from switching between the separate tools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b063",
+   "start": 543.67,
+   "end": 548.049,
+   "line": "Before the verdict, a few smaller things that didn't make the top ten but might matter to you.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b064",
+   "start": 548.049,
+   "end": 562.497,
+   "line": "Setup is quick. CNC Kitchen had it unboxed and assembled in about twenty minutes. Then the printer spent about forty-five minutes calibrating itself before the first print. It lines up every tool and measures each nozzle's offset so the colors land in the right place.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b065",
+   "start": 562.497,
+   "end": 568.242,
+   "line": "The basic combo doesn't come with any filament, though, not even a sample. So order some with it, or you'll be waiting.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b066",
+   "start": 568.242,
+   "end": 580.683,
+   "line": "It has Wi-Fi six, and older Wi-Fi networks work too, but there's no Ethernet port, which some people in workshops and offices will miss. You can still print over your local network with LAN mode, or from a USB stick, without the cloud.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b067",
+   "start": 580.683,
+   "end": 591.648,
+   "line": "There's a ten eighty p camera for watching prints, but the print head doesn't have its own camera like the H3C does. So the printer can't check its own motion tuning with a camera. It uses calibration prints instead.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b068",
+   "start": 591.648,
+   "end": 604.48,
+   "line": "Bambu rates it at about two hundred and ten watts while printing PLA. CNC Kitchen measured less, about a hundred and forty. CNC Kitchen also measured about sixteen watts sitting idle, so switch it off if it'll sit unused for days.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b069",
+   "start": 604.48,
+   "end": 622.52,
+   "line": "And if you use Bambu filament, the RFID tags tell the AMS 3P what's loaded and the spool's starting weight. With other brands you enter those details yourself, which fits with the hands-on loading. You can also use other slicers like PrusaSlicer or Cura with standard G-code, though some of the newer features only work in Bambu Studio.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b070",
+   "start": 622.52,
+   "end": 637.178,
+   "line": "And it isn't the only tool changer around. CNC Kitchen points to Snapmaker's U1, with four tools for around seven hundred dollars, and Prusa's CORE One INDX, with eight tools, for quite a bit more. It's also brand new, so nobody has long-term reliability data yet.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b071",
+   "start": 637.178,
+   "end": 640.856,
+   "line": "So, the question from the start. Who is the P3C actually for?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b072",
+   "start": 640.856,
+   "end": 657.744,
+   "line": "My take: if you regularly print in lots of colors, or you want to mix soft TPU with rigid filaments, it's a great deal. You get fast swaps and very little waste for less than half the price of the H3C. CNC Kitchen's verdict was close to that, pointing to five to seven colors or very soft TPU.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b073",
+   "start": 657.744,
+   "end": 672.998,
+   "line": "If you mostly print one or two colors of PLA or PETG, it's a lot of money for features you won't use. A P2S Combo with an AMS 2 Pro costs around seven to eight hundred dollars, less on sale. It loads filament by itself and dries four spools.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b074",
+   "start": 672.998,
+   "end": 685.659,
+   "line": "Or look at Bambu's X2D. It has two nozzles, so you can keep two filaments loaded at once, like a color and a support material. It launched at six hundred and forty-nine dollars, or eight ninety-nine with an AMS 2 Pro.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b075",
+   "start": 685.659,
+   "end": 692.422,
+   "line": "And if you change spools all the time, picture yourself standing at the printer for five minutes, pushing filament down tubes, before you decide.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b076",
+   "start": 692.422,
+   "end": 697.33,
+   "line": "Would hand loading put you off, or is six-second color changing worth it? Tell me in the comments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b077",
+   "start": 697.33,
+   "end": 703.938,
+   "line": "If this helped, give it a like, share it with someone who's eyeing a P3C, and subscribe for more straight answers on 3D printing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 703.938,
+   "mood": "playful",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

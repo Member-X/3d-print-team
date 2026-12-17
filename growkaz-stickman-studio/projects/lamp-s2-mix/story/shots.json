@@ -1,0 +1,235 @@
+{
+ "title": "Why My Crescent Holes Needed Supports",
+ "duration": 52.956,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 3.695,
+   "line": "I wanted moon-shaped holes in a lamp shade, printed with no supports.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 3.695,
+   "end": 7.662,
+   "line": "But the crescent in Layerling's shape library kept flagging an overhang at the top.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 7.662,
+   "end": 14.618,
+   "line": "Every hole in a standing wall has a top edge, and the printer has to build across it. The flatter that edge is, the more it can droop.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 14.618,
+   "end": 19.766,
+   "line": "With the warning set to forty five degrees from straight up, Show overhangs paints those faces red.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 19.766,
+   "end": 25.192,
+   "line": "The library crescent kept a shallow, almost flat red stretch across the top, at every tilt I tried.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 25.192,
+   "end": 33.625,
+   "line": "So I made my own moon from two circles. A cylinder twelve millimeters across, and a bigger round hole that bites most of it away, moved to the right and a little up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 33.625,
+   "end": 39.455,
+   "line": "Now only about four millimeters of the curved top edge gets flagged. That's short enough for the printer to bridge.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 39.455,
+   "end": 45.267,
+   "line": "I punched them into the shade, and they printed clean, straight up the wall. The shade printed upright with no supports.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 45.267,
+   "end": 49.064,
+   "line": "For plain round holes in a wall, Layerling has a Teardrop hole shape.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b010",
+   "start": 49.064,
+   "end": 50.911,
+   "line": "The full lamp build is on the channel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -15
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b011",
+   "start": 50.911,
+   "end": 52.956,
+   "line": "Like, share and subscribe.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 52.956,
+   "mood": "playful",
+   "intensity": 0.36
+  }
+ ],
+ "sfx": []
+}

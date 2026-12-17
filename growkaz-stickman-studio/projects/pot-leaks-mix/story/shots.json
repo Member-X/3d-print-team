@@ -1,0 +1,201 @@
+{
+ "title": "pot-leaks-mix",
+ "duration": 53.961,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.215,
+   "line": "Your print looks solid. So why does water get through it?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 3.215,
+   "end": 9.125,
+   "line": "A printer builds a part from flattened lines of filament, stacked layer on layer. They don't always fuse completely.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 9.125,
+   "end": 20.077,
+   "line": "Tiny gaps can stay between the lines, at the seam where each layer starts, or in the corner where the floor meets the wall. Water can find its way through those gaps, sometimes right away, sometimes after hours.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 20.077,
+   "end": 25.558,
+   "line": "The biggest fix is more walls, because water then has to get through several lines instead of one or two.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 25.558,
+   "end": 38.155,
+   "line": "Add a few more bottom layers too. A slightly hotter nozzle, within the filament maker's range, helps the lines melt together, and a touch more flow fills the gaps. And print from dry filament, because a damp spool can print bubbly lines.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 38.155,
+   "end": 43.09,
+   "line": "A coating can help too, but try these first, and follow its curing and safety instructions.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 43.09,
+   "end": 46.333,
+   "line": "Then fill your print and leave it over the sink for a few hours.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 46.333,
+   "end": 50.456,
+   "line": "The full video designs a pot and saucer in Layerling, free in your browser.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 50.456,
+   "end": 53.961,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 25.558,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 25.558,
+   "end": 53.961,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

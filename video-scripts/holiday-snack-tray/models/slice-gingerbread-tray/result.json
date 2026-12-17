@@ -1,0 +1,92 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 365.39453125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 414.9280090332031,
+                "Bridge": 701.5010375976563,
+                "Custom": 35.476318359375,
+                "Gap infill": 11.02349853515625,
+                "Inner wall": 990.1847534179688,
+                "Internal solid infill": 1464.211669921875,
+                "Outer wall": 952.919189453125,
+                "Sparse infill": 1126.9910888671875,
+                "Top surface": 311.6494140625,
+                "Travel": 634.9669799804688,
+                "Undefined": 619.3764038085938
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 68.76553344726563,
+                    "total_used_g": 68.76553344726563
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 6608.3916015625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 163.82830810546875,
+                        "height": 25.0,
+                        "width": 143.07542419433594,
+                        "x": 56.457801818847656,
+                        "y": 46.068641662597656,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "gingerbread-tray.stl",
+                    "triangle_count": 3388
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 15,
+                "export_gcode_time": 832,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 148,
+                "infill_generate_time": 128,
+                "infill_time": 445,
+                "ironing_time": 0,
+                "make_perimeters_time": 483,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 1,
+                "prepare_infill_time": 317,
+                "region_split_time": 0,
+                "skirt_brim_time": 3,
+                "slice_layers_time": 174,
+                "sliced_time": 1967,
+                "sliced_time_with_cache": 835,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 27,
+                "wall_time": 309,
+                "wipe_tower_time": 11
+            },
+            "total_predication": 6628.24658203125,
+            "triangle_count": 3388,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 535,
+        "export_slicedata_time": 0,
+        "export_time": 663,
+        "import_time": 5,
+        "load_slicedata_time": 0,
+        "prepare_time": 13
+    },
+    "wall_loops": 2
+}

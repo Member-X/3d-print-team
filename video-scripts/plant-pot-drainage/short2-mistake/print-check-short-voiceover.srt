@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:03,712
+One small setting could have wrecked a print the slicer put at almost four hours.
+
+2
+00:00:03,892 --> 00:00:07,247
+I was designing a plant pot in Layerling, which is free in your browser.
+
+3
+00:00:07,427 --> 00:00:12,357
+It has a Hollow foot setting, which raises the pot's floor on a ring and leaves a hollow space underneath.
+
+4
+00:00:12,537 --> 00:00:14,203
+I set it to four millimeters.
+
+5
+00:00:14,383 --> 00:00:17,087
+Then I ran the print check, and it flagged a big overhang.
+
+6
+00:00:17,267 --> 00:00:20,484
+With the foot hollow, most of the pot's floor was hanging over thin air.
+
+7
+00:00:20,664 --> 00:00:23,860
+A printer can bridge short gaps, but a floor that wide could sag.
+
+8
+00:00:24,040 --> 00:00:27,567
+Supports could hold it up, but they'd leave a rough underside to clean up.
+
+9
+00:00:27,747 --> 00:00:28,831
+The fix was easy.
+
+10
+00:00:29,011 --> 00:00:30,347
+I didn't need the foot at all.
+
+11
+00:00:30,527 --> 00:00:33,968
+The saucer's rests hold the pot two and a half millimeters above its floor.
+
+12
+00:00:34,148 --> 00:00:37,794
+So I set the foot back to zero, ran the check again, and got no warnings.
+
+13
+00:00:37,974 --> 00:00:41,310
+So run the print check, then look at the sliced preview before you print.
+
+14
+00:00:41,490 --> 00:00:44,688
+The full video builds the pot and saucer, then water-tests them.
+
+15
+00:00:44,868 --> 00:00:46,981
+Like, share and subscribe for more.
+

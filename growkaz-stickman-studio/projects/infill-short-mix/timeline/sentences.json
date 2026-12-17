@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.03,
+  "text": "Which infill pattern is the strongest?"
+ },
+ {
+  "i": 1,
+  "start": 2.21,
+  "end": 4.283,
+  "text": "Gyroid, cubic, triangles?"
+ },
+ {
+  "i": 2,
+  "start": 4.463,
+  "end": 5.568,
+  "text": "Each one can win."
+ },
+ {
+  "i": 3,
+  "start": 5.748,
+  "end": 7.678,
+  "text": "It depends on how the part gets loaded."
+ },
+ {
+  "i": 4,
+  "start": 7.858,
+  "end": 13.921,
+  "text": "If a weight presses straight down the part, like the feet on a heavy planter printed upright, column patterns hold up well."
+ },
+ {
+  "i": 5,
+  "start": 14.101,
+  "end": 17.727,
+  "text": "Triangles and grid stack straight up, and they print faster than honeycomb."
+ },
+ {
+  "i": 6,
+  "start": 17.907,
+  "end": 22.141,
+  "text": "If it gets pushed from different sides, or you're not sure, use gyroid or cubic."
+ },
+ {
+  "i": 7,
+  "start": 22.321,
+  "end": 26.341,
+  "text": "Their lines shift every layer, so they brace the part in all three directions."
+ },
+ {
+  "i": 8,
+  "start": 26.521,
+  "end": 28.875,
+  "text": "Pulled one way, like a strap printed flat?"
+ },
+ {
+  "i": 9,
+  "start": 29.055,
+  "end": 31.318,
+  "text": "A printed line is strongest along its length."
+ },
+ {
+  "i": 10,
+  "start": 31.498,
+  "end": 35.162,
+  "text": "PrusaSlicer, Bambu Studio and Orca have aligned rectilinear."
+ },
+ {
+  "i": 11,
+  "start": 35.342,
+  "end": 36.963,
+  "text": "Point its lines along the pull."
+ },
+ {
+  "i": 12,
+  "start": 37.143,
+  "end": 40.254,
+  "text": "For soft TPU, try concentric or gyroid."
+ },
+ {
+  "i": 13,
+  "start": 40.434,
+  "end": 44.089,
+  "text": "And for a figurine that nothing pushes on, lightning saves a lot of filament."
+ },
+ {
+  "i": 14,
+  "start": 44.269,
+  "end": 45.167,
+  "text": "One catch."
+ },
+ {
+  "i": 15,
+  "start": 45.347,
+  "end": 50.018,
+  "text": "If the part bends, like a shelf bracket, sort how it sits on the plate and its walls first."
+ },
+ {
+  "i": 16,
+  "start": 50.198,
+  "end": 52.808,
+  "text": "No pattern fixes a weak bond between layers."
+ },
+ {
+  "i": 17,
+  "start": 52.988,
+  "end": 56.367,
+  "text": "And in a lot of tests, the infill percentage mattered more than the pattern."
+ },
+ {
+  "i": 18,
+  "start": 56.547,
+  "end": 60.039,
+  "text": "The full video goes through the main patterns and what I'd pick for that shelf bracket."
+ },
+ {
+  "i": 19,
+  "start": 60.219,
+  "end": 62.135,
+  "text": "Like, share and subscribe for more."
+ }
+]

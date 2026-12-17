@@ -1,0 +1,45 @@
+{
+ "slot": 69.80000000000001,
+ "marks": [
+  {
+   "phrase": "Core mold for a vessel",
+   "target": 2.03,
+   "actual": 2.04
+  },
+  {
+   "phrase": "Turn on the drain hole",
+   "target": 13.38,
+   "actual": 13.38
+  },
+  {
+   "phrase": "It checks the shape",
+   "target": 17.04,
+   "actual": 18.08
+  },
+  {
+   "phrase": "Two cases for mold halves",
+   "target": 34.25,
+   "actual": 34.25
+  },
+  {
+   "phrase": "poured from plaster",
+   "target": 36.91,
+   "actual": 38.26
+  },
+  {
+   "phrase": "twenty-five millimeters",
+   "target": 48.78,
+   "actual": 48.78
+  },
+  {
+   "phrase": "natches",
+   "target": 52.15,
+   "actual": 52.15
+  },
+  {
+   "phrase": "about ten percent bigger",
+   "target": 61.65,
+   "actual": 61.65
+  }
+ ]
+}

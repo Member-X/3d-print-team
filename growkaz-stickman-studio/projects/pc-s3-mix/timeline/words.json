@@ -1,0 +1,925 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "These",
+   "start": 0.0,
+   "end": 0.245
+  },
+  {
+   "word": "extras",
+   "start": 0.266,
+   "end": 0.546
+  },
+  {
+   "word": "aren't",
+   "start": 0.57,
+   "end": 0.85
+  },
+  {
+   "word": "in",
+   "start": 0.875,
+   "end": 1.014
+  },
+  {
+   "word": "the",
+   "start": 1.027,
+   "end": 1.202
+  },
+  {
+   "word": "price",
+   "start": 1.217,
+   "end": 1.462
+  },
+  {
+   "word": "of",
+   "start": 1.483,
+   "end": 1.623
+  },
+  {
+   "word": "the",
+   "start": 1.635,
+   "end": 1.81
+  },
+  {
+   "word": "printer,",
+   "start": 1.825,
+   "end": 2.175
+  },
+  {
+   "word": "but",
+   "start": 2.205,
+   "end": 2.38
+  },
+  {
+   "word": "this",
+   "start": 2.396,
+   "end": 2.605
+  },
+  {
+   "word": "year",
+   "start": 2.624,
+   "end": 2.834
+  },
+  {
+   "word": "they",
+   "start": 2.852,
+   "end": 3.062
+  },
+  {
+   "word": "cost",
+   "start": 3.08,
+   "end": 3.29
+  },
+  {
+   "word": "me",
+   "start": 3.308,
+   "end": 3.448
+  },
+  {
+   "word": "more",
+   "start": 3.46,
+   "end": 3.67
+  },
+  {
+   "word": "than",
+   "start": 3.688,
+   "end": 3.898
+  },
+  {
+   "word": "my",
+   "start": 3.916,
+   "end": 4.056
+  },
+  {
+   "word": "electricity",
+   "start": 4.069,
+   "end": 4.523
+  },
+  {
+   "word": "did.",
+   "start": 4.563,
+   "end": 4.773
+  },
+  {
+   "word": "Four",
+   "start": 4.971,
+   "end": 5.225
+  },
+  {
+   "word": "hot",
+   "start": 5.247,
+   "end": 5.458
+  },
+  {
+   "word": "ends,",
+   "start": 5.477,
+   "end": 5.773
+  },
+  {
+   "word": "about",
+   "start": 5.799,
+   "end": 6.095
+  },
+  {
+   "word": "twenty-one",
+   "start": 6.121,
+   "end": 6.628
+  },
+  {
+   "word": "dollars",
+   "start": 6.672,
+   "end": 7.053
+  },
+  {
+   "word": "each.",
+   "start": 7.086,
+   "end": 7.382
+  },
+  {
+   "word": "Two",
+   "start": 7.588,
+   "end": 7.772
+  },
+  {
+   "word": "were",
+   "start": 7.788,
+   "end": 8.008
+  },
+  {
+   "word": "the",
+   "start": 8.027,
+   "end": 8.211
+  },
+  {
+   "word": "standard",
+   "start": 8.227,
+   "end": 8.594
+  },
+  {
+   "word": "point",
+   "start": 8.626,
+   "end": 8.883
+  },
+  {
+   "word": "four",
+   "start": 8.905,
+   "end": 9.126
+  },
+  {
+   "word": "millimeter.",
+   "start": 9.145,
+   "end": 9.622
+  },
+  {
+   "word": "The",
+   "start": 9.844,
+   "end": 10.038
+  },
+  {
+   "word": "point",
+   "start": 10.055,
+   "end": 10.326
+  },
+  {
+   "word": "six",
+   "start": 10.35,
+   "end": 10.544
+  },
+  {
+   "word": "and",
+   "start": 10.561,
+   "end": 10.755
+  },
+  {
+   "word": "point",
+   "start": 10.772,
+   "end": 11.043
+  },
+  {
+   "word": "eight",
+   "start": 11.067,
+   "end": 11.339
+  },
+  {
+   "word": "were",
+   "start": 11.362,
+   "end": 11.595
+  },
+  {
+   "word": "a",
+   "start": 11.615,
+   "end": 11.732
+  },
+  {
+   "word": "choice,",
+   "start": 11.742,
+   "end": 12.091
+  },
+  {
+   "word": "for",
+   "start": 12.121,
+   "end": 12.315
+  },
+  {
+   "word": "faster,",
+   "start": 12.332,
+   "end": 12.681
+  },
+  {
+   "word": "chunkier",
+   "start": 12.712,
+   "end": 13.1
+  },
+  {
+   "word": "prints.",
+   "start": 13.133,
+   "end": 13.483
+  },
+  {
+   "word": "A",
+   "start": 13.693,
+   "end": 13.837
+  },
+  {
+   "word": "SuperTack",
+   "start": 13.85,
+   "end": 14.378
+  },
+  {
+   "word": "build",
+   "start": 14.424,
+   "end": 14.76
+  },
+  {
+   "word": "plate,",
+   "start": 14.79,
+   "end": 15.174
+  },
+  {
+   "word": "about",
+   "start": 15.207,
+   "end": 15.543
+  },
+  {
+   "word": "eighteen",
+   "start": 15.573,
+   "end": 16.053
+  },
+  {
+   "word": "dollars.",
+   "start": 16.095,
+   "end": 16.575
+  },
+  {
+   "word": "Three",
+   "start": 16.797,
+   "end": 17.114
+  },
+  {
+   "word": "bottles",
+   "start": 17.142,
+   "end": 17.55
+  },
+  {
+   "word": "of",
+   "start": 17.586,
+   "end": 17.767
+  },
+  {
+   "word": "liquid",
+   "start": 17.783,
+   "end": 18.145
+  },
+  {
+   "word": "glue",
+   "start": 18.177,
+   "end": 18.449
+  },
+  {
+   "word": "for",
+   "start": 18.473,
+   "end": 18.699
+  },
+  {
+   "word": "my",
+   "start": 18.719,
+   "end": 18.901
+  },
+  {
+   "word": "textured",
+   "start": 18.916,
+   "end": 19.37
+  },
+  {
+   "word": "PEI",
+   "start": 19.409,
+   "end": 19.636
+  },
+  {
+   "word": "plate,",
+   "start": 19.656,
+   "end": 20.018
+  },
+  {
+   "word": "about",
+   "start": 20.05,
+   "end": 20.367
+  },
+  {
+   "word": "seventeen",
+   "start": 20.395,
+   "end": 20.894
+  },
+  {
+   "word": "each.",
+   "start": 20.937,
+   "end": 21.254
+  },
+  {
+   "word": "And",
+   "start": 21.462,
+   "end": 21.668
+  },
+  {
+   "word": "an",
+   "start": 21.686,
+   "end": 21.851
+  },
+  {
+   "word": "extruder",
+   "start": 21.866,
+   "end": 22.278
+  },
+  {
+   "word": "gear",
+   "start": 22.314,
+   "end": 22.561
+  },
+  {
+   "word": "assembly,",
+   "start": 22.583,
+   "end": 23.037
+  },
+  {
+   "word": "the",
+   "start": 23.076,
+   "end": 23.282
+  },
+  {
+   "word": "part",
+   "start": 23.3,
+   "end": 23.548
+  },
+  {
+   "word": "that",
+   "start": 23.569,
+   "end": 23.817
+  },
+  {
+   "word": "grips",
+   "start": 23.838,
+   "end": 24.127
+  },
+  {
+   "word": "the",
+   "start": 24.152,
+   "end": 24.358
+  },
+  {
+   "word": "filament,",
+   "start": 24.376,
+   "end": 24.83
+  },
+  {
+   "word": "about",
+   "start": 24.869,
+   "end": 25.158
+  },
+  {
+   "word": "twenty-five.",
+   "start": 25.183,
+   "end": 25.761
+  },
+  {
+   "word": "That's",
+   "start": 25.991,
+   "end": 26.255
+  },
+  {
+   "word": "about",
+   "start": 26.278,
+   "end": 26.51
+  },
+  {
+   "word": "a",
+   "start": 26.53,
+   "end": 26.629
+  },
+  {
+   "word": "hundred",
+   "start": 26.637,
+   "end": 26.935
+  },
+  {
+   "word": "and",
+   "start": 26.961,
+   "end": 27.126
+  },
+  {
+   "word": "seventy-eight",
+   "start": 27.14,
+   "end": 27.636
+  },
+  {
+   "word": "dollars",
+   "start": 27.679,
+   "end": 27.976
+  },
+  {
+   "word": "in",
+   "start": 28.002,
+   "end": 28.134
+  },
+  {
+   "word": "parts",
+   "start": 28.146,
+   "end": 28.377
+  },
+  {
+   "word": "and",
+   "start": 28.397,
+   "end": 28.563
+  },
+  {
+   "word": "supplies.",
+   "start": 28.577,
+   "end": 28.94
+  },
+  {
+   "word": "I",
+   "start": 29.152,
+   "end": 29.264
+  },
+  {
+   "word": "estimate",
+   "start": 29.273,
+   "end": 29.646
+  },
+  {
+   "word": "my",
+   "start": 29.678,
+   "end": 29.827
+  },
+  {
+   "word": "power",
+   "start": 29.84,
+   "end": 30.101
+  },
+  {
+   "word": "for",
+   "start": 30.124,
+   "end": 30.31
+  },
+  {
+   "word": "the",
+   "start": 30.326,
+   "end": 30.512
+  },
+  {
+   "word": "whole",
+   "start": 30.529,
+   "end": 30.789
+  },
+  {
+   "word": "year",
+   "start": 30.812,
+   "end": 31.036
+  },
+  {
+   "word": "at",
+   "start": 31.055,
+   "end": 31.204
+  },
+  {
+   "word": "about",
+   "start": 31.217,
+   "end": 31.478
+  },
+  {
+   "word": "a",
+   "start": 31.5,
+   "end": 31.612
+  },
+  {
+   "word": "hundred",
+   "start": 31.622,
+   "end": 31.957
+  },
+  {
+   "word": "and",
+   "start": 31.986,
+   "end": 32.172
+  },
+  {
+   "word": "nineteen.",
+   "start": 32.189,
+   "end": 32.598
+  },
+  {
+   "word": "Plain",
+   "start": 32.814,
+   "end": 33.15
+  },
+  {
+   "word": "PLA",
+   "start": 33.18,
+   "end": 33.42
+  },
+  {
+   "word": "is",
+   "start": 33.441,
+   "end": 33.633
+  },
+  {
+   "word": "gentle",
+   "start": 33.65,
+   "end": 34.034
+  },
+  {
+   "word": "on",
+   "start": 34.067,
+   "end": 34.26
+  },
+  {
+   "word": "a",
+   "start": 34.276,
+   "end": 34.42
+  },
+  {
+   "word": "nozzle.",
+   "start": 34.433,
+   "end": 34.865
+  },
+  {
+   "word": "Carbon",
+   "start": 35.083,
+   "end": 35.457
+  },
+  {
+   "word": "fiber",
+   "start": 35.49,
+   "end": 35.818
+  },
+  {
+   "word": "blends",
+   "start": 35.846,
+   "end": 36.22
+  },
+  {
+   "word": "wear",
+   "start": 36.253,
+   "end": 36.534
+  },
+  {
+   "word": "nozzles",
+   "start": 36.558,
+   "end": 36.979
+  },
+  {
+   "word": "faster,",
+   "start": 37.016,
+   "end": 37.437
+  },
+  {
+   "word": "even",
+   "start": 37.474,
+   "end": 37.755
+  },
+  {
+   "word": "the",
+   "start": 37.779,
+   "end": 38.013
+  },
+  {
+   "word": "hardened",
+   "start": 38.033,
+   "end": 38.501
+  },
+  {
+   "word": "steel",
+   "start": 38.542,
+   "end": 38.87
+  },
+  {
+   "word": "kind",
+   "start": 38.898,
+   "end": 39.179
+  },
+  {
+   "word": "the",
+   "start": 39.203,
+   "end": 39.437
+  },
+  {
+   "word": "P2S",
+   "start": 39.458,
+   "end": 39.692
+  },
+  {
+   "word": "comes",
+   "start": 39.712,
+   "end": 40.039
+  },
+  {
+   "word": "with.",
+   "start": 40.068,
+   "end": 40.396
+  },
+  {
+   "word": "A",
+   "start": 40.604,
+   "end": 40.726
+  },
+  {
+   "word": "bad",
+   "start": 40.736,
+   "end": 40.939
+  },
+  {
+   "word": "clog",
+   "start": 40.957,
+   "end": 41.2
+  },
+  {
+   "word": "can",
+   "start": 41.221,
+   "end": 41.424
+  },
+  {
+   "word": "send",
+   "start": 41.441,
+   "end": 41.684
+  },
+  {
+   "word": "you",
+   "start": 41.706,
+   "end": 41.908
+  },
+  {
+   "word": "shopping",
+   "start": 41.926,
+   "end": 42.331
+  },
+  {
+   "word": "too.",
+   "start": 42.367,
+   "end": 42.61
+  },
+  {
+   "word": "And",
+   "start": 42.811,
+   "end": 42.991
+  },
+  {
+   "word": "if",
+   "start": 43.006,
+   "end": 43.15
+  },
+  {
+   "word": "you",
+   "start": 43.163,
+   "end": 43.342
+  },
+  {
+   "word": "average",
+   "start": 43.358,
+   "end": 43.682
+  },
+  {
+   "word": "more",
+   "start": 43.71,
+   "end": 43.925
+  },
+  {
+   "word": "than",
+   "start": 43.944,
+   "end": 44.16
+  },
+  {
+   "word": "eight",
+   "start": 44.179,
+   "end": 44.43
+  },
+  {
+   "word": "hours",
+   "start": 44.452,
+   "end": 44.704
+  },
+  {
+   "word": "of",
+   "start": 44.726,
+   "end": 44.87
+  },
+  {
+   "word": "printing",
+   "start": 44.882,
+   "end": 45.242
+  },
+  {
+   "word": "a",
+   "start": 45.273,
+   "end": 45.381
+  },
+  {
+   "word": "day,",
+   "start": 45.39,
+   "end": 45.606
+  },
+  {
+   "word": "Bambu",
+   "start": 45.624,
+   "end": 45.876
+  },
+  {
+   "word": "recommends",
+   "start": 45.898,
+   "end": 46.329
+  },
+  {
+   "word": "maintenance",
+   "start": 46.367,
+   "end": 46.834
+  },
+  {
+   "word": "more",
+   "start": 46.875,
+   "end": 47.091
+  },
+  {
+   "word": "often.",
+   "start": 47.109,
+   "end": 47.397
+  },
+  {
+   "word": "The",
+   "start": 47.602,
+   "end": 47.783
+  },
+  {
+   "word": "full",
+   "start": 47.799,
+   "end": 48.016
+  },
+  {
+   "word": "video,",
+   "start": 48.035,
+   "end": 48.324
+  },
+  {
+   "word": "with",
+   "start": 48.349,
+   "end": 48.567
+  },
+  {
+   "word": "my",
+   "start": 48.585,
+   "end": 48.73
+  },
+  {
+   "word": "whole",
+   "start": 48.743,
+   "end": 48.996
+  },
+  {
+   "word": "year",
+   "start": 49.018,
+   "end": 49.235
+  },
+  {
+   "word": "of",
+   "start": 49.254,
+   "end": 49.399
+  },
+  {
+   "word": "costs,",
+   "start": 49.412,
+   "end": 49.701
+  },
+  {
+   "word": "is",
+   "start": 49.726,
+   "end": 49.871
+  },
+  {
+   "word": "on",
+   "start": 49.884,
+   "end": 50.028
+  },
+  {
+   "word": "the",
+   "start": 50.041,
+   "end": 50.222
+  },
+  {
+   "word": "channel.",
+   "start": 50.238,
+   "end": 50.6
+  },
+  {
+   "word": "So",
+   "start": 50.811,
+   "end": 50.942
+  },
+  {
+   "word": "that's",
+   "start": 50.954,
+   "end": 51.216
+  },
+  {
+   "word": "a",
+   "start": 51.239,
+   "end": 51.338
+  },
+  {
+   "word": "hundred",
+   "start": 51.346,
+   "end": 51.642
+  },
+  {
+   "word": "and",
+   "start": 51.667,
+   "end": 51.831
+  },
+  {
+   "word": "seventy-eight",
+   "start": 51.846,
+   "end": 52.338
+  },
+  {
+   "word": "dollars",
+   "start": 52.381,
+   "end": 52.676
+  },
+  {
+   "word": "in",
+   "start": 52.702,
+   "end": 52.833
+  },
+  {
+   "word": "parts",
+   "start": 52.845,
+   "end": 53.074
+  },
+  {
+   "word": "and",
+   "start": 53.094,
+   "end": 53.258
+  },
+  {
+   "word": "supplies,",
+   "start": 53.273,
+   "end": 53.634
+  },
+  {
+   "word": "more",
+   "start": 53.665,
+   "end": 53.862
+  },
+  {
+   "word": "than",
+   "start": 53.879,
+   "end": 54.076
+  },
+  {
+   "word": "my",
+   "start": 54.093,
+   "end": 54.225
+  },
+  {
+   "word": "power",
+   "start": 54.236,
+   "end": 54.466
+  },
+  {
+   "word": "for",
+   "start": 54.486,
+   "end": 54.65
+  },
+  {
+   "word": "the",
+   "start": 54.664,
+   "end": 54.828
+  },
+  {
+   "word": "whole",
+   "start": 54.843,
+   "end": 55.072
+  },
+  {
+   "word": "year.",
+   "start": 55.092,
+   "end": 55.322
+  }
+ ]
+}

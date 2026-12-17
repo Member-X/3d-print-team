@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:02,796
+Print-in-place joints fused, or flopping around?
+
+2
+00:00:02,976 --> 00:00:05,366
+Your gap or your print settings could be the problem.
+
+3
+00:00:05,546 --> 00:00:07,330
+Here's how to find a gap that works.
+
+4
+00:00:07,510 --> 00:00:11,815
+Joints like these need a small gap between the moving parts, so they don't fuse together.
+
+5
+00:00:11,995 --> 00:00:14,057
+Too small, and the parts fuse.
+
+6
+00:00:14,237 --> 00:00:16,952
+Too big, and the joint wobbles or comes apart.
+
+7
+00:00:17,132 --> 00:00:21,108
+In Layerling, Flexi joints start at zero point four millimeters on each side.
+
+8
+00:00:21,288 --> 00:00:25,125
+They don't use the fit test number from the lids video, because these parts print together.
+
+9
+00:00:25,305 --> 00:00:28,602
+So make three matching strips, each with two or three joints.
+
+10
+00:00:28,782 --> 00:00:35,852
+Give them zero point three, zero point four and zero point five millimeters of clearance, and print them together with the settings you'll really use.
+
+11
+00:00:36,032 --> 00:00:38,429
+Once they cool, work each joint gently.
+
+12
+00:00:38,609 --> 00:00:43,412
+The smallest gap that moves freely and still holds together is your starting point for joints like these.
+
+13
+00:00:43,592 --> 00:00:46,471
+If even zero point three moves, try a smaller one.
+
+14
+00:00:46,651 --> 00:00:49,042
+Write the number down with the filament and layer height.
+
+15
+00:00:49,222 --> 00:00:54,525
+Before you print, Layerling's Check clearance can flag links that overlap, touch or sit too close.
+
+16
+00:00:54,705 --> 00:00:58,451
+It can't promise a joint will move, though, so the printed test still decides.
+
+17
+00:00:58,631 --> 00:01:02,935
+The full video shows the three tricks behind print-in-place, and builds the joints in Layerling.
+
+18
+00:01:03,115 --> 00:01:04,951
+Like, share and subscribe for more.
+

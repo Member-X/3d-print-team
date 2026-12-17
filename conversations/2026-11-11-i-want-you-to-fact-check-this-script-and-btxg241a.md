@@ -3,7 +3,7 @@ thread: btxg241a
 agent: codex
 title: I want you to fact check this script and report your results in a fail
 status: open
-updated: 2026-11-11T17:09:35.030Z
+updated: 2026-12-13T19:27:48.254Z
 ---
 
 # I want you to fact check this script and report your results in a fail

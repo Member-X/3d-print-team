@@ -1,0 +1,45 @@
+{
+ "slot": 31.129999999999995,
+ "marks": [
+  {
+   "phrase": "picky",
+   "target": 0.2,
+   "actual": 0.3
+  },
+  {
+   "phrase": "fifteen and seventy-five",
+   "target": 4.7,
+   "actual": 4.71
+  },
+  {
+   "phrase": "allowed range",
+   "target": 8.4,
+   "actual": 13.29
+  },
+  {
+   "phrase": "The face has to be flat",
+   "target": 11.14,
+   "actual": 15.49
+  },
+  {
+   "phrase": "It has to reach the bed",
+   "target": 15.93,
+   "actual": 17.89
+  },
+  {
+   "phrase": "sit on the bed",
+   "target": 21.09,
+   "actual": 21.1
+  },
+  {
+   "phrase": "Print analysis can send you",
+   "target": 24.27,
+   "actual": 25.1
+  },
+  {
+   "phrase": "area without support",
+   "target": 27.06,
+   "actual": 29.09
+  }
+ ]
+}

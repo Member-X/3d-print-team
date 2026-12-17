@@ -1,0 +1,91 @@
+"""Stocking gift box Short: copy footage + voice into animation-studio and write src/layerling/stockingTimeline.ts.
+Camera keys come from footage/sg-marks.json: a button or field being pointed at gets a zoom onto it; the model views
+(after each cut) get a model framing. Keys: [time, scale, footage x, footage y, screen x, screen y]."""
+import json, os, re, shutil, subprocess
+
+PROJ = "H:/ClaudeStuff/3d-print-team/video-scripts/stocking-gift-box/short"
+PUB = "H:/ClaudeStuff/3d-print-team/animation-studio/public/layerling/stocking"
+os.makedirs(PUB, exist_ok=True)
+shutil.copy(f"{PROJ}/footage/SG_MAIN.mp4", f"{PUB}/SG_MAIN.mp4")
+shutil.copy(f"{PROJ}/stocking-gift-box-short-voiceover.wav", f"{PUB}/voice.wav")
+dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{PROJ}/stocking-gift-box-short-voiceover.wav"]).decode())
+
+
+def srt_words(path):
+    words = []
+    for block in open(path, encoding="utf8").read().strip().split("\n\n"):
+        lines = block.split("\n")
+        a, b = [sum(float(x) * m for x, m in zip(re.split("[:,]", t)[:3], (3600, 60, 1))) + int(t[-3:]) / 1000 for t in lines[1].split(" --> ")]
+        ws = " ".join(lines[2:]).split(); total = sum(len(w) + 2 for w in ws); t = a
+        for w in ws:
+            d = (b - a) * (len(w) + 2) / total; words.append([w, round(t, 3), round(t + d, 3)]); t += d
+    return words
+
+
+marks = json.load(open(f"{PROJ}/footage/sg-marks.json"))["marks"]
+M = {}
+for m in marks:
+    M.setdefault(m["name"], m)
+cuts = [m["t"] for m in marks if m["name"] == "cut"]
+def cut_after(t): return min(c for c in cuts if c >= t - 0.01)
+
+# model framings (footage px, measured on the take): full width / panel open on the right / top view on the loop
+FULL = [1.45, 545, 995, 540, 1010]
+PANEL = [1.5, 415, 990, 540, 1000]
+LIDS = [1.45, 560, 1010, 540, 1010]
+LOOP = [2.4, 480, 700, 540, 860]
+TOPVIEW = [1.35, 400, 990, 540, 1000]
+
+
+def focus(name, s=2.0, sy=820):
+    b = M[name]["box"]; cx, cy = b["x"] + b["width"] / 2, b["y"] + b["height"] / 2
+    return [s, round(cx), round(cy + 40), 540, sy]     # +40: the label sits under the element
+
+
+keys = []
+def fit(v):
+    """Keep the footage filling the frame (no navy gaps at the sides or bottom) by moving the screen point."""
+    s, fx, fy, sx, sy = v
+    sx = min(max(sx, 1080 - (1080 - fx) * s), fx * s)
+    sy = min(max(sy, 1920 - (1920 - fy) * s), fy * s)
+    return [s, fx, fy, round(sx), round(sy)]
+def k(t, v, hard=False): keys.append([round(t, 2)] + fit(v) + [1 if hard else 0])
+
+k(0, FULL)
+k(cut_after(M["hookLift"]["t"]) - 0.05, FULL)
+seq = [("sketchTab", 2.2), ("extrudeSketch", 2.0), ("importSvg", 2.0), ("importSvgItem", 2.0), ("addImage", 2.0), ("finish", 2.0)]
+for n, s in seq:
+    k(M[n]["t"] - 0.45, focus(n, s)); k(M[n + ":click"]["t"] + 0.25 if n + ":click" in M else M[n]["t"] + 1.0, focus(n, s))
+c = cut_after(M["finish:click"]["t"]); k(c, PANEL, True)
+for n in ["width", "length", "height"]:
+    k(M[n]["t"] - 0.4, focus(n, 1.9)); k(M[n]["t"] + 0.9, focus(n, 1.9))
+c = cut_after(M["height"]["t"]); k(c, PANEL, True); k(M["hollow"]["t"] - 0.4, PANEL)
+k(M["hollow"]["t"] - 0.1, focus("hollow", 2.0)); k(M["hollow:click"]["t"] + 0.2, focus("hollow", 2.0))
+for n in ["wall", "top"]:
+    k(M[n]["t"] - 0.35, focus(n, 1.9)); k(M[n]["t"] + 0.7, focus(n, 1.9))
+c = cut_after(M["top"]["t"]); k(c, PANEL, True)
+for n in ["lid", "pushIn", "clickBumps", "makeLid"]:
+    k(M[n]["t"] - 0.35, focus(n, 1.9)); k(M[n + ":click"]["t"] + 0.2, focus(n, 1.9))
+k(M["lidMade"]["t"], LIDS, True); k(cut_after(M["lidMade"]["t"] + 0.1) - 0.05, LIDS, True)
+for n in ["importSvg2", "importSvgItem2"]:
+    k(M[n]["t"] - 0.35, focus(n, 2.0)); k(M[n + ":click"]["t"] + 0.2, focus(n, 2.0))
+c = cut_after(M["importSvgItem2:click"]["t"]); k(c, PANEL, True)
+k(M["cuffHeight"]["t"] - 0.35, focus("cuffHeight", 1.9)); k(M["cuffHeight:click"]["t"] + 0.6, focus("cuffHeight", 1.9))
+k(max(M["white"]["t"] - 0.3, M["cuffHeight:click"]["t"] + 0.75), PANEL)
+c = cut_after(M["white"]["t"]); k(c, TOPVIEW, True)
+k(M["loopSelected"]["t"] - 1.6, TOPVIEW); k(M["loopSelected"]["t"] - 0.9, LOOP); k(M["combine"]["t"] - 0.6, LOOP)
+for n in ["combine", "group"]:
+    k(M[n]["t"] - 0.35, focus(n, 2.0)); k(M[n + ":click"]["t"] + 0.2, focus(n, 2.0))
+c = cut_after(M["group:click"]["t"]); k(c, FULL, True); k(999, FULL)
+keys.sort(key=lambda q: q[0])
+# a button hold that lands just after a hard cut belongs to the shot before it: drop it
+hard = [q[0] for q in keys if q[-1] == 1]
+keys = [q for q in keys if q[-1] == 1 or not any(h < q[0] <= h + 0.6 for h in hard)]
+
+T = {"duration": round(dur + 1.0, 3), "words": srt_words(f"{PROJ}/stocking-gift-box-short-voiceover.srt"),
+     "marks": {m["name"]: m["t"] for m in marks if m["name"] != "cut"}, "cuts": cuts, "keys": keys}
+open("H:/ClaudeStuff/3d-print-team/animation-studio/src/layerling/stockingTimeline.ts", "w", encoding="utf8").write(
+    "// generated by layerling-recorder/make_sg_timeline.py\n"
+    "export const SG: { duration: number; words: [string, number, number][]; marks: Record<string, number>; cuts: number[]; keys: number[][] } = "
+    + json.dumps(T) + ";\n")
+print("duration", T["duration"], "words", len(T["words"]), "keys", len(keys))

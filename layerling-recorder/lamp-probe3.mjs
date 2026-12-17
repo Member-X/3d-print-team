@@ -1,0 +1,41 @@
+import fs from "node:fs";
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const SH = "C:/Users/steve/AppData/Local/Temp/claude/231bb4ad4a36b687/951bef6d-5aa4-4da4-a290-2612e73d8792/scratchpad/lamp-probe";
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: 1920, height: 1080 });
+const shot = (n) => page.screenshot({ path: `${SH}/${n}.png` });
+const objs = async () => (await lay.call("layerling_list_objects")).objects;
+const insp = () => page.locator("aside.shape-inspector").filter({ visible: true }).first();
+const btn = (name) => page.getByRole("button", { name, exact: true }).filter({ visible: true }).first();
+const dump = async (t) => console.log(`=== ${t}\n` + (await page.locator("aside").filter({ visible: true }).allInnerTexts()).join("\n---\n").slice(0, 1800));
+const toast = async (t) => console.log(`=== TOAST ${t}: ` + (await page.locator("body").innerText()).split("\n").filter((l) => /fail|could|error|not |cut|broken|open/i.test(l)).slice(0, 8).join(" | "));
+try {
+  const c = (a) => lay.call("layerling_create_shape", a);
+  await c({ kind: "cylinder", name: "H1", width: 5, depth: 5, height: 40, hole: true, position: { x: 0, z: -28.5, elevation: -1 } });
+  await c({ kind: "cylinder", name: "H2", width: 5, depth: 5, height: 40, hole: true, position: { x: 0, z: -62, elevation: -1 } });
+  let o = await objs();
+  await lay.call("layerling_select_objects", { ids: o.map((x) => x.id) }); await sleep(700);
+  console.log("hull enabled?", await btn("Hull").isEnabled());
+  await btn("Hull").click(); await sleep(2000); await shot("8-hull");
+  o = await objs(); console.log("after hull", JSON.stringify(o.map((x) => [x.name, x.kind, x.hole, x.position, x.dimensions])));
+  await lay.call("layerling_select_objects", { ids: [o.at(-1).id] }); await sleep(600);
+  for (const t of ["Position", "Rotation"]) { await insp().getByText(t, { exact: true }).first().click(); await sleep(600); }
+  await dump("pos/rot"); await shot("9-posrot");
+  await c({ kind: "loft", name: "Hex", width: 80, depth: 69.3, height: 60, position: { x: 150, z: 0 }, settings: { loftBottomOutline: "polygon", loftTopOutline: "polygon", loftBottomSides: 6, loftTopSides: 6, loftBottomWidth: 80, loftBottomDepth: 69.3, loftTopWidth: 70, loftTopDepth: 60.6 } });
+  await c({ kind: "cylinder", name: "Cutter", width: 20, depth: 20, height: 20, position: { x: 150, z: 0, elevation: 50 } });
+  o = await objs();
+  const hex = o.find((x) => x.name === "Hex"), cut = o.find((x) => x.name === "Cutter");
+  console.log("hex", JSON.stringify(hex.settings));
+  await lay.call("layerling_select_objects", { ids: [cut.id, hex.id] }); await sleep(700);
+  await btn("Cut out").click(); await sleep(1000);
+  await page.getByRole("button", { name: "Cut out", exact: true }).filter({ visible: true }).last().click(); await sleep(3000);
+  await toast("hex cutout"); await shot("10-hexcut");
+  await page.keyboard.press("Escape");
+  await lay.call("layerling_select_objects", { ids: [hex.id] }); await sleep(500);
+  await btn("Print check").click(); await sleep(3500); await dump("printcheck"); await shot("11-check");
+  await page.keyboard.press("Escape"); await sleep(400);
+  await page.getByRole("button", { name: /File/ }).filter({ visible: true }).first().click(); await sleep(1200); await shot("12-file");
+  const names = await page.getByRole("button").filter({ visible: true }).evaluateAll((b) => b.map((x) => (x.getAttribute("aria-label") || x.innerText || "").trim().slice(0, 40)).filter(Boolean));
+  console.log("FILEBTNS", JSON.stringify(names.slice(0, 60)));
+} catch (e) { console.error(e); await shot("err"); }
+await browser.close(); lay.close();

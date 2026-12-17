@@ -1,0 +1,848 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.964,
+  "text": "Ask online which infill pattern is strongest and you'll get a flood of answers."
+ },
+ {
+  "i": 1,
+  "start": 4.144,
+  "end": 7.542,
+  "text": "Gyroid, cubic, honeycomb, triangles."
+ },
+ {
+  "i": 2,
+  "start": 7.722,
+  "end": 9.749,
+  "text": "People argue about it like it's a football team."
+ },
+ {
+  "i": 3,
+  "start": 9.929,
+  "end": 13.367,
+  "text": "The funny thing is that each of those answers can be right, for a different job."
+ },
+ {
+  "i": 4,
+  "start": 13.547,
+  "end": 18.482,
+  "text": "A pattern that holds up well when a weight presses on it can do much less when the same part bends."
+ },
+ {
+  "i": 5,
+  "start": 18.662,
+  "end": 22.873,
+  "text": "So the useful question is how the part gets loaded, and the pattern follows from that."
+ },
+ {
+  "i": 6,
+  "start": 23.053,
+  "end": 27.21,
+  "text": "In this video we'll go through the patterns your slicer offers and what each one is good at."
+ },
+ {
+  "i": 7,
+  "start": 27.39,
+  "end": 32.637,
+  "text": "That covers the straight-line ones, the column ones, the three-dimensional ones and a couple of specialists."
+ },
+ {
+  "i": 8,
+  "start": 32.817,
+  "end": 34.577,
+  "text": "You'll also get a quick way to pick."
+ },
+ {
+  "i": 9,
+  "start": 34.757,
+  "end": 40.278,
+  "text": "And at the end I'll come back to one part, a wall-mounted shelf bracket, and tell you which pattern I'd give it and why."
+ },
+ {
+  "i": 10,
+  "start": 40.458,
+  "end": 41.811,
+  "text": "One thing before we start."
+ },
+ {
+  "i": 11,
+  "start": 41.991,
+  "end": 44.112,
+  "text": "Infill is the inside of the print."
+ },
+ {
+  "i": 12,
+  "start": 44.292,
+  "end": 47.753,
+  "text": "If you haven't seen the walls versus infill video, it's linked in the description."
+ },
+ {
+  "i": 13,
+  "start": 47.933,
+  "end": 52.503,
+  "text": "The short version is that walls and top layers usually do more for strength than infill does."
+ },
+ {
+  "i": 14,
+  "start": 52.683,
+  "end": 56.614,
+  "text": "So think of everything in this video as the next step after you've sorted your walls."
+ },
+ {
+  "i": 15,
+  "start": 56.794,
+  "end": 60.237,
+  "text": "To compare patterns fairly, you have to know what you're asking them to do."
+ },
+ {
+  "i": 16,
+  "start": 60.417,
+  "end": 62.571,
+  "text": "Most loads come down to a few kinds."
+ },
+ {
+  "i": 17,
+  "start": 62.751,
+  "end": 67.38,
+  "text": "The first is squeezing, a weight pressing on the part, like the feet under a heavy planter."
+ },
+ {
+  "i": 18,
+  "start": 67.56,
+  "end": 72.99,
+  "text": "The second is bending, where one end is held and the other end gets pushed, like a hook or a bracket."
+ },
+ {
+  "i": 19,
+  "start": 73.17,
+  "end": 77.505,
+  "text": "Bending puts most of the stress in the outer skin, which is why walls matter so much there."
+ },
+ {
+  "i": 20,
+  "start": 77.685,
+  "end": 80.659,
+  "text": "The third is a straight pull along the part, like a strap."
+ },
+ {
+  "i": 21,
+  "start": 80.839,
+  "end": 86.265,
+  "text": "And then there are parts that get dropped and knocked around from all sides, like a phone stand that lives in a bag."
+ },
+ {
+  "i": 22,
+  "start": 86.445,
+  "end": 87.932,
+  "text": "One more thing to keep in mind."
+ },
+ {
+  "i": 23,
+  "start": 88.112,
+  "end": 91.049,
+  "text": "The printer builds the infill in layers, from the bed up."
+ },
+ {
+  "i": 24,
+  "start": 91.229,
+  "end": 97.391,
+  "text": "So the direction that counts is how the load lines up with those layers, which isn't always the way the part sits once you use it."
+ },
+ {
+  "i": 25,
+  "start": 97.571,
+  "end": 100.008,
+  "text": "Patterns also come in two rough families."
+ },
+ {
+  "i": 26,
+  "start": 100.188,
+  "end": 106.206,
+  "text": "Some, like grid and triangles, stack the same shape up the part, so they build straight columns from the bottom to the top."
+ },
+ {
+  "i": 27,
+  "start": 106.386,
+  "end": 112.141,
+  "text": "Others, like cubic and gyroid, change shape as they go up and build a lattice that leans in more than one direction."
+ },
+ {
+  "i": 28,
+  "start": 112.321,
+  "end": 113.808,
+  "text": "Let's start with the plain ones."
+ },
+ {
+  "i": 29,
+  "start": 113.988,
+  "end": 117.735,
+  "text": "Cura calls it lines and PrusaSlicer calls it rectilinear."
+ },
+ {
+  "i": 30,
+  "start": 117.915,
+  "end": 122.166,
+  "text": "It lays straight lines in one direction, then turns them ninety degrees on the next layer."
+ },
+ {
+  "i": 31,
+  "start": 122.346,
+  "end": 125.335,
+  "text": "Grid puts both directions on the same layer, so they cross."
+ },
+ {
+  "i": 32,
+  "start": 125.515,
+  "end": 129.214,
+  "text": "Both print fast, because the nozzle mostly moves in long straight runs."
+ },
+ {
+  "i": 33,
+  "start": 129.394,
+  "end": 132.058,
+  "text": "And a printed line is strongest along its own length."
+ },
+ {
+  "i": 34,
+  "start": 132.238,
+  "end": 137.066,
+  "text": "The catch is that the normal version alternates, so half the layers always run the other way."
+ },
+ {
+  "i": 35,
+  "start": 137.246,
+  "end": 145.056,
+  "text": "If you want every layer lined up with one pull, PrusaSlicer, Bambu Studio and Orca have a pattern called aligned rectilinear that does exactly that."
+ },
+ {
+  "i": 36,
+  "start": 145.236,
+  "end": 148.031,
+  "text": "Most slicers also let you rotate the infill angle."
+ },
+ {
+  "i": 37,
+  "start": 148.211,
+  "end": 150.914,
+  "text": "Check a few layers in the preview to see what you actually got."
+ },
+ {
+  "i": 38,
+  "start": 151.094,
+  "end": 153.435,
+  "text": "Grid has the problem I mentioned in the walls video."
+ },
+ {
+  "i": 39,
+  "start": 153.615,
+  "end": 158.766,
+  "text": "Where lines cross on the same layer, filament piles up a little, and the nozzle can catch on the bumps."
+ },
+ {
+  "i": 40,
+  "start": 158.946,
+  "end": 162.769,
+  "text": "That's annoying on a fast printer, and it can knock a tall, thin part loose."
+ },
+ {
+  "i": 41,
+  "start": 162.949,
+  "end": 166.021,
+  "text": "So lines and grid are good for quick prints and simple parts."
+ },
+ {
+  "i": 42,
+  "start": 166.201,
+  "end": 169.033,
+  "text": "Triangles and honeycomb both stack into tall columns."
+ },
+ {
+  "i": 43,
+  "start": 169.213,
+  "end": 173.874,
+  "text": "When the squeeze runs along those columns, they hold up well, much like pillars holding up a building."
+ },
+ {
+  "i": 44,
+  "start": 174.054,
+  "end": 175.491,
+  "text": "Triangles have another trick."
+ },
+ {
+  "i": 45,
+  "start": 175.671,
+  "end": 182.687,
+  "text": "A triangle resists changing shape within its own layer, so triangle infill helps flat parts stay stiff sideways, like a base plate."
+ },
+ {
+  "i": 46,
+  "start": 182.867,
+  "end": 185.921,
+  "text": "The thin printed sides can still bend, so it isn't magic."
+ },
+ {
+  "i": 47,
+  "start": 186.101,
+  "end": 186.974,
+  "text": "And there's a catch."
+ },
+ {
+  "i": 48,
+  "start": 187.154,
+  "end": 192.45,
+  "text": "Triangle lines cross on the same layer just like grid, three at a time, so they build up bumps too."
+ },
+ {
+  "i": 49,
+  "start": 192.63,
+  "end": 197.157,
+  "text": "If your slicer has tri-hexagon, it shifts the lines so they don't all meet at one point."
+ },
+ {
+  "i": 50,
+  "start": 197.337,
+  "end": 200.038,
+  "text": "Honeycomb is the one that looks the most impressive in the preview."
+ },
+ {
+  "i": 51,
+  "start": 200.218,
+  "end": 201.827,
+  "text": "It does make strong columns."
+ },
+ {
+  "i": 52,
+  "start": 202.007,
+  "end": 203.162,
+  "text": "The cost is time."
+ },
+ {
+  "i": 53,
+  "start": 203.342,
+  "end": 209.422,
+  "text": "The nozzle changes direction constantly to trace all those hexagons, so honeycomb is one of the slowest patterns you can pick."
+ },
+ {
+  "i": 54,
+  "start": 209.602,
+  "end": 215.62,
+  "text": "For a lot of everyday parts, triangles or grid at a slightly higher percentage will do a similar job in less time."
+ },
+ {
+  "i": 55,
+  "start": 215.8,
+  "end": 218.411,
+  "text": "Compare the time estimate in your slicer and see."
+ },
+ {
+  "i": 56,
+  "start": 218.591,
+  "end": 222.252,
+  "text": "What none of these patterns can do is stop a part from splitting between layers."
+ },
+ {
+  "i": 57,
+  "start": 222.432,
+  "end": 228.874,
+  "text": "That weak spot is in the bond between the layers themselves, and no infill pattern fixes it, including the ones coming up next."
+ },
+ {
+  "i": 58,
+  "start": 229.054,
+  "end": 232.889,
+  "text": "As the walls video showed, that comes down to how you turn the part on the plate."
+ },
+ {
+  "i": 59,
+  "start": 233.069,
+  "end": 235.861,
+  "text": "Now the three-dimensional patterns, starting with cubic."
+ },
+ {
+  "i": 60,
+  "start": 236.041,
+  "end": 238.489,
+  "text": "Picture a stack of cubes tipped up on one corner."
+ },
+ {
+  "i": 61,
+  "start": 238.669,
+  "end": 244.743,
+  "text": "Each layer slices through those tilted cubes at a slightly different spot, so the lines shift as the print grows."
+ },
+ {
+  "i": 62,
+  "start": 244.923,
+  "end": 249.725,
+  "text": "The result is a lattice that braces the part from all three directions, instead of just along one."
+ },
+ {
+  "i": 63,
+  "start": 249.905,
+  "end": 253.712,
+  "text": "That makes cubic a good all-rounder for parts that get pushed from different sides."
+ },
+ {
+  "i": 64,
+  "start": 253.892,
+  "end": 258.187,
+  "text": "It prints in straight lines, so it's fairly quick, though its lines do cross like grid."
+ },
+ {
+  "i": 65,
+  "start": 258.367,
+  "end": 260.394,
+  "text": "Cubic also has cousins worth knowing."
+ },
+ {
+  "i": 66,
+  "start": 260.574,
+  "end": 263.821,
+  "text": "PrusaSlicer, Bambu Studio and Orca have adaptive cubic."
+ },
+ {
+  "i": 67,
+  "start": 264.001,
+  "end": 269.3,
+  "text": "It keeps the cubes small near the outside of the part and makes them bigger in the middle, where they do less work."
+ },
+ {
+  "i": 68,
+  "start": 269.48,
+  "end": 272.223,
+  "text": "Cura has a similar idea called cubic subdivision."
+ },
+ {
+  "i": 69,
+  "start": 272.403,
+  "end": 276.112,
+  "text": "You keep the dense support near the walls and save filament and time in the center."
+ },
+ {
+  "i": 70,
+  "start": 276.292,
+  "end": 279.379,
+  "text": "Next up is gyroid, the pattern a lot of people swear by."
+ },
+ {
+  "i": 71,
+  "start": 279.559,
+  "end": 281.001,
+  "text": "Gyroid is the wavy one."
+ },
+ {
+  "i": 72,
+  "start": 281.181,
+  "end": 284.296,
+  "text": "It's based on a shape mathematicians call a minimal surface."
+ },
+ {
+  "i": 73,
+  "start": 284.476,
+  "end": 287.804,
+  "text": "In a print, it shows up as smooth curves that shift on every layer."
+ },
+ {
+  "i": 74,
+  "start": 287.984,
+  "end": 294.023,
+  "text": "Like cubic, it braces the part in all three directions, so it's a balanced choice when you can't predict how the part will get loaded."
+ },
+ {
+  "i": 75,
+  "start": 294.203,
+  "end": 298.317,
+  "text": "A printed gyroid part is still weakest across its layers, though, like any print."
+ },
+ {
+  "i": 76,
+  "start": 298.497,
+  "end": 300.377,
+  "text": "It also has two practical perks."
+ },
+ {
+  "i": 77,
+  "start": 300.557,
+  "end": 305.994,
+  "text": "Its lines don't cross each other within a layer, so you don't get the buildup you see at grid or triangle crossings."
+ },
+ {
+  "i": 78,
+  "start": 306.174,
+  "end": 312.25,
+  "text": "And the spaces inside connect up, so air or liquid can pass through them, as long as there's a way in and out."
+ },
+ {
+  "i": 79,
+  "start": 312.43,
+  "end": 314.263,
+  "text": "So is gyroid the strongest?"
+ },
+ {
+  "i": 80,
+  "start": 314.443,
+  "end": 315.959,
+  "text": "There's no universal winner."
+ },
+ {
+  "i": 81,
+  "start": 316.139,
+  "end": 322.126,
+  "text": "In a lot of tests gyroid scores near the top when a part gets loaded from more than one direction, but it doesn't win them all."
+ },
+ {
+  "i": 82,
+  "start": 322.306,
+  "end": 327.061,
+  "text": "One study that squeezed small PLA cubes found a pattern called octet ahead of gyroid."
+ },
+ {
+  "i": 83,
+  "start": 327.241,
+  "end": 330.683,
+  "text": "In other tests, honeycomb came out ahead on pulling and impact."
+ },
+ {
+  "i": 84,
+  "start": 330.863,
+  "end": 333.746,
+  "text": "And lines lined up with a pull can carry that pull very well."
+ },
+ {
+  "i": 85,
+  "start": 333.926,
+  "end": 338.374,
+  "text": "The curves can also print a little slower on some printers, since the nozzle is always turning."
+ },
+ {
+  "i": 86,
+  "start": 338.554,
+  "end": 346.252,
+  "text": "Newer versions of Bambu Studio and Orca also list cross hatch, and a couple of wavy patterns called T-P-M-S that are gyroid's relatives."
+ },
+ {
+  "i": 87,
+  "start": 346.432,
+  "end": 349.085,
+  "text": "The same question about the load decides whether to use them."
+ },
+ {
+  "i": 88,
+  "start": 349.265,
+  "end": 351.847,
+  "text": "The last two patterns have more specialized jobs."
+ },
+ {
+  "i": 89,
+  "start": 352.027,
+  "end": 357.28,
+  "text": "Concentric copies the outline of the part inward, ring after ring, like the growth rings in a tree."
+ },
+ {
+  "i": 90,
+  "start": 357.46,
+  "end": 362.749,
+  "text": "It's popular for flexible filament like TPU, for things like a soft phone case or a squishy foot."
+ },
+ {
+  "i": 91,
+  "start": 362.929,
+  "end": 367.187,
+  "text": "It can also do surprisingly well in a rigid part when the load runs along the rings."
+ },
+ {
+  "i": 92,
+  "start": 367.367,
+  "end": 372.7,
+  "text": "Push across them, though, and nothing inside ties one ring to the next, so the walls end up doing the work."
+ },
+ {
+  "i": 93,
+  "start": 372.88,
+  "end": 374.576,
+  "text": "Lightning is the other extreme."
+ },
+ {
+  "i": 94,
+  "start": 374.756,
+  "end": 378.316,
+  "text": "It only grows little branches where the top surface needs something to sit on."
+ },
+ {
+  "i": 95,
+  "start": 378.496,
+  "end": 382.748,
+  "text": "That saves a lot of filament inside the part, and often a lot of time, depending on the shape."
+ },
+ {
+  "i": 96,
+  "start": 382.928,
+  "end": 387.464,
+  "text": "It's a great pick for a figurine or a display model, where the shell is strong enough on its own."
+ },
+ {
+  "i": 97,
+  "start": 387.644,
+  "end": 391.125,
+  "text": "Just don't count on it to reinforce anything, because there's very little inside."
+ },
+ {
+  "i": 98,
+  "start": 391.305,
+  "end": 393.592,
+  "text": "So how much does the pattern really change?"
+ },
+ {
+  "i": 99,
+  "start": 393.772,
+  "end": 397.157,
+  "text": "In a lot of studies, infill percentage turned out to be the bigger factor."
+ },
+ {
+  "i": 100,
+  "start": 397.337,
+  "end": 398.357,
+  "text": "But not in all of them."
+ },
+ {
+  "i": 101,
+  "start": 398.537,
+  "end": 402.296,
+  "text": "In one compression test, twenty percent grid beat forty percent gyroid."
+ },
+ {
+  "i": 102,
+  "start": 402.476,
+  "end": 406.149,
+  "text": "So a pattern change can matter, and a higher percentage isn't always the answer."
+ },
+ {
+  "i": 103,
+  "start": 406.329,
+  "end": 409.22,
+  "text": "You also don't have to use one setting for the whole part."
+ },
+ {
+  "i": 104,
+  "start": 409.4,
+  "end": 416.877,
+  "text": "Most slicers let you drop a modifier shape onto one area, like the corner of a bracket or the space around a screw, and give just that spot more infill."
+ },
+ {
+  "i": 105,
+  "start": 417.057,
+  "end": 419.267,
+  "text": "The rest of the part stays light and quick."
+ },
+ {
+  "i": 106,
+  "start": 419.447,
+  "end": 422.975,
+  "text": "Results change with the filament, the printer and the test itself."
+ },
+ {
+  "i": 107,
+  "start": 423.155,
+  "end": 428.817,
+  "text": "So treat any single chart you see online as one data point, and that goes for any chart I show you too."
+ },
+ {
+  "i": 108,
+  "start": 428.997,
+  "end": 434.245,
+  "text": "If a part really matters, print a few of each version and test them the same way, under a load like the real one."
+ },
+ {
+  "i": 109,
+  "start": 434.425,
+  "end": 436.312,
+  "text": "And wear safety glasses when you break them."
+ },
+ {
+  "i": 110,
+  "start": 436.492,
+  "end": 438.852,
+  "text": "The quick way to pick comes down to one question."
+ },
+ {
+  "i": 111,
+  "start": 439.032,
+  "end": 440.465,
+  "text": "How does the part get loaded?"
+ },
+ {
+  "i": 112,
+  "start": 440.645,
+  "end": 446.673,
+  "text": "If it's squeezed along the build direction, like feet, risers and stands printed upright, start with a column pattern."
+ },
+ {
+  "i": 113,
+  "start": 446.853,
+  "end": 449.283,
+  "text": "Triangles or grid are quicker than honeycomb."
+ },
+ {
+  "i": 114,
+  "start": 449.463,
+  "end": 452.854,
+  "text": "If it bends, sort the walls and the way it sits on the plate first."
+ },
+ {
+  "i": 115,
+  "start": 453.034,
+  "end": 454.206,
+  "text": "Then pick the infill."
+ },
+ {
+  "i": 116,
+  "start": 454.386,
+  "end": 458.82,
+  "text": "If it gets loaded from different directions, or you're not sure, use gyroid or cubic."
+ },
+ {
+  "i": 117,
+  "start": 459.0,
+  "end": 462.232,
+  "text": "If it's a pull in one known direction, try aligned lines."
+ },
+ {
+  "i": 118,
+  "start": 462.412,
+  "end": 466.176,
+  "text": "If the part is soft TPU, try concentric or gyroid."
+ },
+ {
+  "i": 119,
+  "start": 466.356,
+  "end": 469.874,
+  "text": "And if nothing pushes on it at all, use lightning and save the filament."
+ },
+ {
+  "i": 120,
+  "start": 470.054,
+  "end": 471.722,
+  "text": "So, the shelf bracket from the start."
+ },
+ {
+  "i": 121,
+  "start": 471.902,
+  "end": 474.892,
+  "text": "It's screwed to a wall, and the shelf presses down on its arm."
+ },
+ {
+  "i": 122,
+  "start": 475.072,
+  "end": 477.773,
+  "text": "That looks like weight pressing down, but look at where it's held."
+ },
+ {
+  "i": 123,
+  "start": 477.953,
+  "end": 481.594,
+  "text": "The arm is fixed at one end and loaded along its length, so it bends."
+ },
+ {
+  "i": 124,
+  "start": 481.774,
+  "end": 483.898,
+  "text": "Bending is a job for walls first."
+ },
+ {
+  "i": 125,
+  "start": 484.078,
+  "end": 487.47,
+  "text": "I'd print it on its side, so every layer is a full L shape."
+ },
+ {
+  "i": 126,
+  "start": 487.65,
+  "end": 490.659,
+  "text": "Then I'd give it four walls and an extra top and bottom layer."
+ },
+ {
+  "i": 127,
+  "start": 490.839,
+  "end": 494.59,
+  "text": "For the inside, I'd use gyroid or cubic at around twenty percent."
+ },
+ {
+  "i": 128,
+  "start": 494.77,
+  "end": 497.743,
+  "text": "A bracket also gets knocked and twisted as you load the shelf."
+ },
+ {
+  "i": 129,
+  "start": 497.923,
+  "end": 500.586,
+  "text": "That lines up with the starting settings from the walls video."
+ },
+ {
+  "i": 130,
+  "start": 500.766,
+  "end": 503.526,
+  "text": "I'd print it in PETG, like in the filament video."
+ },
+ {
+  "i": 131,
+  "start": 503.706,
+  "end": 506.999,
+  "text": "Treat those as a starting point for a prototype, not a load rating."
+ },
+ {
+  "i": 132,
+  "start": 507.179,
+  "end": 512.792,
+  "text": "The shape, the screws and the wall fixings all matter, and plastic can slowly creep under a steady load."
+ },
+ {
+  "i": 133,
+  "start": 512.972,
+  "end": 515.264,
+  "text": "So use a printed bracket for light things only."
+ },
+ {
+  "i": 134,
+  "start": 515.444,
+  "end": 517.412,
+  "text": "Don't hang anything heavy or dangerous on it."
+ },
+ {
+  "i": 135,
+  "start": 517.592,
+  "end": 521.852,
+  "text": "And go easy on the screws, because on its side the screw holes run along the layers."
+ },
+ {
+  "i": 136,
+  "start": 522.032,
+  "end": 524.523,
+  "text": "If you take one thing from this, make it the question."
+ },
+ {
+  "i": 137,
+  "start": 524.703,
+  "end": 527.535,
+  "text": "Before you pick a pattern, ask how the part gets loaded."
+ },
+ {
+  "i": 138,
+  "start": 527.715,
+  "end": 531.822,
+  "text": "Which infill pattern do you use for almost everything, and has it ever let you down?"
+ },
+ {
+  "i": 139,
+  "start": 532.002,
+  "end": 533.02,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 140,
+  "start": 533.2,
+  "end": 538.695,
+  "text": "If this helped, give it a like, share it with someone who's still arguing about gyroid, and subscribe for the next one."
+ }
+]

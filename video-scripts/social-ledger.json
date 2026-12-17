@@ -76,6 +76,13 @@
    "when": "2026-11-11T11:15:19"
   }
  },
+ "filament-freezer-test": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:20:13"
+  }
+ },
  "food-safe-filaments": {
   "bluesky": {
    "state": "posted",
@@ -88,6 +95,32 @@
    "when": "2026-11-11T11:15:19"
   }
  },
+ "infill-patterns-truth": {
+  "bluesky": {
+   "state": "posted",
+   "via": "adapter",
+   "when": "2026-11-16T16:30:55"
+  },
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:20:13"
+  }
+ },
+ "layerling-bin-with-lid": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:20:13"
+  }
+ },
+ "layerling-star-lamp": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:10:30"
+  }
+ },
  "nozzle-sizes": {
   "bluesky": {
    "state": "posted",
@@ -98,6 +131,27 @@
    "state": "posted",
    "via": "manual",
    "when": "2026-11-11T11:15:19"
+  }
+ },
+ "p3c-facts": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:01:57"
+  }
+ },
+ "plant-pot-drainage": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:20:13"
+  }
+ },
+ "print-in-place-hinges": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:20:13"
   }
  },
  "tpu-plate-safety": {
@@ -170,6 +224,13 @@
    "state": "posted",
    "via": "manual",
    "when": "2026-11-12T18:41:55"
+  }
+ },
+ "which-layer-height": {
+  "tiktok": {
+   "state": "posted",
+   "via": "manual",
+   "when": "2026-11-25T15:10:30"
   }
  }
 }

@@ -1,0 +1,6 @@
+WORKSPACE H:\ClaudeStuff\3d-print-team\outputs\codex-workspace\factcheck-name-ornament-short2-20261128-190906
+RUNNING   codex exec -p factcheck (profile effort), timeout 2400s
+REPORT    H:\ClaudeStuff\3d-print-team\video-scripts\name-ornament\short2-tree\factcheck-openai.md (13409 chars, 95 lines)
+FINDINGS  MUST FIX x0, SHOULD FIX x1, OPTIONAL x2
+CODEX     factcheck-openai.md — 0 MUST FIX, 1 SHOULD FIX, 2 OPTIONAL findings.
+TOKENS    91,251   TIME 284s

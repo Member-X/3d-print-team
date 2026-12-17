@@ -1,0 +1,50 @@
+{
+ "slot": 42,
+ "marks": [
+  {
+   "phrase": "make a round disc",
+   "target": 1.7,
+   "actual": 1.7
+  },
+  {
+   "phrase": "Open Surface texture",
+   "target": 3.82,
+   "actual": 10.07
+  },
+  {
+   "phrase": "choose Image",
+   "target": 5.11,
+   "actual": 13.02
+  },
+  {
+   "phrase": "tree rings",
+   "target": 7.51,
+   "actual": 17.07
+  },
+  {
+   "phrase": "On a round top",
+   "target": 15.41,
+   "actual": 34.06
+  },
+  {
+   "phrase": "click Copy texture",
+   "target": 21.87,
+   "actual": 36.76
+  },
+  {
+   "phrase": "Select another body",
+   "target": 22.98,
+   "actual": 39.79
+  },
+  {
+   "phrase": "no texture yet",
+   "target": 31.98,
+   "actual": 40.87
+  },
+  {
+   "phrase": "Just click Apply",
+   "target": 36.2,
+   "actual": 48.53
+  }
+ ]
+}

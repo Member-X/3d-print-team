@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import { OrbitControls } from './vendor/OrbitControls.js';
 import * as G from './geometry.js';
 import { PHOTO_DEFAULTS, prepare, paintGray } from './image.js';
-import { stl, zip, threeMF } from './export.js';
+import { stl, zip, threeMF, COLOR_OF } from './export.js';
 
 const $ = s => document.querySelector(s);
 const params = { ...G.DEFAULTS };
@@ -67,6 +67,27 @@ shape.insertAdjacentHTML('beforeend', '<label class="field" data-shapes="trophy"
 forShape('trophy', 'handleFlare', 'Handle flare', 14, 50, 1, ' mm');
 slider(shape, P, 'clearance', 'Fit gap (looser →)', 0.1, 0.6, 0.05, ' mm', changed);
 $('#handles').onchange = e => { params.handles = e.target.value; changed(); };
+
+// part colors: they change the preview and which color each part opens in from the 3MF
+const colorInputs = {};
+for (const [key, label] of [['baseColor', 'Base / stand'], ['rimColor', 'Rim'], ['handleColor', 'Handles']]) {
+  $('#colorControls').insertAdjacentHTML('beforeend', `<label class="field">${label}<input type="color" aria-label="${label} color"></label>`);
+  const input = (colorInputs[key] = $('#colorControls').lastElementChild.querySelector('input'));
+  input.value = params[key];
+  input.oninput = () => { params[key] = input.value; show(); };
+}
+$('#colorsMatch').onclick = () => {
+  for (const [k, input] of Object.entries(colorInputs)) input.value = params[k] = params.baseColor;
+  show();
+};
+function syncColors() {
+  const rim = params.shape === 'trophy' || params.shape === 'cylinder', handles = G.handleStyle(params) !== 'none';
+  for (const [k, input] of Object.entries(colorInputs)) {
+    input.value = params[k];
+    input.parentElement.hidden = (k === 'rimColor' && !rim) || (k === 'handleColor' && !handles);
+  }
+  $('#colorsMatch').hidden = !rim;
+}
 
 const litho = $('#lithoControls');
 litho.insertAdjacentHTML('beforeend', '<label class="field panels-only">Photo fit<select id="mapping"><option value="front">True from the front</option><option value="wrap">Wrap around curve</option></select></label>');
@@ -374,7 +395,7 @@ function show() {
       const glow = lit && (part.key === 'cup' || part.key === 'cap');
       const material = glow
         ? new THREE.MeshBasicMaterial({ vertexColors: true })
-        : new THREE.MeshStandardMaterial({ color: part.key === 'cup' || part.key === 'cap' ? 0xf1efe8 : 0x7a4a32, roughness: 0.65, metalness: 0.05 });
+        : new THREE.MeshStandardMaterial({ color: COLOR_OF[part.key] ? params[COLOR_OF[part.key]] : 0xf1efe8, roughness: 0.65, metalness: 0.05 });
       group.add(new THREE.Mesh(glow ? geometryFor(part.print, fn, true) : geometryFor(part.print, fn, false), material));
     });
   }
@@ -415,6 +436,7 @@ function rebuild(res = DRAFT) {
   try {
     if (!sharp) drawCropPreview();
     parts = G.buildAll(params, preparedImages(res / 1.5), res);
+    syncColors();
     show();
     updateChecks();
     const d = G.dims(params);
@@ -483,14 +505,14 @@ function download(name, data, type = 'application/octet-stream') {
 // stock Bambu settings for the chosen printer; the 3MF needs them to open as a project
 async function bambuProject() {
   const key = { P2S: 'p2s', A1: 'a1', P3C: 'p3c' }[$('#printer').value] || 'p2s';
-  const r = await fetch(`bambu/${key}.json`);
-  if (!r.ok) throw new Error(`could not load the ${key.toUpperCase()} print settings`);
-  return r.json();
+  const [r, k] = await Promise.all([fetch(`bambu/${key}.json`), fetch('bambu/filament-keys.json')]);
+  if (!r.ok || !k.ok) throw new Error(`could not load the ${key.toUpperCase()} print settings`);
+  return [await r.json(), (await k.json())[key]];
 }
 export async function exportData(kind, res = +$('#quality').value) {
   if (kind === 'strip') return stl(G.buildTestStrip(params.minT, params.maxT));
   const built = G.buildAll(params, preparedImages(res / 1.5), res);
-  if (kind === '3mf') return threeMF(built, params.shape, await bambuProject(), $('#layer').value);
+  if (kind === '3mf') { const [project, keys] = await bambuProject(); return threeMF(built, params.shape, project, $('#layer').value, params, keys); }
   return zip(built.map(p => ({ name: `${p.key}${p.qty > 1 ? `_print${p.qty}` : ''}.stl`, data: stl(p.print) })));
 }
 function exporter(button, kind, name) {

@@ -1,0 +1,17 @@
+[00:00.00 -> 00:05.06] How does a printer make a joint that already moves, when it builds everything as one stack of hot layers?
+[00:05.24 -> 00:06.94] Why doesn't it weld itself shut?
+[00:07.12 -> 00:08.63] The first trick is a gap.
+[00:08.81 -> 00:14.48] The parts are designed with a thin ring of air all the way round the joint, usually a few tenths of a millimeter on each side.
+[00:14.66 -> 00:17.32] Layerling's flexi joints start at zero point four.
+[00:17.50 -> 00:18.65] Next, the shape.
+[00:18.83 -> 00:23.08] The knuckle is two cones at forty-five degrees from straight up, fat in the middle.
+[00:23.26 -> 00:27.87] Each layer rests at least halfway on the one below, which helps keep the filament out of the gap.
+[00:28.05 -> 00:30.49] The fat middle also traps the knuckle in its socket.
+[00:30.67 -> 00:31.60] Then the printing.
+[00:31.78 -> 00:35.84] With the cooling fan on, each line firms up quickly, before it can sag into the gap.
+[00:36.02 -> 00:41.74] Print it flat with supports and brim off, and watch the first layer, because a squished first layer can close the gap.
+[00:41.92 -> 00:44.11] A few thin strands can still cross the gap.
+[00:44.29 -> 00:47.37] Once it's cool, bend each joint gently until it frees up.
+[00:47.55 -> 00:49.48] If it won't move, don't force it.
+[00:49.66 -> 00:55.09] The full video builds a flexi fish, a folding keychain and a cone hinge in Layerling, free in your browser.
+[00:55.27 -> 00:57.29] Like, share and subscribe for more.

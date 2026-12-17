@@ -1,0 +1,55 @@
+{
+ "slot": 46.81999999999999,
+ "marks": [
+  {
+   "phrase": "the snap-fit",
+   "target": 0.28,
+   "actual": 0.3
+  },
+  {
+   "phrase": "hook and a catch",
+   "target": 5.42,
+   "actual": 6.71
+  },
+  {
+   "phrase": "slope under the hook",
+   "target": 8.88,
+   "actual": 9.72
+  },
+  {
+   "phrase": "face above it holds",
+   "target": 11.24,
+   "actual": 12.1
+  },
+  {
+   "phrase": "ninety degrees",
+   "target": 14.52,
+   "actual": 14.52
+  },
+  {
+   "phrase": "forty-five",
+   "target": 16.75,
+   "actual": 18.72
+  },
+  {
+   "phrase": "Arm thickness, the panel",
+   "target": 22.71,
+   "actual": 27.15
+  },
+  {
+   "phrase": "under about two percent",
+   "target": 28.8,
+   "actual": 32.35
+  },
+  {
+   "phrase": "arm longer or thinner",
+   "target": 35.73,
+   "actual": 35.73
+  },
+  {
+   "phrase": "arm lies flat",
+   "target": 41.03,
+   "actual": 41.03
+  }
+ ]
+}

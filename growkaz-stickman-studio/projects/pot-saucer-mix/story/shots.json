@@ -1,0 +1,201 @@
+{
+ "title": "pot-saucer-mix",
+ "duration": 45.802,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 5.066,
+   "line": "I printed a saucer, filled it with water, and left it sitting on a paper towel for an hour. Did it leak?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 5.066,
+   "end": 12.512,
+   "line": "I poured water into the pot, and it ran straight out of five drain holes into the saucer. The pot is meant to drain, and the saucer has to hold it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 12.512,
+   "end": 17.662,
+   "line": "Printed parts are stacks of squashed lines of filament, and water can sneak through tiny gaps between them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 17.662,
+   "end": 24.836,
+   "line": "After an hour, I lifted the saucer. The towel underneath was dry. Then I tipped the water onto the towel, so you can see how wet it gets.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 24.836,
+   "end": 29.05,
+   "line": "That was PETG on my printer's standard settings, with two walls and no sealant.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 29.05,
+   "end": 33.846,
+   "line": "It's one test, and slow leaks can take hours, so test yours over the sink first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 33.846,
+   "end": 38.644,
+   "line": "If it seeps, add walls, bottom layers or a little more flow before you reach for a coating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 38.644,
+   "end": 42.289,
+   "line": "The full video designs both parts in Layerling, free in your browser.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 42.289,
+   "end": 45.802,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 24.836,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 24.836,
+   "end": 45.802,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

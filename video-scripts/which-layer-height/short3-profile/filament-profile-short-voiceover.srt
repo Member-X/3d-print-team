@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:06,419
+I picked one different option in Bambu Studio, and this plain block's estimated print time jumped by about six minutes.
+
+2
+00:00:06,599 --> 00:00:08,163
+The layer height didn't change.
+
+3
+00:00:08,343 --> 00:00:10,187
+The option was the filament profile.
+
+4
+00:00:10,367 --> 00:00:15,967
+I switched from Bambu's PLA Basic profile to Generic PLA, with point two millimeter layers on both.
+
+5
+00:00:16,147 --> 00:00:19,472
+Each profile has a flow limit, called max volumetric speed.
+
+6
+00:00:19,652 --> 00:00:22,719
+That's how much filament the hot end may melt each second.
+
+7
+00:00:22,899 --> 00:00:26,361
+PLA Basic allows twenty one cubic millimeters a second.
+
+8
+00:00:26,541 --> 00:00:32,102
+The generic profile allows twelve, and it slows small layers down more, so each one gets longer to cool.
+
+9
+00:00:32,282 --> 00:00:33,624
+So everything prints slower.
+
+10
+00:00:33,804 --> 00:00:36,592
+Then I tried point two eight layers on the generic profile.
+
+11
+00:00:36,772 --> 00:00:39,080
+That only won back a little over two minutes.
+
+12
+00:00:39,260 --> 00:00:42,381
+With PLA Basic, the same change saved less than a minute.
+
+13
+00:00:42,561 --> 00:00:46,509
+On this block, the filament profile changed the time more than the layer height did.
+
+14
+00:00:46,689 --> 00:00:50,760
+If there's a profile for your exact filament, use it, and check the time in the preview.
+
+15
+00:00:50,940 --> 00:00:53,131
+The full layer height test is on the channel.
+
+16
+00:00:53,311 --> 00:00:54,851
+Like, share and subscribe.
+

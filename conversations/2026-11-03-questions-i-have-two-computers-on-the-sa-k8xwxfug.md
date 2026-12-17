@@ -3,7 +3,7 @@ thread: k8xwxfug
 agent: 3d-director
 title: Questions: I have two computers on the same network, but not in a doma
 status: archived
-updated: 2026-11-07T21:18:09.897Z
+updated: 2026-12-13T19:27:48.252Z
 ---
 
 # Questions: I have two computers on the same network, but not in a doma

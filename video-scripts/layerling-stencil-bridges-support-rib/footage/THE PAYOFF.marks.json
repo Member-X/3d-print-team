@@ -1,0 +1,25 @@
+{
+ "slot": 26.789999999999964,
+ "marks": [
+  {
+   "phrase": "slope stays a gap away",
+   "target": 3.74,
+   "actual": 3.76
+  },
+  {
+   "phrase": "leans toward it",
+   "target": 8.39,
+   "actual": 8.41
+  },
+  {
+   "phrase": "If it tips away",
+   "target": 11.94,
+   "actual": 11.95
+  },
+  {
+   "phrase": "And for the stencil",
+   "target": 21.29,
+   "actual": 21.3
+  }
+ ]
+}

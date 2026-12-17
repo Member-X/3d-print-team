@@ -1,0 +1,95 @@
+{
+ "slot": 60.09,
+ "marks": [
+  {
+   "phrase": "typed the word as text",
+   "target": 0.68,
+   "actual": 0.68
+  },
+  {
+   "phrase": "made it a hole",
+   "target": 1.8,
+   "actual": 2.33
+  },
+  {
+   "phrase": "grouped it with a thin plate",
+   "target": 2.74,
+   "actual": 3.35
+  },
+  {
+   "phrase": "Now select the plate",
+   "target": 5.77,
+   "actual": 7.08
+  },
+  {
+   "phrase": "Open Split and Shape",
+   "target": 7.77,
+   "actual": 8.42
+  },
+  {
+   "phrase": "right-click the plate",
+   "target": 11.24,
+   "actual": 12.17
+  },
+  {
+   "phrase": "press Control K",
+   "target": 12.62,
+   "actual": 17.8
+  },
+  {
+   "phrase": "The panel says it's looking",
+   "target": 14.57,
+   "actual": 21.25
+  },
+  {
+   "phrase": "how many it found",
+   "target": 17.65,
+   "actual": 23.63
+  },
+  {
+   "phrase": "For BOOK, that's four islands",
+   "target": 20.18,
+   "actual": 25.94
+  },
+  {
+   "phrase": "Two in the B",
+   "target": 22.48,
+   "actual": 27.56
+  },
+  {
+   "phrase": "that's eight bridges",
+   "target": 26.04,
+   "actual": 31.05
+  },
+  {
+   "phrase": "Click Create",
+   "target": 27.33,
+   "actual": 32.66
+  },
+  {
+   "phrase": "from above",
+   "target": 30.64,
+   "actual": 35.65
+  },
+  {
+   "phrase": "Anything sitting inside a hole",
+   "target": 33.43,
+   "actual": 38.44
+  },
+  {
+   "phrase": "keep them short",
+   "target": 38.29,
+   "actual": 43.29
+  },
+  {
+   "phrase": "bridge text that doesn't go all the way",
+   "target": 43.35,
+   "actual": 48.36
+  },
+  {
+   "phrase": "If you try it on that",
+   "target": 49.74,
+   "actual": 54.75
+  }
+ ]
+}

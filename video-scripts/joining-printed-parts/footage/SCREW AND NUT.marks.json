@@ -1,0 +1,45 @@
+{
+ "slot": 32.389999999999986,
+ "marks": [
+  {
+   "phrase": "socket head screw",
+   "target": 5.38,
+   "actual": 5.4
+  },
+  {
+   "phrase": "Grab a Counterbore",
+   "target": 7.41,
+   "actual": 7.43
+  },
+  {
+   "phrase": "Set Screw size",
+   "target": 12.11,
+   "actual": 15.11
+  },
+  {
+   "phrase": "six-sided Polygon",
+   "target": 19.02,
+   "actual": 19.28
+  },
+  {
+   "phrase": "Set Nut pocket",
+   "target": 21.87,
+   "actual": 22.21
+  },
+  {
+   "phrase": "Group them",
+   "target": 27.05,
+   "actual": 27.05
+  },
+  {
+   "phrase": "screw head sits flush",
+   "target": 28.63,
+   "actual": 31.45
+  },
+  {
+   "phrase": "can't spin",
+   "target": 30.8,
+   "actual": 41.01
+  }
+ ]
+}

@@ -48,3 +48,7 @@ animation-studio/out/
 # Local backups and per-machine settings
 *.bak
 .claude/settings.local.json
+
+# Sliced G-code (regenerated from the design files) and Bambu CLI run output
+*.gcode
+/result.json

@@ -1,0 +1,45 @@
+{
+ "slot": 54.81,
+ "marks": [
+  {
+   "phrase": "Silicone can",
+   "target": 2.21,
+   "actual": 2.21
+  },
+  {
+   "phrase": "Silicone pour box gives",
+   "target": 10.8,
+   "actual": 10.8
+  },
+  {
+   "phrase": "ten millimeters",
+   "target": 16.89,
+   "actual": 16.9
+  },
+  {
+   "phrase": "how much silicone",
+   "target": 23.66,
+   "actual": 23.66
+  },
+  {
+   "phrase": "Before you pour",
+   "target": 25.21,
+   "actual": 25.46
+  },
+  {
+   "phrase": "two ways to use less",
+   "target": 40.35,
+   "actual": 40.35
+  },
+  {
+   "phrase": "Silicone skin mold",
+   "target": 44.32,
+   "actual": 44.33
+  },
+  {
+   "phrase": "Hold the shell down",
+   "target": 51.18,
+   "actual": 51.18
+  }
+ ]
+}

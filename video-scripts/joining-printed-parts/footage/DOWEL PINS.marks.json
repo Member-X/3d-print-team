@@ -1,0 +1,80 @@
+{
+ "slot": 71.13000000000002,
+ "marks": [
+  {
+   "phrase": "too long for the bed",
+   "target": 2,
+   "actual": 2.01
+  },
+  {
+   "phrase": "Select it, and in Split",
+   "target": 4.4,
+   "actual": 4.4
+  },
+  {
+   "phrase": "That see-through plane",
+   "target": 7.98,
+   "actual": 16.92
+  },
+  {
+   "phrase": "between the two words",
+   "target": 11.32,
+   "actual": 19.64
+  },
+  {
+   "phrase": "pick Dowels",
+   "target": 14.63,
+   "actual": 21.24
+  },
+  {
+   "phrase": "white rings",
+   "target": 17.01,
+   "actual": 24.44
+  },
+  {
+   "phrase": "set how thick",
+   "target": 23.08,
+   "actual": 40.69
+  },
+  {
+   "phrase": "Each half gets holes",
+   "target": 25.11,
+   "actual": 45.04
+  },
+  {
+   "phrase": "Now hit Split model",
+   "target": 36.94,
+   "actual": 65.86
+  },
+  {
+   "phrase": "line the halves up neatly",
+   "target": 40.03,
+   "actual": 74.07
+  },
+  {
+   "phrase": "superglue",
+   "target": 45.43,
+   "actual": 82.24
+  },
+  {
+   "phrase": "two-part epoxy",
+   "target": 49.63,
+   "actual": 84.06
+  },
+  {
+   "phrase": "B7000",
+   "target": 54.88,
+   "actual": 86.26
+  },
+  {
+   "phrase": "Pick Plugs",
+   "target": 62.02,
+   "actual": 88.87
+  },
+  {
+   "phrase": "too thin for pins",
+   "target": 66.97,
+   "actual": 99.76
+  }
+ ]
+}

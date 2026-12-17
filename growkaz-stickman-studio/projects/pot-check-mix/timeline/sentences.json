@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.712,
+  "text": "One small setting could have wrecked a print the slicer put at almost four hours."
+ },
+ {
+  "i": 1,
+  "start": 3.892,
+  "end": 7.247,
+  "text": "I was designing a plant pot in Layerling, which is free in your browser."
+ },
+ {
+  "i": 2,
+  "start": 7.427,
+  "end": 12.357,
+  "text": "It has a Hollow foot setting, which raises the pot's floor on a ring and leaves a hollow space underneath."
+ },
+ {
+  "i": 3,
+  "start": 12.537,
+  "end": 14.203,
+  "text": "I set it to four millimeters."
+ },
+ {
+  "i": 4,
+  "start": 14.383,
+  "end": 17.087,
+  "text": "Then I ran the print check, and it flagged a big overhang."
+ },
+ {
+  "i": 5,
+  "start": 17.267,
+  "end": 20.484,
+  "text": "With the foot hollow, most of the pot's floor was hanging over thin air."
+ },
+ {
+  "i": 6,
+  "start": 20.664,
+  "end": 23.86,
+  "text": "A printer can bridge short gaps, but a floor that wide could sag."
+ },
+ {
+  "i": 7,
+  "start": 24.04,
+  "end": 27.567,
+  "text": "Supports could hold it up, but they'd leave a rough underside to clean up."
+ },
+ {
+  "i": 8,
+  "start": 27.747,
+  "end": 28.831,
+  "text": "The fix was easy."
+ },
+ {
+  "i": 9,
+  "start": 29.011,
+  "end": 30.347,
+  "text": "I didn't need the foot at all."
+ },
+ {
+  "i": 10,
+  "start": 30.527,
+  "end": 33.968,
+  "text": "The saucer's rests hold the pot two and a half millimeters above its floor."
+ },
+ {
+  "i": 11,
+  "start": 34.148,
+  "end": 37.794,
+  "text": "So I set the foot back to zero, ran the check again, and got no warnings."
+ },
+ {
+  "i": 12,
+  "start": 37.974,
+  "end": 41.31,
+  "text": "So run the print check, then look at the sliced preview before you print."
+ },
+ {
+  "i": 13,
+  "start": 41.49,
+  "end": 44.688,
+  "text": "The full video builds the pot and saucer, then water-tests them."
+ },
+ {
+  "i": 14,
+  "start": 44.868,
+  "end": 46.981,
+  "text": "Like, share and subscribe for more."
+ }
+]

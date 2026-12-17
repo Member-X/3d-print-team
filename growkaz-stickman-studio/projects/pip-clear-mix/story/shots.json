@@ -1,0 +1,181 @@
+{
+ "title": "pip-clear-mix",
+ "duration": 65.131,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 7.41,
+   "line": "Print-in-place joints fused, or flopping around? Your gap or your print settings could be the problem. Here's how to find a gap that works.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 7.41,
+   "end": 17.032,
+   "line": "Joints like these need a small gap between the moving parts, so they don't fuse together. Too small, and the parts fuse. Too big, and the joint wobbles or comes apart.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 17.032,
+   "end": 25.205,
+   "line": "In Layerling, Flexi joints start at zero point four millimeters on each side. They don't use the fit test number from the lids video, because these parts print together.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 25.205,
+   "end": 35.932,
+   "line": "So make three matching strips, each with two or three joints. Give them zero point three, zero point four and zero point five millimeters of clearance, and print them together with the settings you'll really use.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 35.932,
+   "end": 49.122,
+   "line": "Once they cool, work each joint gently. The smallest gap that moves freely and still holds together is your starting point for joints like these. If even zero point three moves, try a smaller one. Write the number down with the filament and layer height.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 49.122,
+   "end": 58.531,
+   "line": "Before you print, Layerling's Check clearance can flag links that overlap, touch or sit too close. It can't promise a joint will move, though, so the printed test still decides.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 58.531,
+   "end": 63.015,
+   "line": "The full video shows the three tricks behind print-in-place, and builds the joints in Layerling.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 63.015,
+   "end": 65.131,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 35.932,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 35.932,
+   "end": 65.131,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "sfx": []
+}

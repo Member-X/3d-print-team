@@ -1,0 +1,628 @@
+1
+00:00:00,000 --> 00:00:04,429
+I've run my Bambu Lab P2S for three thousand four hundred and fifty hours this year.
+
+2
+00:00:04,609 --> 00:00:07,510
+That's an average of about nine and a half hours of printing a day.
+
+3
+00:00:07,690 --> 00:00:13,339
+So I worked out what it really cost me: power, filament, spare parts, and a share of the printer itself.
+
+4
+00:00:13,519 --> 00:00:16,086
+Running it came to about eight hundred dollars for the year.
+
+5
+00:00:16,266 --> 00:00:19,580
+And of those running costs, the electricity was the smallest.
+
+6
+00:00:19,760 --> 00:00:22,238
+Long prints can make the power bill sound scary.
+
+7
+00:00:22,418 --> 00:00:24,487
+Fair enough, a printer runs for hours.
+
+8
+00:00:24,667 --> 00:00:26,487
+But power is only one piece.
+
+9
+00:00:26,667 --> 00:00:32,197
+In this video we'll go through the costs one at a time, with my numbers on screen, and I'll tell you which ones are estimates.
+
+10
+00:00:32,377 --> 00:00:34,592
+Then you'll get a simple way to work out yours.
+
+11
+00:00:34,772 --> 00:00:39,200
+And by the end we'll answer one question: what does one hour of printing really cost?
+
+12
+00:00:39,380 --> 00:00:41,200
+First, the price of power.
+
+13
+00:00:41,380 --> 00:00:44,996
+Your bill has a rate per kilowatt hour, and it's often split into tiers.
+
+14
+00:00:45,176 --> 00:00:50,392
+On my bill, once the house goes past a thousand kilowatt hours a month, every extra one costs more.
+
+15
+00:00:50,572 --> 00:00:55,001
+Living in Florida, with the air conditioning running, my bill was well past that line this month.
+
+16
+00:00:55,181 --> 00:00:57,108
+So I'm using that upper-tier rate.
+
+17
+00:00:57,288 --> 00:01:05,226
+On my bill it's made of four charges per kilowatt hour: the energy charge, the fuel charge, a storm protection charge and a clean energy charge.
+
+18
+00:01:05,406 --> 00:01:07,700
+Together that's just under sixteen cents.
+
+19
+00:01:07,880 --> 00:01:11,313
+Then there's a gross receipts tax of about two and a half percent on top.
+
+20
+00:01:11,493 --> 00:01:15,519
+All in, that's about sixteen cents for every kilowatt hour the printer uses.
+
+21
+00:01:15,699 --> 00:01:19,959
+That's a little under the US average for homes, which is around eighteen cents right now.
+
+22
+00:01:20,139 --> 00:01:22,662
+So my numbers should be in the right ballpark for a lot of you.
+
+23
+00:01:22,842 --> 00:01:29,334
+To find your own rate, add up the per kilowatt hour charges that apply to you, plus any taxes and fees on your usage.
+
+24
+00:01:29,514 --> 00:01:33,907
+Rates change during the year, so for a true yearly total, use each month's rate.
+
+25
+00:01:34,087 --> 00:01:36,515
+Next, how much power the printer actually pulls.
+
+26
+00:01:36,695 --> 00:01:39,211
+A printer isn't like a space heater running flat out.
+
+27
+00:01:39,391 --> 00:01:43,408
+It draws the most while the bed and the hot end heat up, for the first few minutes.
+
+28
+00:01:43,588 --> 00:01:48,260
+Bambu rates the P2S at up to a thousand watts on a US outlet during that warm-up.
+
+29
+00:01:48,440 --> 00:01:52,293
+After that it only needs enough to keep things warm, plus the motors and fans.
+
+30
+00:01:52,473 --> 00:01:59,098
+For printing PLA, Bambu's own pages give a steady figure somewhere between one and two hundred watts, depending on which page you read.
+
+31
+00:01:59,278 --> 00:02:02,661
+Owners who measure their printers often see a hundred to a hundred and fifty.
+
+32
+00:02:02,841 --> 00:02:08,313
+I don't have a power meter on mine, and about a fifth of my printing is PETG, which runs a hotter bed.
+
+33
+00:02:08,493 --> 00:02:11,062
+So I'll use two hundred watts as a cautious estimate.
+
+34
+00:02:11,242 --> 00:02:14,990
+If it's really closer to a hundred, my power cost is half what you'll see here.
+
+35
+00:02:15,170 --> 00:02:20,197
+Two hundred watts for three thousand four hundred and fifty hours is six hundred and ninety kilowatt hours.
+
+36
+00:02:20,377 --> 00:02:22,869
+At my rate that's about a hundred and thirteen dollars.
+
+37
+00:02:23,049 --> 00:02:27,750
+And when the printer sits switched on between prints, it still uses about eight watts on standby.
+
+38
+00:02:27,930 --> 00:02:33,591
+Over the rest of my year that's about seven dollars more, so call it a hundred and nineteen dollars of power.
+
+39
+00:02:33,771 --> 00:02:35,591
+That's less than ten dollars a month.
+
+40
+00:02:35,771 --> 00:02:38,234
+Per hour of printing, it's about three cents.
+
+41
+00:02:38,414 --> 00:02:40,523
+What if your power costs a lot more than mine?
+
+42
+00:02:40,703 --> 00:02:43,730
+Say thirty cents a kilowatt hour, which people in some states pay.
+
+43
+00:02:43,910 --> 00:02:46,892
+The same year would cost about two hundred and twenty dollars in power.
+
+44
+00:02:47,072 --> 00:02:51,404
+That's a real jump, but as you'll see in a minute, it's still nowhere near the biggest cost.
+
+45
+00:02:51,584 --> 00:02:54,828
+Second, filament, and this is the cost that matters most.
+
+46
+00:02:55,008 --> 00:02:59,072
+I bought about forty one kilo rolls this year, and I'm calling that a low guess.
+
+47
+00:02:59,252 --> 00:03:01,446
+I usually pay about thirteen dollars a roll.
+
+48
+00:03:01,626 --> 00:03:05,696
+Forty rolls at twelve ninety-nine is five hundred and nineteen dollars and sixty cents.
+
+49
+00:03:05,876 --> 00:03:08,291
+That's more than four times what the electricity cost.
+
+50
+00:03:09,171 --> 00:03:10,991
+It helps to think in grams.
+
+51
+00:03:11,171 --> 00:03:15,326
+At thirteen dollars a kilo, filament costs about one point three cents a gram.
+
+52
+00:03:15,506 --> 00:03:21,224
+So a print that uses a hundred grams in total, something like a small box, costs about a dollar thirty in filament.
+
+53
+00:03:21,404 --> 00:03:25,102
+If that print takes four hours, the power for it is about thirteen cents.
+
+54
+00:03:25,282 --> 00:03:27,384
+The filament is ten times the power.
+
+55
+00:03:27,564 --> 00:03:30,350
+And this is where your choices change the total fastest.
+
+56
+00:03:30,530 --> 00:03:36,008
+Specialty filaments, like carbon fiber blends, can cost several times more per kilo than basic PLA.
+
+57
+00:03:36,188 --> 00:03:39,996
+Some come on smaller spools too, so compare the weight, not just the price.
+
+58
+00:03:40,176 --> 00:03:42,609
+If you print a lot of them, this line grows quickly.
+
+59
+00:03:42,789 --> 00:03:46,780
+Buying your everyday filament on sale helps more than anything you'll do about power.
+
+60
+00:03:46,960 --> 00:03:49,943
+Not every gram you buy ends up in a part you keep.
+
+61
+00:03:50,123 --> 00:03:52,973
+Some of it goes into supports that you snap off and throw away.
+
+62
+00:03:53,153 --> 00:03:56,355
+Some goes into brims and the purge line at the start of every print.
+
+63
+00:03:56,535 --> 00:03:58,773
+And if you print in more than one color, there's more.
+
+64
+00:03:58,953 --> 00:04:06,240
+Every time the AMS, or any single-nozzle color changer, swaps colors, the printer has to push out the old color before the new one comes through clean.
+
+65
+00:04:06,420 --> 00:04:10,996
+Most of that lands in the chute at the back, and a prime tower on the plate can use more on top.
+
+66
+00:04:11,176 --> 00:04:14,986
+On a small print with lots of color changes, the waste can weigh more than the part.
+
+67
+00:04:15,166 --> 00:04:20,180
+In one test we covered in an earlier video, an eleven gram model made over a hundred grams of waste.
+
+68
+00:04:20,360 --> 00:04:22,180
+You can see this before you print.
+
+69
+00:04:22,360 --> 00:04:28,126
+The slicer shows how many grams the print will use, and on a multicolor print it also shows how much goes to flushing.
+
+70
+00:04:28,306 --> 00:04:31,045
+If that number is big, try fewer color changes.
+
+71
+00:04:31,225 --> 00:04:35,974
+You can also let some of the flushing go into the infill or supports, so less of it is thrown away.
+
+72
+00:04:36,154 --> 00:04:40,218
+So when you look at your filament bill, a slice of it went to supports, purge and flushing.
+
+73
+00:04:40,398 --> 00:04:43,020
+Keep that in mind when you guess what a print costs.
+
+74
+00:04:43,200 --> 00:04:45,020
+Third, the bits you replace.
+
+75
+00:04:45,200 --> 00:04:47,765
+Nobody puts these on the box, but they add up.
+
+76
+00:04:47,945 --> 00:04:53,836
+This year I bought four hot ends: two with the standard point four nozzle, plus a point six and a point eight.
+
+77
+00:04:54,016 --> 00:04:57,281
+At about twenty-one dollars each, that's about eighty-four dollars.
+
+78
+00:04:57,461 --> 00:04:59,281
+Not all of those were worn out, though.
+
+79
+00:04:59,461 --> 00:05:02,670
+A bigger nozzle is a choice you make for faster, chunkier prints.
+
+80
+00:05:02,850 --> 00:05:05,791
+How long a nozzle lasts depends on what you feed it.
+
+81
+00:05:05,971 --> 00:05:07,791
+Plain PLA is gentle.
+
+82
+00:05:07,971 --> 00:05:12,827
+Abrasive filaments, like carbon fiber blends, or a bad clog are what usually send you shopping.
+
+83
+00:05:13,007 --> 00:05:16,302
+I also bought a SuperTack build plate, about eighteen dollars.
+
+84
+00:05:16,482 --> 00:05:19,908
+Three bottles of Bambu's liquid glue, about seventeen dollars each.
+
+85
+00:05:20,088 --> 00:05:24,672
+Those were for my textured PEI plate, since the SuperTack is made to grip without glue.
+
+86
+00:05:24,852 --> 00:05:30,293
+And one extruder gear assembly, the part that grips the filament and pushes it in, about twenty-five dollars.
+
+87
+00:05:30,473 --> 00:05:35,313
+That's roughly a hundred and seventy-eight dollars in parts and supplies, more than the electricity again.
+
+88
+00:05:35,493 --> 00:05:37,343
+You don't need four hot ends a year.
+
+89
+00:05:37,523 --> 00:05:40,830
+But a worn plate or a chewed-up gear will cost you failed prints.
+
+90
+00:05:41,010 --> 00:05:43,896
+And at nine hours a day, regular maintenance matters too.
+
+91
+00:05:44,076 --> 00:05:49,103
+Bambu recommends looking after the printer more often once you average more than eight hours of printing a day.
+
+92
+00:05:49,283 --> 00:05:53,861
+Stick around, because once we add it all up, an hour of printing costs less than you might guess.
+
+93
+00:05:54,041 --> 00:05:55,861
+Prints fail.
+
+94
+00:05:56,041 --> 00:05:59,832
+Spaghetti, a corner that lifts, a print that lets go of the plate halfway up.
+
+95
+00:06:00,012 --> 00:06:05,393
+My honest guess is that about seven or eight percent of my prints failed or had to be printed again.
+
+96
+00:06:05,573 --> 00:06:09,797
+I haven't weighed the waste, and a failure in the first layer wastes far less than one near the end.
+
+97
+00:06:09,977 --> 00:06:17,320
+But if failed prints used about seven and a half percent of my filament and power, that's about thirty-nine dollars of filament and nine dollars of power.
+
+98
+00:06:17,500 --> 00:06:19,320
+Roughly forty-eight dollars a year.
+
+99
+00:06:19,500 --> 00:06:24,128
+That money is already inside my filament and power totals, so I'm not adding it twice.
+
+100
+00:06:24,308 --> 00:06:26,128
+The fixes are simple.
+
+101
+00:06:26,308 --> 00:06:30,156
+Keep the plate clean, dry filament that's been sitting out, and watch the first layer.
+
+102
+00:06:30,336 --> 00:06:33,820
+I covered the most common failures in an earlier video, linked in the description.
+
+103
+00:06:34,000 --> 00:06:35,820
+Last, the machine.
+
+104
+00:06:36,000 --> 00:06:42,837
+My setup is a P2S combo, which comes with one AMS 2 Pro, plus a second AMS 2 Pro and the power adapters.
+
+105
+00:06:43,017 --> 00:06:46,038
+At list prices, that's about twelve hundred and twenty-five dollars.
+
+106
+00:06:46,218 --> 00:06:48,975
+Sales often bring it down, so yours may cost less.
+
+107
+00:06:49,155 --> 00:06:51,869
+That's a one-time cost, so it's fairer to spread it out.
+
+108
+00:06:52,049 --> 00:06:56,989
+If the printer lasts three years at the rate I use it, that's about four hundred and eight dollars a year.
+
+109
+00:06:57,169 --> 00:07:01,540
+Over my three thousand four hundred and fifty hours, that's about twelve cents an hour.
+
+110
+00:07:01,720 --> 00:07:03,707
+Three years is my assumption, by the way.
+
+111
+00:07:03,887 --> 00:07:09,725
+Plenty of printers run longer with a few parts swapped, and if you sell it later, whatever you get back lowers the real cost.
+
+112
+00:07:09,905 --> 00:07:11,725
+So let's answer the question from the start.
+
+113
+00:07:11,905 --> 00:07:19,482
+Running costs first: about a hundred and nineteen dollars of power, five hundred and twenty dollars of filament, and a hundred and seventy-eight dollars of parts.
+
+114
+00:07:19,662 --> 00:07:22,235
+That's about eight hundred and seventeen dollars for the year.
+
+115
+00:07:22,415 --> 00:07:24,298
+Filament is nearly two thirds of it.
+
+116
+00:07:24,478 --> 00:07:26,298
+Parts are about a fifth.
+
+117
+00:07:26,478 --> 00:07:29,366
+Electricity is the smallest piece, around one seventh.
+
+118
+00:07:29,546 --> 00:07:35,702
+Divide that by three thousand four hundred and fifty hours and one hour of printing costs me about twenty-four cents to run.
+
+119
+00:07:35,882 --> 00:07:39,554
+Add the printer spread over three years, and it's about thirty-five cents an hour.
+
+120
+00:07:39,734 --> 00:07:43,817
+My whole year, printer share included, comes to about twelve hundred and twenty-five dollars.
+
+121
+00:07:43,997 --> 00:07:47,651
+Let's put that on our example box, a hundred grams and four hours.
+
+122
+00:07:47,831 --> 00:07:49,651
+Filament is about a dollar thirty.
+
+123
+00:07:49,831 --> 00:07:51,676
+Power is about thirteen cents.
+
+124
+00:07:51,856 --> 00:07:57,434
+Its share of the spare parts is about twenty cents, because parts work out to around five cents per printing hour.
+
+125
+00:07:57,614 --> 00:08:00,326
+So that box costs about a dollar sixty-five to run.
+
+126
+00:08:00,506 --> 00:08:05,973
+Add four hours of the printer itself, about forty-seven cents, and it's about two dollars ten, all in.
+
+127
+00:08:06,153 --> 00:08:08,489
+To be fair, a few things aren't in my total.
+
+128
+00:08:08,669 --> 00:08:13,383
+The AMS 2 Pro units can dry filament, and their heaters use power while they do it.
+
+129
+00:08:13,563 --> 00:08:16,175
+I didn't measure that, so it isn't in the electricity number.
+
+130
+00:08:16,355 --> 00:08:18,664
+Sales tax and shipping aren't in there either.
+
+131
+00:08:18,844 --> 00:08:24,783
+Where I live, sales tax is seven and a half percent, which would add about thirty-nine dollars to my filament alone.
+
+132
+00:08:24,963 --> 00:08:28,527
+And forty rolls is what I bought, not exactly what I used.
+
+133
+00:08:28,707 --> 00:08:30,527
+A few are still sitting on the shelf.
+
+134
+00:08:30,707 --> 00:08:35,227
+I also didn't count storage, like bins and desiccant to keep rolls dry, or my own time.
+
+135
+00:08:35,407 --> 00:08:37,393
+One more for warm places like mine.
+
+136
+00:08:37,573 --> 00:08:41,328
+The printer's heat ends up in the house, so the air conditioning works a little harder.
+
+137
+00:08:41,508 --> 00:08:44,769
+In winter it's the other way around, and that heat helps a little.
+
+138
+00:08:44,949 --> 00:08:48,743
+So in my example the order is filament, then parts, then power.
+
+139
+00:08:48,923 --> 00:08:51,775
+If your power costs a lot more, it can pass your parts bill.
+
+140
+00:08:51,955 --> 00:08:54,126
+But for most people, filament stays on top.
+
+141
+00:08:54,306 --> 00:08:56,340
+Here's how to do your own in two minutes.
+
+142
+00:08:56,520 --> 00:09:01,214
+For power, take your printer's average watts while printing, not the peak number on the label.
+
+143
+00:09:01,394 --> 00:09:07,185
+Multiply by your printing hours, divide by a thousand, and multiply by your rate in dollars per kilowatt hour.
+
+144
+00:09:07,365 --> 00:09:11,070
+If you have a plug-in meter that shows total kilowatt hours, that's even better.
+
+145
+00:09:11,250 --> 00:09:13,588
+For filament, add up what you spent on rolls.
+
+146
+00:09:13,768 --> 00:09:15,588
+Then add your spare parts.
+
+147
+00:09:15,768 --> 00:09:19,117
+For hours, check whether your printer or its app keeps a running total.
+
+148
+00:09:19,297 --> 00:09:22,882
+For a yearly number, write it down at the start of the year and subtract.
+
+149
+00:09:23,062 --> 00:09:29,674
+And in Bambu Studio, if you enter your price per kilo in the filament settings, it shows the filament cost of each print before you start.
+
+150
+00:09:29,854 --> 00:09:32,950
+That's filament only, so add power and parts on top.
+
+151
+00:09:33,130 --> 00:09:36,798
+If you want to cut the bill, start with filament, because that's where the money is.
+
+152
+00:09:36,978 --> 00:09:43,645
+Buy your everyday colors on sale, keep rolls dry, and slice with fewer walls or less infill on parts that don't need the strength.
+
+153
+00:09:43,825 --> 00:09:47,898
+Turning the printer off between prints saves a few dollars too, but it won't change much.
+
+154
+00:09:48,078 --> 00:09:53,646
+So my printer runs about nine hours a day, and the power for the whole year costs me less than three months of filament.
+
+155
+00:09:53,826 --> 00:09:55,646
+What's your biggest printing cost?
+
+156
+00:09:55,826 --> 00:09:57,709
+Tell me in the comments, I'd love to compare.
+
+157
+00:09:57,889 --> 00:10:02,544
+If this helped, give it a like, share it with someone who's about to buy a printer, and subscribe for more.
+

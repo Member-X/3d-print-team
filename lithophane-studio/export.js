@@ -71,12 +71,33 @@ export function printSettings(part, shape, layer = '0.12') {
   return s;
 }
 
+// Which color setting a part follows; the lithophane itself is always white.
+export const COLOR_OF = { base: 'baseColor', holder: 'baseColor', foot: 'baseColor', ring: 'rimColor', handle: 'handleColor' };
+
+// Turns a one-filament project into one with a filament slot per color.
+function withColors(project, colors, filamentKeys) {
+  const n = colors.length, out = { ...project };
+  for (const k of filamentKeys) if (Array.isArray(project[k])) out[k] = colors.flatMap(() => project[k]);
+  for (const k of ['different_settings_to_system', 'inherits_group']) {
+    const v = project[k];
+    if (Array.isArray(v)) out[k] = [v[0], ...colors.map(() => v[1]), v[v.length - 1]];
+  }
+  out.filament_colour = colors;
+  if ('filament_multi_colour' in project) out.filament_multi_colour = colors;
+  out.flush_volumes_vector = colors.flatMap(() => ['140', '140']);
+  out.flush_volumes_matrix = colors.flatMap((_, i) => colors.map((_, j) => (i === j ? '0' : '280')));
+  return out;
+}
+
 const xml = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 // A Bambu Studio project: every part on its own plate, with its print settings attached.
 // project is the printer/process/filament settings JSON from bambu/*.json. Bambu Studio ignores
 // settings in a 3MF that isn't marked as its own, so this has to look like one of its projects.
-export function threeMF(parts, shape, project, layer) {
+export function threeMF(parts, shape, project, layer, params, filamentKeys) {
+  const colorFor = part => (params[COLOR_OF[part.key]] || '#ffffff').toUpperCase();
+  const colors = [...new Set(['#FFFFFF', ...parts.map(colorFor)])];
+  project = withColors(project, colors, filamentKeys);
   const enc = new TextEncoder();
   const BED = 256, STRIDE = BED * 1.2, cols = Math.ceil(Math.sqrt(parts.length));
   const chunks = [];
@@ -109,7 +130,7 @@ export function threeMF(parts, shape, project, layer) {
       items.push(`<item objectid="${id}" transform="1 0 0 0 1 0 0 0 1 ${x0.toFixed(3)} ${y.toFixed(3)} ${(-b.min[2]).toFixed(3)}" printable="1"/>`);
       instances.push(`    <model_instance>\n      <metadata key="object_id" value="${id}"/>\n      <metadata key="instance_id" value="${q}"/>\n      <metadata key="identify_id" value="${id * 10 + q}"/>\n    </model_instance>`);
     }
-    const meta = Object.entries({ name: part.name, extruder: '1', ...printSettings(part, shape, layer) })
+    const meta = Object.entries({ name: part.name, extruder: String(colors.indexOf(colorFor(part)) + 1), ...printSettings(part, shape, layer) })
       .map(([k, v]) => `    <metadata key="${k}" value="${xml(v)}"/>`).join('\n');
     objects.push(`  <object id="${id}">\n${meta}\n    <part id="${meshId}" subtype="normal_part">\n      <metadata key="name" value="${xml(part.name)}"/>\n    </part>\n  </object>`);
     plates.push(`  <plate>\n    <metadata key="plater_id" value="${id}"/>\n    <metadata key="plater_name" value="${xml(part.name)}"/>\n    <metadata key="locked" value="false"/>\n${instances.join('\n')}\n  </plate>`);

@@ -1,0 +1,55 @@
+{
+ "slot": 41.69,
+ "marks": [
+  {
+   "phrase": "plain box",
+   "target": 0.67,
+   "actual": 0.67
+  },
+  {
+   "phrase": "move it",
+   "target": 5.71,
+   "actual": 5.71
+  },
+  {
+   "phrase": "delete it",
+   "target": 6.15,
+   "actual": 7.33
+  },
+  {
+   "phrase": "copy one",
+   "target": 6.85,
+   "actual": 9.27
+  },
+  {
+   "phrase": "run Stencil bridges on the group again",
+   "target": 9.41,
+   "actual": 13.14
+  },
+  {
+   "phrase": "swaps out the bridges",
+   "target": 11.49,
+   "actual": 15.83
+  },
+  {
+   "phrase": "laser or a vinyl cutter",
+   "target": 18.02,
+   "actual": 21.52
+  },
+  {
+   "phrase": "Want a pattern",
+   "target": 24.04,
+   "actual": 28.06
+  },
+  {
+   "phrase": "dots, flowers, stars",
+   "target": 29.84,
+   "actual": 33.34
+  },
+  {
+   "phrase": "picture of your own",
+   "target": 32.47,
+   "actual": 35.98
+  }
+ ]
+}

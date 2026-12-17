@@ -1,0 +1,14 @@
+[00:00.00 -> 00:00.98] Less than a minute.
+[00:01.16 -> 00:07.42] That's all point two eight millimeter layers saved on this plain block, out of thirteen, in Bambu Studio's estimate.
+[00:07.60 -> 00:10.85] On a small dome, the same change cut almost a quarter of the time.
+[00:11.03 -> 00:13.41] The block ran into a limit the dome never reached.
+[00:13.59 -> 00:16.63] Every filament profile has a max volumetric speed.
+[00:16.81 -> 00:19.82] It's how much filament the hot end is allowed to melt each second.
+[00:20.00 -> 00:24.04] For Bambu's PLA Basic, it's twenty one cubic millimeters a second.
+[00:24.22 -> 00:29.75] A thicker layer puts down more filament per millimeter, so once you hit that limit, the nozzle just moves slower.
+[00:29.93 -> 00:34.63] The block is mostly infill and walls, and at point two those were already running at that limit.
+[00:34.81 -> 00:38.65] Its top and bottom skins also got thicker, so it used a little more filament.
+[00:38.83 -> 00:44.59] The dome's small layers print slowly so each one can cool, so it never hit the limit, and fewer layers saved time.
+[00:44.77 -> 00:48.35] Slice your part at both heights and check the time before you give up quality.
+[00:48.53 -> 00:50.51] The full layer height test is on the channel.
+[00:50.69 -> 00:52.54] Like, share and subscribe.

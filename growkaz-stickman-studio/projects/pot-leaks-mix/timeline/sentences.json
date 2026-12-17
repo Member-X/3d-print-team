@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 1.195,
+  "text": "Your print looks solid."
+ },
+ {
+  "i": 1,
+  "start": 1.375,
+  "end": 3.135,
+  "text": "So why does water get through it?"
+ },
+ {
+  "i": 2,
+  "start": 3.315,
+  "end": 7.255,
+  "text": "A printer builds a part from flattened lines of filament, stacked layer on layer."
+ },
+ {
+  "i": 3,
+  "start": 7.435,
+  "end": 9.045,
+  "text": "They don't always fuse completely."
+ },
+ {
+  "i": 4,
+  "start": 9.225,
+  "end": 15.062,
+  "text": "Tiny gaps can stay between the lines, at the seam where each layer starts, or in the corner where the floor meets the wall."
+ },
+ {
+  "i": 5,
+  "start": 15.242,
+  "end": 19.997,
+  "text": "Water can find its way through those gaps, sometimes right away, sometimes after hours."
+ },
+ {
+  "i": 6,
+  "start": 20.177,
+  "end": 25.478,
+  "text": "The biggest fix is more walls, because water then has to get through several lines instead of one or two."
+ },
+ {
+  "i": 7,
+  "start": 25.658,
+  "end": 27.286,
+  "text": "Add a few more bottom layers too."
+ },
+ {
+  "i": 8,
+  "start": 27.466,
+  "end": 34.004,
+  "text": "A slightly hotter nozzle, within the filament maker's range, helps the lines melt together, and a touch more flow fills the gaps."
+ },
+ {
+  "i": 9,
+  "start": 34.184,
+  "end": 38.075,
+  "text": "And print from dry filament, because a damp spool can print bubbly lines."
+ },
+ {
+  "i": 10,
+  "start": 38.255,
+  "end": 43.01,
+  "text": "A coating can help too, but try these first, and follow its curing and safety instructions."
+ },
+ {
+  "i": 11,
+  "start": 43.19,
+  "end": 46.253,
+  "text": "Then fill your print and leave it over the sink for a few hours."
+ },
+ {
+  "i": 12,
+  "start": 46.433,
+  "end": 50.376,
+  "text": "The full video designs a pot and saucer in Layerling, free in your browser."
+ },
+ {
+  "i": 13,
+  "start": 50.556,
+  "end": 52.581,
+  "text": "Like, share and subscribe for more."
+ }
+]

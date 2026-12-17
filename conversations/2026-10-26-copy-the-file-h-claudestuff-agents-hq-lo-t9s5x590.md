@@ -4,7 +4,7 @@ agent: codex
 title: Copy the file H:\ClaudeStuff\agents-hq-local\data\uploads\8ft0p7um-PXL
 project: Grinch Pole Ornament
 status: archived
-updated: 2026-11-07T21:18:09.896Z
+updated: 2026-12-13T19:27:48.251Z
 ---
 
 # Copy the file H:\ClaudeStuff\agents-hq-local\data\uploads\8ft0p7um-PXL

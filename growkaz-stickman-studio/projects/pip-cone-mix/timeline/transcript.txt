@@ -1,0 +1,15 @@
+[00:00.00 -> 00:04.99] This hinge is designed to print already assembled, lying flat, with no pin and no supports.
+[00:05.17 -> 00:06.50] Here's how it holds together.
+[00:06.67 -> 00:10.57] It's the Hinge shape in Layerling, a free CAD program that runs in your browser.
+[00:10.75 -> 00:13.46] Its default style prints a pin right through the knuckles.
+[00:13.64 -> 00:16.52] Switch Style to With cones, and the pin disappears.
+[00:16.70 -> 00:23.26] Every other knuckle has cones pointing into its neighbors, and those cones nest into matching recesses, holding the two sides together.
+[00:23.44 -> 00:30.33] The cones slope at forty-five degrees from straight up, so they build out gradually without supports, and there's no long pin bridge to sag.
+[00:30.51 -> 00:33.44] Clearance starts at zero point four millimeters on each side.
+[00:33.62 -> 00:37.65] It doesn't follow the fit test number from the lids video, because these knuckles print together.
+[00:37.83 -> 00:40.36] Once it cools, bend it gently to free it.
+[00:40.54 -> 00:43.43] If it still won't turn, add a little clearance and print it again.
+[00:43.61 -> 00:48.18] The lid hinge from the lids video uses a separate filament pin, so you can take it apart.
+[00:48.36 -> 00:52.21] The cone hinge saves fitting that pin, but it only works if the gap is right.
+[00:52.39 -> 00:57.84] The full video explains these joints, the gaps they need, and how to test them, with a flexi fish built in Layerling.
+[00:58.02 -> 01:00.06] Like, share and subscribe for more.

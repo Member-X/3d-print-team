@@ -4,7 +4,7 @@ agent: sub:meigen-ai-design/image-generator
 title: Clean up a REAL product photo into an Etsy product image without chang
 project: Grinch Pole Ornament
 status: archived
-updated: 2026-11-07T21:18:09.895Z
+updated: 2026-12-13T19:27:48.250Z
 ---
 
 # Clean up a REAL product photo into an Etsy product image without chang

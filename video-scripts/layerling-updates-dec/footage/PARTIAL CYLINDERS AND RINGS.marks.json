@@ -1,0 +1,45 @@
+{
+ "slot": 45.50999999999999,
+ "marks": [
+  {
+   "phrase": "Angle setting",
+   "target": 3.11,
+   "actual": 8.62
+  },
+  {
+   "phrase": "Lower it",
+   "target": 7.03,
+   "actual": 11.13
+  },
+  {
+   "phrase": "The torus",
+   "target": 12.28,
+   "actual": 15.53
+  },
+  {
+   "phrase": "Ring angle cuts",
+   "target": 15.18,
+   "actual": 24.61
+  },
+  {
+   "phrase": "Tube angle cuts",
+   "target": 18.95,
+   "actual": 29.32
+  },
+  {
+   "phrase": "Turn on Hollow",
+   "target": 25.31,
+   "actual": 33.78
+  },
+  {
+   "phrase": "The box got one",
+   "target": 30.02,
+   "actual": 36.27
+  },
+  {
+   "phrase": "Turn on Open frame",
+   "target": 32.02,
+   "actual": 45.43
+  }
+ ]
+}

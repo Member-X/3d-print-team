@@ -1,0 +1,667 @@
+1
+00:00:00,000 --> 00:00:02,769
+So this desk organizer is three hundred millimeters long.
+
+2
+00:00:03,649 --> 00:00:05,480
+My printer bed is two fifty-six.
+
+3
+00:00:05,660 --> 00:00:07,480
+It doesn't fit.
+
+4
+00:00:08,360 --> 00:00:10,180
+But watch this.
+
+5
+00:00:11,060 --> 00:00:15,637
+A couple of clicks cut it in half and add a dovetail, so the two halves slide together and lock.
+
+6
+00:00:16,517 --> 00:00:18,578
+That's one way to join printed parts.
+
+7
+00:00:19,458 --> 00:00:24,855
+In this video, I'll show you nine, all in Layerling, which is free and runs right in your browser.
+
+8
+00:00:25,735 --> 00:00:28,021
+And at the end, I'll tell you which one I'd pick for what.
+
+9
+00:00:28,201 --> 00:00:30,021
+Okay, quick map first.
+
+10
+00:00:30,901 --> 00:00:32,721
+There are really three kinds.
+
+11
+00:00:33,601 --> 00:00:36,574
+Some joints get built right into the cut when you split a part.
+
+12
+00:00:36,754 --> 00:00:39,819
+Dowels, a dovetail, a lip, and magnets.
+
+13
+00:00:40,699 --> 00:00:42,519
+Some use hardware you buy.
+
+14
+00:00:42,699 --> 00:00:45,278
+Brass inserts, and a regular screw and nut.
+
+15
+00:00:46,158 --> 00:00:47,978
+And some are printed all the way.
+
+16
+00:00:48,158 --> 00:00:51,228
+Threads, a snap-fit, and a joint that clicks into angles.
+
+17
+00:00:52,108 --> 00:00:54,894
+Most of them need a little room to fit, called clearance.
+
+18
+00:00:55,774 --> 00:00:57,594
+Layerling has a fit test for that.
+
+19
+00:00:57,774 --> 00:01:03,797
+Print it once, and the split joints, the snap-fit and printed nuts start from your printer's own number instead of a guess.
+
+20
+00:01:03,977 --> 00:01:05,797
+Let's start with this name sign.
+
+21
+00:01:05,977 --> 00:01:07,797
+It's too long for the bed too.
+
+22
+00:01:08,677 --> 00:01:11,380
+Select it, and in Split and shape, click Split.
+
+23
+00:01:12,260 --> 00:01:14,597
+That see-through plane is where the cut goes.
+
+24
+00:01:14,777 --> 00:01:16,597
+I'll put it right between the two words.
+
+25
+00:01:17,477 --> 00:01:19,686
+Now under Connectors, pick Dowels.
+
+26
+00:01:20,566 --> 00:01:22,386
+See the white rings?
+
+27
+00:01:22,566 --> 00:01:24,386
+That's where the pins go.
+
+28
+00:01:25,266 --> 00:01:28,511
+Layerling picks how many fit, and you can set how thick they are.
+
+29
+00:01:29,391 --> 00:01:34,177
+Each half gets holes, and the pins print as a third part, standing up, so they come out round.
+
+30
+00:01:35,057 --> 00:01:40,342
+The pins are a little shorter than the two holes together, so they never bottom out, and the halves close all the way.
+
+31
+00:01:41,222 --> 00:01:43,042
+Now hit Split model.
+
+32
+00:01:43,922 --> 00:01:45,742
+Dowels line the halves up neatly.
+
+33
+00:01:45,922 --> 00:01:47,742
+Add a little glue, and it's done.
+
+34
+00:01:48,622 --> 00:01:51,060
+For PLA, regular superglue works well.
+
+35
+00:01:51,240 --> 00:01:56,529
+For a big joint, or one with a small gap to fill, two-part epoxy gives you more time to line it up.
+
+36
+00:01:57,409 --> 00:01:59,745
+Personally, I use B7000.
+
+37
+00:01:59,925 --> 00:02:03,417
+It has a tiny applicator nozzle, so it works great on small parts.
+
+38
+00:02:04,297 --> 00:02:06,117
+Don't want loose pins at all?
+
+39
+00:02:06,297 --> 00:02:09,405
+Pick Plugs instead, and the pegs stand right on one half.
+
+40
+00:02:10,285 --> 00:02:14,927
+And if the part is too thin for pins, Layerling tells you, and suggests a smaller diameter.
+
+41
+00:02:15,107 --> 00:02:16,927
+Now the organizer from the start.
+
+42
+00:02:21,307 --> 00:02:24,051
+Same split, but this time Connectors is Dovetail.
+
+43
+00:02:24,931 --> 00:02:29,403
+A tongue that gets wider at the top runs across one half, and the other half gets the groove.
+
+44
+00:02:30,283 --> 00:02:32,610
+The arrows show which way they slide together.
+
+45
+00:02:33,490 --> 00:02:35,878
+Once it's in, you can't pull the halves straight apart.
+
+46
+00:02:36,758 --> 00:02:41,097
+It can still slide back out the way it went in, though, so if that matters, add a drop of glue.
+
+47
+00:02:41,977 --> 00:02:47,093
+Width is six millimeters to start, depth is four, and the flank angle is fifteen degrees.
+
+48
+00:02:47,973 --> 00:02:51,000
+A bigger angle makes a wider top, and it holds tighter.
+
+49
+00:02:51,880 --> 00:02:54,271
+For printing, leave Automatic direction on.
+
+50
+00:02:55,151 --> 00:03:00,188
+Then the tongue runs up the cut face, and both halves print flat on their bottoms, no supports needed.
+
+51
+00:03:01,068 --> 00:03:02,888
+One thing to watch.
+
+52
+00:03:03,068 --> 00:03:05,331
+The dovetail needs a solid face to sit on.
+
+53
+00:03:06,211 --> 00:03:09,142
+On a hollow part, the tongue would only fit in the thin floor.
+
+54
+00:03:09,322 --> 00:03:11,360
+So for hollow parts, there's something better.
+
+55
+00:03:15,040 --> 00:03:17,469
+So what about something hollow, like this tall cup?
+
+56
+00:03:18,349 --> 00:03:20,907
+It's three hundred millimeters, so it has to be cut too.
+
+57
+00:03:21,787 --> 00:03:23,607
+For that, there's Lip.
+
+58
+00:03:24,487 --> 00:03:28,778
+It turns the inner part of the wall into a ring on one half, and a recess in the other.
+
+59
+00:03:29,658 --> 00:03:31,478
+You just push them together.
+
+60
+00:03:42,358 --> 00:03:45,376
+The inside stays smooth, and the outside keeps its shape.
+
+61
+00:03:46,256 --> 00:03:49,565
+The wall does need to be thick enough, about one point eight millimeters.
+
+62
+00:03:49,745 --> 00:03:52,594
+If it's too thin, the panel tells you before you split.
+
+63
+00:03:53,474 --> 00:03:56,041
+A lip lines things up, but it doesn't really lock.
+
+64
+00:03:56,221 --> 00:03:58,283
+So if it has to stay put, glue it.
+
+65
+00:04:01,963 --> 00:04:04,089
+Sometimes you want parts that come apart again.
+
+66
+00:04:04,969 --> 00:04:06,789
+Like this little figure.
+
+67
+00:04:06,969 --> 00:04:08,789
+I want the head to pull off.
+
+68
+00:04:09,669 --> 00:04:11,489
+That's what Magnets is for.
+
+69
+00:04:12,369 --> 00:04:15,670
+I cut it at the neck, and it puts a pocket in each half, face to face.
+
+70
+00:04:16,550 --> 00:04:20,944
+Pick your magnet size, anywhere from two by one, up to twelve by three millimeters.
+
+71
+00:04:21,824 --> 00:04:28,075
+Each pocket also gets a narrower glue well underneath, so the glue has somewhere to go, and the magnet sits on a little ledge.
+
+72
+00:04:28,955 --> 00:04:31,934
+There's also a Magnet pocket tool, for parts you've already split.
+
+73
+00:04:32,814 --> 00:04:36,515
+Click a face, and it finds the part touching it and gives that one a matching pocket.
+
+74
+00:04:37,395 --> 00:04:38,015
+One tip.
+
+75
+00:04:38,195 --> 00:04:42,041
+Before you glue them in, stick each pair together and mark the faces that touch.
+
+76
+00:04:42,921 --> 00:04:46,446
+Otherwise one magnet goes in backwards, and your parts push apart.
+
+77
+00:04:47,326 --> 00:04:49,932
+And keep small magnets away from kids and pets.
+
+78
+00:04:50,112 --> 00:04:51,932
+They're dangerous if swallowed.
+
+79
+00:04:55,612 --> 00:04:57,432
+Alright, hardware.
+
+80
+00:04:58,312 --> 00:05:01,512
+We're halfway through, and the last one's my favorite, so stick around.
+
+81
+00:05:02,392 --> 00:05:05,960
+A heat-set insert is a little brass thread you press in with a soldering iron.
+
+82
+00:05:06,840 --> 00:05:10,334
+Screws go in and out of it over and over without wearing out the plastic.
+
+83
+00:05:11,214 --> 00:05:13,034
+Here's a box for some electronics.
+
+84
+00:05:13,914 --> 00:05:16,932
+From the library, under Enclosure parts, grab a Screw boss.
+
+85
+00:05:17,812 --> 00:05:21,694
+That's a post with the insert hole already in it, sized for common inserts.
+
+86
+00:05:21,874 --> 00:05:23,946
+I'll put one in each corner, M3.
+
+87
+00:05:24,826 --> 00:05:26,646
+Got a part that's already built?
+
+88
+00:05:26,826 --> 00:05:30,026
+Use Thread insert, under Holes and cut-outs.
+
+89
+00:05:30,206 --> 00:05:32,148
+Pick the size and click where you want it.
+
+90
+00:05:33,028 --> 00:05:33,727
+See the ring?
+
+91
+00:05:33,907 --> 00:05:36,733
+Green means there's enough plastic around and behind the hole.
+
+92
+00:05:36,913 --> 00:05:39,632
+Red tells you what's missing, and by how much.
+
+93
+00:05:40,512 --> 00:05:45,361
+Printed holes often come out a bit small, so print one post first and adjust if you need to.
+
+94
+00:05:46,241 --> 00:05:49,219
+When you press them in, set the iron a little hotter than you print.
+
+95
+00:05:49,399 --> 00:05:55,463
+For PLA, that's around four hundred thirty to four hundred sixty Fahrenheit, about two twenty to two forty Celsius.
+
+96
+00:05:56,343 --> 00:06:01,413
+That tip will burn you, so keep the iron in its stand, and don't touch the insert until it cools.
+
+97
+00:06:02,293 --> 00:06:04,113
+No insert at all?
+
+98
+00:06:04,293 --> 00:06:08,823
+Set the boss's Fastener to Self-tapping screw, and the screw cuts its own thread in the plastic.
+
+99
+00:06:09,003 --> 00:06:10,823
+It wears out if you open it a lot, though.
+
+100
+00:06:14,503 --> 00:06:17,755
+A plain screw and nut works too, and you don't need any heat.
+
+101
+00:06:18,635 --> 00:06:21,333
+This bracket gets an M5 socket head screw.
+
+102
+00:06:22,213 --> 00:06:24,033
+Grab a Counterbore from the library.
+
+103
+00:06:24,213 --> 00:06:26,033
+It already comes in as a hole.
+
+104
+00:06:26,913 --> 00:06:31,844
+Set Screw size to M5, and the shaft and the pocket for the head follow the standard.
+
+105
+00:06:32,724 --> 00:06:35,789
+For the nut, use a six-sided Polygon, also as a hole.
+
+106
+00:06:36,669 --> 00:06:40,972
+Set Nut pocket to M5, and it's sized for a standard nut with a little room for printing.
+
+107
+00:06:41,852 --> 00:06:46,711
+Group them with the part, and the screw head sits flush on one side, and the nut can't spin on the other.
+
+108
+00:06:50,391 --> 00:06:52,597
+Or skip the hardware and print the thread too.
+
+109
+00:06:52,777 --> 00:06:54,669
+Here's an M12 bolt and nut.
+
+110
+00:06:55,549 --> 00:06:57,787
+A printed thread needs room in two places.
+
+111
+00:06:58,667 --> 00:07:01,059
+Clearance makes the nut a bit wider across.
+
+112
+00:07:01,239 --> 00:07:04,130
+Play along the axis gives the teeth a bit of space up and down.
+
+113
+00:07:05,010 --> 00:07:08,670
+A new nut starts at point four clearance and no play along the axis.
+
+114
+00:07:09,550 --> 00:07:15,524
+Layerling's guide suggests trying about point two to point three for clearance, plus point two along the axis.
+
+115
+00:07:15,704 --> 00:07:17,524
+You type those in yourself.
+
+116
+00:07:18,404 --> 00:07:21,876
+Print a short test screw and nut first, before you print the real thing.
+
+117
+00:07:22,756 --> 00:07:26,380
+Now, a screw printed standing up can snap along its layers under load.
+
+118
+00:07:27,260 --> 00:07:29,080
+So here's a neat trick.
+
+119
+00:07:29,260 --> 00:07:32,342
+Select the screw and click Split lengthwise and lay flat.
+
+120
+00:07:33,222 --> 00:07:36,940
+It cuts the screw in half down the middle, and both halves lie flat on the bed.
+
+121
+00:07:37,820 --> 00:07:42,225
+That way the layers run along the screw instead of across it, and it holds up much better.
+
+122
+00:07:43,105 --> 00:07:46,395
+Centering pins are on already, so the halves line up when you glue them.
+
+123
+00:07:50,075 --> 00:07:51,895
+Next, the snap-fit.
+
+124
+00:07:52,075 --> 00:07:54,432
+No screws, no glue, it just clicks.
+
+125
+00:07:55,312 --> 00:07:58,168
+You get a hook and a catch, placed together where they meet.
+
+126
+00:07:59,048 --> 00:08:01,128
+The slope under the hook lets it slide in.
+
+127
+00:08:01,308 --> 00:08:03,128
+The face above it holds.
+
+128
+00:08:04,008 --> 00:08:06,795
+Set that face to ninety degrees and it holds for good.
+
+129
+00:08:06,975 --> 00:08:09,134
+At forty-five, it can be pulled apart again.
+
+130
+00:08:10,014 --> 00:08:11,909
+Now, this next bit is really clever.
+
+131
+00:08:12,789 --> 00:08:16,632
+Under Arm thickness, the panel tells you how much the arm stretches as it bends.
+
+132
+00:08:17,512 --> 00:08:20,500
+For PLA, Layerling wants that under about two percent.
+
+133
+00:08:20,680 --> 00:08:23,834
+PETG and ABS can safely go to about four.
+
+134
+00:08:24,714 --> 00:08:25,427
+Too high?
+
+135
+00:08:25,607 --> 00:08:29,037
+Make the arm longer or thinner, or make the hook reach in less.
+
+136
+00:08:29,917 --> 00:08:32,550
+And if you can, print it so the arm lies flat on the bed.
+
+137
+00:08:32,730 --> 00:08:36,712
+An arm printed standing up bends across its layers, and that's where it cracks.
+
+138
+00:08:40,392 --> 00:08:42,212
+And my favorite one.
+
+139
+00:08:42,392 --> 00:08:44,212
+The Hirth joint.
+
+140
+00:08:45,092 --> 00:08:46,912
+It's a disc with a ring of teeth.
+
+141
+00:08:47,792 --> 00:08:51,318
+Flip a copy over front to back, and the two lock together at any tooth.
+
+142
+00:08:52,198 --> 00:08:54,631
+The teeth also center the two halves on each other.
+
+143
+00:08:55,511 --> 00:08:58,448
+Put a bolt through the middle and tighten it, and it holds.
+
+144
+00:08:59,328 --> 00:09:03,316
+Loosen it, turn it a few teeth, tighten it again, and you've got a new angle.
+
+145
+00:09:04,196 --> 00:09:06,082
+More teeth means smaller steps.
+
+146
+00:09:06,262 --> 00:09:09,748
+The default twenty-four teeth gives you a step every fifteen degrees.
+
+147
+00:09:10,628 --> 00:09:13,737
+It's great for a phone stand, a camera mount, or a lamp arm.
+
+148
+00:09:13,917 --> 00:09:15,737
+So, which one should you use?
+
+149
+00:09:20,117 --> 00:09:22,863
+Part too big for your bed, and you want it glued for good?
+
+150
+00:09:23,043 --> 00:09:23,801
+Dowels.
+
+151
+00:09:24,681 --> 00:09:26,501
+Want it to lock without pins?
+
+152
+00:09:26,681 --> 00:09:27,349
+Dovetail.
+
+153
+00:09:28,229 --> 00:09:30,049
+Hollow, like a cup or a tube?
+
+154
+00:09:30,229 --> 00:09:30,747
+Lip.
+
+155
+00:09:31,627 --> 00:09:33,447
+Has to come apart again?
+
+156
+00:09:33,627 --> 00:09:34,384
+Magnets.
+
+157
+00:09:35,264 --> 00:09:37,084
+Screws going in and out a lot?
+
+158
+00:09:37,264 --> 00:09:39,084
+Heat-set inserts.
+
+159
+00:09:39,964 --> 00:09:41,783
+No soldering iron?
+
+160
+00:09:41,963 --> 00:09:43,783
+A screw and a nut pocket.
+
+161
+00:09:44,663 --> 00:09:45,410
+All printed?
+
+162
+00:09:45,590 --> 00:09:48,520
+Threads, or a snap-fit if it just needs to click shut.
+
+163
+00:09:49,400 --> 00:09:51,969
+And for an angle you can change, the Hirth joint.
+
+164
+00:09:52,149 --> 00:09:56,966
+If you want to see magnets and snap hooks on lids, I made a whole video on that, and it's linked below.
+
+165
+00:09:57,846 --> 00:09:59,666
+Which one are you going to try first?
+
+166
+00:09:59,846 --> 00:10:01,666
+Tell me in the comments.
+
+167
+00:10:02,546 --> 00:10:06,807
+And if this helped, hit like, share it with someone who prints, and subscribe for more.

@@ -1,0 +1,55 @@
+{
+ "slot": 62.360000000000014,
+ "marks": [
+  {
+   "phrase": "add a cylinder",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "Open the Hollow tool",
+   "target": 3.17,
+   "actual": 8.64
+  },
+  {
+   "phrase": "button for Voronoi cells",
+   "target": 7.35,
+   "actual": 11.33
+  },
+  {
+   "phrase": "Cell size",
+   "target": 15.93,
+   "actual": 15.94
+  },
+  {
+   "phrase": "Web between",
+   "target": 17.8,
+   "actual": 20.12
+  },
+  {
+   "phrase": "Another layout",
+   "target": 23.47,
+   "actual": 23.48
+  },
+  {
+   "phrase": "The bottom it stands on",
+   "target": 33.13,
+   "actual": 33.13
+  },
+  {
+   "phrase": "solid rim",
+   "target": 38.24,
+   "actual": 38.25
+  },
+  {
+   "phrase": "LED",
+   "target": 45.26,
+   "actual": 45.26
+  },
+  {
+   "phrase": "becomes a mesh",
+   "target": 50.51,
+   "actual": 50.52
+  }
+ ]
+}

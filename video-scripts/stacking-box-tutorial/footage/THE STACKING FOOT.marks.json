@@ -1,0 +1,40 @@
+{
+ "slot": 43.97000000000001,
+ "marks": [
+  {
+   "phrase": "I click Stackable",
+   "target": 0.16,
+   "actual": 0.3
+  },
+  {
+   "phrase": "turns the bottom",
+   "target": 2.65,
+   "actual": 3.75
+  },
+  {
+   "phrase": "Foot height, I'll set",
+   "target": 12.97,
+   "actual": 14.85
+  },
+  {
+   "phrase": "Watch the preview",
+   "target": 18.95,
+   "actual": 18.95
+  },
+  {
+   "phrase": "That slope is there",
+   "target": 26,
+   "actual": 26
+  },
+  {
+   "phrase": "Check your slicer",
+   "target": 33.99,
+   "actual": 34
+  },
+  {
+   "phrase": "Hollow foot",
+   "target": 38.61,
+   "actual": 38.61
+  }
+ ]
+}

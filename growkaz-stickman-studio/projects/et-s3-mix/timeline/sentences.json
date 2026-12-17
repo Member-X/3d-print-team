@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.663,
+  "text": "A two-hour slicer estimate can really mean two hours and sixteen minutes."
+ },
+ {
+  "i": 1,
+  "start": 3.843,
+  "end": 5.993,
+  "text": "You can work out your own number in a few prints."
+ },
+ {
+  "i": 2,
+  "start": 6.173,
+  "end": 11.193,
+  "text": "For your next few prints, write down the slicer's total and the real time from pressing print to done."
+ },
+ {
+  "i": 3,
+  "start": 11.373,
+  "end": 14.395,
+  "text": "Try a short print and a long one, and skip any you paused."
+ },
+ {
+  "i": 4,
+  "start": 14.575,
+  "end": 19.564,
+  "text": "After a few, you may find a fixed extra time plus a small percentage of the slicer's estimate."
+ },
+ {
+  "i": 5,
+  "start": 19.744,
+  "end": 22.523,
+  "text": "Say yours is ten extra minutes plus five percent."
+ },
+ {
+  "i": 6,
+  "start": 22.703,
+  "end": 27.04,
+  "text": "Five percent of two hours is six minutes, so two hours becomes two hours sixteen."
+ },
+ {
+  "i": 7,
+  "start": 27.22,
+  "end": 29.078,
+  "text": "Add any pauses you plan to make."
+ },
+ {
+  "i": 8,
+  "start": 29.258,
+  "end": 33.3,
+  "text": "Lots of filament changes can add more error, so time those prints on their own."
+ },
+ {
+  "i": 9,
+  "start": 33.48,
+  "end": 37.378,
+  "text": "And if longer prints keep gaining more extra minutes, check your printer profile."
+ },
+ {
+  "i": 10,
+  "start": 37.558,
+  "end": 39.378,
+  "text": "The full video is on the channel."
+ },
+ {
+  "i": 11,
+  "start": 39.558,
+  "end": 42.355,
+  "text": "Two hours on the slicer, about two sixteen for real."
+ }
+]

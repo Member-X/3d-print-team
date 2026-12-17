@@ -1,0 +1,65 @@
+{
+ "slot": 75.38999999999999,
+ "marks": [
+  {
+   "phrase": "brass thread",
+   "target": 7.85,
+   "actual": 7.87
+  },
+  {
+   "phrase": "box for some electronics",
+   "target": 15.79,
+   "actual": 15.8
+  },
+  {
+   "phrase": "grab a Screw boss",
+   "target": 20.1,
+   "actual": 20.11
+  },
+  {
+   "phrase": "one in each corner",
+   "target": 26.55,
+   "actual": 26.6
+  },
+  {
+   "phrase": "already built",
+   "target": 29.94,
+   "actual": 30.73
+  },
+  {
+   "phrase": "click where you want",
+   "target": 35.13,
+   "actual": 49.47
+  },
+  {
+   "phrase": "Green means",
+   "target": 38,
+   "actual": 52.5
+  },
+  {
+   "phrase": "Red tells you",
+   "target": 41,
+   "actual": 54.52
+  },
+  {
+   "phrase": "print one post first",
+   "target": 46.97,
+   "actual": 59.76
+  },
+  {
+   "phrase": "hotter than you print",
+   "target": 52.35,
+   "actual": 61.58
+  },
+  {
+   "phrase": "will burn you",
+   "target": 60.9,
+   "actual": 64.79
+  },
+  {
+   "phrase": "Self-tapping",
+   "target": 69.66,
+   "actual": 69.67
+  }
+ ]
+}

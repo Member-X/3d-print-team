@@ -1,0 +1,45 @@
+{
+ "slot": 27.83,
+ "marks": [
+  {
+   "phrase": "Wall-System",
+   "target": 3.41,
+   "actual": 3.4
+  },
+  {
+   "phrase": "Skådis",
+   "target": 5.37,
+   "actual": 9.4
+  },
+  {
+   "phrase": "Nordic Hook",
+   "target": 13.01,
+   "actual": 13.02
+  },
+  {
+   "phrase": "Nordic Box",
+   "target": 13.95,
+   "actual": 14.43
+  },
+  {
+   "phrase": "Nordic Cup",
+   "target": 14.83,
+   "actual": 15.84
+  },
+  {
+   "phrase": "Nordic Board",
+   "target": 15.93,
+   "actual": 17.24
+  },
+  {
+   "phrase": "had been around",
+   "target": 17.49,
+   "actual": 18.64
+  },
+  {
+   "phrase": "Hook style",
+   "target": 21.26,
+   "actual": 22.96
+  }
+ ]
+}

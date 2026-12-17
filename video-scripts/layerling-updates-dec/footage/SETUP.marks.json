@@ -1,0 +1,35 @@
+{
+ "slot": 25.110000000000003,
+ "marks": [
+  {
+   "phrase": "New hook styles",
+   "target": 9.45,
+   "actual": 9.45
+  },
+  {
+   "phrase": "a board to hang",
+   "target": 11.21,
+   "actual": 15.16
+  },
+  {
+   "phrase": "tool insert",
+   "target": 13.25,
+   "actual": 17.02
+  },
+  {
+   "phrase": "Open walls",
+   "target": 15.22,
+   "actual": 19.72
+  },
+  {
+   "phrase": "Partial cylinders",
+   "target": 17.22,
+   "actual": 23.58
+  },
+  {
+   "phrase": "surface textures",
+   "target": 20.57,
+   "actual": 26.06
+  }
+ ]
+}

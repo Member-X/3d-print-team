@@ -1,0 +1,50 @@
+{
+ "slot": 50.150000000000006,
+ "marks": [
+  {
+   "phrase": "head to pull off",
+   "target": 5.42,
+   "actual": 5.43
+  },
+  {
+   "phrase": "Magnets is for",
+   "target": 8.22,
+   "actual": 8.23
+  },
+  {
+   "phrase": "I cut it at the neck",
+   "target": 10.11,
+   "actual": 14.11
+  },
+  {
+   "phrase": "Pick your magnet size",
+   "target": 14.29,
+   "actual": 18.71
+  },
+  {
+   "phrase": "glue well",
+   "target": 21.2,
+   "actual": 29.3
+  },
+  {
+   "phrase": "Magnet pocket tool",
+   "target": 27.37,
+   "actual": 42.76
+  },
+  {
+   "phrase": "mark the faces",
+   "target": 38.53,
+   "actual": 49.7
+  },
+  {
+   "phrase": "parts push apart",
+   "target": 43.28,
+   "actual": 51.9
+  },
+  {
+   "phrase": "kids and pets",
+   "target": 46.9,
+   "actual": 53.71
+  }
+ ]
+}

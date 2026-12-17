@@ -1,0 +1,23 @@
+{
+ "title": "Bambu P3C 10 Things Before You Buy",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "sketch",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.srt",
+ "duration": 703.938,
+ "captions": false,
+ "bars": null,
+ "fadeIn": 0.5,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": false,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

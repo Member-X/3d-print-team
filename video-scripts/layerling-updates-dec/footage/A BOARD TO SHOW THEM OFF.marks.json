@@ -1,0 +1,70 @@
+{
+ "slot": 52.5,
+ "marks": [
+  {
+   "phrase": "Drag in a Nordic Board",
+   "target": 1.7,
+   "actual": 1.71
+  },
+  {
+   "phrase": "Set its width",
+   "target": 3.7,
+   "actual": 10.15
+  },
+  {
+   "phrase": "how many slots",
+   "target": 6.21,
+   "actual": 19.57
+  },
+  {
+   "phrase": "columns twenty",
+   "target": 9.39,
+   "actual": 22.08
+  },
+  {
+   "phrase": "In the corners",
+   "target": 22.01,
+   "actual": 28.76
+  },
+  {
+   "phrase": "bosses",
+   "target": 25.63,
+   "actual": 31.03
+  },
+  {
+   "phrase": "Then I add one",
+   "target": 34.53,
+   "actual": 34.54
+  },
+  {
+   "phrase": "A J hook",
+   "target": 38.02,
+   "actual": 38.02
+  },
+  {
+   "phrase": "a double hook",
+   "target": 38.73,
+   "actual": 38.74
+  },
+  {
+   "phrase": "a fork",
+   "target": 39.8,
+   "actual": 39.81
+  },
+  {
+   "phrase": "a shelf",
+   "target": 40.37,
+   "actual": 40.38
+  },
+  {
+   "phrase": "pin rack",
+   "target": 41.36,
+   "actual": 41.37
+  },
+  {
+   "phrase": "side by side",
+   "target": 42.51,
+   "actual": 42.52
+  }
+ ]
+}

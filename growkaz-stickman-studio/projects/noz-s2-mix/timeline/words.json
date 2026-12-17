@@ -1,0 +1,945 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.21
+  },
+  {
+   "word": "slicer",
+   "start": 0.229,
+   "end": 0.565
+  },
+  {
+   "word": "says",
+   "start": 0.595,
+   "end": 0.847
+  },
+  {
+   "word": "my",
+   "start": 0.869,
+   "end": 1.037
+  },
+  {
+   "word": "0.8",
+   "start": 1.052,
+   "end": 1.262
+  },
+  {
+   "word": "nozzle",
+   "start": 1.281,
+   "end": 1.617
+  },
+  {
+   "word": "will",
+   "start": 1.647,
+   "end": 1.899
+  },
+  {
+   "word": "save",
+   "start": 1.921,
+   "end": 2.173
+  },
+  {
+   "word": "nearly",
+   "start": 2.195,
+   "end": 2.532
+  },
+  {
+   "word": "an",
+   "start": 2.561,
+   "end": 2.73
+  },
+  {
+   "word": "hour",
+   "start": 2.744,
+   "end": 2.997
+  },
+  {
+   "word": "on",
+   "start": 3.019,
+   "end": 3.187
+  },
+  {
+   "word": "this",
+   "start": 3.202,
+   "end": 3.454
+  },
+  {
+   "word": "phone",
+   "start": 3.476,
+   "end": 3.77
+  },
+  {
+   "word": "stand.",
+   "start": 3.796,
+   "end": 4.133
+  },
+  {
+   "word": "It",
+   "start": 4.342,
+   "end": 4.497
+  },
+  {
+   "word": "also",
+   "start": 4.51,
+   "end": 4.743
+  },
+  {
+   "word": "says",
+   "start": 4.763,
+   "end": 4.995
+  },
+  {
+   "word": "it'll",
+   "start": 5.015,
+   "end": 5.286
+  },
+  {
+   "word": "use",
+   "start": 5.31,
+   "end": 5.503
+  },
+  {
+   "word": "about",
+   "start": 5.52,
+   "end": 5.791
+  },
+  {
+   "word": "forty",
+   "start": 5.815,
+   "end": 6.085
+  },
+  {
+   "word": "percent",
+   "start": 6.109,
+   "end": 6.457
+  },
+  {
+   "word": "more",
+   "start": 6.488,
+   "end": 6.72
+  },
+  {
+   "word": "filament",
+   "start": 6.74,
+   "end": 7.127
+  },
+  {
+   "word": "for",
+   "start": 7.161,
+   "end": 7.354
+  },
+  {
+   "word": "the",
+   "start": 7.371,
+   "end": 7.565
+  },
+  {
+   "word": "exact",
+   "start": 7.582,
+   "end": 7.853
+  },
+  {
+   "word": "same",
+   "start": 7.876,
+   "end": 8.108
+  },
+  {
+   "word": "part.",
+   "start": 8.128,
+   "end": 8.399
+  },
+  {
+   "word": "Same",
+   "start": 8.603,
+   "end": 8.896
+  },
+  {
+   "word": "file,",
+   "start": 8.922,
+   "end": 9.264
+  },
+  {
+   "word": "same",
+   "start": 9.294,
+   "end": 9.587
+  },
+  {
+   "word": "printer,",
+   "start": 9.613,
+   "end": 10.102
+  },
+  {
+   "word": "same",
+   "start": 10.144,
+   "end": 10.438
+  },
+  {
+   "word": "filament.",
+   "start": 10.463,
+   "end": 11.001
+  },
+  {
+   "word": "I",
+   "start": 11.228,
+   "end": 11.372
+  },
+  {
+   "word": "switched",
+   "start": 11.385,
+   "end": 11.865
+  },
+  {
+   "word": "to",
+   "start": 11.907,
+   "end": 12.099
+  },
+  {
+   "word": "a",
+   "start": 12.116,
+   "end": 12.26
+  },
+  {
+   "word": "0.8",
+   "start": 12.273,
+   "end": 12.513
+  },
+  {
+   "word": "High",
+   "start": 12.534,
+   "end": 12.822
+  },
+  {
+   "word": "Flow",
+   "start": 12.848,
+   "end": 13.136
+  },
+  {
+   "word": "nozzle",
+   "start": 13.161,
+   "end": 13.546
+  },
+  {
+   "word": "and",
+   "start": 13.579,
+   "end": 13.819
+  },
+  {
+   "word": "Bambu's",
+   "start": 13.84,
+   "end": 14.273
+  },
+  {
+   "word": "profile",
+   "start": 14.31,
+   "end": 14.743
+  },
+  {
+   "word": "for",
+   "start": 14.781,
+   "end": 15.021
+  },
+  {
+   "word": "it.",
+   "start": 15.042,
+   "end": 15.282
+  },
+  {
+   "word": "Bambu",
+   "start": 15.483,
+   "end": 15.862
+  },
+  {
+   "word": "Studio",
+   "start": 15.895,
+   "end": 16.328
+  },
+  {
+   "word": "estimated",
+   "start": 16.366,
+   "end": 16.962
+  },
+  {
+   "word": "fifty",
+   "start": 17.013,
+   "end": 17.392
+  },
+  {
+   "word": "grams",
+   "start": 17.425,
+   "end": 17.804
+  },
+  {
+   "word": "with",
+   "start": 17.837,
+   "end": 18.162
+  },
+  {
+   "word": "the",
+   "start": 18.191,
+   "end": 18.461
+  },
+  {
+   "word": "0.4,",
+   "start": 18.485,
+   "end": 18.81
+  },
+  {
+   "word": "and",
+   "start": 18.838,
+   "end": 19.109
+  },
+  {
+   "word": "seventy",
+   "start": 19.132,
+   "end": 19.62
+  },
+  {
+   "word": "one",
+   "start": 19.662,
+   "end": 19.933
+  },
+  {
+   "word": "with",
+   "start": 19.956,
+   "end": 20.281
+  },
+  {
+   "word": "the",
+   "start": 20.31,
+   "end": 20.58
+  },
+  {
+   "word": "0.8.",
+   "start": 20.604,
+   "end": 20.929
+  },
+  {
+   "word": "That's",
+   "start": 21.137,
+   "end": 21.499
+  },
+  {
+   "word": "about",
+   "start": 21.531,
+   "end": 21.847
+  },
+  {
+   "word": "twenty",
+   "start": 21.875,
+   "end": 22.237
+  },
+  {
+   "word": "grams",
+   "start": 22.268,
+   "end": 22.585
+  },
+  {
+   "word": "more.",
+   "start": 22.613,
+   "end": 22.929
+  },
+  {
+   "word": "Most",
+   "start": 23.137,
+   "end": 23.395
+  },
+  {
+   "word": "of",
+   "start": 23.417,
+   "end": 23.589
+  },
+  {
+   "word": "it",
+   "start": 23.604,
+   "end": 23.775
+  },
+  {
+   "word": "goes",
+   "start": 23.79,
+   "end": 24.048
+  },
+  {
+   "word": "into",
+   "start": 24.07,
+   "end": 24.328
+  },
+  {
+   "word": "the",
+   "start": 24.35,
+   "end": 24.565
+  },
+  {
+   "word": "walls.",
+   "start": 24.584,
+   "end": 24.927
+  },
+  {
+   "word": "Both",
+   "start": 25.137,
+   "end": 25.409
+  },
+  {
+   "word": "profiles",
+   "start": 25.432,
+   "end": 25.885
+  },
+  {
+   "word": "use",
+   "start": 25.924,
+   "end": 26.15
+  },
+  {
+   "word": "two",
+   "start": 26.17,
+   "end": 26.396
+  },
+  {
+   "word": "of",
+   "start": 26.416,
+   "end": 26.597
+  },
+  {
+   "word": "them.",
+   "start": 26.613,
+   "end": 26.929
+  },
+  {
+   "word": "Two",
+   "start": 27.137,
+   "end": 27.369
+  },
+  {
+   "word": "walls",
+   "start": 27.389,
+   "end": 27.715
+  },
+  {
+   "word": "with",
+   "start": 27.743,
+   "end": 28.022
+  },
+  {
+   "word": "a",
+   "start": 28.046,
+   "end": 28.185
+  },
+  {
+   "word": "0.4",
+   "start": 28.197,
+   "end": 28.43
+  },
+  {
+   "word": "are",
+   "start": 28.45,
+   "end": 28.682
+  },
+  {
+   "word": "under",
+   "start": 28.702,
+   "end": 29.027
+  },
+  {
+   "word": "a",
+   "start": 29.056,
+   "end": 29.195
+  },
+  {
+   "word": "millimeter",
+   "start": 29.207,
+   "end": 29.765
+  },
+  {
+   "word": "thick.",
+   "start": 29.813,
+   "end": 30.185
+  },
+  {
+   "word": "With",
+   "start": 30.397,
+   "end": 30.714
+  },
+  {
+   "word": "a",
+   "start": 30.742,
+   "end": 30.9
+  },
+  {
+   "word": "0.8,",
+   "start": 30.914,
+   "end": 31.231
+  },
+  {
+   "word": "they're",
+   "start": 31.259,
+   "end": 31.734
+  },
+  {
+   "word": "about",
+   "start": 31.776,
+   "end": 32.146
+  },
+  {
+   "word": "one",
+   "start": 32.178,
+   "end": 32.442
+  },
+  {
+   "word": "point",
+   "start": 32.465,
+   "end": 32.835
+  },
+  {
+   "word": "six.",
+   "start": 32.867,
+   "end": 33.184
+  },
+  {
+   "word": "This",
+   "start": 33.392,
+   "end": 33.629
+  },
+  {
+   "word": "stand",
+   "start": 33.65,
+   "end": 33.926
+  },
+  {
+   "word": "is",
+   "start": 33.95,
+   "end": 34.108
+  },
+  {
+   "word": "made",
+   "start": 34.122,
+   "end": 34.359
+  },
+  {
+   "word": "of",
+   "start": 34.38,
+   "end": 34.538
+  },
+  {
+   "word": "bars",
+   "start": 34.552,
+   "end": 34.789
+  },
+  {
+   "word": "only",
+   "start": 34.809,
+   "end": 35.046
+  },
+  {
+   "word": "seven",
+   "start": 35.067,
+   "end": 35.344
+  },
+  {
+   "word": "millimeters",
+   "start": 35.368,
+   "end": 35.881
+  },
+  {
+   "word": "wide,",
+   "start": 35.926,
+   "end": 36.203
+  },
+  {
+   "word": "so",
+   "start": 36.227,
+   "end": 36.385
+  },
+  {
+   "word": "those",
+   "start": 36.398,
+   "end": 36.675
+  },
+  {
+   "word": "thicker",
+   "start": 36.699,
+   "end": 37.055
+  },
+  {
+   "word": "walls",
+   "start": 37.086,
+   "end": 37.362
+  },
+  {
+   "word": "take",
+   "start": 37.386,
+   "end": 37.623
+  },
+  {
+   "word": "up",
+   "start": 37.644,
+   "end": 37.802
+  },
+  {
+   "word": "a",
+   "start": 37.816,
+   "end": 37.934
+  },
+  {
+   "word": "big",
+   "start": 37.945,
+   "end": 38.142
+  },
+  {
+   "word": "share",
+   "start": 38.159,
+   "end": 38.436
+  },
+  {
+   "word": "of",
+   "start": 38.46,
+   "end": 38.618
+  },
+  {
+   "word": "every",
+   "start": 38.632,
+   "end": 38.908
+  },
+  {
+   "word": "bar.",
+   "start": 38.932,
+   "end": 39.169
+  },
+  {
+   "word": "In",
+   "start": 39.37,
+   "end": 39.638
+  },
+  {
+   "word": "money",
+   "start": 39.661,
+   "end": 40.13
+  },
+  {
+   "word": "it's",
+   "start": 40.171,
+   "end": 40.573
+  },
+  {
+   "word": "small.",
+   "start": 40.608,
+   "end": 41.143
+  },
+  {
+   "word": "At",
+   "start": 41.37,
+   "end": 41.566
+  },
+  {
+   "word": "my",
+   "start": 41.583,
+   "end": 41.78
+  },
+  {
+   "word": "filament",
+   "start": 41.797,
+   "end": 42.288
+  },
+  {
+   "word": "price,",
+   "start": 42.33,
+   "end": 42.723
+  },
+  {
+   "word": "it's",
+   "start": 42.757,
+   "end": 43.051
+  },
+  {
+   "word": "eighty",
+   "start": 43.077,
+   "end": 43.47
+  },
+  {
+   "word": "cents",
+   "start": 43.504,
+   "end": 43.847
+  },
+  {
+   "word": "with",
+   "start": 43.877,
+   "end": 44.172
+  },
+  {
+   "word": "the",
+   "start": 44.197,
+   "end": 44.443
+  },
+  {
+   "word": "0.4,",
+   "start": 44.464,
+   "end": 44.759
+  },
+  {
+   "word": "and",
+   "start": 44.784,
+   "end": 45.03
+  },
+  {
+   "word": "a",
+   "start": 45.051,
+   "end": 45.198
+  },
+  {
+   "word": "dollar",
+   "start": 45.211,
+   "end": 45.604
+  },
+  {
+   "word": "thirteen",
+   "start": 45.638,
+   "end": 46.128
+  },
+  {
+   "word": "with",
+   "start": 46.171,
+   "end": 46.466
+  },
+  {
+   "word": "the",
+   "start": 46.491,
+   "end": 46.737
+  },
+  {
+   "word": "0.8.",
+   "start": 46.758,
+   "end": 47.052
+  },
+  {
+   "word": "For",
+   "start": 47.258,
+   "end": 47.457
+  },
+  {
+   "word": "nearly",
+   "start": 47.474,
+   "end": 47.792
+  },
+  {
+   "word": "an",
+   "start": 47.82,
+   "end": 47.979
+  },
+  {
+   "word": "hour",
+   "start": 47.993,
+   "end": 48.232
+  },
+  {
+   "word": "back,",
+   "start": 48.252,
+   "end": 48.531
+  },
+  {
+   "word": "that's",
+   "start": 48.555,
+   "end": 48.873
+  },
+  {
+   "word": "a",
+   "start": 48.901,
+   "end": 49.02
+  },
+  {
+   "word": "fair",
+   "start": 49.031,
+   "end": 49.269
+  },
+  {
+   "word": "trade.",
+   "start": 49.29,
+   "end": 49.608
+  },
+  {
+   "word": "On",
+   "start": 49.816,
+   "end": 50.003
+  },
+  {
+   "word": "parts",
+   "start": 50.019,
+   "end": 50.347
+  },
+  {
+   "word": "like",
+   "start": 50.375,
+   "end": 50.656
+  },
+  {
+   "word": "this,",
+   "start": 50.68,
+   "end": 51.008
+  },
+  {
+   "word": "just",
+   "start": 51.036,
+   "end": 51.317
+  },
+  {
+   "word": "expect",
+   "start": 51.341,
+   "end": 51.715
+  },
+  {
+   "word": "the",
+   "start": 51.748,
+   "end": 51.982
+  },
+  {
+   "word": "0.8",
+   "start": 52.002,
+   "end": 52.236
+  },
+  {
+   "word": "to",
+   "start": 52.256,
+   "end": 52.443
+  },
+  {
+   "word": "use",
+   "start": 52.46,
+   "end": 52.693
+  },
+  {
+   "word": "more",
+   "start": 52.714,
+   "end": 52.994
+  },
+  {
+   "word": "filament.",
+   "start": 53.019,
+   "end": 53.533
+  },
+  {
+   "word": "How",
+   "start": 53.758,
+   "end": 53.923
+  },
+  {
+   "word": "long",
+   "start": 53.937,
+   "end": 54.135
+  },
+  {
+   "word": "it",
+   "start": 54.153,
+   "end": 54.285
+  },
+  {
+   "word": "really",
+   "start": 54.296,
+   "end": 54.56
+  },
+  {
+   "word": "took,",
+   "start": 54.583,
+   "end": 54.814
+  },
+  {
+   "word": "and",
+   "start": 54.834,
+   "end": 54.999
+  },
+  {
+   "word": "what",
+   "start": 55.013,
+   "end": 55.211
+  },
+  {
+   "word": "happened",
+   "start": 55.229,
+   "end": 55.559
+  },
+  {
+   "word": "to",
+   "start": 55.587,
+   "end": 55.719
+  },
+  {
+   "word": "the",
+   "start": 55.731,
+   "end": 55.896
+  },
+  {
+   "word": "details,",
+   "start": 55.91,
+   "end": 56.24
+  },
+  {
+   "word": "is",
+   "start": 56.269,
+   "end": 56.401
+  },
+  {
+   "word": "in",
+   "start": 56.412,
+   "end": 56.544
+  },
+  {
+   "word": "the",
+   "start": 56.556,
+   "end": 56.721
+  },
+  {
+   "word": "full",
+   "start": 56.735,
+   "end": 56.933
+  },
+  {
+   "word": "video",
+   "start": 56.95,
+   "end": 57.181
+  },
+  {
+   "word": "on",
+   "start": 57.201,
+   "end": 57.333
+  },
+  {
+   "word": "the",
+   "start": 57.345,
+   "end": 57.51
+  },
+  {
+   "word": "channel.",
+   "start": 57.524,
+   "end": 57.854
+  },
+  {
+   "word": "Like,",
+   "start": 58.063,
+   "end": 58.359
+  },
+  {
+   "word": "share",
+   "start": 58.385,
+   "end": 58.682
+  },
+  {
+   "word": "and",
+   "start": 58.707,
+   "end": 58.919
+  },
+  {
+   "word": "subscribe",
+   "start": 58.937,
+   "end": 59.403
+  },
+  {
+   "word": "for",
+   "start": 59.444,
+   "end": 59.655
+  },
+  {
+   "word": "more.",
+   "start": 59.674,
+   "end": 59.97
+  }
+ ]
+}

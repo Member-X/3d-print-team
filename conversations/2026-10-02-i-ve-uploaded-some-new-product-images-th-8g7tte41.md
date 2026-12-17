@@ -3,7 +3,7 @@ thread: 8g7tte41
 agent: 3d-director
 title: I've uploaded some new product images. These will need to be "cleaned 
 status: archived
-updated: 2026-11-07T21:18:09.886Z
+updated: 2026-12-13T19:27:48.238Z
 ---
 
 # I've uploaded some new product images. These will need to be "cleaned 

@@ -1,0 +1,65 @@
+{
+ "slot": 53.66,
+ "marks": [
+  {
+   "phrase": "Choose Two-part mold",
+   "target": 3.67,
+   "actual": 3.68
+  },
+  {
+   "phrase": "press Make",
+   "target": 4.82,
+   "actual": 6.45
+  },
+  {
+   "phrase": "where the halves split",
+   "target": 10.32,
+   "actual": 10.32
+  },
+  {
+   "phrase": "Then it tells you where",
+   "target": 20.84,
+   "actual": 20.84
+  },
+  {
+   "phrase": "checks the way the mold opens",
+   "target": 23.26,
+   "actual": 23.7
+  },
+  {
+   "phrase": "Up and down",
+   "target": 25.01,
+   "actual": 25.6
+  },
+  {
+   "phrase": "left and right",
+   "target": 25.75,
+   "actual": 28.66
+  },
+  {
+   "phrase": "front and back",
+   "target": 26.66,
+   "actual": 31.3
+  },
+  {
+   "phrase": "An undercut is",
+   "target": 32.27,
+   "actual": 33.92
+  },
+  {
+   "phrase": "If it finds one",
+   "target": 37.43,
+   "actual": 38.65
+  },
+  {
+   "phrase": "tilt the opening freely",
+   "target": 46.77,
+   "actual": 46.78
+  },
+  {
+   "phrase": "keep the suggestion",
+   "target": 52.37,
+   "actual": 52.38
+  }
+ ]
+}

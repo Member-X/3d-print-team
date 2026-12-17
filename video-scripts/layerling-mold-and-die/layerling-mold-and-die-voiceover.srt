@@ -1,0 +1,612 @@
+1
+00:00:00,000 --> 00:00:05,266
+Resin, candles, soap bars, concrete planters, even a stamp that presses a shape into leather.
+
+2
+00:00:05,446 --> 00:00:08,980
+One free tool that runs in your browser makes the mold for every one of them.
+
+3
+00:00:09,160 --> 00:00:12,006
+You pick the kind, check a few settings, and click Make.
+
+4
+00:00:12,186 --> 00:00:14,977
+The tool lives in Layerling, under Split and shape.
+
+5
+00:00:15,157 --> 00:00:16,977
+It's called Mold and die.
+
+6
+00:00:17,157 --> 00:00:21,631
+You select the shape you want to cast, which the tool calls the master, then click the button.
+
+7
+00:00:21,811 --> 00:00:24,476
+A panel opens, and at the top you choose what to make.
+
+8
+00:00:24,656 --> 00:00:26,948
+Your master stays exactly where it is.
+
+9
+00:00:27,128 --> 00:00:30,525
+The mold parts get laid out beside it, already turned the way they print.
+
+10
+00:00:30,705 --> 00:00:33,278
+So you can try one kind, look at it, and try another.
+
+11
+00:00:33,458 --> 00:00:36,218
+I'm using Layerling version one point two oh one here.
+
+12
+00:00:36,398 --> 00:00:40,824
+If you're watching later, the panel may have moved things around a little, but the ideas stay the same.
+
+13
+00:00:41,004 --> 00:00:46,520
+By the end you'll know which of the seven to pick for what you're casting, and the one thing to check before you print any of them.
+
+14
+00:00:46,700 --> 00:00:50,494
+Let's start with the classic, the two-part mold, using this chess pawn.
+
+15
+00:00:50,674 --> 00:00:55,882
+Choose Two-part mold, press Make at the bottom, and you get two blocks with the pawn's shape inside.
+
+16
+00:00:56,062 --> 00:00:59,294
+The one thing to check is where the halves split, the parting line.
+
+17
+00:00:59,474 --> 00:01:02,310
+Put it in the wrong place and the cast locks into the mold.
+
+18
+00:01:02,490 --> 00:01:07,660
+Layerling looks for a height where the cast can come out of both halves, which is usually near the widest point.
+
+19
+00:01:07,840 --> 00:01:09,660
+Then it tells you where it parted.
+
+20
+00:01:09,840 --> 00:01:11,826
+It also checks the way the mold opens.
+
+21
+00:01:12,006 --> 00:01:14,523
+Up and down, left and right, front and back.
+
+22
+00:01:14,703 --> 00:01:19,094
+It rates all three by how much undercut each one leaves, and suggests the best.
+
+23
+00:01:19,274 --> 00:01:24,248
+An undercut is any spot where the cast would hook into the mold, like the rim under a mushroom cap.
+
+24
+00:01:24,428 --> 00:01:27,537
+If it finds one, it marks the spot and tells you your options.
+
+25
+00:01:27,717 --> 00:01:32,958
+Try another direction, move the parting height, turn the master, or use a silicone pour box instead.
+
+26
+00:01:33,138 --> 00:01:37,219
+You can also tilt the opening freely if none of the three straight directions works.
+
+27
+00:01:37,399 --> 00:01:40,178
+For the pawn, I'll compare the three numbers and keep the suggestion.
+
+28
+00:01:40,358 --> 00:01:42,178
+Now look at the parting face.
+
+29
+00:01:42,358 --> 00:01:44,178
+Those cones are keys.
+
+30
+00:01:44,358 --> 00:01:47,382
+They drop into holes in the other half, so the halves line up.
+
+31
+00:01:47,562 --> 00:01:51,098
+One key is smaller than the rest, so the mold only closes one way.
+
+32
+00:01:51,278 --> 00:01:53,902
+On top there's a funnel and a channel down into the cavity.
+
+33
+00:01:54,082 --> 00:01:55,902
+That's the sprue, where you pour.
+
+34
+00:01:56,082 --> 00:02:01,874
+The thin holes are vents, at the other high points, so air can get out instead of leaving a bubble in your cast.
+
+35
+00:02:02,054 --> 00:02:04,181
+And along the seam you'll see little slots.
+
+36
+00:02:04,361 --> 00:02:08,351
+Those are for a flathead screwdriver, to pry the halves apart when the cast is done.
+
+37
+00:02:08,531 --> 00:02:10,351
+You can switch any of these off.
+
+38
+00:02:10,531 --> 00:02:17,023
+The keys and openings can be resized, and when you pour from the top, you can click right on the master to place the sprue and vents yourself.
+
+39
+00:02:17,203 --> 00:02:21,507
+Take away a vent at a high point, though, and Layerling warns you that air may get trapped there.
+
+40
+00:02:21,687 --> 00:02:26,499
+Both halves come out lying with the parting face up, so the cavity opens upward as it prints.
+
+41
+00:02:26,679 --> 00:02:32,127
+For a simple shape like this pawn, that usually means no supports, but check your slicer preview anyway.
+
+42
+00:02:32,307 --> 00:02:37,349
+If you'd rather see the mold closed around the pawn first, set Result to Closed round the master.
+
+43
+00:02:37,529 --> 00:02:39,472
+Just switch it back before you export.
+
+44
+00:02:39,652 --> 00:02:41,673
+The wall is five millimeters by default.
+
+45
+00:02:41,853 --> 00:02:46,870
+Go below three and Layerling warns you, because a thin wall can bend or crack when it's full of liquid.
+
+46
+00:02:47,050 --> 00:02:51,113
+Print it with at least three walls, too, so thin liquid can't seep into the infill.
+
+47
+00:02:51,293 --> 00:02:54,098
+To hold the halves together, you've got three choices in the panel.
+
+48
+00:02:54,278 --> 00:03:00,266
+Clamp ears with bolt holes, bolt holes straight through both halves, or grooves around the outside for rubber bands.
+
+49
+00:03:00,446 --> 00:03:05,398
+There's also a sealing lip, a small ridge around the cavity that fits a groove in the other half.
+
+50
+00:03:05,578 --> 00:03:08,212
+It helps stop thin liquid from leaking out along the seam.
+
+51
+00:03:08,392 --> 00:03:11,341
+The keys have two tenths of a millimeter of play per side.
+
+52
+00:03:11,521 --> 00:03:13,953
+If your printer prints tight, open that up a little.
+
+53
+00:03:14,133 --> 00:03:18,197
+The fit test from the lids video is a good starting point, and it's linked in the description.
+
+54
+00:03:18,377 --> 00:03:20,197
+Next, pick what you're casting.
+
+55
+00:03:20,377 --> 00:03:24,806
+Resin, plaster, wax, soap, concrete, silicone, or clay slip.
+
+56
+00:03:24,986 --> 00:03:31,019
+A few of these, like resin and clay slip, start with a small shrink value, so the cavity is made a touch bigger.
+
+57
+00:03:31,199 --> 00:03:33,019
+The rest start at zero.
+
+58
+00:03:33,199 --> 00:03:36,257
+Either way, those are estimates, so check them against what you buy.
+
+59
+00:03:36,437 --> 00:03:38,560
+Then the panel works out how much to mix.
+
+60
+00:03:38,740 --> 00:03:43,315
+Open Mixing ratio and price, and type the ratio by weight from your product's data sheet.
+
+61
+00:03:43,495 --> 00:03:46,848
+Some resins list a ratio by volume, and that's a different number.
+
+62
+00:03:47,028 --> 00:03:53,749
+Now you get the volume of the cavity, the weight, and how many grams of part A and part B, with ten percent extra for what sticks to the cup.
+
+63
+00:03:53,929 --> 00:03:57,282
+Add the price per kilo, and it even tells you what the cast costs.
+
+64
+00:03:57,462 --> 00:04:01,351
+When you mix resin, wear nitrile gloves and work somewhere with good airflow.
+
+65
+00:04:01,531 --> 00:04:04,014
+The same goes for wet concrete and plaster dust.
+
+66
+00:04:04,194 --> 00:04:06,894
+One warning pops up a lot, and it's worth listening to.
+
+67
+00:04:07,074 --> 00:04:13,954
+PLA starts to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius, and Layerling warns you a little before that.
+
+68
+00:04:14,134 --> 00:04:19,200
+Hot wax, melted soap, and some resins that heat up as they cure can warp a PLA mold.
+
+69
+00:04:19,380 --> 00:04:22,765
+For those, Layerling suggests PETG or ASA.
+
+70
+00:04:22,945 --> 00:04:27,026
+Check the pour temperature on your wax or soap against your filament before you commit.
+
+71
+00:04:27,206 --> 00:04:30,419
+Whatever you print it in, every layer line shows up on the cast.
+
+72
+00:04:30,599 --> 00:04:33,982
+Print fine layers, then sand or coat the inside of the mold.
+
+73
+00:04:34,162 --> 00:04:40,042
+Use a coating that suits what you're casting, let it cure fully, and use a release agent if your material calls for one.
+
+74
+00:04:40,222 --> 00:04:42,041
+Test a small patch first.
+
+75
+00:04:42,221 --> 00:04:44,041
+Making candles?
+
+76
+00:04:44,221 --> 00:04:50,472
+Turn the candle upside down, so it's poured from its foot, and pick a sideways opening, left and right or front and back.
+
+77
+00:04:50,652 --> 00:04:52,764
+Then set Poured to Standing, through the seam.
+
+78
+00:04:52,944 --> 00:04:56,574
+The sprue now sits in the seam between the halves, and you can add a wick hole.
+
+79
+00:04:56,754 --> 00:04:59,693
+There's even a notch across the funnel for the rod the wick hangs on.
+
+80
+00:04:59,873 --> 00:05:01,693
+Print this one in PETG too.
+
+81
+00:05:01,873 --> 00:05:05,637
+If two halves still trap your shape, try Parts, Four.
+
+82
+00:05:05,817 --> 00:05:09,520
+You get four pieces that come off sideways, held together with rubber bands.
+
+83
+00:05:09,700 --> 00:05:13,812
+Check the undercut number again, because four parts help a lot of shapes but not all of them.
+
+84
+00:05:13,992 --> 00:05:18,385
+And to save filament on a normal two-half mold, set Outside to Contour shell.
+
+85
+00:05:18,565 --> 00:05:22,030
+Instead of a big block, the mold follows the shape with an even wall.
+
+86
+00:05:22,210 --> 00:05:23,957
+Not everything needs two halves.
+
+87
+00:05:24,137 --> 00:05:28,032
+If your shape has one flat side, like a bar of soap, choose Open mold.
+
+88
+00:05:28,212 --> 00:05:30,284
+Put the flat side down on the plate first.
+
+89
+00:05:30,464 --> 00:05:35,111
+Layerling flips it, so the flat side becomes the open top, and you just pour to the brim.
+
+90
+00:05:35,291 --> 00:05:37,848
+No sprue, no keys, nothing to line up.
+
+91
+00:05:38,028 --> 00:05:41,191
+It still checks for undercuts, so the bar can lift straight out.
+
+92
+00:05:41,371 --> 00:05:46,292
+The floor under the cavity is three millimeters by default, and the wall works like the two-part mold.
+
+93
+00:05:46,472 --> 00:05:50,637
+Melt and pour soap goes in hot, so check its pour temperature against your filament.
+
+94
+00:05:50,817 --> 00:05:53,256
+Let the bar cool fully before you ease it out.
+
+95
+00:05:53,436 --> 00:05:55,773
+Rigid molds can't handle big undercuts.
+
+96
+00:05:55,953 --> 00:05:57,845
+Silicone can, because it bends.
+
+97
+00:05:58,025 --> 00:06:04,181
+So for a detailed shape like this mushroom, you print the shape itself, and Layerling makes the box you pour silicone around it.
+
+98
+00:06:04,361 --> 00:06:10,151
+The Silicone pour box gives you a base plate with a shallow seat for the master, and a frame that stands in a groove in the base.
+
+99
+00:06:10,331 --> 00:06:13,414
+About ten millimeters of silicone all around is a good start.
+
+100
+00:06:13,594 --> 00:06:15,944
+Thinner saves silicone but tears more easily.
+
+101
+00:06:16,124 --> 00:06:18,769
+The panel tells you roughly how much silicone you'll need.
+
+102
+00:06:18,949 --> 00:06:25,294
+Before you pour, seal the joints, and test a dab of silicone on your print, because some printed parts stop silicone from curing.
+
+103
+00:06:25,474 --> 00:06:28,266
+Then pour slowly in a thin stream into one corner.
+
+104
+00:06:28,446 --> 00:06:32,103
+Let it rise around the master on its own, so less air gets trapped.
+
+105
+00:06:32,283 --> 00:06:35,168
+Silicone isn't cheap, so there are two ways to use less.
+
+106
+00:06:35,348 --> 00:06:37,168
+Set the frame to follow the outline.
+
+107
+00:06:37,348 --> 00:06:39,199
+Or pick the Silicone skin mold.
+
+108
+00:06:39,379 --> 00:06:44,736
+That's a thin layer of silicone held in shape by a printed shell, and it takes a fraction of the silicone.
+
+109
+00:06:44,916 --> 00:06:48,071
+Hold the shell down while you pour, because silicone can lift it.
+
+110
+00:06:48,251 --> 00:06:50,071
+Want to cast a concrete planter?
+
+111
+00:06:50,251 --> 00:06:52,071
+Pick Core mold for a vessel.
+
+112
+00:06:52,251 --> 00:06:56,280
+You get a base with a core that fills the inside, and a sleeve around the outside.
+
+113
+00:06:56,460 --> 00:06:58,896
+It's cast upside down, with the rim on the plate.
+
+114
+00:06:59,076 --> 00:07:01,745
+Clamp the sleeve and seal its seams before you pour.
+
+115
+00:07:01,925 --> 00:07:05,414
+Turn on the drain hole, and the core leaves a hole in the bottom of your planter.
+
+116
+00:07:05,594 --> 00:07:07,414
+It checks the shape for you, too.
+
+117
+00:07:07,594 --> 00:07:13,345
+If the inside gets wider further down than at the opening, a rigid core can't come back out, and Layerling says so.
+
+118
+00:07:13,525 --> 00:07:16,993
+If the rim isn't level, it trims it a little so the plate closes it.
+
+119
+00:07:17,173 --> 00:07:20,697
+Give your planter a flat foot, or the hole you pour through ends up small.
+
+120
+00:07:20,877 --> 00:07:24,271
+And if you cast clay slip, choose Two cases for mold halves.
+
+121
+00:07:24,451 --> 00:07:28,287
+Set the halves to be poured from plaster, and pick Slip as the casting material.
+
+122
+00:07:28,467 --> 00:07:34,313
+You print two open cases, pour pottery plaster into each, and get the two halves of a real plaster mold.
+
+123
+00:07:34,493 --> 00:07:39,198
+The plaster soaks the water out of the slip, so give it about twenty-five millimeters around the shape.
+
+124
+00:07:39,378 --> 00:07:41,198
+The halves come with natches.
+
+125
+00:07:41,378 --> 00:07:48,765
+Those are little bumps and matching dips that line the two plaster halves up, and because the cases do the shaping, you don't need to bed the master in clay first.
+
+126
+00:07:48,945 --> 00:07:53,522
+Slip starts with the mold about ten percent bigger, because clay shrinks as it dries and fires.
+
+127
+00:07:53,702 --> 00:07:57,869
+That's a starting point, so check your slip's own shrink figure and make a test cast.
+
+128
+00:07:58,049 --> 00:07:59,869
+The last one isn't a mold at all.
+
+129
+00:08:00,049 --> 00:08:03,661
+Stamp and die makes a press for thin sheet, like leather, card, or foil.
+
+130
+00:08:03,841 --> 00:08:06,587
+Form or emboss presses the shape into the sheet.
+
+131
+00:08:06,767 --> 00:08:12,069
+The gap around the stamp equals the sheet's thickness, so the sheet has room to bend without being crushed.
+
+132
+00:08:12,249 --> 00:08:14,069
+Cut is different.
+
+133
+00:08:14,249 --> 00:08:20,380
+The gap shrinks to about seven percent of the sheet per side, and the die is open underneath, so the cut piece drops through.
+
+134
+00:08:20,560 --> 00:08:23,307
+You set the sheet's thickness, and the gaps follow from it.
+
+135
+00:08:23,487 --> 00:08:29,824
+A one millimeter card gets one millimeter of room per side for forming, and only about seven hundredths of a millimeter for cutting.
+
+136
+00:08:30,004 --> 00:08:35,444
+If part of your outline is narrower than twice the sheet, the panel warns you that it may tear or cut poorly.
+
+137
+00:08:35,624 --> 00:08:37,444
+Test on a scrap first.
+
+138
+00:08:37,624 --> 00:08:41,789
+In Form mode the stamp's edge is rounded, because a sharp edge tears leather.
+
+139
+00:08:41,969 --> 00:08:47,818
+There's also Emboss relief, which copies the surface of a coin or a logo into the stamp, sharp details and all.
+
+140
+00:08:47,998 --> 00:08:49,969
+Guide pins line up the two plates.
+
+141
+00:08:50,149 --> 00:08:54,535
+When you press, turn the die over onto the stamp, and the pins find their holes.
+
+142
+00:08:54,715 --> 00:08:56,535
+So which one do you pick?
+
+143
+00:08:56,715 --> 00:08:59,155
+If it has a flat side, use the open mold.
+
+144
+00:08:59,335 --> 00:09:02,600
+A rigid cast with no big undercuts gets a two-part mold.
+
+145
+00:09:02,780 --> 00:09:05,492
+A candle goes upside down and pours through the seam.
+
+146
+00:09:05,672 --> 00:09:09,825
+Lots of detail or undercuts means silicone, with a pour box or a skin mold.
+
+147
+00:09:10,005 --> 00:09:15,763
+Pots and planters get the core mold, clay slip gets plaster halves, and leather or card gets the stamp and die.
+
+148
+00:09:15,943 --> 00:09:20,109
+And whichever you pick, check the parting line and any undercut warning before you print.
+
+149
+00:09:20,289 --> 00:09:22,637
+That's what decides whether your cast comes out.
+
+150
+00:09:22,817 --> 00:09:28,425
+Next in this series, two small tools that save a lot of failed prints, stencil bridges and the support rib.
+
+151
+00:09:28,605 --> 00:09:30,425
+What would you cast first?
+
+152
+00:09:30,605 --> 00:09:32,424
+Tell me in the comments.
+
+153
+00:09:32,604 --> 00:09:38,646
+If this helped, give it a like, share it with someone who makes candles or soap, and subscribe so you catch the rest of the series.
+

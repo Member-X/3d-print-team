@@ -1,0 +1,1 @@
+{ "version": "0.0.1", "configurations": [ { "name": "lithophane", "runtimeExecutable": "node", "runtimeArgs": ["lithophane-studio/serve.js", "4870"], "port": 4870 } ] }

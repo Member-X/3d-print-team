@@ -1,0 +1,40 @@
+{
+ "slot": 42.22999999999999,
+ "marks": [
+  {
+   "phrase": "A new box",
+   "target": 3.29,
+   "actual": 3.29
+  },
+  {
+   "phrase": "Orange this time",
+   "target": 6.91,
+   "actual": 29.67
+  },
+  {
+   "phrase": "Hollow, two millimeter",
+   "target": 9.61,
+   "actual": 30.98
+  },
+  {
+   "phrase": "either one can go on top",
+   "target": 17.92,
+   "actual": 42.86
+  },
+  {
+   "phrase": "small compartments",
+   "target": 25.31,
+   "actual": 45.28
+  },
+  {
+   "phrase": "screws, nuts, washers",
+   "target": 31.06,
+   "actual": 53.42
+  },
+  {
+   "phrase": "Click Hollow",
+   "target": 34.22,
+   "actual": 55.04
+  }
+ ]
+}

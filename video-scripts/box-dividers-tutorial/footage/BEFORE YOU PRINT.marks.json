@@ -1,0 +1,50 @@
+{
+ "slot": 45.860000000000014,
+ "marks": [
+  {
+   "phrase": "First, divider thickness",
+   "target": 2.51,
+   "actual": 2.51
+  },
+  {
+   "phrase": "try thicker",
+   "target": 10.2,
+   "actual": 10.2
+  },
+  {
+   "phrase": "Second, play",
+   "target": 15.74,
+   "actual": 15.74
+  },
+  {
+   "phrase": "Every size in this video",
+   "target": 17.74,
+   "actual": 17.96
+  },
+  {
+   "phrase": "print one small box",
+   "target": 25.79,
+   "actual": 25.8
+  },
+  {
+   "phrase": "pick the next looser fit",
+   "target": 29.35,
+   "actual": 29.36
+  },
+  {
+   "phrase": "loose is point three",
+   "target": 34.55,
+   "actual": 34.56
+  },
+  {
+   "phrase": "My lid video",
+   "target": 35.87,
+   "actual": 36.35
+  },
+  {
+   "phrase": "That one's linked",
+   "target": 41.05,
+   "actual": 41.05
+  }
+ ]
+}

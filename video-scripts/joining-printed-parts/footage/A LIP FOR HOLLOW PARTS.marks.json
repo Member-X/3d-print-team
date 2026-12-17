@@ -1,0 +1,35 @@
+{
+ "slot": 33.420000000000016,
+ "marks": [
+  {
+   "phrase": "three hundred millimeters",
+   "target": 3.24,
+   "actual": 3.24
+  },
+  {
+   "phrase": "there's Lip",
+   "target": 7.27,
+   "actual": 7.28
+  },
+  {
+   "phrase": "ring on one half",
+   "target": 11.27,
+   "actual": 17.5
+  },
+  {
+   "phrase": "push them together",
+   "target": 14.9,
+   "actual": 31.14
+  },
+  {
+   "phrase": "thick enough",
+   "target": 22.05,
+   "actual": 58.93
+  },
+  {
+   "phrase": "glue it",
+   "target": 32.46,
+   "actual": 60.94
+  }
+ ]
+}

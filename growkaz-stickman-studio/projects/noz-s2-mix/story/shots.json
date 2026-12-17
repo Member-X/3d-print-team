@@ -1,0 +1,153 @@
+{
+ "title": "Nozzle Short 2",
+ "duration": 60.176,
+ "shots": [
+  {
+   "id": "c001",
+   "start": 0,
+   "end": 8.603,
+   "line": "The slicer says my 0.8 nozzle will save nearly an hour on this phone stand. It also says it'll use about forty percent more filament for the exact same part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c002",
+   "start": 8.603,
+   "end": 15.483,
+   "line": "Same file, same printer, same filament. I switched to a 0.8 High Flow nozzle and Bambu's profile for it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c003",
+   "start": 15.483,
+   "end": 23.137,
+   "line": "Bambu Studio estimated fifty grams with the 0.4, and seventy one with the 0.8. That's about twenty grams more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c004",
+   "start": 23.137,
+   "end": 39.37,
+   "line": "Most of it goes into the walls. Both profiles use two of them. Two walls with a 0.4 are under a millimeter thick. With a 0.8, they're about one point six. This stand is made of bars only seven millimeters wide, so those thicker walls take up a big share of every bar.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c005",
+   "start": 39.37,
+   "end": 53.758,
+   "line": "In money it's small. At my filament price, it's eighty cents with the 0.4, and a dollar thirteen with the 0.8. For nearly an hour back, that's a fair trade. On parts like this, just expect the 0.8 to use more filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c006",
+   "start": 53.758,
+   "end": 60.176,
+   "line": "How long it really took, and what happened to the details, is in the full video on the channel. Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

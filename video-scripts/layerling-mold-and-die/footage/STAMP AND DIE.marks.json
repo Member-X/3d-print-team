@@ -1,0 +1,55 @@
+{
+ "slot": 56.670000000000016,
+ "marks": [
+  {
+   "phrase": "Stamp and die makes",
+   "target": 1.7,
+   "actual": 1.71
+  },
+  {
+   "phrase": "Form or emboss",
+   "target": 5.49,
+   "actual": 6.49
+  },
+  {
+   "phrase": "Cut is different",
+   "target": 13.9,
+   "actual": 13.9
+  },
+  {
+   "phrase": "sheet's thickness",
+   "target": 22.77,
+   "actual": 22.77
+  },
+  {
+   "phrase": "seven hundredths",
+   "target": 29.31,
+   "actual": 29.32
+  },
+  {
+   "phrase": "Test on a scrap",
+   "target": 37.27,
+   "actual": 37.28
+  },
+  {
+   "phrase": "In Form mode",
+   "target": 39.27,
+   "actual": 39.29
+  },
+  {
+   "phrase": "Emboss relief",
+   "target": 44.3,
+   "actual": 44.31
+  },
+  {
+   "phrase": "Guide pins",
+   "target": 49.65,
+   "actual": 49.66
+  },
+  {
+   "phrase": "turn the die over",
+   "target": 52.68,
+   "actual": 52.69
+  }
+ ]
+}

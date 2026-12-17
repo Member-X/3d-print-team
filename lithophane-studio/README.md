@@ -29,6 +29,10 @@ The default thickest wall is 4.0 mm (raised from 3.2 after the test strip showed
 
 The lit preview uses values measured from a printed shade test strip backlit by the user's light (`SHADE` in `app.js`): luminance fades about 0.31 per mm, so 3.2 mm passes about 47% of what 0.8 mm does. Measured from phone video, so phone processing and lens haze probably make it read a bit low in contrast. Only the preview uses it; exported thicknesses are unchanged.
 
+## Part colors
+
+Base/stand, rim and handles each have a color picker. In the 3MF the lithophane is filament 1 (white) and each different color becomes its own filament slot, with the part assigned to it. `bambu/filament-keys.json` lists the settings Bambu keeps once per filament (found by diffing 1-, 2- and 3-filament projects it wrote).
+
 ## Full wrap
 
 Set **Layout** to "Wrap all the way round" to run 1 to 8 photos right round the cup. Each gets an equal share; the middle of photo 1 faces the front and the rest follow to the right. Click a photo on the unrolled strip to crop it, move it or remove it.

@@ -1,0 +1,25 @@
+{
+ "slot": 38.03000000000003,
+ "marks": [
+  {
+   "phrase": "One warning pops up",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "PLA starts to soften",
+   "target": 2.58,
+   "actual": 5.9
+  },
+  {
+   "phrase": "Layerling suggests PETG",
+   "target": 15.78,
+   "actual": 15.78
+  },
+  {
+   "phrase": "every layer line",
+   "target": 24.02,
+   "actual": 24.02
+  }
+ ]
+}

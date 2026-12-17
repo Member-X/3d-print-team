@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 7.12,
+  "text": "Bambu's new P3C changes colors in about six seconds, and each change wastes far less filament than changing colors through one nozzle."
+ },
+ {
+  "i": 1,
+  "start": 7.3,
+  "end": 8.495,
+  "text": "It's a tool changer."
+ },
+ {
+  "i": 2,
+  "start": 8.675,
+  "end": 12.021,
+  "text": "It has seven slots, and the basic Combo comes with five tools."
+ },
+ {
+  "i": 3,
+  "start": 12.201,
+  "end": 17.81,
+  "text": "Each tool has its own hot end and its own filament, so every loaded color is already waiting in its own nozzle."
+ },
+ {
+  "i": 4,
+  "start": 17.99,
+  "end": 23.293,
+  "text": "The toolhead parks one tool and grabs the next, and that tool heats up while the current one is still printing."
+ },
+ {
+  "i": 5,
+  "start": 23.473,
+  "end": 26.766,
+  "text": "Bambu quotes as little as six seconds before printing starts again."
+ },
+ {
+  "i": 6,
+  "start": 26.946,
+  "end": 29.187,
+  "text": "CNC Kitchen measured six to seven."
+ },
+ {
+  "i": 7,
+  "start": 29.367,
+  "end": 33.196,
+  "text": "A single-nozzle printer has to push the old color out on every color change."
+ },
+ {
+  "i": 8,
+  "start": 33.376,
+  "end": 40.125,
+  "text": "The P3C still prints a small prime tower, but CNC Kitchen estimated only about fifty grams of priming for a thousand changes."
+ },
+ {
+  "i": 9,
+  "start": 40.305,
+  "end": 42.148,
+  "text": "There's a catch with loading filament, though."
+ },
+ {
+  "i": 10,
+  "start": 42.328,
+  "end": 43.447,
+  "text": "It's in the full video."
+ },
+ {
+  "i": 11,
+  "start": 43.627,
+  "end": 45.327,
+  "text": "Like, share and subscribe."
+ }
+]

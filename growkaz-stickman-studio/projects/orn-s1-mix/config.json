@@ -1,0 +1,23 @@
+{
+  "title": "orn-s1-mix",
+  "aspect": "9:16",
+  "resolution": "1080p",
+  "fps": 24,
+  "style": "emerald",
+  "voiceover": "input/voiceover.wav",
+  "script": "input/script.srt",
+  "duration": 60.952,
+  "captions": false,
+  "bars": null,
+  "fadeIn": 0.5,
+  "fadeOut": 0.8,
+  "music": {
+    "enabled": false,
+    "gainDb": -17
+  },
+  "sfx": {
+    "enabled": true,
+    "gainDb": -6
+  },
+  "loudness": -14
+}

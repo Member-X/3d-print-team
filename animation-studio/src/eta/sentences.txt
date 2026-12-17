@@ -1,0 +1,131 @@
+0	0.0	1.8	Your slicer says two hours.
+1	2.0	3.3	You come back at two hours, and the printer still has twenty minutes to go.
+2	5.5	1.8	Sound familiar?
+3	7.5	3.9	Your slicer is timing the moves in the file, and it's usually pretty good at that.
+4	11.5	7.4	The trouble is everything around those moves: warming up, the checks before the first layer, filament changes, and anything that happens while you're not looking.
+5	19.1	3.6	The slicer either guesses those with a fixed number or can't know them at all.
+6	22.9	2.1	So use the estimate to compare settings.
+7	25.1	4.5	For the real finish time, time a few of your own prints and add only what the slicer misses.
+8	29.8	3.7	In this video we'll look at how a slicer works out that number in the first place.
+9	33.8	8.2	Then we'll go through the gaps, one by one: the start of the print, color changes, printers that don't move the way the slicer thinks they do, and the things you change during a print.
+10	42.1	3.3	After that, what the estimate gets right, because it gets a lot right.
+11	45.6	4.8	And by the end, you'll have a simple way to turn the slicer's number into a finish time you can plan around.
+12	50.6	4.6	When you slice a model, the slicer turns it into a long list of instructions called G-code.
+13	55.4	1.8	Most of them are moves.
+14	57.4	2.5	Go here, at this speed, pushing this much filament.
+15	60.0	5.4	Even a small print has tens of thousands of these moves, and big prints can run to millions of lines.
+16	65.6	3.0	To get a time, the slicer plays that list back in its head.
+17	68.8	2.6	For each move it works out the distance and the speed.
+18	71.6	4.1	But it doesn't just divide one by the other, because the print head can't jump to full speed.
+19	75.9	7.9	It has to speed up and slow down, so the slicer uses the acceleration and speed limits from your printer profile to work out how long each move really takes.
+20	84.0	2.3	Then it adds them all up to get the number you see.
+21	86.5	4.1	Some slicers also write that timing into the file, as progress markers along the way.
+22	90.8	4.4	Printers that read them, like Bambu and Prusa printers, use them for the countdown on the screen.
+23	95.4	2.3	Other printers work out their own guess as they go.
+24	97.9	7.5	So the estimate is only as good as two things: how well the slicer knows your printer, and how well it can guess the parts of the job that aren't simple moves.
+25	105.6	3.4	Let's start where time goes missing first: before the first layer.
+26	109.2	2.5	When you hit print, the printer has a lot to do.
+27	111.8	1.8	It heats the bed and the nozzle.
+28	113.8	3.8	Many printers then check the bed with a probe or sensor to map how flat it is.
+29	117.8	5.4	Some clean the nozzle, and some run calibrations, like checking how the filament flows or how the printer shakes.
+30	123.4	2.7	A slicer can't really know how long most of that takes.
+31	126.3	5.4	Heating depends on your room, how hot the bed needs to be, and whether the printer is still warm from the last job.
+32	131.9	10.7	On the same printer, from cold, a PLA bed at about a hundred and thirty Fahrenheit, that's fifty-five Celsius, gets there much sooner than an ABS bed near two hundred and twelve Fahrenheit, that's a hundred Celsius.
+33	142.8	3.3	And a closed printer may want time for the air inside to warm up too.
+34	146.3	2.8	The bed check and calibrations are run by the printer itself.
+35	149.3	2.7	The slicer just sends one line that says "do it now".
+36	152.2	2.2	Some slicers count that as almost nothing.
+37	154.5	2.3	Others add a set guess from the printer profile.
+38	157.0	7.8	Bambu Studio, for example, shows a prepare time, about seven minutes in our nozzle test, and adds a flat twelve minutes whenever the file asks for a warm chamber.
+39	165.0	1.8	A guess is still a guess.
+40	167.0	2.8	On a ten-hour print, a few minutes either way hardly matters.
+41	170.0	3.4	On a quick twenty-minute part, the start can be a big share of the whole job.
+42	173.6	2.8	That's why short prints so often feel the furthest off.
+43	176.7	2.2	It's also a good reason to batch small parts.
+44	179.1	5.0	Print ten copies on one plate instead of one at a time, and you only pay for the warm-up and checks once.
+45	184.2	6.7	The moves change a little too, with more travel but often less waiting for layers to cool, so slice the full plate to see the real total.
+46	191.1	5.7	If you print in more than one color on a single nozzle, with an AMS or a similar system, this is where the clock really runs.
+47	197.0	8.3	On a Bambu printer with an AMS, every change means cutting the filament, pulling it back, loading the new one, and pushing out the old color until the new one comes through clean.
+48	205.4	2.7	That purge is the poop that drops out of the chute at the back.
+49	208.3	5.6	Each change can take anywhere from half a minute to a couple of minutes, depending on the printer and how much it has to purge.
+50	214.1	3.5	A model with a few changes barely notices, unless it's a quick print.
+51	217.8	3.7	But a print that switches color on every layer can have hundreds of changes.
+52	221.6	3.9	Even at one minute each, two hundred changes is over three hours of swapping.
+53	225.7	4.0	Printers with a separate nozzle for each color, like tool changers, are much quicker.
+54	229.9	1.9	Their swaps take only seconds.
+55	232.0	3.1	We covered that in our P3C video, linked in the description.
+56	235.3	1.9	Slicers do count color changes.
+57	237.3	5.9	They add a set time for loading and unloading from the printer profile, and they time the purge like any other move.
+58	243.4	3.9	But real swap times vary, so on color-heavy prints the estimate can drift.
+59	247.5	1.8	The prime tower is easier.
+60	249.5	5.4	It's a little block the printer builds beside your model to wipe the nozzle and steady the flow after each change.
+61	255.2	3.7	It's printed like any other part, so its time is already in the estimate.
+62	259.1	3.1	It's easy to miss, so look for it in the preview's time breakdown.
+63	262.3	5.5	To save time, cut down the number of switches between colors, and check the change count in the slicer before you print.
+64	268.0	6.0	Flushing into infill or another object mostly cuts waste, and it can trim a little time too, so compare the estimates.
+65	274.2	1.8	This next one is sneakier.
+66	276.2	2.6	The slicer times your print using the printer profile.
+67	279.0	2.6	But your printer moves the way its own firmware says.
+68	281.8	2.6	If those two match, the estimate can be very close.
+69	284.6	5.4	A profile made for your exact printer is the best start, whether it's in the maker's own slicer or another one.
+70	290.1	5.5	In our nozzle video, real prints on a Bambu P2S finished just three to six minutes over the estimate.
+71	295.8	1.8	If they don't match, the numbers drift.
+72	297.8	3.7	Say your profile allows faster acceleration than your printer really uses.
+73	301.7	4.6	The slicer thinks every corner is quick, the printer takes it slower, and the print runs long.
+74	306.5	2.1	It can go the other way too, and finish early.
+75	308.8	4.3	Watch for this after you change firmware or use a profile someone copied from a forum.
+76	313.3	4.3	Klipper, for example, handles corners with its own settings, so the slicer needs to know about them.
+77	317.8	1.8	There's one more case.
+78	319.8	3.8	Very detailed curved models can be made of thousands of tiny moves.
+79	323.7	6.5	Some older printers, especially ones fed over a slow connection, can't read and plan those moves as fast as the slicer expects.
+80	330.4	2.2	They stutter a little, and the time stretches.
+81	332.8	5.0	Turning on arc fitting in the slicer, which swaps lots of tiny lines for smooth curves, can help.
+82	337.9	6.2	To fix a mismatch, check the speed, acceleration and cornering settings in your profile against what your printer really uses.
+83	344.3	2.5	The slicer finishes its math before the print starts.
+84	347.0	2.5	Anything you change after that, it can't know about.
+85	349.7	1.8	The big one is the speed mode.
+86	351.7	4.8	On Bambu printers you can switch between Silent, Standard, Sport and Ludicrous while printing.
+87	356.6	3.8	Silent runs at half speed, so the moves can take up to twice as long.
+88	360.5	0.0	(cut)
+89	360.5	1.8	Then there are pauses.
+90	362.5	7.3	A filament runout, a tangle, a warning that needs you to tap OK, or a pause you set yourself to fit a nut or a magnet into its slot.
+91	370.0	2.4	The printer waits for you, and the clock keeps running.
+92	372.6	3.4	If that happens at two in the morning, the print might sit there until breakfast.
+93	376.2	4.4	Some printers also watch the print with a camera, looking for spaghetti or a clump on the nozzle.
+94	380.8	3.4	If they spot one, or think they do, they pause and wait for you too.
+95	384.4	2.1	And none of this counts the time after the print.
+96	386.7	5.4	The bed has to cool before many parts come off cleanly, and that's real time if you're planning your day around it.
+97	392.3	5.3	After all that, the estimate still gets a lot right, and many things people blame on it are already counted.
+98	397.8	1.8	Slowdowns for cooling are in there.
+99	399.8	6.3	When the slicer slows small layers down so they can cool, that slower speed is written into the file, so the estimate includes it.
+100	406.3	1.8	The same goes for the melt limit.
+101	408.3	6.1	If your filament profile caps how fast filament can flow, the slicer slows those moves down before it times them.
+102	414.6	4.2	Travel moves, the ones where the head crosses gaps without printing, are counted too.
+103	419.0	3.7	So is ironing, where the nozzle goes back over the top surface to smooth it.
+104	422.9	4.5	It's slow and can add a surprising amount of time, but that time shows up before you print.
+105	427.6	1.9	And the estimate is great for comparisons.
+106	429.7	5.9	If you want to know whether a thicker layer, a bigger nozzle or less infill will save time, slice it both ways and compare.
+107	435.8	5.3	A shared delay like the warm-up cancels out, so the difference is a good guide, even if it isn't exact.
+108	441.3	4.7	We compared layer heights and nozzle sizes this way in earlier videos, linked in the description.
+109	446.2	7.6	Bambu Studio, Orca Slicer and PrusaSlicer also show a breakdown in the preview, with how long the walls, infill, supports and travel take.
+110	454.0	3.2	If one feature eats most of the time, you know where to look first.
+111	457.4	1.8	So, back to the question from the start.
+112	459.4	1.8	When will your print really finish?
+113	461.4	2.4	There's a simple way to find out for your own printer.
+114	463.9	6.4	For your next few prints, write down two numbers: the slicer's total, and the real time from pressing print to the printer saying it's done.
+115	470.5	3.8	Try a short print and a long one, and leave out any print where you paused it.
+116	474.6	5.0	Many printers and their apps keep a history, which helps, but check that it counts the same stretch of time.
+117	479.7	3.2	To see what the start costs on its own, time it with your phone.
+118	483.1	4.6	Start when you press print, and stop when the model itself starts printing, not the purge line.
+119	487.8	2.1	Note whether the printer started cold.
+120	490.0	5.2	After a few prints, you may see a pattern, like a steady chunk at the start plus a small percentage on top.
+121	495.4	3.5	Say yours works out to ten extra minutes, plus five percent.
+122	499.1	3.5	Then a two-hour estimate means about two hours and sixteen minutes.
+123	502.7	3.7	Add more for pauses you plan to make, and test your rule on the next print.
+124	506.7	3.8	If longer prints keep gaining more extra minutes, check your printer profile.
+125	510.6	3.6	It's a clue that the slicer and your printer don't agree on how fast it moves.
+126	514.4	4.2	Your slicer's estimate is a good count of the moves in the file, with a few guesses for the rest.
+127	518.9	3.4	Time a few prints, add what it misses, and you'll know when to come back.
+128	522.5	1.9	How far off is your slicer usually?
+129	524.6	1.8	Tell me in the comments.
+130	526.6	5.0	If this helped, give it a like, share it with a friend who's always waiting on a print, and subscribe for more.

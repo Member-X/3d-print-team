@@ -1,0 +1,45 @@
+{
+ "slot": 52.92999999999998,
+ "marks": [
+  {
+   "phrase": "Same split",
+   "target": 2.4,
+   "actual": 2.41
+  },
+  {
+   "phrase": "arrows show",
+   "target": 11.58,
+   "actual": 11.57
+  },
+  {
+   "phrase": "Width is six",
+   "target": 23.07,
+   "actual": 23.07
+  },
+  {
+   "phrase": "bigger angle",
+   "target": 29.17,
+   "actual": 30.01
+  },
+  {
+   "phrase": "Automatic direction on",
+   "target": 34.08,
+   "actual": 38.32
+  },
+  {
+   "phrase": "runs up the cut face",
+   "target": 37.03,
+   "actual": 40.83
+  },
+  {
+   "phrase": "solid face to sit on",
+   "target": 45.29,
+   "actual": 48.24
+  },
+  {
+   "phrase": "On a hollow part",
+   "target": 47.3,
+   "actual": 61.58
+  }
+ ]
+}

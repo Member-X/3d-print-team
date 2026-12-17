@@ -1,0 +1,785 @@
+{
+ "source": "script:p3c-space-short-voiceover.srt",
+ "words": [
+  {
+   "word": "Before",
+   "start": 0.0,
+   "end": 0.352
+  },
+  {
+   "word": "you",
+   "start": 0.382,
+   "end": 0.602
+  },
+  {
+   "word": "buy",
+   "start": 0.621,
+   "end": 0.841
+  },
+  {
+   "word": "a",
+   "start": 0.86,
+   "end": 0.992
+  },
+  {
+   "word": "Bambu",
+   "start": 1.004,
+   "end": 1.312
+  },
+  {
+   "word": "P3C,",
+   "start": 1.339,
+   "end": 1.602
+  },
+  {
+   "word": "check",
+   "start": 1.625,
+   "end": 1.933
+  },
+  {
+   "word": "the",
+   "start": 1.96,
+   "end": 2.18
+  },
+  {
+   "word": "space",
+   "start": 2.199,
+   "end": 2.507
+  },
+  {
+   "word": "where",
+   "start": 2.534,
+   "end": 2.841
+  },
+  {
+   "word": "it's",
+   "start": 2.868,
+   "end": 3.132
+  },
+  {
+   "word": "going",
+   "start": 3.155,
+   "end": 3.463
+  },
+  {
+   "word": "to",
+   "start": 3.49,
+   "end": 3.666
+  },
+  {
+   "word": "sit,",
+   "start": 3.681,
+   "end": 3.945
+  },
+  {
+   "word": "especially",
+   "start": 3.968,
+   "end": 4.495
+  },
+  {
+   "word": "above",
+   "start": 4.541,
+   "end": 4.849
+  },
+  {
+   "word": "it.",
+   "start": 4.876,
+   "end": 5.096
+  },
+  {
+   "word": "This",
+   "start": 5.295,
+   "end": 5.517
+  },
+  {
+   "word": "one",
+   "start": 5.536,
+   "end": 5.721
+  },
+  {
+   "word": "needs",
+   "start": 5.737,
+   "end": 5.996
+  },
+  {
+   "word": "more",
+   "start": 6.019,
+   "end": 6.241
+  },
+  {
+   "word": "headroom",
+   "start": 6.26,
+   "end": 6.63
+  },
+  {
+   "word": "than",
+   "start": 6.662,
+   "end": 6.884
+  },
+  {
+   "word": "you'd",
+   "start": 6.903,
+   "end": 7.162
+  },
+  {
+   "word": "think.",
+   "start": 7.184,
+   "end": 7.48
+  },
+  {
+   "word": "The",
+   "start": 7.686,
+   "end": 7.901
+  },
+  {
+   "word": "print",
+   "start": 7.92,
+   "end": 8.221
+  },
+  {
+   "word": "area",
+   "start": 8.247,
+   "end": 8.505
+  },
+  {
+   "word": "matches",
+   "start": 8.528,
+   "end": 8.915
+  },
+  {
+   "word": "a",
+   "start": 8.949,
+   "end": 9.078
+  },
+  {
+   "word": "P2S,",
+   "start": 9.089,
+   "end": 9.347
+  },
+  {
+   "word": "two",
+   "start": 9.37,
+   "end": 9.585
+  },
+  {
+   "word": "fifty-six",
+   "start": 9.603,
+   "end": 10.077
+  },
+  {
+   "word": "millimeters",
+   "start": 10.118,
+   "end": 10.677
+  },
+  {
+   "word": "each",
+   "start": 10.726,
+   "end": 10.984
+  },
+  {
+   "word": "way",
+   "start": 11.006,
+   "end": 11.222
+  },
+  {
+   "word": "across,",
+   "start": 11.24,
+   "end": 11.627
+  },
+  {
+   "word": "and",
+   "start": 11.661,
+   "end": 11.876
+  },
+  {
+   "word": "it's",
+   "start": 11.895,
+   "end": 12.153
+  },
+  {
+   "word": "four",
+   "start": 12.176,
+   "end": 12.434
+  },
+  {
+   "word": "millimeters",
+   "start": 12.456,
+   "end": 13.015
+  },
+  {
+   "word": "taller.",
+   "start": 13.064,
+   "end": 13.451
+  },
+  {
+   "word": "But",
+   "start": 13.665,
+   "end": 13.94
+  },
+  {
+   "word": "the",
+   "start": 13.964,
+   "end": 14.238
+  },
+  {
+   "word": "new",
+   "start": 14.262,
+   "end": 14.537
+  },
+  {
+   "word": "AMS",
+   "start": 14.561,
+   "end": 14.836
+  },
+  {
+   "word": "3P",
+   "start": 14.859,
+   "end": 15.079
+  },
+  {
+   "word": "sits",
+   "start": 15.098,
+   "end": 15.428
+  },
+  {
+   "word": "on",
+   "start": 15.457,
+   "end": 15.677
+  },
+  {
+   "word": "top.",
+   "start": 15.696,
+   "end": 16.025
+  },
+  {
+   "word": "Together",
+   "start": 16.234,
+   "end": 16.65
+  },
+  {
+   "word": "they",
+   "start": 16.686,
+   "end": 16.936
+  },
+  {
+   "word": "stand",
+   "start": 16.958,
+   "end": 17.249
+  },
+  {
+   "word": "about",
+   "start": 17.275,
+   "end": 17.566
+  },
+  {
+   "word": "ninety-four",
+   "start": 17.591,
+   "end": 18.132
+  },
+  {
+   "word": "centimeters",
+   "start": 18.179,
+   "end": 18.721
+  },
+  {
+   "word": "tall,",
+   "start": 18.768,
+   "end": 19.059
+  },
+  {
+   "word": "roughly",
+   "start": 19.084,
+   "end": 19.459
+  },
+  {
+   "word": "thirty-seven",
+   "start": 19.491,
+   "end": 20.074
+  },
+  {
+   "word": "inches.",
+   "start": 20.125,
+   "end": 20.499
+  },
+  {
+   "word": "Bambu",
+   "start": 20.712,
+   "end": 20.972
+  },
+  {
+   "word": "recommends",
+   "start": 20.995,
+   "end": 21.44
+  },
+  {
+   "word": "about",
+   "start": 21.479,
+   "end": 21.739
+  },
+  {
+   "word": "four",
+   "start": 21.762,
+   "end": 21.984
+  },
+  {
+   "word": "feet",
+   "start": 22.004,
+   "end": 22.227
+  },
+  {
+   "word": "of",
+   "start": 22.246,
+   "end": 22.395
+  },
+  {
+   "word": "height,",
+   "start": 22.407,
+   "end": 22.742
+  },
+  {
+   "word": "so",
+   "start": 22.771,
+   "end": 22.919
+  },
+  {
+   "word": "you",
+   "start": 22.932,
+   "end": 23.118
+  },
+  {
+   "word": "can",
+   "start": 23.134,
+   "end": 23.32
+  },
+  {
+   "word": "open",
+   "start": 23.336,
+   "end": 23.559
+  },
+  {
+   "word": "the",
+   "start": 23.578,
+   "end": 23.764
+  },
+  {
+   "word": "lid",
+   "start": 23.78,
+   "end": 23.966
+  },
+  {
+   "word": "and",
+   "start": 23.982,
+   "end": 24.168
+  },
+  {
+   "word": "change",
+   "start": 24.184,
+   "end": 24.481
+  },
+  {
+   "word": "spools.",
+   "start": 24.507,
+   "end": 24.841
+  },
+  {
+   "word": "The",
+   "start": 25.05,
+   "end": 25.257
+  },
+  {
+   "word": "printer",
+   "start": 25.275,
+   "end": 25.648
+  },
+  {
+   "word": "and",
+   "start": 25.68,
+   "end": 25.888
+  },
+  {
+   "word": "AMS",
+   "start": 25.906,
+   "end": 26.113
+  },
+  {
+   "word": "together",
+   "start": 26.131,
+   "end": 26.545
+  },
+  {
+   "word": "weigh",
+   "start": 26.581,
+   "end": 26.871
+  },
+  {
+   "word": "about",
+   "start": 26.896,
+   "end": 27.186
+  },
+  {
+   "word": "twenty-six",
+   "start": 27.211,
+   "end": 27.709
+  },
+  {
+   "word": "and",
+   "start": 27.752,
+   "end": 27.959
+  },
+  {
+   "word": "a",
+   "start": 27.977,
+   "end": 28.101
+  },
+  {
+   "word": "half",
+   "start": 28.112,
+   "end": 28.361
+  },
+  {
+   "word": "kilos",
+   "start": 28.382,
+   "end": 28.672
+  },
+  {
+   "word": "before",
+   "start": 28.697,
+   "end": 29.029
+  },
+  {
+   "word": "you",
+   "start": 29.058,
+   "end": 29.265
+  },
+  {
+   "word": "add",
+   "start": 29.283,
+   "end": 29.49
+  },
+  {
+   "word": "spools,",
+   "start": 29.508,
+   "end": 29.881
+  },
+  {
+   "word": "around",
+   "start": 29.913,
+   "end": 30.245
+  },
+  {
+   "word": "fifty-eight",
+   "start": 30.273,
+   "end": 30.812
+  },
+  {
+   "word": "pounds.",
+   "start": 30.859,
+   "end": 31.232
+  },
+  {
+   "word": "And",
+   "start": 31.444,
+   "end": 31.659
+  },
+  {
+   "word": "the",
+   "start": 31.678,
+   "end": 31.893
+  },
+  {
+   "word": "AMS",
+   "start": 31.912,
+   "end": 32.127
+  },
+  {
+   "word": "3P",
+   "start": 32.146,
+   "end": 32.318
+  },
+  {
+   "word": "only",
+   "start": 32.333,
+   "end": 32.592
+  },
+  {
+   "word": "takes",
+   "start": 32.614,
+   "end": 32.915
+  },
+  {
+   "word": "spools",
+   "start": 32.942,
+   "end": 33.286
+  },
+  {
+   "word": "just",
+   "start": 33.316,
+   "end": 33.574
+  },
+  {
+   "word": "under",
+   "start": 33.597,
+   "end": 33.898
+  },
+  {
+   "word": "eight",
+   "start": 33.924,
+   "end": 34.226
+  },
+  {
+   "word": "inches",
+   "start": 34.252,
+   "end": 34.596
+  },
+  {
+   "word": "across",
+   "start": 34.626,
+   "end": 34.971
+  },
+  {
+   "word": "and",
+   "start": 35.001,
+   "end": 35.216
+  },
+  {
+   "word": "fifty",
+   "start": 35.235,
+   "end": 35.536
+  },
+  {
+   "word": "to",
+   "start": 35.562,
+   "end": 35.735
+  },
+  {
+   "word": "sixty-eight",
+   "start": 35.75,
+   "end": 36.309
+  },
+  {
+   "word": "millimeters",
+   "start": 36.358,
+   "end": 36.918
+  },
+  {
+   "word": "wide.",
+   "start": 36.966,
+   "end": 37.268
+  },
+  {
+   "word": "Many",
+   "start": 37.474,
+   "end": 37.708
+  },
+  {
+   "word": "standard",
+   "start": 37.728,
+   "end": 38.117
+  },
+  {
+   "word": "one",
+   "start": 38.151,
+   "end": 38.346
+  },
+  {
+   "word": "kilo",
+   "start": 38.362,
+   "end": 38.596
+  },
+  {
+   "word": "spools",
+   "start": 38.616,
+   "end": 38.928
+  },
+  {
+   "word": "fit,",
+   "start": 38.955,
+   "end": 39.188
+  },
+  {
+   "word": "but",
+   "start": 39.209,
+   "end": 39.403
+  },
+  {
+   "word": "check",
+   "start": 39.42,
+   "end": 39.693
+  },
+  {
+   "word": "the",
+   "start": 39.716,
+   "end": 39.911
+  },
+  {
+   "word": "size,",
+   "start": 39.928,
+   "end": 40.2
+  },
+  {
+   "word": "because",
+   "start": 40.224,
+   "end": 40.574
+  },
+  {
+   "word": "weight",
+   "start": 40.605,
+   "end": 40.916
+  },
+  {
+   "word": "alone",
+   "start": 40.943,
+   "end": 41.216
+  },
+  {
+   "word": "doesn't",
+   "start": 41.24,
+   "end": 41.59
+  },
+  {
+   "word": "tell",
+   "start": 41.62,
+   "end": 41.854
+  },
+  {
+   "word": "you.",
+   "start": 41.874,
+   "end": 42.108
+  },
+  {
+   "word": "Bigger",
+   "start": 42.308,
+   "end": 42.619
+  },
+  {
+   "word": "spools",
+   "start": 42.646,
+   "end": 42.957
+  },
+  {
+   "word": "go",
+   "start": 42.984,
+   "end": 43.14
+  },
+  {
+   "word": "on",
+   "start": 43.153,
+   "end": 43.309
+  },
+  {
+   "word": "an",
+   "start": 43.322,
+   "end": 43.478
+  },
+  {
+   "word": "external",
+   "start": 43.491,
+   "end": 43.88
+  },
+  {
+   "word": "holder.",
+   "start": 43.914,
+   "end": 44.264
+  },
+  {
+   "word": "That's",
+   "start": 44.474,
+   "end": 44.738
+  },
+  {
+   "word": "one",
+   "start": 44.761,
+   "end": 44.926
+  },
+  {
+   "word": "of",
+   "start": 44.94,
+   "end": 45.072
+  },
+  {
+   "word": "ten",
+   "start": 45.083,
+   "end": 45.248
+  },
+  {
+   "word": "things",
+   "start": 45.263,
+   "end": 45.526
+  },
+  {
+   "word": "I'd",
+   "start": 45.549,
+   "end": 45.714
+  },
+  {
+   "word": "check",
+   "start": 45.729,
+   "end": 45.96
+  },
+  {
+   "word": "before",
+   "start": 45.98,
+   "end": 46.243
+  },
+  {
+   "word": "buying.",
+   "start": 46.266,
+   "end": 46.563
+  },
+  {
+   "word": "The",
+   "start": 46.769,
+   "end": 46.964
+  },
+  {
+   "word": "rest",
+   "start": 46.981,
+   "end": 47.215
+  },
+  {
+   "word": "are",
+   "start": 47.236,
+   "end": 47.431
+  },
+  {
+   "word": "in",
+   "start": 47.448,
+   "end": 47.604
+  },
+  {
+   "word": "the",
+   "start": 47.617,
+   "end": 47.812
+  },
+  {
+   "word": "full",
+   "start": 47.829,
+   "end": 48.063
+  },
+  {
+   "word": "video.",
+   "start": 48.084,
+   "end": 48.396
+  },
+  {
+   "word": "Like,",
+   "start": 48.603,
+   "end": 48.957
+  },
+  {
+   "word": "share",
+   "start": 48.988,
+   "end": 49.341
+  },
+  {
+   "word": "and",
+   "start": 49.372,
+   "end": 49.625
+  },
+  {
+   "word": "subscribe.",
+   "start": 49.647,
+   "end": 50.253
+  }
+ ]
+}

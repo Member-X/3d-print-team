@@ -1,0 +1,2728 @@
+{
+ "title": "The Truth About Stronger Infill Patterns",
+ "duration": 538.875,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 4.044,
+   "line": "Ask online which infill pattern is strongest and you'll get a flood of answers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 4.044,
+   "end": 7.622,
+   "line": "Gyroid, cubic, honeycomb, triangles.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 7.622,
+   "end": 9.829,
+   "line": "People argue about it like it's a football team.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 9.829,
+   "end": 13.447,
+   "line": "The funny thing is that each of those answers can be right, for a different job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 13.447,
+   "end": 18.562,
+   "line": "A pattern that holds up well when a weight presses on it can do much less when the same part bends.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 18.562,
+   "end": 22.953,
+   "line": "So the useful question is how the part gets loaded, and the pattern follows from that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 22.953,
+   "end": 27.29,
+   "line": "In this video we'll go through the patterns your slicer offers and what each one is good at.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 27.29,
+   "end": 32.717,
+   "line": "That covers the straight-line ones, the column ones, the three-dimensional ones and a couple of specialists.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 32.717,
+   "end": 34.657,
+   "line": "You'll also get a quick way to pick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b010",
+   "start": 34.657,
+   "end": 40.358,
+   "line": "And at the end I'll come back to one part, a wall-mounted shelf bracket, and tell you which pattern I'd give it and why.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b011",
+   "start": 40.358,
+   "end": 41.891,
+   "line": "One thing before we start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b012",
+   "start": 41.891,
+   "end": 44.192,
+   "line": "Infill is the inside of the print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b013",
+   "start": 44.192,
+   "end": 47.833,
+   "line": "If you haven't seen the walls versus infill video, it's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b014",
+   "start": 47.833,
+   "end": 52.583,
+   "line": "The short version is that walls and top layers usually do more for strength than infill does.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b015",
+   "start": 52.583,
+   "end": 56.694,
+   "line": "So think of everything in this video as the next step after you've sorted your walls.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b016",
+   "start": 56.694,
+   "end": 60.317,
+   "line": "To compare patterns fairly, you have to know what you're asking them to do.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b017",
+   "start": 60.317,
+   "end": 62.651,
+   "line": "Most loads come down to a few kinds.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b018",
+   "start": 62.651,
+   "end": 67.46,
+   "line": "The first is squeezing, a weight pressing on the part, like the feet under a heavy planter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b019",
+   "start": 67.46,
+   "end": 73.07,
+   "line": "The second is bending, where one end is held and the other end gets pushed, like a hook or a bracket.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b020",
+   "start": 73.07,
+   "end": 77.585,
+   "line": "Bending puts most of the stress in the outer skin, which is why walls matter so much there.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b021",
+   "start": 77.585,
+   "end": 80.739,
+   "line": "The third is a straight pull along the part, like a strap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b022",
+   "start": 80.739,
+   "end": 86.345,
+   "line": "And then there are parts that get dropped and knocked around from all sides, like a phone stand that lives in a bag.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b023",
+   "start": 86.345,
+   "end": 88.012,
+   "line": "One more thing to keep in mind.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b024",
+   "start": 88.012,
+   "end": 91.129,
+   "line": "The printer builds the infill in layers, from the bed up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b025",
+   "start": 91.129,
+   "end": 97.471,
+   "line": "So the direction that counts is how the load lines up with those layers, which isn't always the way the part sits once you use it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b026",
+   "start": 97.471,
+   "end": 100.088,
+   "line": "Patterns also come in two rough families.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b027",
+   "start": 100.088,
+   "end": 106.286,
+   "line": "Some, like grid and triangles, stack the same shape up the part, so they build straight columns from the bottom to the top.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b028",
+   "start": 106.286,
+   "end": 112.221,
+   "line": "Others, like cubic and gyroid, change shape as they go up and build a lattice that leans in more than one direction.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b029",
+   "start": 112.221,
+   "end": 113.888,
+   "line": "Let's start with the plain ones.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b030",
+   "start": 113.888,
+   "end": 117.815,
+   "line": "Cura calls it lines and PrusaSlicer calls it rectilinear.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b031",
+   "start": 117.815,
+   "end": 122.246,
+   "line": "It lays straight lines in one direction, then turns them ninety degrees on the next layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b032",
+   "start": 122.246,
+   "end": 125.415,
+   "line": "Grid puts both directions on the same layer, so they cross.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b033",
+   "start": 125.415,
+   "end": 129.294,
+   "line": "Both print fast, because the nozzle mostly moves in long straight runs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b034",
+   "start": 129.294,
+   "end": 132.138,
+   "line": "And a printed line is strongest along its own length.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b035",
+   "start": 132.138,
+   "end": 137.146,
+   "line": "The catch is that the normal version alternates, so half the layers always run the other way.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b036",
+   "start": 137.146,
+   "end": 145.136,
+   "line": "If you want every layer lined up with one pull, PrusaSlicer, Bambu Studio and Orca have a pattern called aligned rectilinear that does exactly that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b037",
+   "start": 145.136,
+   "end": 148.111,
+   "line": "Most slicers also let you rotate the infill angle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b038",
+   "start": 148.111,
+   "end": 150.994,
+   "line": "Check a few layers in the preview to see what you actually got.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b039",
+   "start": 150.994,
+   "end": 153.515,
+   "line": "Grid has the problem I mentioned in the walls video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b040",
+   "start": 153.515,
+   "end": 158.846,
+   "line": "Where lines cross on the same layer, filament piles up a little, and the nozzle can catch on the bumps.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b041",
+   "start": 158.846,
+   "end": 162.849,
+   "line": "That's annoying on a fast printer, and it can knock a tall, thin part loose.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b042",
+   "start": 162.849,
+   "end": 166.101,
+   "line": "So lines and grid are good for quick prints and simple parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b043",
+   "start": 166.101,
+   "end": 169.113,
+   "line": "Triangles and honeycomb both stack into tall columns.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b044",
+   "start": 169.113,
+   "end": 173.954,
+   "line": "When the squeeze runs along those columns, they hold up well, much like pillars holding up a building.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b045",
+   "start": 173.954,
+   "end": 175.571,
+   "line": "Triangles have another trick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b046",
+   "start": 175.571,
+   "end": 182.767,
+   "line": "A triangle resists changing shape within its own layer, so triangle infill helps flat parts stay stiff sideways, like a base plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b047",
+   "start": 182.767,
+   "end": 186.001,
+   "line": "The thin printed sides can still bend, so it isn't magic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b048",
+   "start": 186.001,
+   "end": 187.054,
+   "line": "And there's a catch.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b049",
+   "start": 187.054,
+   "end": 192.53,
+   "line": "Triangle lines cross on the same layer just like grid, three at a time, so they build up bumps too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b050",
+   "start": 192.53,
+   "end": 197.237,
+   "line": "If your slicer has tri-hexagon, it shifts the lines so they don't all meet at one point.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b051",
+   "start": 197.237,
+   "end": 200.118,
+   "line": "Honeycomb is the one that looks the most impressive in the preview.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b052",
+   "start": 200.118,
+   "end": 201.907,
+   "line": "It does make strong columns.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b053",
+   "start": 201.907,
+   "end": 203.242,
+   "line": "The cost is time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b054",
+   "start": 203.242,
+   "end": 209.502,
+   "line": "The nozzle changes direction constantly to trace all those hexagons, so honeycomb is one of the slowest patterns you can pick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b055",
+   "start": 209.502,
+   "end": 215.7,
+   "line": "For a lot of everyday parts, triangles or grid at a slightly higher percentage will do a similar job in less time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b056",
+   "start": 215.7,
+   "end": 218.491,
+   "line": "Compare the time estimate in your slicer and see.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b057",
+   "start": 218.491,
+   "end": 222.332,
+   "line": "What none of these patterns can do is stop a part from splitting between layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b058",
+   "start": 222.332,
+   "end": 228.954,
+   "line": "That weak spot is in the bond between the layers themselves, and no infill pattern fixes it, including the ones coming up next.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b059",
+   "start": 228.954,
+   "end": 232.969,
+   "line": "As the walls video showed, that comes down to how you turn the part on the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b060",
+   "start": 232.969,
+   "end": 235.941,
+   "line": "Now the three-dimensional patterns, starting with cubic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b061",
+   "start": 235.941,
+   "end": 238.569,
+   "line": "Picture a stack of cubes tipped up on one corner.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b062",
+   "start": 238.569,
+   "end": 244.823,
+   "line": "Each layer slices through those tilted cubes at a slightly different spot, so the lines shift as the print grows.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b063",
+   "start": 244.823,
+   "end": 249.805,
+   "line": "The result is a lattice that braces the part from all three directions, instead of just along one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b064",
+   "start": 249.805,
+   "end": 253.792,
+   "line": "That makes cubic a good all-rounder for parts that get pushed from different sides.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b065",
+   "start": 253.792,
+   "end": 258.267,
+   "line": "It prints in straight lines, so it's fairly quick, though its lines do cross like grid.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b066",
+   "start": 258.267,
+   "end": 260.474,
+   "line": "Cubic also has cousins worth knowing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b067",
+   "start": 260.474,
+   "end": 263.901,
+   "line": "PrusaSlicer, Bambu Studio and Orca have adaptive cubic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b068",
+   "start": 263.901,
+   "end": 269.38,
+   "line": "It keeps the cubes small near the outside of the part and makes them bigger in the middle, where they do less work.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b069",
+   "start": 269.38,
+   "end": 272.303,
+   "line": "Cura has a similar idea called cubic subdivision.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b070",
+   "start": 272.303,
+   "end": 276.192,
+   "line": "You keep the dense support near the walls and save filament and time in the center.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b071",
+   "start": 276.192,
+   "end": 279.459,
+   "line": "Next up is gyroid, the pattern a lot of people swear by.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b072",
+   "start": 279.459,
+   "end": 281.081,
+   "line": "Gyroid is the wavy one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b073",
+   "start": 281.081,
+   "end": 284.376,
+   "line": "It's based on a shape mathematicians call a minimal surface.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b074",
+   "start": 284.376,
+   "end": 287.884,
+   "line": "In a print, it shows up as smooth curves that shift on every layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b075",
+   "start": 287.884,
+   "end": 294.103,
+   "line": "Like cubic, it braces the part in all three directions, so it's a balanced choice when you can't predict how the part will get loaded.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b076",
+   "start": 294.103,
+   "end": 298.397,
+   "line": "A printed gyroid part is still weakest across its layers, though, like any print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b077",
+   "start": 298.397,
+   "end": 300.457,
+   "line": "It also has two practical perks.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b078",
+   "start": 300.457,
+   "end": 306.074,
+   "line": "Its lines don't cross each other within a layer, so you don't get the buildup you see at grid or triangle crossings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b079",
+   "start": 306.074,
+   "end": 312.33,
+   "line": "And the spaces inside connect up, so air or liquid can pass through them, as long as there's a way in and out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b080",
+   "start": 312.33,
+   "end": 314.343,
+   "line": "So is gyroid the strongest?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b081",
+   "start": 314.343,
+   "end": 316.039,
+   "line": "There's no universal winner.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b082",
+   "start": 316.039,
+   "end": 333.826,
+   "line": "In a lot of tests gyroid scores near the top when a part gets loaded from more than one direction, but it doesn't win them all. One study that squeezed small PLA cubes found a pattern called octet ahead of gyroid. In other tests, honeycomb came out ahead on pulling and impact. And lines lined up with a pull can carry that pull very well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b083",
+   "start": 333.826,
+   "end": 338.454,
+   "line": "The curves can also print a little slower on some printers, since the nozzle is always turning.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b084",
+   "start": 338.454,
+   "end": 346.332,
+   "line": "Newer versions of Bambu Studio and Orca also list cross hatch, and a couple of wavy patterns called T-P-M-S that are gyroid's relatives.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b085",
+   "start": 346.332,
+   "end": 349.165,
+   "line": "The same question about the load decides whether to use them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b086",
+   "start": 349.165,
+   "end": 351.927,
+   "line": "The last two patterns have more specialized jobs.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b087",
+   "start": 351.927,
+   "end": 357.36,
+   "line": "Concentric copies the outline of the part inward, ring after ring, like the growth rings in a tree.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b088",
+   "start": 357.36,
+   "end": 362.829,
+   "line": "It's popular for flexible filament like TPU, for things like a soft phone case or a squishy foot.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b089",
+   "start": 362.829,
+   "end": 367.267,
+   "line": "It can also do surprisingly well in a rigid part when the load runs along the rings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b090",
+   "start": 367.267,
+   "end": 372.78,
+   "line": "Push across them, though, and nothing inside ties one ring to the next, so the walls end up doing the work.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b091",
+   "start": 372.78,
+   "end": 374.656,
+   "line": "Lightning is the other extreme.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b092",
+   "start": 374.656,
+   "end": 378.396,
+   "line": "It only grows little branches where the top surface needs something to sit on.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b093",
+   "start": 378.396,
+   "end": 382.828,
+   "line": "That saves a lot of filament inside the part, and often a lot of time, depending on the shape.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b094",
+   "start": 382.828,
+   "end": 387.544,
+   "line": "It's a great pick for a figurine or a display model, where the shell is strong enough on its own.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b095",
+   "start": 387.544,
+   "end": 391.205,
+   "line": "Just don't count on it to reinforce anything, because there's very little inside.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b096",
+   "start": 391.205,
+   "end": 393.672,
+   "line": "So how much does the pattern really change?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b097",
+   "start": 393.672,
+   "end": 397.237,
+   "line": "In a lot of studies, infill percentage turned out to be the bigger factor.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b098",
+   "start": 397.237,
+   "end": 398.437,
+   "line": "But not in all of them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b099",
+   "start": 398.437,
+   "end": 402.376,
+   "line": "In one compression test, twenty percent grid beat forty percent gyroid.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b100",
+   "start": 402.376,
+   "end": 406.229,
+   "line": "So a pattern change can matter, and a higher percentage isn't always the answer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b101",
+   "start": 406.229,
+   "end": 409.3,
+   "line": "You also don't have to use one setting for the whole part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b102",
+   "start": 409.3,
+   "end": 416.957,
+   "line": "Most slicers let you drop a modifier shape onto one area, like the corner of a bracket or the space around a screw, and give just that spot more infill.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b103",
+   "start": 416.957,
+   "end": 419.347,
+   "line": "The rest of the part stays light and quick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b104",
+   "start": 419.347,
+   "end": 423.055,
+   "line": "Results change with the filament, the printer and the test itself.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b105",
+   "start": 423.055,
+   "end": 428.897,
+   "line": "So treat any single chart you see online as one data point, and that goes for any chart I show you too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b106",
+   "start": 428.897,
+   "end": 434.325,
+   "line": "If a part really matters, print a few of each version and test them the same way, under a load like the real one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b107",
+   "start": 434.325,
+   "end": 436.392,
+   "line": "And wear safety glasses when you break them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b108",
+   "start": 436.392,
+   "end": 438.932,
+   "line": "The quick way to pick comes down to one question.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b109",
+   "start": 438.932,
+   "end": 440.545,
+   "line": "How does the part get loaded?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b110",
+   "start": 440.545,
+   "end": 469.954,
+   "line": "If it's squeezed along the build direction, like feet, risers and stands printed upright, start with a column pattern. Triangles or grid are quicker than honeycomb. If it bends, sort the walls and the way it sits on the plate first. Then pick the infill. If it gets loaded from different directions, or you're not sure, use gyroid or cubic. If it's a pull in one known direction, try aligned lines. If the part is soft TPU, try concentric or gyroid. And if nothing pushes on it at all, use lightning and save the filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b111",
+   "start": 469.954,
+   "end": 471.802,
+   "line": "So, the shelf bracket from the start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b112",
+   "start": 471.802,
+   "end": 474.972,
+   "line": "It's screwed to a wall, and the shelf presses down on its arm.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b113",
+   "start": 474.972,
+   "end": 477.853,
+   "line": "That looks like weight pressing down, but look at where it's held.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b114",
+   "start": 477.853,
+   "end": 481.674,
+   "line": "The arm is fixed at one end and loaded along its length, so it bends.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b115",
+   "start": 481.674,
+   "end": 483.978,
+   "line": "Bending is a job for walls first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b116",
+   "start": 483.978,
+   "end": 487.55,
+   "line": "I'd print it on its side, so every layer is a full L shape.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b117",
+   "start": 487.55,
+   "end": 490.739,
+   "line": "Then I'd give it four walls and an extra top and bottom layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b118",
+   "start": 490.739,
+   "end": 494.67,
+   "line": "For the inside, I'd use gyroid or cubic at around twenty percent.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b119",
+   "start": 494.67,
+   "end": 497.823,
+   "line": "A bracket also gets knocked and twisted as you load the shelf.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b120",
+   "start": 497.823,
+   "end": 500.666,
+   "line": "That lines up with the starting settings from the walls video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b121",
+   "start": 500.666,
+   "end": 503.606,
+   "line": "I'd print it in PETG, like in the filament video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b122",
+   "start": 503.606,
+   "end": 507.079,
+   "line": "Treat those as a starting point for a prototype, not a load rating.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b123",
+   "start": 507.079,
+   "end": 512.872,
+   "line": "The shape, the screws and the wall fixings all matter, and plastic can slowly creep under a steady load.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b124",
+   "start": 512.872,
+   "end": 515.344,
+   "line": "So use a printed bracket for light things only.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b125",
+   "start": 515.344,
+   "end": 517.492,
+   "line": "Don't hang anything heavy or dangerous on it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b126",
+   "start": 517.492,
+   "end": 521.932,
+   "line": "And go easy on the screws, because on its side the screw holes run along the layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b127",
+   "start": 521.932,
+   "end": 524.603,
+   "line": "If you take one thing from this, make it the question.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b128",
+   "start": 524.603,
+   "end": 527.615,
+   "line": "Before you pick a pattern, ask how the part gets loaded.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b129",
+   "start": 527.615,
+   "end": 531.902,
+   "line": "Which infill pattern do you use for almost everything, and has it ever let you down?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b130",
+   "start": 531.902,
+   "end": 533.1,
+   "line": "Tell me in the comments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b131",
+   "start": 533.1,
+   "end": 538.875,
+   "line": "If this helped, give it a like, share it with someone who's still arguing about gyroid, and subscribe for the next one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 56.694,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 56.694,
+   "end": 166.101,
+   "mood": "hopeful",
+   "intensity": 0.34
+  },
+  {
+   "start": 166.101,
+   "end": 232.969,
+   "mood": "playful",
+   "intensity": 0.36
+  },
+  {
+   "start": 232.969,
+   "end": 349.165,
+   "mood": "wonder",
+   "intensity": 0.36
+  },
+  {
+   "start": 349.165,
+   "end": 391.205,
+   "mood": "calm",
+   "intensity": 0.34
+  },
+  {
+   "start": 391.205,
+   "end": 436.392,
+   "mood": "tension",
+   "intensity": 0.32
+  },
+  {
+   "start": 436.392,
+   "end": 469.954,
+   "mood": "playful",
+   "intensity": 0.38
+  },
+  {
+   "start": 469.954,
+   "end": 521.932,
+   "mood": "hopeful",
+   "intensity": 0.36
+  },
+  {
+   "start": 521.932,
+   "end": 538.875,
+   "mood": "hopeful",
+   "intensity": 0.44
+  }
+ ],
+ "sfx": []
+}

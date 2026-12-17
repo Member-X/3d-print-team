@@ -1,0 +1,190 @@
+[00:00.00 -> 00:05.54] This mini lamp has a shade full of crescent moons, and the light inside is a small LED you can buy as a kit.
+[00:05.72 -> 00:10.42] I designed the base and the shade with four tools in a free CAD program that runs in your browser.
+[00:10.60 -> 00:14.84] One of those tools wouldn't do what I first asked it to, so I'll show you the workaround too.
+[00:15.02 -> 00:17.91] Today we're building it in Layerling, start to finish.
+[00:18.09 -> 00:22.71] A base that holds the light and hides the cable, and a shade with moon-shaped holes.
+[00:22.89 -> 00:26.31] Along the way you'll learn Loft, Cut out, Hull and Punch.
+[00:26.49 -> 00:28.94] Those four cover a lot of everyday design.
+[00:29.12 -> 00:36.34] Shapes that change from one outline to another, pockets for parts you bought, slots and smooth joins, and patterns cut straight through a wall.
+[00:36.52 -> 00:38.99] Layerling is free, and the link is in the description.
+[00:39.17 -> 00:43.70] Later on, I'll show you where Loft hit its limits in my tests, and what I did instead.
+[00:43.88 -> 00:46.31] Everything starts with the part you're designing around.
+[00:46.49 -> 00:48.60] This is Bambu Lab's LED Lamp Kit.
+[00:48.78 -> 00:54.53] It's a five volt, three watt light with a cable about one point four meters long, that's about fifty six inches.
+[00:54.71 -> 00:56.61] The light itself is a flat disc.
+[00:56.79 -> 01:00.73] Mine measures about fifty nine and a half millimeters across and eight point three thick.
+[01:00.91 -> 01:04.67] Listings don't all agree on the size, so measure yours before you design.
+[01:04.85 -> 01:09.11] It sticks down with an adhesive pad on the back, so there are no screw holes to line up.
+[01:09.29 -> 01:14.19] The cable comes out of the side edge, runs to a little button box, and ends in a USB plug.
+[01:14.36 -> 01:15.78] That gives us three jobs.
+[01:15.96 -> 01:17.40] A pocket the light sits in.
+[01:17.58 -> 01:21.01] A way for the cable to get out underneath without the lamp rocking on the table.
+[01:21.19 -> 01:23.63] And a shade that drops on and lifts off again.
+[01:23.81 -> 01:25.06] First, the base.
+[01:25.25 -> 01:27.99] A plain cylinder would work, but it looks like a hockey puck.
+[01:28.17 -> 01:31.49] I want a wide, steady foot that rises into the shape of the shade.
+[01:31.67 -> 01:33.03] That's what Loft is for.
+[01:33.21 -> 01:36.91] A loft joins one outline at the bottom to a different outline at the top.
+[01:37.09 -> 01:39.01] Drop a Loft shape onto the workplane.
+[01:39.19 -> 01:43.35] Set the bottom outline to Circle, one hundred and ten millimeters wide and long.
+[01:43.53 -> 01:47.37] Set the top outline to Polygon with eight corners, eighty two millimeters.
+[01:47.55 -> 01:48.94] Make it twenty four tall.
+[01:49.12 -> 01:50.92] Next, Smooth transition.
+[01:51.10 -> 01:54.04] At zero the sides run straight, like a cone.
+[01:54.22 -> 01:58.96] At one hundred they leave both ends straight up and curve in between, like a hose adapter.
+[01:59.14 -> 02:03.71] I'm using sixty percent, which gives the foot a soft flare, a bit like the bottom of a candlestick.
+[02:03.89 -> 02:06.47] On top of the loft go two flat octagons.
+[02:06.65 -> 02:09.32] The first is the same eighty two millimeters, six tall.
+[02:09.50 -> 02:11.44] That's the ledge the shade stands on.
+[02:11.62 -> 02:13.95] The second is smaller and sits on top of that.
+[02:14.13 -> 02:17.48] It's a ring the shade slips over, so it can't slide off the base.
+[02:17.66 -> 02:23.03] The shade wall will be two millimeters thick, so the inside of the shade is about seventy eight across the points.
+[02:23.21 -> 02:26.65] Take a little off for play, and the ring ends up seventy six point six.
+[02:26.83 -> 02:32.36] That leaves a few tenths of a millimeter of room at the bottom, and a bit less at the top, because the shade tapers.
+[02:32.54 -> 02:36.52] Treat it as a starting gap, because every printer and filament is a little different.
+[02:36.70 -> 02:41.87] If you want to find your own number, my lids video walks through a quick fit test, and it's linked in the description.
+[02:42.04 -> 02:44.57] Group the loft and the two octagons into one body.
+[02:44.75 -> 02:45.78] Now for the light.
+[02:45.96 -> 02:50.02] I make a stand-in for it, a cylinder fifty nine and a half across and nine tall.
+[02:50.20 -> 02:52.47] That's the light plus a little for the adhesive pad.
+[02:52.65 -> 02:55.19] Lift it so its top lines up with the top of the ring.
+[02:55.37 -> 02:58.56] Select the stand-in, then the base, and pick Cut out.
+[02:58.75 -> 03:01.13] The stand-in is the Part, and it stays.
+[03:01.31 -> 03:03.16] The base is the Body to cut.
+[03:03.34 -> 03:06.88] Clearance sets how much bigger the hole is than the part, on every side.
+[03:07.06 -> 03:11.90] I'm using zero point four millimeters, because a pocket this wide is easier to fit with a bit of room.
+[03:12.08 -> 03:15.01] Click Cut out, and the base gets a pocket the shape of the light.
+[03:15.19 -> 03:20.28] The clearance goes all the way round, the bottom too, so the light ends up sitting just below the rim.
+[03:20.46 -> 03:21.27] I like that.
+[03:21.45 -> 03:23.19] It hides the silver edge a little.
+[03:23.38 -> 03:26.90] The stand-in stays where it was, so you can hide it or move it out of the way.
+[03:27.08 -> 03:27.98] Now the cable.
+[03:28.16 -> 03:30.64] It has to go down through the base, so it needs a hole.
+[03:30.82 -> 03:33.16] The plug and the button box both have to fit through it.
+[03:33.34 -> 03:40.37] On my kit the button box is fifteen point eight millimeters wide and fourteen point seven thick, and the plug is fourteen point three.
+[03:40.54 -> 03:44.72] So I made a hole seventeen by sixteen, with rounded corners, at the back of the pocket floor.
+[03:44.90 -> 03:46.83] That leaves about a millimeter to spare.
+[03:47.01 -> 03:49.97] Measure your own kit, because they may not all be the same.
+[03:50.16 -> 03:53.68] Then the cable needs a path under the base, so the lamp doesn't sit on it.
+[03:53.85 -> 03:55.26] This is where Hull comes in.
+[03:55.44 -> 03:59.47] Hull wraps everything you select in one smooth shape, as if you'd shrink-wrapped it.
+[03:59.65 -> 04:05.78] Make a round hole three point seven millimeters across and four point two tall, sitting on the workplane, inside the drop hole.
+[04:05.96 -> 04:08.09] Make a second one at the back edge of the base.
+[04:08.26 -> 04:09.94] Select both and click Hull.
+[04:10.12 -> 04:12.82] With two circles, you get a long slot with round ends.
+[04:13.00 -> 04:16.07] And because both circles were holes, the slot is a hole too.
+[04:16.25 -> 04:20.36] Group it with the base, and you get a channel along the bottom, from the drop hole out to the back.
+[04:20.54 -> 04:25.39] My cable is three millimeters thick, so it sits just inside the channel, and the base still sits flat.
+[04:25.57 -> 04:26.58] One last touch.
+[04:26.76 -> 04:29.80] A cable in an open channel can drop out when you pick the lamp up.
+[04:29.98 -> 04:36.08] So I added three pairs of little bumps along the bottom edge of the channel, each two millimeters wide and one point four tall.
+[04:36.26 -> 04:40.19] Each pair leaves a gap of two point eight millimeters, a bit less than the cable.
+[04:40.37 -> 04:44.08] The cable squeezes past them when you press it in, and then it stays put.
+[04:44.26 -> 04:47.65] Add the bumps after you've grouped the holes, so the holes don't cut them away.
+[04:47.83 -> 04:49.64] One more thing before the base is done.
+[04:49.82 -> 04:53.34] Turn it twenty two and a half degrees, so a flat side faces the front.
+[04:53.52 -> 04:56.67] We'll turn the shade the same way in a minute, and the two have to match.
+[04:56.85 -> 05:01.87] If only one of them is turned, the corners of the ring land on the flat sides of the shade, and it won't go on.
+[05:02.05 -> 05:03.29] That's the whole base.
+[05:03.46 -> 05:08.66] A lofted foot, a seat for the shade, a pocket for the light, and a hole and a channel for the cable.
+[05:08.84 -> 05:10.72] I'll get it printing while we make the shade.
+[05:10.90 -> 05:12.33] The shade is another loft.
+[05:12.51 -> 05:17.95] Bottom outline: Polygon, eight corners, eighty two millimeters, so it matches the ledge.
+[05:18.13 -> 05:21.38] Top outline: the same octagon, but sixty six millimeters.
+[05:21.56 -> 05:23.02] Height one hundred and forty.
+[05:23.20 -> 05:25.22] That gives a gentle taper toward the top.
+[05:25.40 -> 05:27.08] Set the wall to two millimeters.
+[05:27.26 -> 05:29.88] The loft becomes a tube, open at both ends.
+[05:30.06 -> 05:32.59] The open top lets light wash up onto the ceiling.
+[05:32.77 -> 05:37.53] Lift it so it stands on the ledge, then turn it twenty two and a half degrees, the same as the base.
+[05:37.71 -> 05:41.29] Now a flat face points straight at you, and that matters for the punching.
+[05:41.47 -> 05:42.72] Now the moons.
+[05:42.90 -> 05:46.74] Layerling has a Crescent shape in its library, so that's the obvious place to start.
+[05:46.92 -> 05:49.44] Before you punch it into the whole shade, test it.
+[05:49.62 -> 05:53.32] Stand up a small box, two millimeters thick, and punch the crescent through it.
+[05:53.50 -> 05:57.15] Then open the visibility menu and turn on Show overhangs.
+[05:57.33 -> 06:00.68] It paints red anywhere the printer would have to lay filament over thin air.
+[06:00.86 -> 06:04.31] That's anything leaning out more than about forty five degrees from straight up.
+[06:04.49 -> 06:06.20] That matters a lot on a lamp shade.
+[06:06.38 -> 06:10.53] Every hole in a standing wall has a top edge, and the printer has to build across it.
+[06:10.71 -> 06:13.17] The flatter that edge is, the more it can droop.
+[06:13.35 -> 06:19.93] The hole from the built-in crescent has a shallow, almost flat stretch across the top, and at every tilt I tried, the red stayed.
+[06:20.11 -> 06:22.37] So I made my own moon from two circles.
+[06:22.55 -> 06:27.71] Drop a cylinder twelve millimeters across, stand it up so it faces the shade, and move it out in front.
+[06:27.89 -> 06:31.79] Then make a bigger cylinder, about twenty one and a half across, and set it to Hole.
+[06:31.97 -> 06:37.48] Slide it about nine and a half millimeters to the right and two up, so it bites most of the first circle away.
+[06:37.66 -> 06:39.52] Group the two, and you've got a crescent.
+[06:39.70 -> 06:45.03] That small tilt on the bite leaves only about four millimeters of top edge that's flatter than the printer likes.
+[06:45.21 -> 06:49.79] A gap that short is easy for the printer to bridge, so the moons should print without supports.
+[06:49.97 -> 06:51.64] You'll see how they came out in a minute.
+[06:51.82 -> 06:56.99] For a plain round hole, Layerling has a Teardrop hole shape that does the same job with a pointed top.
+[06:57.17 -> 07:01.52] I went deeper on overhangs and bridges in my supports video, and it's linked in the description.
+[07:01.70 -> 07:03.73] One moon isn't much of a night sky.
+[07:03.91 -> 07:08.66] Use Pattern to repeat it in a row going up: seven moons, seventeen millimeters apart.
+[07:08.84 -> 07:13.01] Copy that column and move it twelve millimeters to the side and eight and a half up.
+[07:13.19 -> 07:16.00] Then delete its top moon, so it stays clear of the rim.
+[07:16.18 -> 07:16.97] Group them all.
+[07:17.15 -> 07:19.04] Thirteen moons, ready to punch.
+[07:19.22 -> 07:22.05] Select the moons, then the shade, and open Punch.
+[07:22.23 -> 07:27.50] Punch takes the outline of the first object, seen along one direction, and cuts it straight through the other.
+[07:27.68 -> 07:29.71] The moons don't even have to touch the shade.
+[07:29.89 -> 07:33.59] Set the direction to Y, which runs front to back, and click Punch.
+[07:33.77 -> 07:34.73] Now look at the back.
+[07:34.91 -> 07:38.21] Punch goes all the way through, so the back face got the same moons.
+[07:38.39 -> 07:40.12] Two faces done with one click.
+[07:40.30 -> 07:44.24] Turn the moons to face the side, set the direction to X, and punch again.
+[07:44.42 -> 07:45.66] That's four faces.
+[07:45.84 -> 07:49.50] Then turn the shade forty five degrees and punch both directions once more.
+[07:49.68 -> 07:51.65] All eight faces now have moons.
+[07:51.83 -> 07:55.00] The moons stay exactly as they were, so hide them when you're done.
+[07:55.18 -> 07:56.38] Then run Print check.
+[07:56.56 -> 08:03.00] It looks for thin walls, floating parts and broken surfaces before you waste any filament, and it lists the overhangs too.
+[08:03.18 -> 08:05.79] All that's left is a little red at the top of each moon.
+[08:05.97 -> 08:09.35] It's only a few millimeters long, short enough for the printer to bridge.
+[08:09.53 -> 08:11.93] Give it one more look in your slicer before you print.
+[08:12.11 -> 08:13.50] Now the part I promised.
+[08:13.68 -> 08:16.74] My first plan was a six-sided shade that turned round at the top.
+[08:16.92 -> 08:20.47] In the version of Layerling I used, three things went wrong in my tests.
+[08:20.65 -> 08:22.08] First, the hexagon.
+[08:22.26 -> 08:25.11] A loft sizes its polygon by the box around it.
+[08:25.29 -> 08:28.04] A regular hexagon is a bit wider one way than the other.
+[08:28.21 -> 08:32.00] When I set the box to match that, the loft stopped working with the other tools.
+[08:32.18 -> 08:34.66] An octagon fits a square box, so it was happy.
+[08:34.84 -> 08:39.49] Second, going from a polygon to a circle with a wall on it left gaps in the surface.
+[08:39.67 -> 08:42.51] Third, when I added a twist, the cuts failed again.
+[08:42.69 -> 08:45.62] So I kept the shade octagon to octagon with a plain taper.
+[08:45.80 -> 08:49.88] The round-to-octagon change went on the base instead, where the loft is solid.
+[08:50.07 -> 08:53.90] If you need a round, curvy shade, the Vase shape might be a better fit.
+[08:54.08 -> 08:57.07] I used it in my plant pot video, and it's linked in the description.
+[08:57.25 -> 09:01.37] The lesson: after you make a loft, run Print check or try one quick cut.
+[09:01.55 -> 09:05.11] If it fails, simplify the loft before you build anything on top of it.
+[09:05.29 -> 09:06.79] Export both parts.
+[09:06.97 -> 09:12.96] I printed them in PLA on a zero point two millimeter standard profile, with two walls and fifteen percent infill.
+[09:13.14 -> 09:14.66] No supports on either part.
+[09:14.84 -> 09:16.51] The base prints flat on its foot.
+[09:16.69 -> 09:22.44] The pocket is open at the top, and the channel's roof is under four millimeters across, short enough for the printer to bridge.
+[09:22.62 -> 09:23.97] It took a bit over an hour.
+[09:24.15 -> 09:28.68] Print the shade in white or a pale color, so light shows through the walls as well as the moons.
+[09:28.86 -> 09:33.93] Try a short test if you're not sure, because a two millimeter wall glows more in some filaments than others.
+[09:34.11 -> 09:38.27] It stands upright with no supports, and on my printer it took a bit over two hours.
+[09:38.45 -> 09:40.83] The moons printed clean, straight up the wall.
+[09:41.01 -> 09:42.54] Assembly takes about a minute.
+[09:42.73 -> 09:45.52] Drop the plug down through the hole, then the button box.
+[09:45.70 -> 09:50.14] Pull the cable through underneath and press it into the channel, from the hole out to the back.
+[09:50.32 -> 09:52.43] It clicks past the bumps and stays there.
+[09:52.61 -> 09:55.58] Peel the backing off the pad, and press the light into the pocket.
+[09:55.76 -> 09:57.15] Drop the shade over the ring.
+[09:57.33 -> 10:01.64] Then plug it into a five volt USB charger with a full-size USB port.
+[10:01.82 -> 10:03.22] A quick note on heat.
+[10:03.40 -> 10:09.16] Even a small LED makes some heat, so after it's been on for a while, feel the base and the shade near the light.
+[10:09.34 -> 10:14.45] PLA can start to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius.
+[10:14.63 -> 10:18.93] So stick with a small LED like this one, and don't put a hot bulb in a printed shade.
+[10:19.11 -> 10:20.36] Then turn the lights off.
+[10:20.53 -> 10:27.65] Loft for shapes that change, Cut out for pockets that fit, Hull for slots and smooth joins, and Punch for patterns straight through a wall.
+[10:27.83 -> 10:34.10] This is a mini lamp, about seventeen centimeters tall, that's just under seven inches, so it fits on a desk or a nightstand.
+[10:34.28 -> 10:35.28] Now it's your turn.
+[10:35.46 -> 10:40.50] Design your own mini lamp, with a different base, a different shade, whatever you like, and share it.
+[10:40.68 -> 10:42.72] Post a link in the comments so we can all see it.
+[10:42.90 -> 10:44.38] What would you punch into yours?
+[10:44.56 -> 10:46.63] Stars, hearts, your initials?
+[10:46.81 -> 10:52.80] If this helped, give it a like, share it with someone who'd want a lamp like this, and subscribe for more free design builds.

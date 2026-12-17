@@ -1,0 +1,1 @@
+import { NS_CUTS } from './src/nozzle/NozShorts'; import fs from 'node:fs'; for (const k of ['s1','s2','s3']) fs.writeFileSync('H:/ClaudeStuff/3d-print-team/video-scripts/nozzle-04-vs-08/noz_cuts_' + k + '.json', JSON.stringify((NS_CUTS as any)[k].map((s: number, i: number) => [s, i ? 'beat' : 'clip']))); console.log('ok');

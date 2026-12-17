@@ -1,0 +1,165 @@
+[00:00.00 -> 00:02.29] Three Christmas ornaments, each with a name on it.
+[00:02.47 -> 00:07.46] A twisted tree, a crystal snowflake, and a gyroscope that spins straight off the print bed.
+[00:07.64 -> 00:11.84] I designed all three in a free CAD program that runs in your browser called Layer-Ling.
+[00:12.02 -> 00:17.17] My first gyroscope fell apart in my hand, so I'll show you why, and the rule behind the fix.
+[00:17.35 -> 00:19.91] We're building all three in Layerling, start to finish.
+[00:20.09 -> 00:22.30] Each one shows off a different set of tools.
+[00:22.48 -> 00:26.59] The tree is one shape that you taper and twist, with the name wrapped around a band.
+[00:26.77 -> 00:32.15] The snowflake is a plain box that turns into a crystal arm, repeated around the middle to make six arms.
+[00:32.33 -> 00:35.99] And the gyroscope is four separate pieces that print already linked together.
+[00:36.17 -> 00:44.77] Along the way you'll use Taper and Twist, Wrap around a cylinder, Narrow Along and Slope Along, Pattern, Cut out, and Print check to finish each one.
+[00:44.95 -> 00:51.83] Those cover a lot of everyday design, from shapes that change as they rise, to names on curved surfaces, to parts that move.
+[00:52.01 -> 00:54.53] Layerling is free, and the link is in the description.
+[00:54.71 -> 00:58.70] I'll give you every number as we go, so you can follow along and put in any name you like.
+[00:58.88 -> 01:01.98] Ornament one is the tree, and it starts as a star.
+[01:02.16 -> 01:03.74] Drop a Star from the shapes panel.
+[01:03.92 -> 01:05.15] Give it seven points.
+[01:05.33 -> 01:09.63] Set the outer dimension to forty six millimeters and the inner dimension to thirty eight.
+[01:09.81 -> 01:16.42] With the inner size that close to the outer one, the points stay shallow, more like the ridges on a tree than a pointy cartoon star.
+[01:16.61 -> 01:20.64] I also rounded them a little, with an outer fillet of two and an inner fillet of three.
+[01:20.82 -> 01:22.25] Make it sixty two tall.
+[01:22.43 -> 01:26.41] Right now it's a tall star-shaped column, and two settings turn it into a tree.
+[01:26.59 -> 01:27.93] The first is Taper.
+[01:28.11 -> 01:30.91] It shrinks the top of the shape while the bottom stays put.
+[01:31.09 -> 01:35.84] Set the top length and width to four millimeters each, and the column narrows to almost a point.
+[01:36.02 -> 01:38.18] Now it's a cone with seven ridges.
+[01:38.36 -> 01:41.06] The second is Twist, under Twist and Lean.
+[01:41.24 -> 01:45.81] Twist turns the top against the bottom, and everything in between turns a little bit at each height.
+[01:45.99 -> 01:48.02] I'm using one hundred and fifty degrees.
+[01:48.20 -> 01:51.49] The straight ridges become a spiral, like a tree wrapped in garland.
+[01:51.67 -> 01:54.67] Spin it around and you can see the ridges curl all the way up.
+[01:54.84 -> 01:56.18] Try a few numbers here.
+[01:56.36 -> 01:59.80] A smaller twist looks calmer, and a bigger one looks like soft-serve.
+[01:59.98 -> 02:01.81] The name goes on a band around the bottom.
+[02:01.99 -> 02:06.15] Drop a cylinder, forty six millimeters across, the same as the tree, and ten tall.
+[02:06.33 -> 02:09.86] Then lift the tree ten millimeters so it sits right on top of the band.
+[02:10.04 -> 02:11.02] Now the name.
+[02:11.20 -> 02:13.10] Drop a Text shape and type the name.
+[02:13.28 -> 02:14.36] This one's for Jaxon.
+[02:14.54 -> 02:18.48] I'm using six and a half millimeter letters, raised one point two millimeters.
+[02:18.66 -> 02:24.96] Flat text on a round band would stick out at the ends, so open Wrap around a cylinder and give it the band's diameter, forty six.
+[02:25.14 -> 02:27.83] Click Wrap, and the letters bend to follow the curve.
+[02:28.01 -> 02:32.17] Move the wrapped text onto the middle of the band, and the letters stand up on its wall.
+[02:32.35 -> 02:34.84] Turn the model and the name curves around with the band.
+[02:35.02 -> 02:36.96] Every tree needs a star on top.
+[02:37.14 -> 02:42.62] This one's a five point star, eighteen millimeters across, with an inner size of eight and five millimeters thick.
+[02:42.80 -> 02:47.65] Stars lie flat when you drop them, so turn it ninety degrees about the X axis to stand it up.
+[02:47.82 -> 02:51.06] Then lower it until its bottom points sink into the tip of the tree.
+[02:51.25 -> 02:57.51] That overlap is important, because if the star only touches the tip, it can print as a loose piece, or snap off later.
+[02:57.69 -> 03:01.67] For the ribbon, drop a cylinder three and a half millimeters across and twelve long.
+[03:01.85 -> 03:06.32] Turn it ninety degrees about X, line it up with the middle of the star, and switch it to Hole.
+[03:06.50 -> 03:10.67] A hole cuts away instead of adding, and that's where the ribbon or a hook goes.
+[03:10.85 -> 03:12.98] A round hole this small bridges fine.
+[03:13.16 -> 03:16.91] For a bigger one, use the Teardrop hole shape, so the top doesn't sag.
+[03:17.09 -> 03:18.65] Select everything and Group.
+[03:18.83 -> 03:24.05] That joins the tree, the band, the name and the star into one body, and the hole cuts through the star.
+[03:24.23 -> 03:25.75] Then run Print check.
+[03:25.93 -> 03:31.95] It looks for thin walls, parts floating in the air, overhangs past forty five degrees, and a few other problems.
+[03:32.13 -> 03:34.50] The tree prints standing up, with no supports.
+[03:34.68 -> 03:41.75] Nothing leans out further than the printer can handle, and the bits that do hang out, like the bottoms of the letters and the arms of the star, are tiny.
+[03:41.93 -> 03:44.28] It's about eighty millimeters tall, with the star.
+[03:44.46 -> 03:47.39] Export it as a 3MF and open it in your slicer.
+[03:47.57 -> 03:48.72] I printed it in green.
+[03:48.90 -> 03:54.83] My printer has a multi-colour unit loaded with green and white, so in the slicer I made the name and the star white.
+[03:55.01 -> 03:56.39] The letters came out crisp.
+[03:56.57 -> 03:57.91] Next is the snowflake.
+[03:58.09 -> 04:01.29] Then the gyroscope, and why my first one fell apart.
+[04:01.47 -> 04:04.58] Ornament two is the snowflake, and the middle is a hexagon.
+[04:04.76 -> 04:08.14] Drop a Polygon, give it six sides, and pick Flat side in front.
+[04:08.32 -> 04:11.34] Make it thirty millimeters each way and six and a half tall.
+[04:11.52 -> 04:12.81] That's where the name will go.
+[04:12.99 -> 04:14.01] Now one arm.
+[04:14.19 -> 04:15.30] It's just a box.
+[04:15.48 -> 04:22.68] Set the width to thirty four, the length to nine and the height to six, then move it out to X twenty five so it overlaps the hexagon.
+[04:22.86 -> 04:25.31] We'll shape it with Narrow Along and Slope Along.
+[04:25.49 -> 04:27.93] Narrow Along squeezes one end of a box.
+[04:28.11 -> 04:33.43] Set Narrow End to Right, the outer end, and give it an end width of one point six millimeters.
+[04:33.61 -> 04:38.05] That makes a blunt point instead of a knife edge, which is nicer on an ornament someone's going to hold.
+[04:38.23 -> 04:41.47] Slope Along lowers the sides of the box and keeps the middle high.
+[04:41.65 -> 04:46.40] Lower the sides by four and a half millimeters, and the flat top turns into a ridge down the middle.
+[04:46.58 -> 04:50.23] Put the two together and you get a faceted arm that catches the light like a crystal.
+[04:50.41 -> 04:57.58] A neat, star-shaped snowflake almost always has six arms, because water molecules lock together in a six-sided pattern as they freeze.
+[04:57.76 -> 05:00.78] Ours gets six arms too, and some little side branches.
+[05:00.96 -> 05:03.59] The branches use the same trick at a smaller size.
+[05:03.77 -> 05:07.04] A box fourteen long, six wide and four and a half tall.
+[05:07.21 -> 05:10.60] Narrow it to one point two, and lower the sides by three point three.
+[05:10.78 -> 05:17.58] Turn it minus sixty degrees about Z so it angles outward, and put it at X twenty nine, Y five point six, beside the arm.
+[05:17.76 -> 05:24.47] Press Control D to copy it, move the copy to Y minus five point six, and set its Z rotation to plus sixty.
+[05:24.65 -> 05:27.72] Now select the arm and both branches, and open Pattern.
+[05:27.90 -> 05:32.99] Pick Circle, set the count to six, and put the centre at zero and zero, the middle of the hexagon.
+[05:33.17 -> 05:34.10] Click Create.
+[05:34.27 -> 05:38.29] One arm becomes six, evenly spaced, and it finally looks like a snowflake.
+[05:38.47 -> 05:40.17] The name goes on the hexagon.
+[05:40.35 -> 05:46.11] A Text shape, six millimeter letters, raised one point two, lifted six and a half so it sits on top.
+[05:46.29 -> 05:47.73] This one says Alijah.
+[05:47.91 -> 05:51.65] I turned the text so it reads the right way up when the snowflake hangs from its loop.
+[05:51.83 -> 05:58.32] And the loop is a small ring, nine millimeters across, on the tip of one arm, joined with a short neck so it doesn't hang by a thread.
+[05:58.50 -> 06:00.35] Group everything and run Print check.
+[06:00.52 -> 06:03.27] The snowflake prints flat on its back with no supports.
+[06:03.45 -> 06:07.21] The only warning was about the thin, sharp ridges, and those are on purpose.
+[06:07.39 -> 06:09.69] I printed the snowflake in red with a white name.
+[06:09.87 -> 06:13.40] Because the name is all on top, you don't need a multi-colour unit for this one.
+[06:13.58 -> 06:17.24] Add a filament change at the height where the letters start, and any printer can do it.
+[06:17.42 -> 06:20.63] Ornament three is the fun one, and the one that went wrong first.
+[06:20.81 -> 06:26.11] A gyroscope, with rings inside rings, and a name disc in the middle that spins every which way.
+[06:26.29 -> 06:28.77] It prints all in one go, already put together.
+[06:28.95 -> 06:30.89] It starts with three tubes and a disc.
+[06:31.07 -> 06:36.40] The outer ring is seventy millimeters across, with a four and a half millimeter wall, and seven tall.
+[06:36.58 -> 06:44.38] The next ring is fifty nine point eight, with the same four and a half millimeter wall, so its outside sits zero point six millimeters inside the first ring.
+[06:44.56 -> 06:49.44] The third ring is forty nine point six, and the name disc is thirty nine point four.
+[06:49.62 -> 06:53.93] That leaves a gap of zero point six millimeters between the round edges of every piece.
+[06:54.11 -> 06:59.44] That's a little more room than I give the pivots, so the long edges of the rings can't rub or fuse together.
+[06:59.62 -> 07:01.73] Each ring turns on two little pivots.
+[07:01.91 -> 07:03.22] A pivot is a cone.
+[07:03.40 -> 07:08.57] Base radius three millimeters, top radius zero, so it comes to a point, and three tall.
+[07:08.75 -> 07:11.82] Height equal to the radius gives you a forty five degree cone.
+[07:12.00 -> 07:14.99] Turn it on its side, minus ninety degrees about Y.
+[07:15.17 -> 07:22.75] Set X to twenty nine point five, so its point reaches into the second ring, and set Z to zero point five, so it sits in the middle of the ring's height.
+[07:22.93 -> 07:25.77] The forty five degrees comes from how the printer builds.
+[07:25.95 -> 07:34.26] Every layer sits on top of the one below, and slopes up to about forty five degrees from straight up usually print fine with no supports, even lying on their side like this.
+[07:34.44 -> 07:37.87] My print-in-place video goes deeper into that, and it's linked in the description.
+[07:38.05 -> 07:41.56] Pattern again, Circle, count two, centred on zero.
+[07:41.74 -> 07:43.43] Now there's a pivot on each side.
+[07:43.61 -> 07:48.87] The pivots belong to the outer ring, but they poke into the second ring, so the second ring needs sockets.
+[07:49.05 -> 07:50.57] Group the two pivots first.
+[07:50.75 -> 07:53.83] Then select them and the second ring, and pick Cut out.
+[07:54.01 -> 07:59.72] Check that the pivots are the part that stays, and set Clearance to zero point four, because it starts at zero.
+[07:59.90 -> 08:04.07] The ring gets a matching hollow, zero point four millimeters bigger on every side.
+[08:04.25 -> 08:07.59] I used Cut out the same way for the light pocket in my moon lamp video.
+[08:07.77 -> 08:09.43] A section view shows it best.
+[08:09.61 -> 08:12.40] Slice through the middle of the rings and zoom in on a pivot.
+[08:12.58 -> 08:17.68] There's a thin gap of air all the way round the cone, so the pivot shouldn't fuse to the socket while it prints.
+[08:17.86 -> 08:21.65] The slicer preview is worth a look too, to check the gap is still there in the layers.
+[08:21.83 -> 08:24.94] Then group the pivots with the outer ring, because that's where they belong.
+[08:25.12 -> 08:27.18] Here's the gyroscope I printed first.
+[08:27.36 -> 08:30.29] It spun really nicely, and then it came apart in my hand.
+[08:30.47 -> 08:37.47] That one had a full millimeter of gap between the rings, thinner walls, and smaller cones that only reached about a millimeter into their sockets.
+[08:37.65 -> 08:41.08] The problem is that a ring can slide sideways by up to the whole gap.
+[08:41.26 -> 08:47.88] Slide it a millimeter one way, and the pivot on the other side pulls a millimeter out of its socket, which was all the grip it had, so it popped out.
+[08:48.05 -> 08:51.39] The thin walls made it worse, because they flexed when I handled it.
+[08:51.57 -> 08:56.65] In my print-in-place video I said too big a gap lets a joint pop out, and this is what that looks like.
+[08:56.83 -> 09:02.76] My rule of thumb is that a pivot has to reach deeper into its socket than the ring can slide, with a bit extra for flex.
+[09:02.94 -> 09:08.42] In the new version the gap is zero point six, the walls are four and a half, and the cones are bigger.
+[09:08.60 -> 09:11.82] Each pivot reaches about one point nine millimeters into its socket.
+[09:12.00 -> 09:16.35] Even with a ring pushed all the way to one side, it's still about one point three in.
+[09:16.53 -> 09:17.42] Back to the build.
+[09:17.60 -> 09:19.18] Same again, one ring in.
+[09:19.36 -> 09:26.92] The next pair of pivots points the other way, across the ring, at Y plus and minus twenty four point four, and Cut out makes their sockets in the third ring.
+[09:27.10 -> 09:32.59] The last pair points back along X, at plus and minus nineteen point three, into the name disc.
+[09:32.77 -> 09:38.25] Each pair sits at right angles to the pair before it, and that's what lets the middle turn in almost any direction.
+[09:38.43 -> 09:39.22] Then the name.
+[09:39.40 -> 09:43.43] Lailani is the longest of the three names, so she got the biggest letters.
+[09:43.61 -> 09:46.95] Eight millimeters, raised one millimeter, sitting on top of the disc.
+[09:47.12 -> 09:49.77] A ribbon loop on the outer ring, then Print check.
+[09:49.96 -> 09:54.20] Four separate pieces, already linked together, with no warnings and no supports.
+[09:54.38 -> 09:58.14] Print it with supports off and skip the brim, so nothing fills the gaps.
+[09:58.32 -> 10:02.18] Watch the first layer too, because a squished bottom layer can join the rings.
+[10:02.36 -> 10:08.03] If your rings still stick, your printer may need a bigger gap, and my print-in-place video has a quick test for that.
+[10:08.22 -> 10:11.28] And don't scale it down in the slicer, because the gaps shrink with it.
+[10:11.46 -> 10:15.34] When it comes off the plate, give each ring a gentle push until it turns freely.
+[10:15.52 -> 10:18.89] Mine came out green, white and red, and this one stays together.
+[10:19.08 -> 10:20.41] So that's three ornaments.
+[10:20.59 -> 10:32.67] The tree was all Taper and Twist, the snowflake came from one box copied around with Pattern, and the gyroscope used Cut out to make pivots that print already working, as long as each one reaches deeper into its socket than its gap.
+[10:32.85 -> 10:35.17] Which one would you make, and whose name goes on it?
+[10:35.35 -> 10:36.42] Tell me in the comments.
+[10:36.60 -> 10:42.82] If this helped, give it a like, share it with someone who's printing gifts this year, and subscribe for more designs you can make in Layerling.

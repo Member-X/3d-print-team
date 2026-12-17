@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.991,
+  "text": "This hinge is designed to print already assembled, lying flat, with no pin and no supports."
+ },
+ {
+  "i": 1,
+  "start": 5.171,
+  "end": 6.495,
+  "text": "Here's how it holds together."
+ },
+ {
+  "i": 2,
+  "start": 6.675,
+  "end": 10.568,
+  "text": "It's the Hinge shape in Layerling, a free CAD program that runs in your browser."
+ },
+ {
+  "i": 3,
+  "start": 10.748,
+  "end": 13.461,
+  "text": "Its default style prints a pin right through the knuckles."
+ },
+ {
+  "i": 4,
+  "start": 13.641,
+  "end": 16.524,
+  "text": "Switch Style to With cones, and the pin disappears."
+ },
+ {
+  "i": 5,
+  "start": 16.704,
+  "end": 23.26,
+  "text": "Every other knuckle has cones pointing into its neighbors, and those cones nest into matching recesses, holding the two sides together."
+ },
+ {
+  "i": 6,
+  "start": 23.44,
+  "end": 30.33,
+  "text": "The cones slope at forty-five degrees from straight up, so they build out gradually without supports, and there's no long pin bridge to sag."
+ },
+ {
+  "i": 7,
+  "start": 30.51,
+  "end": 33.437,
+  "text": "Clearance starts at zero point four millimeters on each side."
+ },
+ {
+  "i": 8,
+  "start": 33.617,
+  "end": 37.646,
+  "text": "It doesn't follow the fit test number from the lids video, because these knuckles print together."
+ },
+ {
+  "i": 9,
+  "start": 37.826,
+  "end": 40.36,
+  "text": "Once it cools, bend it gently to free it."
+ },
+ {
+  "i": 10,
+  "start": 40.54,
+  "end": 43.427,
+  "text": "If it still won't turn, add a little clearance and print it again."
+ },
+ {
+  "i": 11,
+  "start": 43.607,
+  "end": 48.181,
+  "text": "The lid hinge from the lids video uses a separate filament pin, so you can take it apart."
+ },
+ {
+  "i": 12,
+  "start": 48.361,
+  "end": 52.21,
+  "text": "The cone hinge saves fitting that pin, but it only works if the gap is right."
+ },
+ {
+  "i": 13,
+  "start": 52.39,
+  "end": 57.837,
+  "text": "The full video explains these joints, the gaps they need, and how to test them, with a flexi fish built in Layerling."
+ },
+ {
+  "i": 14,
+  "start": 58.017,
+  "end": 60.056,
+  "text": "Like, share and subscribe for more."
+ }
+]

@@ -1,0 +1,1028 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.444,
+  "text": "I sliced the same little dome three times."
+ },
+ {
+  "i": 1,
+  "start": 2.624,
+  "end": 6.29,
+  "text": "At point one two millimeters, Bambu Studio says it takes twenty minutes."
+ },
+ {
+  "i": 2,
+  "start": 6.47,
+  "end": 8.325,
+  "text": "At point two, about thirteen."
+ },
+ {
+  "i": 3,
+  "start": 8.505,
+  "end": 10.428,
+  "text": "At point two eight, just under ten."
+ },
+ {
+  "i": 4,
+  "start": 11.308,
+  "end": 12.886,
+  "text": "So the thick layers win, right?"
+ },
+ {
+  "i": 5,
+  "start": 13.066,
+  "end": 17.728,
+  "text": "Then I sliced a plain block, and going from point two to point two eight saved less than a minute."
+ },
+ {
+  "i": 6,
+  "start": 17.908,
+  "end": 20.783,
+  "text": "Layer height is one of the first settings you see in your slicer."
+ },
+ {
+  "i": 7,
+  "start": 20.963,
+  "end": 24.037,
+  "text": "In this video we'll look at what it changes and what it doesn't."
+ },
+ {
+  "i": 8,
+  "start": 24.217,
+  "end": 27.069,
+  "text": "That covers time, looks, strength and fit."
+ },
+ {
+  "i": 9,
+  "start": 27.249,
+  "end": 29.328,
+  "text": "Then I'll give you a pick for each kind of print."
+ },
+ {
+  "i": 10,
+  "start": 29.508,
+  "end": 33.24,
+  "text": "And by the end, you'll know why the thick layers saved so little time on that block."
+ },
+ {
+  "i": 11,
+  "start": 33.42,
+  "end": 36.937,
+  "text": "Your printer builds a part out of flat slices, one on top of another."
+ },
+ {
+  "i": 12,
+  "start": 37.117,
+  "end": 39.454,
+  "text": "Layer height is how tall each slice is."
+ },
+ {
+  "i": 13,
+  "start": 39.634,
+  "end": 42.766,
+  "text": "For a quick estimate, divide the part's height by the layer height."
+ },
+ {
+  "i": 14,
+  "start": 42.946,
+  "end": 46.34,
+  "text": "A part two centimeters tall gets about a hundred layers at point two."
+ },
+ {
+  "i": 15,
+  "start": 46.52,
+  "end": 49.372,
+  "text": "At point one two, that's about a hundred and sixty seven."
+ },
+ {
+  "i": 16,
+  "start": 49.552,
+  "end": 51.681,
+  "text": "At point two eight, about seventy one."
+ },
+ {
+  "i": 17,
+  "start": 51.861,
+  "end": 53.886,
+  "text": "One exception is the very first layer."
+ },
+ {
+  "i": 18,
+  "start": 54.066,
+  "end": 59.462,
+  "text": "Bambu Studio keeps it at point two whatever you pick, because a thicker first layer sticks to the plate better."
+ },
+ {
+  "i": 19,
+  "start": 59.642,
+  "end": 61.937,
+  "text": "So your slicer's count can be off by one."
+ },
+ {
+  "i": 20,
+  "start": 62.117,
+  "end": 64.296,
+  "text": "It's easy to mix this up with nozzle size."
+ },
+ {
+  "i": 21,
+  "start": 64.476,
+  "end": 71.012,
+  "text": "The slicer's line width sets how wide each line is, side to side, and the nozzle size decides what widths make sense."
+ },
+ {
+  "i": 22,
+  "start": 71.192,
+  "end": 73.529,
+  "text": "Layer height sets how tall the line is."
+ },
+ {
+  "i": 23,
+  "start": 73.709,
+  "end": 76.821,
+  "text": "I covered nozzles in their own video, and it's linked in the description."
+ },
+ {
+  "i": 24,
+  "start": 77.001,
+  "end": 78.805,
+  "text": "There's a limit to how thick you can go."
+ },
+ {
+  "i": 25,
+  "start": 78.985,
+  "end": 83.008,
+  "text": "A common rule of thumb is to keep layers under about three quarters of the nozzle width."
+ },
+ {
+  "i": 26,
+  "start": 83.188,
+  "end": 86.163,
+  "text": "With the standard point four nozzle, that's around point three."
+ },
+ {
+  "i": 27,
+  "start": 86.343,
+  "end": 91.589,
+  "text": "Bambu Studio's own limit for that nozzle is point two eight, so point two eight is right at the ceiling."
+ },
+ {
+  "i": 28,
+  "start": 91.769,
+  "end": 95.605,
+  "text": "Bambu Studio gives these heights names, and the names depend on your printer."
+ },
+ {
+  "i": 29,
+  "start": 95.785,
+  "end": 101.135,
+  "text": "On the X1, P1 and A1 printers, point one two is Fine and point two is Standard."
+ },
+ {
+  "i": 30,
+  "start": 101.315,
+  "end": 104.736,
+  "text": "Point two four is Draft, and point two eight is Extra Draft."
+ },
+ {
+  "i": 31,
+  "start": 104.916,
+  "end": 110.814,
+  "text": "Newer printers like the P2S use names like High Quality and Standard, and their list stops at point two four."
+ },
+ {
+  "i": 32,
+  "start": 110.994,
+  "end": 116.139,
+  "text": "You can still type your own value into the layer height box, anywhere from point zero eight to point two eight."
+ },
+ {
+  "i": 33,
+  "start": 116.319,
+  "end": 118.791,
+  "text": "Go past that and Bambu Studio warns you."
+ },
+ {
+  "i": 34,
+  "start": 118.971,
+  "end": 121.452,
+  "text": "One thing to know before you compare presets."
+ },
+ {
+  "i": 35,
+  "start": 121.632,
+  "end": 124.527,
+  "text": "Picking a different preset can change more than the layer height."
+ },
+ {
+  "i": 36,
+  "start": 124.707,
+  "end": 129.362,
+  "text": "On the P2S, for example, the point one two preset also slows the walls right down."
+ },
+ {
+  "i": 37,
+  "start": 129.542,
+  "end": 134.445,
+  "text": "So for my tests, I started from the point two Standard profile and changed only the layer height."
+ },
+ {
+  "i": 38,
+  "start": 134.625,
+  "end": 138.517,
+  "text": "That way, the differences come from the layer height, not from other preset changes."
+ },
+ {
+  "i": 39,
+  "start": 138.697,
+  "end": 139.479,
+  "text": "Here's the dome."
+ },
+ {
+  "i": 40,
+  "start": 139.659,
+  "end": 144.534,
+  "text": "It's thirty millimeters across and thirty tall, sliced for PLA on a point four nozzle."
+ },
+ {
+  "i": 41,
+  "start": 144.714,
+  "end": 147.114,
+  "text": "These are all Bambu Studio's estimates."
+ },
+ {
+  "i": 42,
+  "start": 147.294,
+  "end": 150.225,
+  "text": "At point two, it says twelve minutes and fifty seconds."
+ },
+ {
+  "i": 43,
+  "start": 150.405,
+  "end": 154.388,
+  "text": "Drop to point one two and it goes up to twenty minutes and twenty two seconds."
+ },
+ {
+  "i": 44,
+  "start": 154.568,
+  "end": 156.37,
+  "text": "That's about sixty percent longer."
+ },
+ {
+  "i": 45,
+  "start": 156.55,
+  "end": 160.22,
+  "text": "Go all the way down to point zero eight, and it's almost thirty minutes."
+ },
+ {
+  "i": 46,
+  "start": 160.4,
+  "end": 163.0,
+  "text": "Going thinner costs time in a fairly steady way."
+ },
+ {
+  "i": 47,
+  "start": 163.18,
+  "end": 165.209,
+  "text": "Smaller layers mean more of them to print."
+ },
+ {
+  "i": 48,
+  "start": 165.389,
+  "end": 169.817,
+  "text": "Dropping from point two to point one two added about sixty percent on both test parts."
+ },
+ {
+  "i": 49,
+  "start": 169.997,
+  "end": 173.285,
+  "text": "The block went from thirteen minutes to twenty one, just like the dome."
+ },
+ {
+  "i": 50,
+  "start": 173.465,
+  "end": 175.451,
+  "text": "The filament barely changed on the dome."
+ },
+ {
+  "i": 51,
+  "start": 175.631,
+  "end": 178.848,
+  "text": "The slicer estimated just under seven grams at every height."
+ },
+ {
+  "i": 52,
+  "start": 179.028,
+  "end": 182.19,
+  "text": "Other shapes can shift a little more, and we'll see why in a moment."
+ },
+ {
+  "i": 53,
+  "start": 182.37,
+  "end": 186.085,
+  "text": "These are slicer estimates for one printer and two simple parts."
+ },
+ {
+  "i": 54,
+  "start": 186.265,
+  "end": 189.656,
+  "text": "Your numbers will be different, so it's worth slicing your own and comparing."
+ },
+ {
+  "i": 55,
+  "start": 189.836,
+  "end": 190.862,
+  "text": "Now the other direction."
+ },
+ {
+  "i": 56,
+  "start": 191.042,
+  "end": 197.015,
+  "text": "On the dome, going from point two up to point two eight cut the time from twelve minutes fifty to nine minutes forty seven."
+ },
+ {
+  "i": 57,
+  "start": 197.195,
+  "end": 198.9,
+  "text": "That's about a quarter of the time gone."
+ },
+ {
+  "i": 58,
+  "start": 199.08,
+  "end": 202.784,
+  "text": "On the block, the same change saved less than a minute, out of thirteen."
+ },
+ {
+  "i": 59,
+  "start": 202.964,
+  "end": 205.934,
+  "text": "The main reason is a limit on how fast filament can be melted."
+ },
+ {
+  "i": 60,
+  "start": 206.114,
+  "end": 210.048,
+  "text": "Bambu Studio has a setting called max volumetric speed for each filament."
+ },
+ {
+  "i": 61,
+  "start": 210.228,
+  "end": 214.719,
+  "text": "It's the profile's limit for how many cubic millimeters the hot end melts every second."
+ },
+ {
+  "i": 62,
+  "start": 214.899,
+  "end": 218.107,
+  "text": "For Bambu's own PLA Basic profile it's twenty one."
+ },
+ {
+  "i": 63,
+  "start": 218.287,
+  "end": 221.862,
+  "text": "A thicker layer puts down more filament for every millimeter the nozzle moves."
+ },
+ {
+  "i": 64,
+  "start": 222.042,
+  "end": 226.651,
+  "text": "So once the printer is already at that limit, a thicker layer just makes the nozzle move slower."
+ },
+ {
+  "i": 65,
+  "start": 226.831,
+  "end": 230.088,
+  "text": "It's like filling buckets from a tap that's already turned all the way up."
+ },
+ {
+  "i": 66,
+  "start": 230.268,
+  "end": 232.203,
+  "text": "A bigger bucket doesn't fill any faster."
+ },
+ {
+  "i": 67,
+  "start": 232.383,
+  "end": 233.63,
+  "text": "It just takes longer."
+ },
+ {
+  "i": 68,
+  "start": 233.81,
+  "end": 238.383,
+  "text": "The block is mostly infill, walls and solid top and bottom, and those print fast."
+ },
+ {
+  "i": 69,
+  "start": 238.563,
+  "end": 242.49,
+  "text": "At point two they were already close to the limit, and at point two eight they hit it."
+ },
+ {
+  "i": 70,
+  "start": 242.67,
+  "end": 244.246,
+  "text": "There's a second, smaller reason."
+ },
+ {
+  "i": 71,
+  "start": 244.426,
+  "end": 248.441,
+  "text": "Top and bottom skins are set as a number of layers, five on top in this profile."
+ },
+ {
+  "i": 72,
+  "start": 248.621,
+  "end": 250.566,
+  "text": "Thicker layers make those skins thicker."
+ },
+ {
+  "i": 73,
+  "start": 250.746,
+  "end": 254.632,
+  "text": "So the block at point two eight actually used a little more filament, not less."
+ },
+ {
+  "i": 74,
+  "start": 254.812,
+  "end": 256.019,
+  "text": "The dome is different."
+ },
+ {
+  "i": 75,
+  "start": 256.199,
+  "end": 259.255,
+  "text": "Each of its layers is small and only takes a few seconds."
+ },
+ {
+  "i": 76,
+  "start": 259.435,
+  "end": 264.558,
+  "text": "The filament profile makes the printer spend at least four seconds on every layer, so each one can cool."
+ },
+ {
+  "i": 77,
+  "start": 264.738,
+  "end": 266.866,
+  "text": "So the dome never came near the flow limit."
+ },
+ {
+  "i": 78,
+  "start": 267.046,
+  "end": 271.299,
+  "text": "Its time depends mostly on how many layers it has, and fewer layers saved real time."
+ },
+ {
+  "i": 79,
+  "start": 271.479,
+  "end": 274.271,
+  "text": "I also tried Bambu's generic PLA profile."
+ },
+ {
+  "i": 80,
+  "start": 274.451,
+  "end": 279.116,
+  "text": "Its flow limit is twelve instead of twenty one, and it waits longer on each layer to cool."
+ },
+ {
+  "i": 81,
+  "start": 279.296,
+  "end": 280.407,
+  "text": "Everything got slower."
+ },
+ {
+  "i": 82,
+  "start": 280.587,
+  "end": 284.702,
+  "text": "At point two, the block went from about thirteen minutes to almost nineteen and a half."
+ },
+ {
+  "i": 83,
+  "start": 284.882,
+  "end": 287.918,
+  "text": "Point two eight only won back a little over two minutes of that."
+ },
+ {
+  "i": 84,
+  "start": 288.098,
+  "end": 291.317,
+  "text": "So the filament profile changed the time more than the layer height did."
+ },
+ {
+  "i": 85,
+  "start": 291.497,
+  "end": 294.779,
+  "text": "Check your print time in the preview before you give up quality for speed."
+ },
+ {
+  "i": 86,
+  "start": 294.959,
+  "end": 298.294,
+  "text": "And there's one more thing thick layers change that's easy to miss."
+ },
+ {
+  "i": 87,
+  "start": 298.474,
+  "end": 300.595,
+  "text": "That's the fit, and we'll get to it in a minute."
+ },
+ {
+  "i": 88,
+  "start": 300.775,
+  "end": 302.425,
+  "text": "So what do thin layers buy you?"
+ },
+ {
+  "i": 89,
+  "start": 302.605,
+  "end": 304.775,
+  "text": "Mostly, smoother slopes and curves."
+ },
+ {
+  "i": 90,
+  "start": 304.955,
+  "end": 310.383,
+  "text": "On a straight wall, every layer sits right on top of the one below, so there's no staircase at any height."
+ },
+ {
+  "i": 91,
+  "start": 310.563,
+  "end": 315.273,
+  "text": "You'll see finer lines at point one two if you look closely, and the light catches them a bit differently."
+ },
+ {
+  "i": 92,
+  "start": 315.453,
+  "end": 318.187,
+  "text": "But a vertical wall still looks clean at point two eight."
+ },
+ {
+  "i": 93,
+  "start": 318.367,
+  "end": 319.94,
+  "text": "Slopes are where it shows."
+ },
+ {
+  "i": 94,
+  "start": 320.12,
+  "end": 323.108,
+  "text": "Every time the shape steps in, it leaves a little ledge."
+ },
+ {
+  "i": 95,
+  "start": 323.288,
+  "end": 327.679,
+  "text": "On a forty five degree slope, each ledge sticks out about as far as the layer is tall."
+ },
+ {
+  "i": 96,
+  "start": 327.859,
+  "end": 331.196,
+  "text": "On a gentle slope near the top of a dome, the ledges get much wider."
+ },
+ {
+  "i": 97,
+  "start": 331.376,
+  "end": 335.394,
+  "text": "Thinner layers make every one of those ledges smaller, so curves look smoother."
+ },
+ {
+  "i": 98,
+  "start": 335.574,
+  "end": 337.558,
+  "text": "Flat tops don't have that staircase."
+ },
+ {
+  "i": 99,
+  "start": 337.738,
+  "end": 341.083,
+  "text": "If yours look rough, check the top shell and the flow first."
+ },
+ {
+  "i": 100,
+  "start": 341.263,
+  "end": 343.826,
+  "text": "Ironing can smooth them too, but it adds time."
+ },
+ {
+  "i": 101,
+  "start": 344.006,
+  "end": 348.174,
+  "text": "And if only part of your model has curves, you don't have to pick one height for the whole thing."
+ },
+ {
+  "i": 102,
+  "start": 348.354,
+  "end": 354.095,
+  "text": "Adaptive layer height uses thinner layers at the heights where the shape needs them, and thicker layers everywhere else."
+ },
+ {
+  "i": 103,
+  "start": 354.275,
+  "end": 356.852,
+  "text": "I made a whole video on it, and it's linked in the description."
+ },
+ {
+  "i": 104,
+  "start": 357.032,
+  "end": 360.27,
+  "text": "You'll hear people say thin layers are stronger, and you'll hear the opposite."
+ },
+ {
+  "i": 105,
+  "start": 360.45,
+  "end": 365.032,
+  "text": "Between about point one and point two, tests usually find only small differences."
+ },
+ {
+  "i": 106,
+  "start": 365.212,
+  "end": 367.312,
+  "text": "But very thick layers can bond worse."
+ },
+ {
+  "i": 107,
+  "start": 367.492,
+  "end": 372.594,
+  "text": "In one CNC Kitchen test, point three layers held only about half the load across the layers."
+ },
+ {
+  "i": 108,
+  "start": 372.774,
+  "end": 376.989,
+  "text": "How well layers stick also depends on temperature, cooling and the filament itself."
+ },
+ {
+  "i": 109,
+  "start": 377.169,
+  "end": 381.452,
+  "text": "And the biggest win is turning the part on the plate, so the load doesn't pull the layers apart."
+ },
+ {
+  "i": 110,
+  "start": 381.632,
+  "end": 385.605,
+  "text": "After that come more walls and the right infill, which I covered in an earlier video."
+ },
+ {
+  "i": 111,
+  "start": 385.785,
+  "end": 389.541,
+  "text": "So for a part that has to hold weight, stay at point two or a little under."
+ },
+ {
+  "i": 112,
+  "start": 389.721,
+  "end": 393.593,
+  "text": "Then handle the rest with the part's direction on the plate, its walls and its infill."
+ },
+ {
+  "i": 113,
+  "start": 393.773,
+  "end": 395.925,
+  "text": "And if it really matters, print one and test it."
+ },
+ {
+  "i": 114,
+  "start": 396.105,
+  "end": 397.541,
+  "text": "Here's the fit thing I promised."
+ },
+ {
+  "i": 115,
+  "start": 397.721,
+  "end": 401.432,
+  "text": "With fixed layers, every flat surface in your part has to land on a layer."
+ },
+ {
+  "i": 116,
+  "start": 401.612,
+  "end": 405.284,
+  "text": "So a step or the top of a slot can shift by up to about half a layer."
+ },
+ {
+  "i": 117,
+  "start": 405.464,
+  "end": 408.219,
+  "text": "At point two eight, that's about a seventh of a millimeter."
+ },
+ {
+  "i": 118,
+  "start": 408.399,
+  "end": 410.148,
+  "text": "That won't matter much side to side."
+ },
+ {
+  "i": 119,
+  "start": 410.328,
+  "end": 414.396,
+  "text": "Most lids and push fits depend on line width and flow, not layer height."
+ },
+ {
+  "i": 120,
+  "start": 414.576,
+  "end": 419.047,
+  "text": "But a gap above or below a part is different, like the gap in a print-in-place hinge."
+ },
+ {
+  "i": 121,
+  "start": 419.227,
+  "end": 422.348,
+  "text": "A flat gap like that needs at least one full layer of air."
+ },
+ {
+  "i": 122,
+  "start": 422.528,
+  "end": 426.239,
+  "text": "At point two eight, the gap you drew can come out tight or too loose."
+ },
+ {
+  "i": 123,
+  "start": 426.419,
+  "end": 430.031,
+  "text": "I covered that in the print-in-place hinges video, and it's linked in the description."
+ },
+ {
+  "i": 124,
+  "start": 430.211,
+  "end": 431.974,
+  "text": "Small details work the same way."
+ },
+ {
+  "i": 125,
+  "start": 432.154,
+  "end": 438.673,
+  "text": "A detail about a millimeter tall, like raised text on the side of a part, gets roughly three or four layers at point two eight."
+ },
+ {
+  "i": 126,
+  "start": 438.853,
+  "end": 441.114,
+  "text": "At point one two, it gets about eight."
+ },
+ {
+  "i": 127,
+  "start": 441.294,
+  "end": 443.247,
+  "text": "Text facing straight up is different."
+ },
+ {
+  "i": 128,
+  "start": 443.427,
+  "end": 447.407,
+  "text": "Its outline depends on line width, so thinner layers won't make it much crisper."
+ },
+ {
+  "i": 129,
+  "start": 447.587,
+  "end": 449.968,
+  "text": "Overhangs get a small boost from thin layers."
+ },
+ {
+  "i": 130,
+  "start": 450.148,
+  "end": 455.224,
+  "text": "Each layer sticks out a little less past the one below, so a borderline overhang can come out cleaner."
+ },
+ {
+  "i": 131,
+  "start": 455.404,
+  "end": 456.895,
+  "text": "It won't save a steep one, though."
+ },
+ {
+  "i": 132,
+  "start": 457.075,
+  "end": 460.517,
+  "text": "Past about forty five degrees, you'll usually still want supports."
+ },
+ {
+  "i": 133,
+  "start": 460.697,
+  "end": 464.48,
+  "text": "And if you change layer height on a print with supports, check the support gap too."
+ },
+ {
+  "i": 134,
+  "start": 464.66,
+  "end": 470.834,
+  "text": "A good gap is about half a layer to one full layer, so a gap that worked at point two can act differently at point two eight."
+ },
+ {
+  "i": 135,
+  "start": 471.014,
+  "end": 472.686,
+  "text": "My supports video goes into it."
+ },
+ {
+  "i": 136,
+  "start": 472.866,
+  "end": 474.524,
+  "text": "So here's my pick for each job."
+ },
+ {
+  "i": 137,
+  "start": 474.704,
+  "end": 477.008,
+  "text": "Point two is my starting point for most things."
+ },
+ {
+  "i": 138,
+  "start": 477.188,
+  "end": 480.105,
+  "text": "Brackets, boxes, organizers, everyday parts."
+ },
+ {
+  "i": 139,
+  "start": 480.285,
+  "end": 483.73,
+  "text": "It's the default on Bambu's printers, it looks good, and it's quick."
+ },
+ {
+  "i": 140,
+  "start": 483.91,
+  "end": 487.117,
+  "text": "Use point one two for prints people will look at closely."
+ },
+ {
+  "i": 141,
+  "start": 487.297,
+  "end": 492.354,
+  "text": "Figures, miniatures, busts, anything with gentle curves or small details on its sides."
+ },
+ {
+  "i": 142,
+  "start": 492.534,
+  "end": 495.555,
+  "text": "You'll pay for it in time, so save it for the parts where it shows."
+ },
+ {
+  "i": 143,
+  "start": 495.735,
+  "end": 499.656,
+  "text": "And if you print in several colors, every layer with two colors means filament swaps."
+ },
+ {
+  "i": 144,
+  "start": 499.836,
+  "end": 503.721,
+  "text": "So thin layers mean more swaps, more waste and a much longer print."
+ },
+ {
+  "i": 145,
+  "start": 503.901,
+  "end": 509.441,
+  "text": "Use point two eight for big, plain parts where looks don't matter much, and for a quick first test print."
+ },
+ {
+  "i": 146,
+  "start": 509.621,
+  "end": 511.777,
+  "text": "Just skip it for parts that have to hold weight."
+ },
+ {
+  "i": 147,
+  "start": 511.957,
+  "end": 513.477,
+  "text": "And check the preview first."
+ },
+ {
+  "i": 148,
+  "start": 513.657,
+  "end": 518.216,
+  "text": "If the part is mostly infill and walls, your printer may already be close to its flow limit."
+ },
+ {
+  "i": 149,
+  "start": 518.396,
+  "end": 522.563,
+  "text": "Then point two eight might not save you much, and point two four is a good middle step."
+ },
+ {
+  "i": 150,
+  "start": 522.743,
+  "end": 528.14,
+  "text": "And for parts with a gap above or below, like print-in-place hinges, stay at point two or thinner."
+ },
+ {
+  "i": 151,
+  "start": 528.32,
+  "end": 530.968,
+  "text": "That way, the heights land closer to where you drew them."
+ },
+ {
+  "i": 152,
+  "start": 531.148,
+  "end": 533.346,
+  "text": "You can compare print times without printing anything."
+ },
+ {
+  "i": 153,
+  "start": 533.526,
+  "end": 535.008,
+  "text": "Load a part you print often."
+ },
+ {
+  "i": 154,
+  "start": 535.188,
+  "end": 537.626,
+  "text": "Slice it at point two and write down the time."
+ },
+ {
+  "i": 155,
+  "start": 537.806,
+  "end": 542.604,
+  "text": "Then change only the layer height to point one two and slice again, then point two eight."
+ },
+ {
+  "i": 156,
+  "start": 542.784,
+  "end": 549.711,
+  "text": "If the point two eight time is barely shorter, the thicker layers aren't buying you much on that part, and you're probably better off staying at point two."
+ },
+ {
+  "i": 157,
+  "start": 549.891,
+  "end": 555.948,
+  "text": "If you do want to print something, try a small dome or a figure's head at point one two and point two."
+ },
+ {
+  "i": 158,
+  "start": 556.128,
+  "end": 559.925,
+  "text": "Hold them side by side under a lamp, with the light coming in from the side."
+ },
+ {
+  "i": 159,
+  "start": 560.105,
+  "end": 561.602,
+  "text": "That's where you'll see the difference."
+ },
+ {
+  "i": 160,
+  "start": 561.782,
+  "end": 563.09,
+  "text": "So, back to that block."
+ },
+ {
+  "i": 161,
+  "start": 563.27,
+  "end": 567.958,
+  "text": "Point two eight saved less than a minute because the block was already close to the flow limit at point two."
+ },
+ {
+  "i": 162,
+  "start": 568.138,
+  "end": 570.803,
+  "text": "Thicker layers mostly meant the nozzle had to move slower."
+ },
+ {
+  "i": 163,
+  "start": 570.983,
+  "end": 574.723,
+  "text": "And they made the solid top and bottom thicker, which added a bit of filament back."
+ },
+ {
+  "i": 164,
+  "start": 574.903,
+  "end": 577.299,
+  "text": "Thinner layers cost time on every part."
+ },
+ {
+  "i": 165,
+  "start": 577.479,
+  "end": 580.758,
+  "text": "Thicker layers save the most when the printer isn't already near that limit."
+ },
+ {
+  "i": 166,
+  "start": 580.938,
+  "end": 583.002,
+  "text": "So the preview is worth checking every time."
+ },
+ {
+  "i": 167,
+  "start": 583.182,
+  "end": 586.345,
+  "text": "What layer height do you print at most, and have you tried going thicker?"
+ },
+ {
+  "i": 168,
+  "start": 586.525,
+  "end": 587.621,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 169,
+  "start": 587.801,
+  "end": 589.325,
+  "text": "If this helped, give it a like."
+ },
+ {
+  "i": 170,
+  "start": 589.505,
+  "end": 595.156,
+  "text": "Share it with a friend who prints everything at point two eight, and subscribe for more simple answers to the settings in your slicer."
+ }
+]

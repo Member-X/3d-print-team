@@ -1,0 +1,624 @@
+1
+00:00:00,000 --> 00:00:05,353
+This little lamp has a shade full of stars, and the light inside is a small LED you can buy as a kit.
+
+2
+00:00:05,533 --> 00:00:10,316
+I designed the base and the shade with four tools in a free CAD program that runs in your browser.
+
+3
+00:00:10,496 --> 00:00:14,663
+One of those tools wouldn't do what I first asked it to, so I'll show you the workaround too.
+
+4
+00:00:14,843 --> 00:00:17,696
+Today we're building it in Layerling, start to finish.
+
+5
+00:00:17,876 --> 00:00:22,410
+A base that holds the light and hides the cable, and a shade with star-shaped holes.
+
+6
+00:00:22,590 --> 00:00:26,224
+Along the way you'll learn Loft, Cut out, Hull and Punch.
+
+7
+00:00:26,404 --> 00:00:28,784
+Those four cover a lot of everyday design.
+
+8
+00:00:28,964 --> 00:00:36,213
+Shapes that change from one outline to another, pockets for parts you bought, slots and smooth joins, and patterns cut straight through a wall.
+
+9
+00:00:36,393 --> 00:00:38,972
+Layerling is free, and the link is in the description.
+
+10
+00:00:39,152 --> 00:00:44,508
+Stick around for the end, because I'll show you where Loft hit its limits in my tests, and what I did instead.
+
+11
+00:00:44,688 --> 00:00:47,076
+Everything starts with the part you're designing around.
+
+12
+00:00:47,256 --> 00:00:49,777
+This is Bambu Lab's LED Lamp Kit.
+
+13
+00:00:49,957 --> 00:00:53,677
+It's a five volt, three watt light with a cable about a meter and a half long.
+
+14
+00:00:53,857 --> 00:00:55,786
+The light itself is a flat disc.
+
+15
+00:00:55,966 --> 00:01:00,177
+Mine measures about fifty nine and a half millimeters across and eight point three thick.
+
+16
+00:01:00,357 --> 00:01:04,241
+Listings don't all agree on the size, so measure yours before you design.
+
+17
+00:01:04,421 --> 00:01:08,353
+It sticks down with an adhesive pad on the back, so there are no screw holes to line up.
+
+18
+00:01:08,533 --> 00:01:13,453
+The cable comes out of the side edge, runs to a little button box, and ends in a USB plug.
+
+19
+00:01:13,633 --> 00:01:15,121
+That gives us three jobs.
+
+20
+00:01:15,301 --> 00:01:16,782
+A pocket the light sits in.
+
+21
+00:01:16,962 --> 00:01:22,572
+A way for the cable to get out without the lamp rocking on the table, and without having to push that button box through anything.
+
+22
+00:01:22,752 --> 00:01:25,201
+And a shade that drops on and lifts off again.
+
+23
+00:01:25,381 --> 00:01:26,766
+First, the base.
+
+24
+00:01:26,946 --> 00:01:29,754
+A plain cylinder would work, but it looks like a hockey puck.
+
+25
+00:01:29,934 --> 00:01:33,496
+I want a wide, steady foot that rises into the shape of the shade.
+
+26
+00:01:33,676 --> 00:01:34,964
+That's what Loft is for.
+
+27
+00:01:35,144 --> 00:01:38,586
+A loft joins one outline at the bottom to a different outline at the top.
+
+28
+00:01:38,766 --> 00:01:40,654
+Drop a Loft shape onto the workplane.
+
+29
+00:01:40,834 --> 00:01:44,931
+Set the bottom outline to Circle, one hundred and ten millimeters wide and long.
+
+30
+00:01:45,111 --> 00:01:48,871
+Set the top outline to Polygon with eight corners, eighty two millimeters.
+
+31
+00:01:49,051 --> 00:01:50,481
+Make it twenty four tall.
+
+32
+00:01:50,661 --> 00:01:52,421
+Next, Smooth transition.
+
+33
+00:01:52,601 --> 00:01:55,128
+At zero the sides run straight, like a cone.
+
+34
+00:01:55,308 --> 00:01:59,868
+At one hundred they leave both ends straight up and curve in between, like a hose adapter.
+
+35
+00:02:00,048 --> 00:02:04,668
+I'm using sixty percent, which gives the foot a soft flare, a bit like the bottom of a candlestick.
+
+36
+00:02:04,848 --> 00:02:07,242
+On top of the loft go two flat octagons.
+
+37
+00:02:07,422 --> 00:02:10,260
+The first is the same eighty two millimeters, six tall.
+
+38
+00:02:10,440 --> 00:02:12,325
+That's the ledge the shade stands on.
+
+39
+00:02:12,505 --> 00:02:14,904
+The second is smaller and sits on top of that.
+
+40
+00:02:15,084 --> 00:02:18,428
+It's a ring the shade slips over, so it can't slide off the base.
+
+41
+00:02:18,608 --> 00:02:24,163
+The shade wall will be two millimeters thick, so the inside of the shade is about seventy eight across the points.
+
+42
+00:02:24,343 --> 00:02:27,589
+Take a little off for play, and the ring ends up seventy six point six.
+
+43
+00:02:27,769 --> 00:02:30,061
+That leaves a few tenths of a millimeter of room.
+
+44
+00:02:30,241 --> 00:02:34,123
+Treat it as a starting gap, because every printer and filament is a little different.
+
+45
+00:02:34,303 --> 00:02:39,371
+If you want to find your own number, my lids video walks through a quick fit test, and it's linked in the description.
+
+46
+00:02:39,551 --> 00:02:42,302
+Group the loft and the two octagons into one body.
+
+47
+00:02:42,482 --> 00:02:43,535
+Now for the light.
+
+48
+00:02:43,715 --> 00:02:47,922
+I make a stand-in for it, a cylinder fifty nine and a half across and nine tall.
+
+49
+00:02:48,102 --> 00:02:50,501
+That's the light plus a little for the adhesive pad.
+
+50
+00:02:50,681 --> 00:02:53,257
+Lift it so its top lines up with the top of the ring.
+
+51
+00:02:53,437 --> 00:02:56,635
+Select the stand-in, then the base, and pick Cut out.
+
+52
+00:02:56,815 --> 00:02:59,199
+The stand-in is the Part, and it stays.
+
+53
+00:02:59,379 --> 00:03:01,039
+The base is the Body to cut.
+
+54
+00:03:01,219 --> 00:03:04,877
+Clearance sets how much bigger the hole is than the part, on every side.
+
+55
+00:03:05,057 --> 00:03:09,961
+I'm using zero point four millimeters, because a pocket this wide is easier to fit with a bit of room.
+
+56
+00:03:10,141 --> 00:03:13,131
+Click Cut out, and the base gets a pocket the shape of the light.
+
+57
+00:03:13,311 --> 00:03:18,138
+The clearance goes all the way round, the bottom too, so the light ends up sitting just below the rim.
+
+58
+00:03:18,318 --> 00:03:19,064
+I like that.
+
+59
+00:03:19,244 --> 00:03:20,820
+It hides the silver edge a little.
+
+60
+00:03:21,000 --> 00:03:24,668
+The stand-in stays where it was, so you can hide it or move it out of the way.
+
+61
+00:03:24,848 --> 00:03:25,788
+Now the cable.
+
+62
+00:03:25,968 --> 00:03:29,364
+My first version had a hole for the USB plug to go down through.
+
+63
+00:03:29,544 --> 00:03:31,310
+Then I remembered the button box.
+
+64
+00:03:31,490 --> 00:03:34,138
+The plug would get through, but the box behind it wouldn't.
+
+65
+00:03:34,318 --> 00:03:36,745
+So the cable needs a path it can just press into.
+
+66
+00:03:36,925 --> 00:03:38,452
+This is where Hull comes in.
+
+67
+00:03:38,632 --> 00:03:42,758
+Hull wraps everything you select in one smooth shape, as if you'd shrink-wrapped it.
+
+68
+00:03:42,938 --> 00:03:46,643
+Make a round hole five millimeters across, right at the back edge of the pocket.
+
+69
+00:03:46,823 --> 00:03:48,801
+Make a second one just outside the base.
+
+70
+00:03:48,981 --> 00:03:52,378
+Both are taller than the base, so they cut all the way from the top to the bottom.
+
+71
+00:03:52,558 --> 00:03:54,130
+Select both and click Hull.
+
+72
+00:03:54,310 --> 00:03:57,028
+With two circles, you get a long slot with round ends.
+
+73
+00:03:57,208 --> 00:04:00,236
+And because both circles were holes, the slot is a hole too.
+
+74
+00:04:00,416 --> 00:04:03,817
+Group it with the base, and you've got a slit from the pocket straight out through the back.
+
+75
+00:04:03,997 --> 00:04:08,202
+The cable drops in from above and leaves at table level, so the lamp sits flat.
+
+76
+00:04:08,382 --> 00:04:11,315
+The button box stays outside, where your hand can reach it.
+
+77
+00:04:11,495 --> 00:04:13,484
+One more thing before the base is done.
+
+78
+00:04:13,664 --> 00:04:17,181
+Turn it twenty two and a half degrees, so a flat side faces the front.
+
+79
+00:04:17,361 --> 00:04:20,614
+We'll turn the shade the same way in a minute, and the two have to match.
+
+80
+00:04:20,794 --> 00:04:25,760
+If only one of them is turned, the corners of the ring land on the flat sides of the shade, and it won't go on.
+
+81
+00:04:25,940 --> 00:04:27,096
+That's the whole base.
+
+82
+00:04:27,276 --> 00:04:31,934
+A lofted foot, a seat for the shade, a pocket for the light, and a slit for the cable.
+
+83
+00:04:32,114 --> 00:04:34,005
+I'll get it printing while we make the shade.
+
+84
+00:04:34,185 --> 00:04:35,563
+The shade is another loft.
+
+85
+00:04:35,743 --> 00:04:41,170
+Bottom outline: Polygon, eight corners, eighty two millimeters, so it matches the ledge.
+
+86
+00:04:41,350 --> 00:04:44,644
+Top outline: the same octagon, but sixty six millimeters.
+
+87
+00:04:44,824 --> 00:04:46,270
+Height one hundred and forty.
+
+88
+00:04:46,450 --> 00:04:48,665
+That gives a gentle taper toward the top.
+
+89
+00:04:48,845 --> 00:04:50,546
+Set the wall to two millimeters.
+
+90
+00:04:50,726 --> 00:04:53,381
+The loft becomes a tube, open at both ends.
+
+91
+00:04:53,561 --> 00:04:56,038
+The open top lets light wash up onto the ceiling.
+
+92
+00:04:56,218 --> 00:05:01,153
+Lift it so it stands on the ledge, then turn it twenty two and a half degrees, the same as the base.
+
+93
+00:05:01,333 --> 00:05:04,867
+Now a flat face points straight at you, and that matters for the punching.
+
+94
+00:05:05,047 --> 00:05:06,151
+Now the stars.
+
+95
+00:05:06,331 --> 00:05:07,437
+Drop a Star shape.
+
+96
+00:05:07,617 --> 00:05:10,626
+Five points, an outer dimension of eight millimeters.
+
+97
+00:05:10,806 --> 00:05:14,291
+Bring the inner dimension down to about four, so the points get sharp.
+
+98
+00:05:14,471 --> 00:05:17,681
+Then stand it up so it faces the shade, and move it out in front.
+
+99
+00:05:17,861 --> 00:05:19,581
+One star isn't much of a sky.
+
+100
+00:05:19,761 --> 00:05:24,505
+Use Pattern to repeat it in a row going up: eight stars, fifteen millimeters apart.
+
+101
+00:05:24,685 --> 00:05:31,081
+Then copy that whole column and move it fourteen millimeters to the side and seven and a half up, so the two columns zigzag.
+
+102
+00:05:31,261 --> 00:05:33,156
+Group the stars into one object.
+
+103
+00:05:33,336 --> 00:05:35,261
+Sixteen stars, ready to punch.
+
+104
+00:05:35,441 --> 00:05:38,376
+Select the stars, then the shade, and open Punch.
+
+105
+00:05:38,556 --> 00:05:43,735
+Punch takes the outline of the first object, seen along one direction, and cuts it straight through the other.
+
+106
+00:05:43,915 --> 00:05:45,990
+The stars don't even have to touch the shade.
+
+107
+00:05:46,170 --> 00:05:49,819
+Set the direction to Y, which runs front to back, and click Punch.
+
+108
+00:05:49,999 --> 00:05:50,970
+Now look at the back.
+
+109
+00:05:51,150 --> 00:05:54,490
+Punch goes all the way through, so the back face got the same stars.
+
+110
+00:05:54,670 --> 00:05:56,392
+Two faces done with one click.
+
+111
+00:05:56,572 --> 00:06:00,629
+Turn the stars to face the side, set the direction to X, and punch again.
+
+112
+00:06:00,809 --> 00:06:02,020
+That's four faces.
+
+113
+00:06:02,200 --> 00:06:05,910
+Then turn the shade forty five degrees and punch both directions once more.
+
+114
+00:06:06,090 --> 00:06:08,018
+All eight faces now have stars.
+
+115
+00:06:08,198 --> 00:06:11,493
+The stars stay exactly as they were, so hide them when you're done.
+
+116
+00:06:11,673 --> 00:06:12,914
+Then run Print check.
+
+117
+00:06:13,094 --> 00:06:17,525
+It looks for thin walls, floating parts and broken surfaces before you waste any filament.
+
+118
+00:06:17,705 --> 00:06:19,086
+Now the part I promised.
+
+119
+00:06:19,266 --> 00:06:22,294
+My first plan was a six-sided shade that turned round at the top.
+
+120
+00:06:22,474 --> 00:06:26,056
+In the version of Layerling I used, three things went wrong in my tests.
+
+121
+00:06:26,236 --> 00:06:27,763
+First, the hexagon.
+
+122
+00:06:27,943 --> 00:06:30,734
+A loft sizes its polygon by the box around it.
+
+123
+00:06:30,914 --> 00:06:33,731
+A regular hexagon is a bit wider one way than the other.
+
+124
+00:06:33,911 --> 00:06:37,438
+When I set the box to match that, the loft stopped working with the other tools.
+
+125
+00:06:37,618 --> 00:06:40,267
+An octagon fits a square box, so it was happy.
+
+126
+00:06:40,447 --> 00:06:44,793
+Second, going from a polygon to a circle with a wall on it left gaps in the surface.
+
+127
+00:06:44,973 --> 00:06:47,628
+Third, when I added a twist, the cuts failed again.
+
+128
+00:06:47,808 --> 00:06:54,306
+So I kept the shade octagon to octagon with a plain taper, and saved the round-to-octagon change for the base, where the loft is solid.
+
+129
+00:06:54,486 --> 00:06:58,099
+If you need a round, curvy shade, the Vase shape might be a better fit.
+
+130
+00:06:58,279 --> 00:07:00,141
+I used it in my plant pot video.
+
+131
+00:07:00,321 --> 00:07:04,464
+The lesson: after you make a loft, run Print check or try one quick cut.
+
+132
+00:07:04,644 --> 00:07:08,307
+If it fails, simplify the loft before you build anything on top of it.
+
+133
+00:07:08,487 --> 00:07:09,883
+Export both parts.
+
+134
+00:07:10,063 --> 00:07:16,007
+I printed them in PLA on a zero point two millimeter standard profile, with two walls and fifteen percent infill.
+
+135
+00:07:16,187 --> 00:07:17,580
+No supports on either part.
+
+136
+00:07:17,760 --> 00:07:23,238
+The base prints flat on its foot, and since the pocket and the slit are open at the top, there's nothing hanging in the air.
+
+137
+00:07:23,418 --> 00:07:24,812
+It took a bit over an hour.
+
+138
+00:07:24,992 --> 00:07:29,798
+Print the shade in white or a pale color, so light shows through the walls as well as the stars.
+
+139
+00:07:29,978 --> 00:07:34,906
+Try a short test if you're not sure, because a two millimeter wall glows more in some filaments than others.
+
+140
+00:07:35,086 --> 00:07:37,744
+It stands upright, and it took a bit over two hours.
+
+141
+00:07:37,924 --> 00:07:40,677
+The small star holes printed fine straight up the wall.
+
+142
+00:07:40,857 --> 00:07:42,429
+Assembly takes about a minute.
+
+143
+00:07:42,609 --> 00:07:45,435
+Press the cable into the slit, from the pocket out to the back.
+
+144
+00:07:45,615 --> 00:07:48,645
+Peel the backing off the pad, and press the light into the pocket.
+
+145
+00:07:48,825 --> 00:07:50,405
+Drop the shade over the ring.
+
+146
+00:07:50,585 --> 00:07:52,972
+Then plug it into any USB phone charger.
+
+147
+00:07:53,152 --> 00:07:54,377
+A quick note on heat.
+
+148
+00:07:54,557 --> 00:07:58,177
+This is a low-power LED, so it runs warm, not hot.
+
+149
+00:07:58,357 --> 00:08:03,231
+PLA starts to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius.
+
+150
+00:08:03,411 --> 00:08:07,652
+So stick with a small LED like this one, and don't put a hot bulb in a printed shade.
+
+151
+00:08:07,832 --> 00:08:09,162
+Then turn the lights off.
+
+152
+00:08:09,342 --> 00:08:16,277
+Loft for shapes that change, Cut out for pockets that fit, Hull for slots and smooth joins, and Punch for patterns straight through a wall.
+
+153
+00:08:16,457 --> 00:08:18,084
+What would you punch into your shade?
+
+154
+00:08:18,264 --> 00:08:20,252
+Moons, hearts, your initials?
+
+155
+00:08:20,432 --> 00:08:21,450
+Tell me in the comments.
+
+156
+00:08:21,630 --> 00:08:27,614
+If this helped, give it a like, share it with someone who'd want a lamp like this, and subscribe for more free design builds.
+

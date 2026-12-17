@@ -1,0 +1,950 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.329,
+  "text": "A fish like this can come off the printer in one piece, with every joint already built in."
+ },
+ {
+  "i": 1,
+  "start": 4.509,
+  "end": 5.725,
+  "text": "Nobody puts it together."
+ },
+ {
+  "i": 2,
+  "start": 5.905,
+  "end": 7.894,
+  "text": "There's no glue and no pins."
+ },
+ {
+  "i": 3,
+  "start": 8.074,
+  "end": 12.69,
+  "text": "So how does a printer make a joint that can move, when it builds everything as one stack of layers?"
+ },
+ {
+  "i": 4,
+  "start": 12.87,
+  "end": 14.33,
+  "text": "That's called print-in-place."
+ },
+ {
+  "i": 5,
+  "start": 14.51,
+  "end": 18.773,
+  "text": "The parts print already put together, and they move after a gentle wiggle once they cool."
+ },
+ {
+  "i": 6,
+  "start": 18.953,
+  "end": 21.524,
+  "text": "Today I'll show you the three tricks that make it work."
+ },
+ {
+  "i": 7,
+  "start": 21.704,
+  "end": 26.22,
+  "text": "Then we'll build two kinds of joint in Layerling, a free CAD program that runs in your browser."
+ },
+ {
+  "i": 8,
+  "start": 26.4,
+  "end": 29.795,
+  "text": "One wiggles side to side, and one folds up and down like a keychain."
+ },
+ {
+  "i": 9,
+  "start": 29.975,
+  "end": 32.457,
+  "text": "At the end I'll answer the question you might be asking."
+ },
+ {
+  "i": 10,
+  "start": 32.637,
+  "end": 37.201,
+  "text": "If the printer lays hot filament right next to the joint, why doesn't it just weld itself shut?"
+ },
+ {
+  "i": 11,
+  "start": 37.381,
+  "end": 38.85,
+  "text": "The first trick is a gap."
+ },
+ {
+  "i": 12,
+  "start": 39.03,
+  "end": 42.378,
+  "text": "Inside each part, the hot filament bonds to the layers around it."
+ },
+ {
+  "i": 13,
+  "start": 42.558,
+  "end": 46.384,
+  "text": "Between the moving parts, we leave a small space of air, all the way round the joint."
+ },
+ {
+  "i": 14,
+  "start": 46.564,
+  "end": 49.365,
+  "text": "It's usually a few tenths of a millimeter on each side."
+ },
+ {
+  "i": 15,
+  "start": 49.545,
+  "end": 51.608,
+  "text": "Layerling starts at zero point four."
+ },
+ {
+  "i": 16,
+  "start": 51.788,
+  "end": 53.279,
+  "text": "That gap is a balance."
+ },
+ {
+  "i": 17,
+  "start": 53.459,
+  "end": 58.628,
+  "text": "Too small, and the filament from one side squishes or strings into the other, and the joint fuses."
+ },
+ {
+  "i": 18,
+  "start": 58.808,
+  "end": 63.054,
+  "text": "Too big, and the joint wobbles and feels loose, or the knuckle can pop out."
+ },
+ {
+  "i": 19,
+  "start": 63.234,
+  "end": 68.444,
+  "text": "Every printer is a little different, so the right gap depends on your printer, your filament and your settings."
+ },
+ {
+  "i": 20,
+  "start": 68.624,
+  "end": 72.057,
+  "text": "If you watched the lids video, this is the same idea as the fit test there."
+ },
+ {
+  "i": 21,
+  "start": 72.237,
+  "end": 74.882,
+  "text": "But that test is a pin in a hole, printed apart."
+ },
+ {
+  "i": 22,
+  "start": 75.062,
+  "end": 80.37,
+  "text": "These joints print together, so they need their own test, and Layerling's joints don't read that fit test number."
+ },
+ {
+  "i": 23,
+  "start": 80.55,
+  "end": 84.284,
+  "text": "I'll show you a quick joint test later, and the lids video is linked in the description."
+ },
+ {
+  "i": 24,
+  "start": 84.464,
+  "end": 87.862,
+  "text": "A gap on its own isn't enough, because the printer builds from the bottom up."
+ },
+ {
+  "i": 25,
+  "start": 88.042,
+  "end": 90.195,
+  "text": "Each new layer needs something under it."
+ },
+ {
+  "i": 26,
+  "start": 90.375,
+  "end": 96.032,
+  "text": "If too much of the joint hangs out over thin air, the filament can droop into the gap below, and the joint sticks."
+ },
+ {
+  "i": 27,
+  "start": 96.212,
+  "end": 101.134,
+  "text": "Most printers can handle an overhang up to about forty-five degrees from straight up without support."
+ },
+ {
+  "i": 28,
+  "start": 101.314,
+  "end": 105.836,
+  "text": "Go much past that, and it gets harder, though the real limit depends on your printer and cooling."
+ },
+ {
+  "i": 29,
+  "start": 106.016,
+  "end": 108.455,
+  "text": "So print-in-place joints are shaped around that rule."
+ },
+ {
+  "i": 30,
+  "start": 108.635,
+  "end": 114.616,
+  "text": "The knuckle in Layerling's joints is wider in the middle and narrower at the ends, made of two cones at forty-five degrees."
+ },
+ {
+  "i": 31,
+  "start": 114.796,
+  "end": 120.182,
+  "text": "The bottom cone grows outward a little on every layer, each layer mostly resting on the one below."
+ },
+ {
+  "i": 32,
+  "start": 120.362,
+  "end": 124.479,
+  "text": "The socket's roof slopes in at the same angle, so it never hangs out over the gap either."
+ },
+ {
+  "i": 33,
+  "start": 124.659,
+  "end": 126.404,
+  "text": "That shape does a second job."
+ },
+ {
+  "i": 34,
+  "start": 126.584,
+  "end": 129.155,
+  "text": "Because the knuckle is fatter in the middle, it's trapped."
+ },
+ {
+  "i": 35,
+  "start": 129.335,
+  "end": 132.589,
+  "text": "It can't slide up out of the socket, and it can't pull out sideways."
+ },
+ {
+  "i": 36,
+  "start": 132.769,
+  "end": 136.848,
+  "text": "So the joint holds together, even though the two parts never touched while they were printing."
+ },
+ {
+  "i": 37,
+  "start": 137.028,
+  "end": 138.93,
+  "text": "The third trick happens at the printer."
+ },
+ {
+  "i": 38,
+  "start": 139.11,
+  "end": 143.058,
+  "text": "Print these links flat, exactly as they were designed, with supports turned off."
+ },
+ {
+  "i": 39,
+  "start": 143.238,
+  "end": 145.81,
+  "text": "Supports could fill the gaps and glue things together."
+ },
+ {
+  "i": 40,
+  "start": 145.99,
+  "end": 149.009,
+  "text": "Skip the brim too, because it can join the bottoms of the links."
+ },
+ {
+  "i": 41,
+  "start": 149.189,
+  "end": 150.385,
+  "text": "Watch the first layer."
+ },
+ {
+  "i": 42,
+  "start": 150.565,
+  "end": 153.725,
+  "text": "It gets squished onto the plate, so it spreads a little wider than the rest."
+ },
+ {
+  "i": 43,
+  "start": 153.905,
+  "end": 158.741,
+  "text": "That's called elephant's foot, and it can close up a gap right at the bottom, where these joints start."
+ },
+ {
+  "i": 44,
+  "start": 158.921,
+  "end": 165.531,
+  "text": "Raising the nozzle a hair on the first layer helps, and most slicers have an elephant foot compensation setting that shrinks the bottom layer."
+ },
+ {
+  "i": 45,
+  "start": 165.711,
+  "end": 167.739,
+  "text": "The print fails video has more on it."
+ },
+ {
+  "i": 46,
+  "start": 167.919,
+  "end": 171.21,
+  "text": "When the print is done, let it cool, then work each joint gently."
+ },
+ {
+  "i": 47,
+  "start": 171.39,
+  "end": 173.501,
+  "text": "Bend it a little each way until it frees up."
+ },
+ {
+  "i": 48,
+  "start": 173.681,
+  "end": 176.757,
+  "text": "If one is really stuck, don't pry it with a knife or pliers."
+ },
+ {
+  "i": 49,
+  "start": 176.937,
+  "end": 178.97,
+  "text": "Try a bit more clearance next time instead."
+ },
+ {
+  "i": 50,
+  "start": 179.15,
+  "end": 181.366,
+  "text": "There's a catch with gaps that's easy to miss."
+ },
+ {
+  "i": 51,
+  "start": 181.546,
+  "end": 186.406,
+  "text": "A gap beside a part, side to side, depends on how accurately the nozzle places each line."
+ },
+ {
+  "i": 52,
+  "start": 186.586,
+  "end": 191.152,
+  "text": "A gap above or below a part works differently, because the slicer cuts the model into layers."
+ },
+ {
+  "i": 53,
+  "start": 191.332,
+  "end": 198.457,
+  "text": "With zero point two millimeter layers, a flat gap thinner than one layer can disappear completely when it's sliced, and the two parts print as one."
+ },
+ {
+  "i": 54,
+  "start": 198.637,
+  "end": 203.762,
+  "text": "So flat gaps above or below a part need at least one full layer of air, and two is safer."
+ },
+ {
+  "i": 55,
+  "start": 203.942,
+  "end": 205.515,
+  "text": "Check the layer preview to be sure."
+ },
+ {
+  "i": 56,
+  "start": 205.695,
+  "end": 208.95,
+  "text": "That's one more reason joints use cones instead of flat shelves."
+ },
+ {
+  "i": 57,
+  "start": 209.13,
+  "end": 214.162,
+  "text": "A sloped gap gets sliced into lots of small steps, instead of one thin layer that might vanish."
+ },
+ {
+  "i": 58,
+  "start": 214.342,
+  "end": 217.012,
+  "text": "The forty-five degree rule shows up in holes too."
+ },
+ {
+  "i": 59,
+  "start": 217.192,
+  "end": 223.079,
+  "text": "A round hole printed lying on its side has a ceiling that's almost flat at the very top, so it tends to sag."
+ },
+ {
+  "i": 60,
+  "start": 223.259,
+  "end": 227.7,
+  "text": "That's why you'll see teardrop holes, with a pointed top made of two forty-five degree slopes."
+ },
+ {
+  "i": 61,
+  "start": 227.88,
+  "end": 234.369,
+  "text": "Layerling has a teardrop hole shape, and its lid hinges use teardrop pin holes by default, so they print without that droop."
+ },
+ {
+  "i": 62,
+  "start": 234.549,
+  "end": 235.622,
+  "text": "Those are the tricks."
+ },
+ {
+  "i": 63,
+  "start": 235.802,
+  "end": 239.505,
+  "text": "Now let's build some, and at the end I'll come back to that question about welding shut."
+ },
+ {
+  "i": 64,
+  "start": 239.685,
+  "end": 241.496,
+  "text": "Here's Layerling, open in Chrome."
+ },
+ {
+  "i": 65,
+  "start": 241.676,
+  "end": 246.198,
+  "text": "I've drawn a simple fish outline and pulled it up into a flat body, about eight millimeters thick."
+ },
+ {
+  "i": 66,
+  "start": 246.378,
+  "end": 249.001,
+  "text": "Flexi joints needs a body lying flat on the plate."
+ },
+ {
+  "i": 67,
+  "start": 249.181,
+  "end": 254.61,
+  "text": "Where the joints go, it should be at least about six millimeters high and twelve wide, so there's room for the knuckle."
+ },
+ {
+  "i": 68,
+  "start": 254.79,
+  "end": 257.551,
+  "text": "With the fish selected, I click Flexi joints."
+ },
+ {
+  "i": 69,
+  "start": 257.731,
+  "end": 260.469,
+  "text": "The panel says it cuts a flat body into links that move."
+ },
+ {
+  "i": 70,
+  "start": 260.649,
+  "end": 263.866,
+  "text": "Cut along is set to the longer side, which is nose to tail."
+ },
+ {
+  "i": 71,
+  "start": 264.046,
+  "end": 266.829,
+  "text": "Links move is set to the sides, so the fish will wiggle."
+ },
+ {
+  "i": 72,
+  "start": 267.009,
+  "end": 269.263,
+  "text": "Then there's Joints, how many cuts to make."
+ },
+ {
+  "i": 73,
+  "start": 269.443,
+  "end": 273.654,
+  "text": "Layerling has already filled in a number that fits the body, so I'll leave it as it is for now."
+ },
+ {
+  "i": 74,
+  "start": 273.834,
+  "end": 277.415,
+  "text": "Clearance is the gap from trick one, zero point four millimeters to start."
+ },
+ {
+  "i": 75,
+  "start": 277.595,
+  "end": 281.943,
+  "text": "The hint underneath says that suits most printers, and to take more if the links stick together."
+ },
+ {
+  "i": 76,
+  "start": 282.123,
+  "end": 286.065,
+  "text": "Swing to each side is how far each link can turn before it bumps into the next one."
+ },
+ {
+  "i": 77,
+  "start": 286.245,
+  "end": 287.877,
+  "text": "Thirty degrees is the default."
+ },
+ {
+  "i": 78,
+  "start": 288.057,
+  "end": 291.58,
+  "text": "The cut between the links opens out in a V, so they have room to turn."
+ },
+ {
+  "i": 79,
+  "start": 291.76,
+  "end": 297.51,
+  "text": "On a small joint the real swing can come out a bit less, and the message at the end tells you the number you actually got."
+ },
+ {
+  "i": 80,
+  "start": 297.69,
+  "end": 298.766,
+  "text": "Then Make links."
+ },
+ {
+  "i": 81,
+  "start": 298.946,
+  "end": 302.798,
+  "text": "The fish gets cut into links, each joined to the next with a knuckle and socket."
+ },
+ {
+  "i": 82,
+  "start": 302.978,
+  "end": 307.733,
+  "text": "The status line tells you how many links and joints it made, and how far each one swings."
+ },
+ {
+  "i": 83,
+  "start": 307.913,
+  "end": 310.844,
+  "text": "It also says to print them as they lie, in one piece."
+ },
+ {
+  "i": 84,
+  "start": 311.024,
+  "end": 314.425,
+  "text": "The links come back bundled together, and each one is its own body."
+ },
+ {
+  "i": 85,
+  "start": 314.605,
+  "end": 317.622,
+  "text": "So you can still give one link its own color for a multicolor print."
+ },
+ {
+  "i": 86,
+  "start": 317.802,
+  "end": 320.642,
+  "text": "Just don't move a link on its own, or its joint won't line up."
+ },
+ {
+  "i": 87,
+  "start": 320.822,
+  "end": 321.885,
+  "text": "Let's look inside."
+ },
+ {
+  "i": 88,
+  "start": 322.065,
+  "end": 324.871,
+  "text": "I'll turn on the section view and cut straight through a joint."
+ },
+ {
+  "i": 89,
+  "start": 325.051,
+  "end": 329.162,
+  "text": "There's the knuckle, standing upright in its socket, with the thin gap all the way round it."
+ },
+ {
+  "i": 90,
+  "start": 329.342,
+  "end": 334.917,
+  "text": "You can see the two cones, top and bottom, and how the socket wraps around the fat middle, so the knuckle can't come out."
+ },
+ {
+  "i": 91,
+  "start": 335.097,
+  "end": 339.481,
+  "text": "Layerling sets the clearance across those sloped faces, not just straight out to the side."
+ },
+ {
+  "i": 92,
+  "start": 339.661,
+  "end": 342.005,
+  "text": "So the gap stays even all the way up the cone."
+ },
+ {
+  "i": 93,
+  "start": 342.185,
+  "end": 345.763,
+  "text": "If you want the joints in particular places, you can set the number of joints yourself."
+ },
+ {
+  "i": 94,
+  "start": 345.943,
+  "end": 348.106,
+  "text": "Links all the same length is ticked to start with."
+ },
+ {
+  "i": 95,
+  "start": 348.286,
+  "end": 353.13,
+  "text": "Untick it, and you can set how far the first joint sits from the nose, and the last one from the tail."
+ },
+ {
+  "i": 96,
+  "start": 353.31,
+  "end": 359.683,
+  "text": "If a joint doesn't fit, Layerling tells you which one and what's wrong, like how wide the body is there, so you know what to change."
+ },
+ {
+  "i": 97,
+  "start": 359.863,
+  "end": 361.038,
+  "text": "Now the second kind."
+ },
+ {
+  "i": 98,
+  "start": 361.218,
+  "end": 364.523,
+  "text": "I've made a flat strip with rounded ends, like a keychain tag."
+ },
+ {
+  "i": 99,
+  "start": 364.703,
+  "end": 368.135,
+  "text": "This time, in Flexi joints, I set Links move to Up and down."
+ },
+ {
+  "i": 100,
+  "start": 368.315,
+  "end": 372.126,
+  "text": "Now each cut becomes a hinge that folds, instead of a pivot that swings."
+ },
+ {
+  "i": 101,
+  "start": 372.306,
+  "end": 374.511,
+  "text": "For folding, the body needs a bit more room."
+ },
+ {
+  "i": 102,
+  "start": 374.691,
+  "end": 379.579,
+  "text": "Where the hinges go, it should be at least about five millimeters high and fifteen to twenty wide."
+ },
+ {
+  "i": 103,
+  "start": 379.759,
+  "end": 384.069,
+  "text": "The swing setting turns into Fold up and down by, the angle each band can fold."
+ },
+ {
+  "i": 104,
+  "start": 384.249,
+  "end": 386.125,
+  "text": "I'll make the links and look at a hinge."
+ },
+ {
+  "i": 105,
+  "start": 386.305,
+  "end": 393.03,
+  "text": "Here the knuckles sit side by side across the cut, taking turns between the two bands, with a cone on one knuckle reaching into the next."
+ },
+ {
+  "i": 106,
+  "start": 393.21,
+  "end": 398.0,
+  "text": "It's the same idea as before, a trapped shape with a gap all round, just turned on its side."
+ },
+ {
+  "i": 107,
+  "start": 398.18,
+  "end": 401.017,
+  "text": "Layerling also has a ready-made Hinge in its shapes."
+ },
+ {
+  "i": 108,
+  "start": 401.197,
+  "end": 403.848,
+  "text": "Its default style prints a pin right through the knuckles."
+ },
+ {
+  "i": 109,
+  "start": 404.028,
+  "end": 407.239,
+  "text": "Switch Style to With cones, and there's no pin at all."
+ },
+ {
+  "i": 110,
+  "start": 407.419,
+  "end": 412.676,
+  "text": "Cones on every other knuckle nest into recesses in the others, so it prints lying flat without sagging."
+ },
+ {
+  "i": 111,
+  "start": 412.856,
+  "end": 416.119,
+  "text": "Those cones are forty-five degrees, the same rule again."
+ },
+ {
+  "i": 112,
+  "start": 416.299,
+  "end": 421.447,
+  "text": "Clearance starts at zero point four, like the joints, and you can set the number of knuckles and the opening angle."
+ },
+ {
+  "i": 113,
+  "start": 421.807,
+  "end": 423.382,
+  "text": "Here's a quick way to find your number."
+ },
+ {
+  "i": 114,
+  "start": 423.562,
+  "end": 426.595,
+  "text": "Make three short strips, each with two or three joints."
+ },
+ {
+  "i": 115,
+  "start": 426.775,
+  "end": 433.012,
+  "text": "Give the first one zero point three millimeters of clearance, the next zero point four, and the last zero point five."
+ },
+ {
+  "i": 116,
+  "start": 433.192,
+  "end": 434.535,
+  "text": "Print all three together."
+ },
+ {
+  "i": 117,
+  "start": 434.715,
+  "end": 437.732,
+  "text": "Then check which joints move freely and still hold together."
+ },
+ {
+  "i": 118,
+  "start": 437.912,
+  "end": 441.439,
+  "text": "The smallest gap that does both is your starting point for joints like these."
+ },
+ {
+  "i": 119,
+  "start": 441.619,
+  "end": 447.414,
+  "text": "Write it on a piece of tape on the printer, with the filament and layer height you used, and test again when those change."
+ },
+ {
+  "i": 120,
+  "start": 447.594,
+  "end": 449.577,
+  "text": "Before you export, run Print check."
+ },
+ {
+  "i": 121,
+  "start": 449.757,
+  "end": 455.767,
+  "text": "It flags walls that are too thin for your nozzle, parts floating in the air, and overhangs that may need supports."
+ },
+ {
+  "i": 122,
+  "start": 455.947,
+  "end": 458.483,
+  "text": "It only reports, and never changes your design."
+ },
+ {
+  "i": 123,
+  "start": 458.663,
+  "end": 460.33,
+  "text": "It doesn't check moving parts, though."
+ },
+ {
+  "i": 124,
+  "start": 460.51,
+  "end": 464.197,
+  "text": "For that, there's Check clearance, with an option for print-in-place parts."
+ },
+ {
+  "i": 125,
+  "start": 464.377,
+  "end": 466.953,
+  "text": "It finds links that touch or sit too close."
+ },
+ {
+  "i": 126,
+  "start": 467.133,
+  "end": 469.841,
+  "text": "Even then, only a printed test tells you for sure."
+ },
+ {
+  "i": 127,
+  "start": 470.021,
+  "end": 472.084,
+  "text": "If you're making a box, there's another option."
+ },
+ {
+  "i": 128,
+  "start": 472.264,
+  "end": 478.025,
+  "text": "In the lids video, Layerling's lid tool made a hinge with a separate pin, often just a piece of filament pushed through."
+ },
+ {
+  "i": 129,
+  "start": 478.205,
+  "end": 481.542,
+  "text": "You fit that pin after printing, and you can take the hinge apart again."
+ },
+ {
+  "i": 130,
+  "start": 481.722,
+  "end": 486.468,
+  "text": "A print-in-place hinge saves the pin and the putting together, but it only works if the gap is right."
+ },
+ {
+  "i": 131,
+  "start": 486.648,
+  "end": 489.909,
+  "text": "So if your printer is new to you, print a short test strip first."
+ },
+ {
+  "i": 132,
+  "start": 490.089,
+  "end": 491.652,
+  "text": "A few tips before you print."
+ },
+ {
+  "i": 133,
+  "start": 491.832,
+  "end": 493.866,
+  "text": "PLA is fine for most of these."
+ },
+ {
+  "i": 134,
+  "start": 494.046,
+  "end": 497.07,
+  "text": "Print them flat, as they lie, with supports and brim off."
+ },
+ {
+  "i": 135,
+  "start": 497.25,
+  "end": 500.95,
+  "text": "Keep the part cooling fan strong, so the cones set before they can sag."
+ },
+ {
+  "i": 136,
+  "start": 501.13,
+  "end": 505.231,
+  "text": "PETG strings more than PLA, and those strings can bridge a small gap."
+ },
+ {
+  "i": 137,
+  "start": 505.411,
+  "end": 508.535,
+  "text": "Fix the stringing first, then try a little more clearance."
+ },
+ {
+  "i": 138,
+  "start": 508.715,
+  "end": 514.385,
+  "text": "If every joint fuses, check your flow, because extra filament makes the knuckles fatter and eats the gap."
+ },
+ {
+  "i": 139,
+  "start": 514.565,
+  "end": 517.373,
+  "text": "And don't scale a print-in-place model down in the slicer."
+ },
+ {
+  "i": 140,
+  "start": 517.553,
+  "end": 519.948,
+  "text": "The gap shrinks with it, and the joints fuse."
+ },
+ {
+  "i": 141,
+  "start": 520.128,
+  "end": 523.557,
+  "text": "Print a short section with two or three joints before you print a whole fish."
+ },
+ {
+  "i": 142,
+  "start": 523.737,
+  "end": 525.9,
+  "text": "You'll see these ideas all over the place."
+ },
+ {
+  "i": 143,
+  "start": 526.08,
+  "end": 533.055,
+  "text": "Fidget toys, articulated animals, chain links, box hinges and little ratchets often print in place, using the same tricks."
+ },
+ {
+  "i": 144,
+  "start": 533.235,
+  "end": 536.223,
+  "text": "The details change, but there's always a gap where things move."
+ },
+ {
+  "i": 145,
+  "start": 536.403,
+  "end": 538.382,
+  "text": "So, back to the question from the start."
+ },
+ {
+  "i": 146,
+  "start": 538.562,
+  "end": 541.132,
+  "text": "The filament next to the joint is only hot for a moment."
+ },
+ {
+  "i": 147,
+  "start": 541.312,
+  "end": 546.704,
+  "text": "With the cooling fan on, each line firms up quickly, so the gap only has to make it through that short window."
+ },
+ {
+  "i": 148,
+  "start": 546.884,
+  "end": 551.18,
+  "text": "The cones keep each new layer resting on the one below, so nothing droops into the gap."
+ },
+ {
+  "i": 149,
+  "start": 551.36,
+  "end": 553.484,
+  "text": "With supports off, nothing fills it either."
+ },
+ {
+  "i": 150,
+  "start": 553.664,
+  "end": 556.365,
+  "text": "Now and then a few thin strands still cross the gap."
+ },
+ {
+  "i": 151,
+  "start": 556.545,
+  "end": 558.985,
+  "text": "That's why you bend each joint a little at first."
+ },
+ {
+  "i": 152,
+  "start": 559.165,
+  "end": 561.605,
+  "text": "You're snapping those strands, not breaking the joint."
+ },
+ {
+  "i": 153,
+  "start": 561.785,
+  "end": 563.349,
+  "text": "Try a flexi fish first."
+ },
+ {
+  "i": 154,
+  "start": 563.529,
+  "end": 566.695,
+  "text": "It's small, quick, and it tells you a lot about your printer."
+ },
+ {
+  "i": 155,
+  "start": 566.875,
+  "end": 569.726,
+  "text": "What would you make with joints that print already put together?"
+ },
+ {
+  "i": 156,
+  "start": 569.906,
+  "end": 570.96,
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 157,
+  "start": 571.14,
+  "end": 575.932,
+  "text": "If this helped, give it a like, share it with someone who loves fidget toys, and subscribe for the next one."
+ }
+]

@@ -1,0 +1,313 @@
+{
+ "title": "orn-s2-mix",
+ "duration": 58.917,
+ "shots": [
+  {
+   "id": "b01",
+   "start": 0,
+   "end": 4.967,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "kick",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "start": 4.967,
+   "end": 8.579,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "start": 8.579,
+   "end": 15.698,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "start": 15.698,
+   "end": 17.358,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "start": 17.358,
+   "end": 22.98,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "start": 22.98,
+   "end": 25.42,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "start": 25.42,
+   "end": 30.842,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "start": 30.842,
+   "end": 35.779,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "start": 35.779,
+   "end": 41.529,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "start": 41.529,
+   "end": 44.916,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "start": 44.916,
+   "end": 46.585,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "start": 46.585,
+   "end": 51.829,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "start": 51.829,
+   "end": 53.083,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "start": 53.083,
+   "end": 56.937,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "start": 56.937,
+   "end": 58.917,
+   "line": "",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "notes": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -13
+    }
+   ]
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

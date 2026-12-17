@@ -1,0 +1,45 @@
+{
+ "slot": 45.81,
+ "marks": [
+  {
+   "phrase": "pick what you're casting",
+   "target": 0.05,
+   "actual": 0.3
+  },
+  {
+   "phrase": "small shrink value",
+   "target": 9.27,
+   "actual": 9.27
+  },
+  {
+   "phrase": "The rest start at zero",
+   "target": 12.52,
+   "actual": 12.52
+  },
+  {
+   "phrase": "Open Mixing ratio",
+   "target": 20.06,
+   "actual": 20.07
+  },
+  {
+   "phrase": "ratio by weight",
+   "target": 22.22,
+   "actual": 22.69
+  },
+  {
+   "phrase": "by volume",
+   "target": 26.09,
+   "actual": 26.09
+  },
+  {
+   "phrase": "Now you get",
+   "target": 28.35,
+   "actual": 28.35
+  },
+  {
+   "phrase": "Add the price per kilo",
+   "target": 35.25,
+   "actual": 35.25
+  }
+ ]
+}

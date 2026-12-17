@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:02,890
+These two boxes drop into each other and can't slide off.
+
+2
+00:00:03,070 --> 00:00:04,890
+It's one click in Layerling.
+
+3
+00:00:05,070 --> 00:00:07,835
+Select a plain box with straight walls and click Hollow.
+
+4
+00:00:08,015 --> 00:00:09,835
+Then click Stackable.
+
+5
+00:00:10,015 --> 00:00:15,271
+The bottom of the box turns into a foot that's a little narrower, so it drops into the opening of the box underneath.
+
+6
+00:00:15,451 --> 00:00:17,654
+I set Foot height to four millimeters.
+
+7
+00:00:17,834 --> 00:00:23,687
+Above the foot, the wall widens back out at forty-five degrees, so the box is made to print upright without supports.
+
+8
+00:00:23,867 --> 00:00:25,687
+Click Hollow, and it's done.
+
+9
+00:00:25,867 --> 00:00:28,877
+The foot has a quarter of a millimeter of room on each side.
+
+10
+00:00:29,057 --> 00:00:35,581
+That's not much, so check that elephant foot compensation is on in your slicer, or a squished first layer can stop it fitting.
+
+11
+00:00:35,761 --> 00:00:39,654
+The full build, with dividers, a latched lid and side clips, is on the channel.
+
+12
+00:00:39,834 --> 00:00:41,767
+Here are the two boxes, stacked.
+

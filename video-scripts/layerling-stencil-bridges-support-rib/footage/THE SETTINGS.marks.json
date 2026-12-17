@@ -1,0 +1,100 @@
+{
+ "slot": 65.12,
+ "marks": [
+  {
+   "phrase": "four settings",
+   "target": 0.46,
+   "actual": 0.47
+  },
+  {
+   "phrase": "Width is how wide",
+   "target": 1.7,
+   "actual": 2.28
+  },
+  {
+   "phrase": "one and a half millimeters",
+   "target": 4.56,
+   "actual": 4.63
+  },
+  {
+   "phrase": "Thinner bridges hide better",
+   "target": 6.11,
+   "actual": 6.12
+  },
+  {
+   "phrase": "one and a half is a good place",
+   "target": 12.27,
+   "actual": 13.73
+  },
+  {
+   "phrase": "Bridges per part goes",
+   "target": 14.34,
+   "actual": 16.09
+  },
+  {
+   "phrase": "hanging off one side",
+   "target": 18.43,
+   "actual": 21.71
+  },
+  {
+   "phrase": "Two holds it",
+   "target": 21.05,
+   "actual": 23.53
+  },
+  {
+   "phrase": "Height is how thick",
+   "target": 24.39,
+   "actual": 29.14
+  },
+  {
+   "phrase": "full thickness",
+   "target": 27.74,
+   "actual": 30.74
+  },
+  {
+   "phrase": "Lower it",
+   "target": 28.67,
+   "actual": 32.14
+  },
+  {
+   "phrase": "Why bother",
+   "target": 34.89,
+   "actual": 39.89
+  },
+  {
+   "phrase": "which side goes down",
+   "target": 36.39,
+   "actual": 41.19
+  },
+  {
+   "phrase": "top means up off the surface",
+   "target": 40.43,
+   "actual": 43.02
+  },
+  {
+   "phrase": "A bridge at full height",
+   "target": 44.32,
+   "actual": 45.63
+  },
+  {
+   "phrase": "A raised bridge",
+   "target": 48.62,
+   "actual": 48.62
+  },
+  {
+   "phrase": "compare both on scrap",
+   "target": 56.06,
+   "actual": 56.07
+  },
+  {
+   "phrase": "If a gap is too narrow",
+   "target": 57.9,
+   "actual": 57.91
+  },
+  {
+   "phrase": "Make the bridges narrower",
+   "target": 62.61,
+   "actual": 62.75
+  }
+ ]
+}

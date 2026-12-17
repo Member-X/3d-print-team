@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:04,747
+If the flat tops of your prints look stripy, there's a setting in Bambu Studio that can smooth them out.
+
+2
+00:00:04,927 --> 00:00:06,747
+It's called ironing.
+
+3
+00:00:06,927 --> 00:00:09,808
+A flat top is made of lines laid side by side.
+
+4
+00:00:09,988 --> 00:00:15,621
+Ironing sends the hot nozzle back over the top layer, very slowly, while it pushes out just a little filament.
+
+5
+00:00:15,801 --> 00:00:19,783
+On most Bambu printers, the flow is set to just ten percent, but check yours.
+
+6
+00:00:19,963 --> 00:00:22,482
+That fills the tiny valleys between the lines.
+
+7
+00:00:22,662 --> 00:00:27,781
+Turn on Advanced, or Develop mode in the preferences, then go to Quality, then Ironing.
+
+8
+00:00:27,961 --> 00:00:30,887
+Topmost surface irons the highest top of each object.
+
+9
+00:00:31,067 --> 00:00:34,040
+Top surfaces irons every flat area that faces up.
+
+10
+00:00:34,220 --> 00:00:38,021
+It adds time, because the nozzle covers the whole top again at a slow speed.
+
+11
+00:00:38,201 --> 00:00:42,859
+It only smooths tops that sit level with the plate, not slopes, curves or the sides.
+
+12
+00:00:43,039 --> 00:00:47,208
+And don't rely on it to fix big holes or sagging, so sort your top layers first.
+
+13
+00:00:47,388 --> 00:00:49,909
+Try it on a sign, a coaster or a box lid.
+
+14
+00:00:50,089 --> 00:00:53,214
+I cover six more settings worth knowing in the full video on the channel.
+
+15
+00:00:53,394 --> 00:00:55,237
+Like, share and subscribe.
+

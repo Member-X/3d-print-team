@@ -1,0 +1,3188 @@
+{
+ "title": "7 Bambu Studio Settings Worth Changing",
+ "duration": 598.333333,
+ "shots": [
+  {
+   "id": "c001",
+   "start": 0,
+   "end": 2.134,
+   "line": "It's easy to stick with the default settings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c002",
+   "start": 2.134,
+   "end": 4.21,
+   "line": "And honestly, they're a good starting point.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c003",
+   "start": 4.21,
+   "end": 8.876,
+   "line": "But there are a handful of settings, a click or two away, that fix things the defaults can't.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c004",
+   "start": 8.876,
+   "end": 14.628,
+   "line": "Like a seam that runs down the front of your print, a rough flat top, or a bolt that won't go through its hole.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c005",
+   "start": 14.628,
+   "end": 19.016,
+   "line": "In this video, we'll go through seven settings in Bambu Studio that are worth knowing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c006",
+   "start": 19.016,
+   "end": 22.986,
+   "line": "For each one you'll see what it does, where to find it, and when to leave it alone.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c007",
+   "start": 22.986,
+   "end": 25.316,
+   "line": "I'll show the sliced toolpaths for each setting.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c008",
+   "start": 25.316,
+   "end": 30.326,
+   "line": "They show what the printer is told to do, but the real finish and fit still need a printed test.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c009",
+   "start": 30.326,
+   "end": 35.561,
+   "line": "These settings are in OrcaSlicer too, often under the same names, and PrusaSlicer has most of them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c010",
+   "start": 35.561,
+   "end": 37.561,
+   "line": "Quick tip before we start.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c011",
+   "start": 37.561,
+   "end": 43.749,
+   "line": "Several of these settings only show up in Advanced mode, so flip the Advanced switch at the top of the print settings panel first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c012",
+   "start": 43.749,
+   "end": 50.878,
+   "line": "Otherwise you'll go looking for them and they won't be there, unless you've turned on Develop mode in the preferences, which shows everything and greys that switch out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c013",
+   "start": 50.878,
+   "end": 54.362,
+   "line": "Defaults can also change a little between printers and presets.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c014",
+   "start": 54.362,
+   "end": 55.299,
+   "line": "One more thing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c015",
+   "start": 55.299,
+   "end": 62.581,
+   "line": "In the same section as number five, there's a setting that's already active on most Bambu printers, and it helps with a problem you might not even know you had.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c016",
+   "start": 62.581,
+   "end": 64.555,
+   "line": "By the end, you'll know what it is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c017",
+   "start": 64.555,
+   "end": 67.286,
+   "line": "Every wall loop has to start and stop somewhere.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c018",
+   "start": 67.286,
+   "end": 74.934,
+   "line": "Where it starts, there's a tiny bump or gap, and when those line up layer after layer, you get a seam: a thin line running up the side of the print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c019",
+   "start": 74.934,
+   "end": 77.231,
+   "line": "You'll find it under Quality, then Seam.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c020",
+   "start": 77.231,
+   "end": 82.363,
+   "line": "The default is Aligned, which tries to stack the seam in one tidy line, often in a corner.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c021",
+   "start": 82.363,
+   "end": 85.74,
+   "line": "Back favors the back of the build plate, so turn your model to suit.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c022",
+   "start": 85.74,
+   "end": 89.345,
+   "line": "It's great for anything with an obvious front, like a figure or a sign.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c023",
+   "start": 89.345,
+   "end": 95.83,
+   "line": "Nearest still looks for a corner to hide the seam in, but if there isn't one, it puts the seam wherever the nozzle is closest, which saves travel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c024",
+   "start": 95.83,
+   "end": 98.989,
+   "line": "And Random scatters it all over, so there's no single line.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c025",
+   "start": 98.989,
+   "end": 102.416,
+   "line": "The catch is that you get small bumps all over the surface instead.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c026",
+   "start": 102.416,
+   "end": 106.609,
+   "line": "Newer versions of Bambu Studio also have a scarf seam, and it's usually off.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c027",
+   "start": 106.609,
+   "end": 113.001,
+   "line": "Instead of starting the loop at full height, it ramps the start in and overlaps the end, a bit like a scarf joint in woodwork.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c028",
+   "start": 113.001,
+   "end": 116.077,
+   "line": "Normally it's set for each filament, in the filament settings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c029",
+   "start": 116.077,
+   "end": 123.957,
+   "line": "To switch it on for one print, go to the same Seam section, tick Override filament scarf seam setting, then set Scarf seam type to Contour.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c030",
+   "start": 123.957,
+   "end": 127.655,
+   "line": "On smooth, curved walls, it can make the seam much harder to see.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c031",
+   "start": 127.655,
+   "end": 131.215,
+   "line": "It won't make it vanish on every print, so try it on a round box first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c032",
+   "start": 131.215,
+   "end": 134.596,
+   "line": "And if you want full control, Bambu Studio lets you paint the seam.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c033",
+   "start": 134.596,
+   "end": 141.673,
+   "line": "Pick the seam painting tool, brush a line onto the model where you want the seam, like an inside corner or the back edge, and the slicer puts it there.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c034",
+   "start": 141.673,
+   "end": 143.673,
+   "line": "Next up, ironing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c035",
+   "start": 143.673,
+   "end": 148.963,
+   "line": "A flat top surface is made of lines laid side by side, and you can see and feel every one of them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c036",
+   "start": 148.963,
+   "end": 154.489,
+   "line": "Ironing sends the hot nozzle back over the top layer, very slowly, while it pushes out just a little filament.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c037",
+   "start": 154.489,
+   "end": 157.706,
+   "line": "On most Bambu printers, that's set to ten percent flow.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c038",
+   "start": 157.706,
+   "end": 160.596,
+   "line": "A few, like the P3C, use a bit more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c039",
+   "start": 160.596,
+   "end": 164.677,
+   "line": "That fills the tiny valleys between the lines and smooths the surface out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c040",
+   "start": 164.677,
+   "end": 167.748,
+   "line": "It's under Quality, then Ironing, and it's off by default.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c041",
+   "start": 167.748,
+   "end": 170.808,
+   "line": "Topmost surface irons the highest top of each object.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c042",
+   "start": 170.808,
+   "end": 174.064,
+   "line": "Top surfaces irons every flat area that faces up.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c043",
+   "start": 174.064,
+   "end": 178.416,
+   "line": "On a sign, a coaster or the lid of a box, the difference can be really obvious.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c044",
+   "start": 178.416,
+   "end": 180.416,
+   "line": "There are two catches.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c045",
+   "start": 180.416,
+   "end": 184.936,
+   "line": "It adds time, because the nozzle has to cover the whole top again at a slow speed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c046",
+   "start": 184.936,
+   "end": 188.031,
+   "line": "And it works best on flat tops that sit level with the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c047",
+   "start": 188.031,
+   "end": 195.451,
+   "line": "On a curved or sloped top, it can touch the tiny steps between layers, but it can't smooth out the curve, so it mostly adds time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c048",
+   "start": 195.451,
+   "end": 197.698,
+   "line": "It does nothing for the sides of the print either.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c049",
+   "start": 197.698,
+   "end": 203.984,
+   "line": "On some printers, long ironing passes can also lead to a clog, so if that happens, turn it back off for big tops.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c050",
+   "start": 203.984,
+   "end": 206.513,
+   "line": "Ironing also can't rescue a bad top layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c051",
+   "start": 206.513,
+   "end": 209.886,
+   "line": "If the top already has gaps or pillowing, sort that first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c052",
+   "start": 209.886,
+   "end": 211.886,
+   "line": "That's actually our next setting.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c053",
+   "start": 211.886,
+   "end": 215.138,
+   "line": "This one fixes a problem lots of people blame on their printer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c054",
+   "start": 215.138,
+   "end": 220.653,
+   "line": "You print a box with low infill, and the top comes out with little bumps and gaps, almost like a quilt.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c055",
+   "start": 220.653,
+   "end": 222.653,
+   "line": "That's called pillowing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c056",
+   "start": 222.653,
+   "end": 225.948,
+   "line": "The first top layers have to bridge across the gaps in the infill below.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c057",
+   "start": 225.948,
+   "end": 229.738,
+   "line": "They can sag, curl or leave holes before the later layers cover them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c058",
+   "start": 229.738,
+   "end": 231.948,
+   "line": "The fix is often just more top layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c059",
+   "start": 231.948,
+   "end": 234.841,
+   "line": "It's under Strength, in the top and bottom shell section.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c060",
+   "start": 234.841,
+   "end": 240.818,
+   "line": "Bambu's zero point two millimeter standard profile uses five top layers, or one millimeter, whichever is thicker.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c061",
+   "start": 240.818,
+   "end": 243.197,
+   "line": "If you see pillowing, try six or seven.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c062",
+   "start": 243.197,
+   "end": 246.55,
+   "line": "Each extra layer gets one more chance to cover the one before it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c063",
+   "start": 246.55,
+   "end": 250.755,
+   "line": "Raising the infill a little can help as well, because the gaps under the top get smaller.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c064",
+   "start": 250.755,
+   "end": 254.323,
+   "line": "And check your cooling, because those first bridging lines need air to set.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c065",
+   "start": 254.323,
+   "end": 256.985,
+   "line": "If your tops already look clean, leave it alone.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c066",
+   "start": 256.985,
+   "end": 259.498,
+   "line": "Extra top layers cost filament and time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c067",
+   "start": 259.498,
+   "end": 264.413,
+   "line": "If you saw my walls versus infill video, you'll know top layers matter for strength as well.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c068",
+   "start": 264.413,
+   "end": 266.413,
+   "line": "It's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c069",
+   "start": 266.413,
+   "end": 269.263,
+   "line": "So far that's seams, ironing and top layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c070",
+   "start": 269.263,
+   "end": 273.826,
+   "line": "Next, we'll look at thin details, fit, texture, and printing several parts at once.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c071",
+   "start": 273.826,
+   "end": 275.896,
+   "line": "Number four is the wall generator.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c072",
+   "start": 275.896,
+   "end": 279.245,
+   "line": "It's under Quality, and Bambu Studio's default is Classic.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c073",
+   "start": 279.245,
+   "end": 282.77,
+   "line": "Classic uses fixed line widths for the outer and inner walls.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c074",
+   "start": 282.77,
+   "end": 284.77,
+   "line": "That works well on most parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c075",
+   "start": 284.77,
+   "end": 293.343,
+   "line": "But on thin features, like small lettering, a thin rib or a sharp point, those fixed lines don't fit neatly, and the slicer leaves gaps or tiny filler lines.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c076",
+   "start": 293.343,
+   "end": 296.395,
+   "line": "Arachne can change the width of each line to fit the space.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c077",
+   "start": 296.395,
+   "end": 298.979,
+   "line": "Where a wall gets thin, the lines get thinner.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c078",
+   "start": 298.979,
+   "end": 301.094,
+   "line": "Where it gets wide, they get wider.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c079",
+   "start": 301.094,
+   "end": 304.013,
+   "line": "So thin details come out more solid and more complete.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c080",
+   "start": 304.013,
+   "end": 307.316,
+   "line": "It's especially good for text and small, detailed parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c081",
+   "start": 307.316,
+   "end": 309.316,
+   "line": "You can see it for yourself in the preview.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c082",
+   "start": 309.316,
+   "end": 314.346,
+   "line": "Switch the view to line width, and Arachne's walls show up in different colors where the width changes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c083",
+   "start": 314.346,
+   "end": 316.346,
+   "line": "It isn't better for everything.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c084",
+   "start": 316.346,
+   "end": 320.364,
+   "line": "Some people find Classic gives more even outer walls on simple boxy parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c085",
+   "start": 320.364,
+   "end": 326.892,
+   "line": "So a good rule is Classic for plain shapes, and Arachne when the preview shows gaps or missing bits in thin areas.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c086",
+   "start": 326.892,
+   "end": 330.63,
+   "line": "Have you ever printed something with a hole for a bolt, and the bolt wouldn't go in?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c087",
+   "start": 330.63,
+   "end": 334.05,
+   "line": "Holes in printed parts often come out a little smaller than designed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c088",
+   "start": 334.05,
+   "end": 336.259,
+   "line": "Part of the reason is the file itself.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c089",
+   "start": 336.259,
+   "end": 344.564,
+   "line": "An STL file can't store a perfect circle, so a round hole is made of lots of short straight edges, and those edges sit just inside the real circle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c090",
+   "start": 344.564,
+   "end": 348.857,
+   "line": "Add a little shrinking as the filament cools, and a bolt that should slide in gets stuck.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c091",
+   "start": 348.857,
+   "end": 353.734,
+   "line": "Bambu Studio has a setting for exactly this: X-Y hole compensation.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c092",
+   "start": 353.734,
+   "end": 357.709,
+   "line": "It's under Quality, in the Precision section, and it's set to zero by default.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c093",
+   "start": 357.709,
+   "end": 360.567,
+   "line": "A positive number pushes the edge of each hole outward.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c094",
+   "start": 360.567,
+   "end": 364.208,
+   "line": "It works on every side, so the hole gets about twice that much wider.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c095",
+   "start": 364.208,
+   "end": 367.09,
+   "line": "Try zero point zero five millimeters first.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c096",
+   "start": 367.09,
+   "end": 370.466,
+   "line": "That adds about zero point one to the width of a round hole.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c097",
+   "start": 370.466,
+   "end": 374.203,
+   "line": "Then print a small test piece with your bolt or pin, and adjust from there.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c098",
+   "start": 374.203,
+   "end": 376.203,
+   "line": "One catch.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c099",
+   "start": 376.203,
+   "end": 381.581,
+   "line": "It works on holes that run up through the layers, like one pointing straight up as the part sits on the plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c100",
+   "start": 381.581,
+   "end": 385.694,
+   "line": "A hole lying on its side usually won't change, so don't think the setting is broken.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c101",
+   "start": 385.694,
+   "end": 388.573,
+   "line": "Right next to it is X-Y contour compensation.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c102",
+   "start": 388.573,
+   "end": 391.099,
+   "line": "It does the same job for the outside of the part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c103",
+   "start": 391.099,
+   "end": 397.9,
+   "line": "Use it carefully, because it changes the size of the whole outside, so a part that fits into something else can end up too big or too small.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c104",
+   "start": 397.9,
+   "end": 401.839,
+   "line": "And if you design your own parts, the better fix is to add the gap in the model.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c105",
+   "start": 401.839,
+   "end": 406.549,
+   "line": "My lid video shows how much gap to leave for a lid that fits, and it's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c106",
+   "start": 406.549,
+   "end": 408.555,
+   "line": "Number six is just fun.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c107",
+   "start": 408.555,
+   "end": 416.216,
+   "line": "Fuzzy skin makes the nozzle wobble in and out as it prints the outer wall, so the surface comes out rough, a bit like felt or a stone texture.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c108",
+   "start": 416.216,
+   "end": 421.779,
+   "line": "It hides layer lines really well, and it gives things like handles, pots and phone stands a grippy feel.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c109",
+   "start": 421.779,
+   "end": 424.036,
+   "line": "It's under Others, and it's off by default.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c110",
+   "start": 424.036,
+   "end": 429.684,
+   "line": "You can choose Contour, which only does the outside, or Contour and hole, or All walls.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c111",
+   "start": 429.684,
+   "end": 432.791,
+   "line": "Thickness sets how far the nozzle moves in and out.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c112",
+   "start": 432.791,
+   "end": 435.321,
+   "line": "The default is zero point three millimeters.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c113",
+   "start": 435.321,
+   "end": 438.067,
+   "line": "Point distance sets how far apart the bumps are.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c114",
+   "start": 438.067,
+   "end": 440.85,
+   "line": "Keep it off any surface that has to fit something else.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c115",
+   "start": 440.85,
+   "end": 445.585,
+   "line": "A fuzzy outer wall is bumpier, so a lid or a peg that fitted before can stop fitting.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c116",
+   "start": 445.585,
+   "end": 449.694,
+   "line": "And it only changes the walls, so flat tops and bottoms keep their normal finish.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c117",
+   "start": 449.694,
+   "end": 452.768,
+   "line": "Last up, a handy option for printing several parts.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c118",
+   "start": 452.768,
+   "end": 457.251,
+   "line": "When you print several parts on one plate, Bambu Studio's default is By layer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c119",
+   "start": 457.251,
+   "end": 461.58,
+   "line": "It prints layer one of every part, then layer two of every part, and so on.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c120",
+   "start": 461.58,
+   "end": 466.234,
+   "line": "That's fine, but the nozzle travels between parts on every layer, which can leave strings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c121",
+   "start": 466.234,
+   "end": 469.447,
+   "line": "And if one part fails, the mess can knock the others over.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c122",
+   "start": 469.447,
+   "end": 473.794,
+   "line": "Picture four small figures on one plate, with a string between every one of them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c123",
+   "start": 473.794,
+   "end": 479.588,
+   "line": "Switch Print sequence to By object, under Others, and it prints one whole part, then moves on to the next.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c124",
+   "start": 479.588,
+   "end": 483.619,
+   "line": "There's less travel between parts, and one failure doesn't have to ruin the whole plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c125",
+   "start": 483.619,
+   "end": 485.619,
+   "line": "There's a limit, though.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c126",
+   "start": 485.619,
+   "end": 491.004,
+   "line": "The whole toolhead, and the parts of the printer around it, have to move past the parts that are already finished.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c127",
+   "start": 491.004,
+   "end": 494.894,
+   "line": "So the parts need space between them, and only the last one can be really tall.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c128",
+   "start": 494.894,
+   "end": 496.894,
+   "line": "How tall depends on your printer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c129",
+   "start": 496.894,
+   "end": 503.172,
+   "line": "Pick the right printer in Bambu Studio, spread the parts out, and fix every clearance warning it shows you before you print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c130",
+   "start": 503.172,
+   "end": 505.432,
+   "line": "So what about the setting that's already active?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c131",
+   "start": 505.432,
+   "end": 510.23,
+   "line": "It's elephant foot compensation, in the same Precision section as hole compensation.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c132",
+   "start": 510.23,
+   "end": 514.619,
+   "line": "The first layer gets pressed onto the plate, so it spreads out a little wider than the rest.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c133",
+   "start": 514.619,
+   "end": 518.928,
+   "line": "That's elephant foot, and it's why a box can be slightly wider at the very bottom.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c134",
+   "start": 518.928,
+   "end": 522.092,
+   "line": "This setting shrinks the first layer a touch to make up for it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c135",
+   "start": 522.092,
+   "end": 526.245,
+   "line": "On most Bambu printers it's already on, at less than two tenths of a millimeter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c136",
+   "start": 526.245,
+   "end": 529.09,
+   "line": "The A1 mini is the one that has it set to zero.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c137",
+   "start": 529.09,
+   "end": 532.763,
+   "line": "If your lid catches only at the bottom edge, this is the number to look at.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c138",
+   "start": 532.763,
+   "end": 537.244,
+   "line": "My seven print fails video covers the other fixes for it, and it's linked below too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c139",
+   "start": 537.244,
+   "end": 539.244,
+   "line": "So that's seven settings.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c140",
+   "start": 539.244,
+   "end": 542.228,
+   "line": "Seam position and the scarf seam for a cleaner side.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c141",
+   "start": 542.228,
+   "end": 544.228,
+   "line": "Ironing for flat tops.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c142",
+   "start": 544.228,
+   "end": 546.228,
+   "line": "More top layers for pillowing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c143",
+   "start": 546.228,
+   "end": 548.228,
+   "line": "Arachne for thin details.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c144",
+   "start": 548.228,
+   "end": 550.756,
+   "line": "Hole compensation for parts that have to fit.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c145",
+   "start": 550.756,
+   "end": 552.784,
+   "line": "Fuzzy skin for texture and grip.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c146",
+   "start": 552.784,
+   "end": 555.406,
+   "line": "And print by object when the parts have enough room.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c147",
+   "start": 555.406,
+   "end": 562.657,
+   "line": "I left out supports and wall count on purpose, because each of those has its own video on the channel, and brims came up in the seven print fails video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c148",
+   "start": 562.657,
+   "end": 564.723,
+   "line": "None of these need to be on all the time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c149",
+   "start": 564.723,
+   "end": 569.872,
+   "line": "Change one, check the slicer preview, and print a small test before you trust it on a big print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c150",
+   "start": 569.872,
+   "end": 573.343,
+   "line": "Save the ones you like as your own preset, so you don't have to set them again.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c151",
+   "start": 573.343,
+   "end": 575.966,
+   "line": "Some of these can be changed for just one part, too.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c152",
+   "start": 575.966,
+   "end": 580.806,
+   "line": "Select a part in the object list, right-click it and add a setting just for that part.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c153",
+   "start": 580.806,
+   "end": 584.464,
+   "line": "So one part can get fuzzy skin and the lid next to it stays smooth.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c154",
+   "start": 584.464,
+   "end": 587.444,
+   "line": "Print sequence is different, because it applies to the whole plate.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c155",
+   "start": 587.444,
+   "end": 589.444,
+   "line": "Which of these are you trying first?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c156",
+   "start": 589.444,
+   "end": 591.443,
+   "line": "Let me know in the comments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c157",
+   "start": 591.443,
+   "end": 598.333333,
+   "line": "And if this helped, give it a like, share it with someone who still prints everything on the defaults, and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

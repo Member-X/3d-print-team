@@ -1,0 +1,60 @@
+{
+ "slot": 56.18000000000001,
+ "marks": [
+  {
+   "phrase": "M12 bolt",
+   "target": 2.79,
+   "actual": 2.79
+  },
+  {
+   "phrase": "Clearance makes",
+   "target": 7.98,
+   "actual": 7.98
+  },
+  {
+   "phrase": "Play along the axis gives",
+   "target": 10.55,
+   "actual": 11.61
+  },
+  {
+   "phrase": "starts at point four",
+   "target": 14.86,
+   "actual": 14.86
+  },
+  {
+   "phrase": "guide suggests",
+   "target": 19.51,
+   "actual": 20.51
+  },
+  {
+   "phrase": "short test screw",
+   "target": 28.1,
+   "actual": 35.36
+  },
+  {
+   "phrase": "snap along its layers",
+   "target": 33.98,
+   "actual": 37.9
+  },
+  {
+   "phrase": "Split lengthwise",
+   "target": 40.03,
+   "actual": 40.03
+  },
+  {
+   "phrase": "both halves lie flat",
+   "target": 44.74,
+   "actual": 46.49
+  },
+  {
+   "phrase": "layers run along",
+   "target": 47.77,
+   "actual": 55.71
+  },
+  {
+   "phrase": "Centering pins are on",
+   "target": 52.42,
+   "actual": 57.94
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:02,670
+To make a vase in Layerling, you only draw half of it.
+
+2
+00:00:02,850 --> 00:00:05,368
+Open Sketch and choose Revolve sketch.
+
+3
+00:00:05,548 --> 00:00:11,486
+There's an axis down the middle, and you draw half the side view to the left of it, like a vase cut in half from top to bottom.
+
+4
+00:00:11,666 --> 00:00:14,411
+Use Line from the axis along the ground for the bottom.
+
+5
+00:00:14,591 --> 00:00:19,468
+Then Smooth Curve up the side: in for the waist, out for the belly, back in for the neck.
+
+6
+00:00:19,648 --> 00:00:22,627
+Then a Line across the top and down the axis to close it.
+
+7
+00:00:22,807 --> 00:00:25,424
+The 3D preview shows the whole vase as you draw.
+
+8
+00:00:25,604 --> 00:00:27,424
+Keep the slopes gentle.
+
+9
+00:00:27,604 --> 00:00:32,539
+Where the side swings out steeper than about forty-five degrees from upright, it may need supports.
+
+10
+00:00:32,719 --> 00:00:34,602
+Hollow it, and the neck counts too.
+
+11
+00:00:34,782 --> 00:00:36,602
+It's solid for now.
+
+12
+00:00:36,782 --> 00:00:39,037
+The full video shows two ways to hollow it.

@@ -1,0 +1,85 @@
+{
+ "slot": 90.09000000000003,
+ "marks": [
+  {
+   "phrase": "Standard-size trading cards",
+   "target": 1.7,
+   "actual": 1.72
+  },
+  {
+   "phrase": "In standard sleeves",
+   "target": 8.83,
+   "actual": 8.84
+  },
+  {
+   "phrase": "The cards stand on edge",
+   "target": 15.37,
+   "actual": 15.38
+  },
+  {
+   "phrase": "So the box is two hundred",
+   "target": 17.81,
+   "actual": 17.82
+  },
+  {
+   "phrase": "I start with Even grid",
+   "target": 26.06,
+   "actual": 26.06
+  },
+  {
+   "phrase": "That gives three lanes",
+   "target": 28.82,
+   "actual": 29.27
+  },
+  {
+   "phrase": "Now I switch to By hand",
+   "target": 35.13,
+   "actual": 35.13
+  },
+  {
+   "phrase": "The panel draws the box",
+   "target": 40.78,
+   "actual": 40.78
+  },
+  {
+   "phrase": "I click just that lane",
+   "target": 45.9,
+   "actual": 45.9
+  },
+  {
+   "phrase": "It splits only the compartment",
+   "target": 48.45,
+   "actual": 50.21
+  },
+  {
+   "phrase": "For the height",
+   "target": 53.12,
+   "actual": 53.12
+  },
+  {
+   "phrase": "Fifty percent holds them",
+   "target": 56.24,
+   "actual": 56.24
+  },
+  {
+   "phrase": "I pick Over the top",
+   "target": 62.12,
+   "actual": 63.43
+  },
+  {
+   "phrase": "Its rim goes around",
+   "target": 63.47,
+   "actual": 65.9
+  },
+  {
+   "phrase": "labels need dividers",
+   "target": 71.18,
+   "actual": 71.18
+  },
+  {
+   "phrase": "Check both parts",
+   "target": 80.88,
+   "actual": 80.88
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+1
+00:00:00,030 --> 00:00:03,150
+This Christmas tree tray started as a free picture from the internet.
+
+2
+00:00:04,170 --> 00:00:06,769
+The gingerbread man started as an AI picture.
+
+3
+00:00:07,710 --> 00:00:12,510
+Each one took me about five minutes in Layerling, a free CAD program that runs in your browser.
+
+4
+00:00:13,080 --> 00:00:16,800
+The two pictures need two different ways of tracing, and I'll show you both.
+
+5
+00:00:17,620 --> 00:00:19,699
+By the end you'll have a tray file ready to print.
+
+6
+00:00:20,710 --> 00:00:21,990
+Let's make the tree first.
+
+7
+00:00:22,480 --> 00:00:24,360
+Not every picture makes a good tray.
+
+8
+00:00:25,320 --> 00:00:27,800
+You want one solid shape on a plain background.
+
+9
+00:00:28,820 --> 00:00:35,260
+Chunky is good. Thin bits, like branches or a skinny tail, turn into walls too narrow to hold anything.
+
+10
+00:00:35,880 --> 00:00:37,440
+And check that you're allowed to use it.
+
+11
+00:00:38,220 --> 00:00:41,500
+I found this tree on Openclipart, where the pictures are free to use.
+
+12
+00:00:42,510 --> 00:00:46,470
+I searched for Christmas tree silhouette, and looked for one without swirls or gaps.
+
+13
+00:00:47,430 --> 00:00:50,069
+A PNG or a JPG both work.
+
+14
+00:00:50,630 --> 00:00:57,190
+Skip cartoon characters and logos you don't own. They belong to someone, and selling them can get your listings taken down.
+
+15
+00:00:57,730 --> 00:00:59,770
+In Layerling, click the Sketch tab.
+
+16
+00:01:00,770 --> 00:01:02,090
+Pick Extrude sketch.
+
+17
+00:01:03,060 --> 00:01:05,940
+Now click Add Image, and choose your picture.
+
+18
+00:01:07,370 --> 00:01:09,210
+It lands in the middle of the sketch.
+
+19
+00:01:10,040 --> 00:01:13,480
+The picture's width sets the tray's size, so type it in.
+
+20
+00:01:14,510 --> 00:01:17,950
+I'm using a hundred and eighty millimeters. That's about seven inches.
+
+21
+00:01:18,840 --> 00:01:23,640
+That's the whole picture, white space included, so check the tray's real size after you trace it.
+
+22
+00:01:24,330 --> 00:01:29,420
+It fits a 256 millimeter print bed with room to spare.
+
+23
+00:01:30,380 --> 00:01:33,140
+On a smaller printer, check the other direction too.
+
+24
+00:01:34,030 --> 00:01:38,510
+This tree comes out a little taller than it is wide, about a hundred and ninety-one millimeters.
+
+25
+00:01:39,450 --> 00:01:44,010
+So for a 180 millimeter bed, set the width to a hundred and sixty instead.
+
+26
+00:01:44,700 --> 00:01:47,979
+The picture's settings open on the right. Click Trace.
+
+27
+00:01:48,930 --> 00:01:51,170
+For black on white, choose Dark shape.
+
+28
+00:01:52,840 --> 00:01:55,640
+The red line shows the outline Layerling found.
+
+29
+00:01:56,250 --> 00:02:01,450
+Points sets how closely it follows the picture. Fewer points give smoother curves.
+
+30
+00:02:02,480 --> 00:02:04,680
+Ninety points looks right for this tree.
+
+31
+00:02:05,490 --> 00:02:11,010
+Threshold sets where dark turns into light. With a clean black picture, you can leave it alone.
+
+32
+00:02:12,030 --> 00:02:16,670
+Leave out specks drops tiny dots, so a bit of dust in the picture doesn't become a wall.
+
+33
+00:02:17,400 --> 00:02:18,320
+Click Apply.
+
+34
+00:02:19,880 --> 00:02:24,040
+Now it's an ordinary sketch, so you can still move any point you don't like.
+
+35
+00:02:24,650 --> 00:02:26,210
+Click Finish sketch.
+
+36
+00:02:27,790 --> 00:02:29,430
+The tree is a solid now.
+
+37
+00:02:30,430 --> 00:02:33,630
+Set its height to twenty-five millimeters, about one inch.
+
+38
+00:02:34,150 --> 00:02:37,150
+That's deep enough for nuts and candy, and quick to print.
+
+39
+00:02:38,090 --> 00:02:39,490
+Next, open Hollow.
+
+40
+00:02:40,540 --> 00:02:44,099
+Set the wall to two point four millimeters, and leave the top open.
+
+41
+00:02:45,130 --> 00:02:45,810
+Click Hollow.
+
+42
+00:02:47,300 --> 00:02:50,980
+The walls grow inward, so the outside stays the size you set.
+
+43
+00:02:52,080 --> 00:02:54,840
+The floor gets the same two point four millimeters.
+
+44
+00:02:55,790 --> 00:02:59,950
+That gives the rim some stiffness, without wasting filament on a thick wall.
+
+45
+00:03:00,600 --> 00:03:02,560
+A snack tray works better with sections.
+
+46
+00:03:03,540 --> 00:03:05,020
+Open the Hollow tool again.
+
+47
+00:03:05,980 --> 00:03:07,140
+Turn on Dividers.
+
+48
+00:03:07,800 --> 00:03:11,599
+Set Dividers along to two, and Dividers across to zero.
+
+49
+00:03:12,530 --> 00:03:13,610
+Then click Hollow.
+
+50
+00:03:15,440 --> 00:03:18,360
+You get three sections, top, middle and bottom.
+
+51
+00:03:19,230 --> 00:03:22,670
+Each divider runs straight across, and stops at the tree's walls.
+
+52
+00:03:23,400 --> 00:03:26,880
+Pretzels in one, chocolate in the next, nuts at the bottom.
+
+53
+00:03:27,730 --> 00:03:32,450
+The dividers are one point two millimeters thick to start with. That's plenty for snacks.
+
+54
+00:03:33,480 --> 00:03:38,440
+If you'd rather place them yourself, switch Dividers to By hand, and drag each wall where you want it.
+
+55
+00:03:39,000 --> 00:03:40,280
+Now the gingerbread man.
+
+56
+00:03:41,210 --> 00:03:45,810
+This time there's no picture to download, so I asked an AI image tool for one.
+
+57
+00:03:46,610 --> 00:03:47,970
+How you ask matters.
+
+58
+00:03:48,650 --> 00:03:53,530
+I asked for a flat cartoon, seen straight from the front, with short, thick arms and legs.
+
+59
+00:03:54,440 --> 00:03:57,039
+On a plain white background, with no shadow.
+
+60
+00:03:57,980 --> 00:04:01,380
+That gives you one chunky shape with nothing touching the edges.
+
+61
+00:04:02,330 --> 00:04:09,210
+If the first picture comes back with thin fingers, a shadow, or a face that looks like a famous character, just ask again.
+
+62
+00:04:09,900 --> 00:04:14,460
+Before you sell anything made from an AI picture, read the image tool's terms.
+
+63
+00:04:15,310 --> 00:04:22,110
+And know that in the United States, a picture made only by AI has no copyright, so anyone can copy it.
+
+64
+00:04:22,800 --> 00:04:25,639
+Start a new sketch, and add the picture the same way.
+
+65
+00:04:26,530 --> 00:04:29,370
+I'm setting this one to a hundred and seventy millimeters wide.
+
+66
+00:04:30,290 --> 00:04:31,170
+Click Trace.
+
+67
+00:04:32,550 --> 00:04:34,630
+Layerling chose Object on its own.
+
+68
+00:04:35,730 --> 00:04:38,769
+Object takes the color at the picture's edge as the background.
+
+69
+00:04:39,780 --> 00:04:44,140
+Everything that stands out from it becomes one outline, icing, buttons and all.
+
+70
+00:04:45,180 --> 00:04:47,540
+Twenty-seven points is plenty for these round shapes.
+
+71
+00:04:48,350 --> 00:04:51,390
+If part of the cookie gets missed, lower the Threshold a little.
+
+72
+00:04:52,200 --> 00:04:57,320
+And for a photo with a busy background, the Magnetic lasso lets you click around the shape by hand.
+
+73
+00:04:58,330 --> 00:04:59,290
+Click Apply.
+
+74
+00:04:59,750 --> 00:05:00,950
+Finish the sketch.
+
+75
+00:05:01,740 --> 00:05:03,540
+Set the height to twenty-five again.
+
+76
+00:05:04,530 --> 00:05:08,450
+Then Hollow, with two point four millimeter walls and the top open.
+
+77
+00:05:09,900 --> 00:05:12,779
+I left this one as one big bowl, for cookies.
+
+78
+00:05:13,790 --> 00:05:17,550
+It comes out about a hundred and forty-three by a hundred and sixty-four millimeters.
+
+79
+00:05:18,440 --> 00:05:22,079
+That's a bit smaller than the tree, because the picture had white space around the cookie.
+
+80
+00:05:22,790 --> 00:05:24,950
+Before you print, run the print check.
+
+81
+00:05:25,780 --> 00:05:30,860
+It looks for walls too thin to print, parts floating in the air, and steep overhangs.
+
+82
+00:05:31,830 --> 00:05:33,989
+Both trays came back with no warnings.
+
+83
+00:05:34,700 --> 00:05:39,140
+Then export as STL or 3MF, and open it in your slicer.
+
+84
+00:05:40,180 --> 00:05:41,100
+Print it floor down.
+
+85
+00:05:42,080 --> 00:05:45,040
+The walls go straight up, so it needs no supports.
+
+86
+00:05:45,990 --> 00:05:54,429
+On my P2S, with the standard 0.2 millimeter profile and PLA, Bambu Studio estimates the tree at two hours and forty-three minutes.
+
+87
+00:05:55,150 --> 00:05:57,350
+That's about ninety-two grams of filament.
+
+88
+00:05:58,160 --> 00:06:02,440
+The gingerbread man is quicker, about one hour fifty, and sixty-nine grams.
+
+89
+00:06:03,400 --> 00:06:08,200
+For wrapped candy, any color you like works. Green for the tree, brown for the cookie.
+
+90
+00:06:08,900 --> 00:06:10,580
+None of this is Christmas only.
+
+91
+00:06:11,530 --> 00:06:13,450
+A heart works for Valentine's Day.
+
+92
+00:06:14,380 --> 00:06:17,820
+A pumpkin or a bat works for Halloween, and an egg for Easter.
+
+93
+00:06:18,400 --> 00:06:19,640
+The same rules apply.
+
+94
+00:06:20,590 --> 00:06:25,110
+Keep the shape chunky, put it on a plain background, and make sure you're allowed to use it.
+
+95
+00:06:26,180 --> 00:06:28,739
+A black silhouette traces as a Dark shape.
+
+96
+00:06:29,730 --> 00:06:31,970
+A colorful drawing traces as an Object.
+
+97
+00:06:32,700 --> 00:06:37,340
+And if a pointy tip is too thin to hold a wall, widen it before you finish the sketch.
+
+98
+00:06:38,230 --> 00:06:43,270
+Move the two points beside it apart, or round the tip off, then check the hollowed tray again.
+
+99
+00:06:43,900 --> 00:06:45,140
+A quick word on food.
+
+100
+00:06:45,950 --> 00:06:50,190
+A snack tray holds food for hours, often oily food like nuts and chocolate.
+
+101
+00:06:51,230 --> 00:06:55,390
+Long contact and oily food both raise the risk, compared to a cookie cutter.
+
+102
+00:06:56,150 --> 00:07:00,109
+Wrapped candy is the easy option, or lay a food-safe liner in the tray.
+
+103
+00:07:01,030 --> 00:07:03,910
+For loose snacks, set the printer up for the kitchen first.
+
+104
+00:07:04,930 --> 00:07:11,330
+Use a filament with food contact paperwork that covers the color you're printing. If it doesn't cover colors, pick the natural one.
+
+105
+00:07:12,180 --> 00:07:17,300
+That paperwork covers the filament, not your finished tray, so the rest of these steps matter too.
+
+106
+00:07:18,050 --> 00:07:24,810
+Print with a stainless steel nozzle, ideally one you only use for food, because common brass nozzles can contain a little lead.
+
+107
+00:07:25,830 --> 00:07:27,750
+Push some fresh filament through first.
+
+108
+00:07:28,780 --> 00:07:35,740
+Wash the tray before and after use, by hand in warm soapy water with a soft sponge, and keep it out of the dishwasher.
+
+109
+00:07:36,780 --> 00:07:43,700
+PLA starts to soften around a hundred and forty Fahrenheit, that's about sixty Celsius, so let cookies cool before they go in.
+
+110
+00:07:44,450 --> 00:07:46,930
+When it gets scratched or cracked, print a new one.
+
+111
+00:07:47,850 --> 00:07:52,050
+My food safe filaments video goes into all of this. It's linked in the description.
+
+112
+00:07:52,590 --> 00:07:53,790
+So that's the whole job.
+
+113
+00:07:54,730 --> 00:07:57,050
+Pick one solid shape on a plain background.
+
+114
+00:07:58,030 --> 00:07:59,950
+Add it to a sketch, and set the width.
+
+115
+00:08:00,700 --> 00:08:03,740
+Trace it, finish the sketch, and hollow it.
+
+116
+00:08:04,740 --> 00:08:06,700
+Add dividers if you want sections.
+
+117
+00:08:07,650 --> 00:08:10,930
+What picture would you turn into a tray? Tell me in the comments.
+
+118
+00:08:11,730 --> 00:08:17,490
+If this helped, give it a like, share it with someone who's hosting this year, and subscribe for more free design builds.
+

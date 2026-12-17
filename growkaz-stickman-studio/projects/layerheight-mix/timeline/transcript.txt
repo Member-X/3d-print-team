@@ -1,0 +1,171 @@
+[00:00.00 -> 00:02.44] I sliced the same little dome three times.
+[00:02.62 -> 00:06.29] At point one two millimeters, Bambu Studio says it takes twenty minutes.
+[00:06.47 -> 00:08.32] At point two, about thirteen.
+[00:08.51 -> 00:10.43] At point two eight, just under ten.
+[00:11.31 -> 00:12.89] So the thick layers win, right?
+[00:13.07 -> 00:17.73] Then I sliced a plain block, and going from point two to point two eight saved less than a minute.
+[00:17.91 -> 00:20.78] Layer height is one of the first settings you see in your slicer.
+[00:20.96 -> 00:24.04] In this video we'll look at what it changes and what it doesn't.
+[00:24.22 -> 00:27.07] That covers time, looks, strength and fit.
+[00:27.25 -> 00:29.33] Then I'll give you a pick for each kind of print.
+[00:29.51 -> 00:33.24] And by the end, you'll know why the thick layers saved so little time on that block.
+[00:33.42 -> 00:36.94] Your printer builds a part out of flat slices, one on top of another.
+[00:37.12 -> 00:39.45] Layer height is how tall each slice is.
+[00:39.63 -> 00:42.77] For a quick estimate, divide the part's height by the layer height.
+[00:42.95 -> 00:46.34] A part two centimeters tall gets about a hundred layers at point two.
+[00:46.52 -> 00:49.37] At point one two, that's about a hundred and sixty seven.
+[00:49.55 -> 00:51.68] At point two eight, about seventy one.
+[00:51.86 -> 00:53.89] One exception is the very first layer.
+[00:54.07 -> 00:59.46] Bambu Studio keeps it at point two whatever you pick, because a thicker first layer sticks to the plate better.
+[00:59.64 -> 01:01.94] So your slicer's count can be off by one.
+[01:02.12 -> 01:04.30] It's easy to mix this up with nozzle size.
+[01:04.48 -> 01:11.01] The slicer's line width sets how wide each line is, side to side, and the nozzle size decides what widths make sense.
+[01:11.19 -> 01:13.53] Layer height sets how tall the line is.
+[01:13.71 -> 01:16.82] I covered nozzles in their own video, and it's linked in the description.
+[01:17.00 -> 01:18.81] There's a limit to how thick you can go.
+[01:18.98 -> 01:23.01] A common rule of thumb is to keep layers under about three quarters of the nozzle width.
+[01:23.19 -> 01:26.16] With the standard point four nozzle, that's around point three.
+[01:26.34 -> 01:31.59] Bambu Studio's own limit for that nozzle is point two eight, so point two eight is right at the ceiling.
+[01:31.77 -> 01:35.61] Bambu Studio gives these heights names, and the names depend on your printer.
+[01:35.78 -> 01:41.14] On the X1, P1 and A1 printers, point one two is Fine and point two is Standard.
+[01:41.31 -> 01:44.74] Point two four is Draft, and point two eight is Extra Draft.
+[01:44.92 -> 01:50.81] Newer printers like the P2S use names like High Quality and Standard, and their list stops at point two four.
+[01:50.99 -> 01:56.14] You can still type your own value into the layer height box, anywhere from point zero eight to point two eight.
+[01:56.32 -> 01:58.79] Go past that and Bambu Studio warns you.
+[01:58.97 -> 02:01.45] One thing to know before you compare presets.
+[02:01.63 -> 02:04.53] Picking a different preset can change more than the layer height.
+[02:04.71 -> 02:09.36] On the P2S, for example, the point one two preset also slows the walls right down.
+[02:09.54 -> 02:14.44] So for my tests, I started from the point two Standard profile and changed only the layer height.
+[02:14.62 -> 02:18.52] That way, the differences come from the layer height, not from other preset changes.
+[02:18.70 -> 02:19.48] Here's the dome.
+[02:19.66 -> 02:24.53] It's thirty millimeters across and thirty tall, sliced for PLA on a point four nozzle.
+[02:24.71 -> 02:27.11] These are all Bambu Studio's estimates.
+[02:27.29 -> 02:30.22] At point two, it says twelve minutes and fifty seconds.
+[02:30.41 -> 02:34.39] Drop to point one two and it goes up to twenty minutes and twenty two seconds.
+[02:34.57 -> 02:36.37] That's about sixty percent longer.
+[02:36.55 -> 02:40.22] Go all the way down to point zero eight, and it's almost thirty minutes.
+[02:40.40 -> 02:43.00] Going thinner costs time in a fairly steady way.
+[02:43.18 -> 02:45.21] Smaller layers mean more of them to print.
+[02:45.39 -> 02:49.82] Dropping from point two to point one two added about sixty percent on both test parts.
+[02:50.00 -> 02:53.28] The block went from thirteen minutes to twenty one, just like the dome.
+[02:53.47 -> 02:55.45] The filament barely changed on the dome.
+[02:55.63 -> 02:58.85] The slicer estimated just under seven grams at every height.
+[02:59.03 -> 03:02.19] Other shapes can shift a little more, and we'll see why in a moment.
+[03:02.37 -> 03:06.09] These are slicer estimates for one printer and two simple parts.
+[03:06.26 -> 03:09.66] Your numbers will be different, so it's worth slicing your own and comparing.
+[03:09.84 -> 03:10.86] Now the other direction.
+[03:11.04 -> 03:17.01] On the dome, going from point two up to point two eight cut the time from twelve minutes fifty to nine minutes forty seven.
+[03:17.19 -> 03:18.90] That's about a quarter of the time gone.
+[03:19.08 -> 03:22.78] On the block, the same change saved less than a minute, out of thirteen.
+[03:22.96 -> 03:25.93] The main reason is a limit on how fast filament can be melted.
+[03:26.11 -> 03:30.05] Bambu Studio has a setting called max volumetric speed for each filament.
+[03:30.23 -> 03:34.72] It's the profile's limit for how many cubic millimeters the hot end melts every second.
+[03:34.90 -> 03:38.11] For Bambu's own PLA Basic profile it's twenty one.
+[03:38.29 -> 03:41.86] A thicker layer puts down more filament for every millimeter the nozzle moves.
+[03:42.04 -> 03:46.65] So once the printer is already at that limit, a thicker layer just makes the nozzle move slower.
+[03:46.83 -> 03:50.09] It's like filling buckets from a tap that's already turned all the way up.
+[03:50.27 -> 03:52.20] A bigger bucket doesn't fill any faster.
+[03:52.38 -> 03:53.63] It just takes longer.
+[03:53.81 -> 03:58.38] The block is mostly infill, walls and solid top and bottom, and those print fast.
+[03:58.56 -> 04:02.49] At point two they were already close to the limit, and at point two eight they hit it.
+[04:02.67 -> 04:04.25] There's a second, smaller reason.
+[04:04.43 -> 04:08.44] Top and bottom skins are set as a number of layers, five on top in this profile.
+[04:08.62 -> 04:10.57] Thicker layers make those skins thicker.
+[04:10.75 -> 04:14.63] So the block at point two eight actually used a little more filament, not less.
+[04:14.81 -> 04:16.02] The dome is different.
+[04:16.20 -> 04:19.25] Each of its layers is small and only takes a few seconds.
+[04:19.44 -> 04:24.56] The filament profile makes the printer spend at least four seconds on every layer, so each one can cool.
+[04:24.74 -> 04:26.87] So the dome never came near the flow limit.
+[04:27.05 -> 04:31.30] Its time depends mostly on how many layers it has, and fewer layers saved real time.
+[04:31.48 -> 04:34.27] I also tried Bambu's generic PLA profile.
+[04:34.45 -> 04:39.12] Its flow limit is twelve instead of twenty one, and it waits longer on each layer to cool.
+[04:39.30 -> 04:40.41] Everything got slower.
+[04:40.59 -> 04:44.70] At point two, the block went from about thirteen minutes to almost nineteen and a half.
+[04:44.88 -> 04:47.92] Point two eight only won back a little over two minutes of that.
+[04:48.10 -> 04:51.32] So the filament profile changed the time more than the layer height did.
+[04:51.50 -> 04:54.78] Check your print time in the preview before you give up quality for speed.
+[04:54.96 -> 04:58.29] And there's one more thing thick layers change that's easy to miss.
+[04:58.47 -> 05:00.60] That's the fit, and we'll get to it in a minute.
+[05:00.77 -> 05:02.43] So what do thin layers buy you?
+[05:02.61 -> 05:04.77] Mostly, smoother slopes and curves.
+[05:04.95 -> 05:10.38] On a straight wall, every layer sits right on top of the one below, so there's no staircase at any height.
+[05:10.56 -> 05:15.27] You'll see finer lines at point one two if you look closely, and the light catches them a bit differently.
+[05:15.45 -> 05:18.19] But a vertical wall still looks clean at point two eight.
+[05:18.37 -> 05:19.94] Slopes are where it shows.
+[05:20.12 -> 05:23.11] Every time the shape steps in, it leaves a little ledge.
+[05:23.29 -> 05:27.68] On a forty five degree slope, each ledge sticks out about as far as the layer is tall.
+[05:27.86 -> 05:31.20] On a gentle slope near the top of a dome, the ledges get much wider.
+[05:31.38 -> 05:35.39] Thinner layers make every one of those ledges smaller, so curves look smoother.
+[05:35.57 -> 05:37.56] Flat tops don't have that staircase.
+[05:37.74 -> 05:41.08] If yours look rough, check the top shell and the flow first.
+[05:41.26 -> 05:43.83] Ironing can smooth them too, but it adds time.
+[05:44.01 -> 05:48.17] And if only part of your model has curves, you don't have to pick one height for the whole thing.
+[05:48.35 -> 05:54.10] Adaptive layer height uses thinner layers at the heights where the shape needs them, and thicker layers everywhere else.
+[05:54.27 -> 05:56.85] I made a whole video on it, and it's linked in the description.
+[05:57.03 -> 06:00.27] You'll hear people say thin layers are stronger, and you'll hear the opposite.
+[06:00.45 -> 06:05.03] Between about point one and point two, tests usually find only small differences.
+[06:05.21 -> 06:07.31] But very thick layers can bond worse.
+[06:07.49 -> 06:12.59] In one CNC Kitchen test, point three layers held only about half the load across the layers.
+[06:12.77 -> 06:16.99] How well layers stick also depends on temperature, cooling and the filament itself.
+[06:17.17 -> 06:21.45] And the biggest win is turning the part on the plate, so the load doesn't pull the layers apart.
+[06:21.63 -> 06:25.61] After that come more walls and the right infill, which I covered in an earlier video.
+[06:25.79 -> 06:29.54] So for a part that has to hold weight, stay at point two or a little under.
+[06:29.72 -> 06:33.59] Then handle the rest with the part's direction on the plate, its walls and its infill.
+[06:33.77 -> 06:35.93] And if it really matters, print one and test it.
+[06:36.11 -> 06:37.54] Here's the fit thing I promised.
+[06:37.72 -> 06:41.43] With fixed layers, every flat surface in your part has to land on a layer.
+[06:41.61 -> 06:45.28] So a step or the top of a slot can shift by up to about half a layer.
+[06:45.46 -> 06:48.22] At point two eight, that's about a seventh of a millimeter.
+[06:48.40 -> 06:50.15] That won't matter much side to side.
+[06:50.33 -> 06:54.40] Most lids and push fits depend on line width and flow, not layer height.
+[06:54.58 -> 06:59.05] But a gap above or below a part is different, like the gap in a print-in-place hinge.
+[06:59.23 -> 07:02.35] A flat gap like that needs at least one full layer of air.
+[07:02.53 -> 07:06.24] At point two eight, the gap you drew can come out tight or too loose.
+[07:06.42 -> 07:10.03] I covered that in the print-in-place hinges video, and it's linked in the description.
+[07:10.21 -> 07:11.97] Small details work the same way.
+[07:12.15 -> 07:18.67] A detail about a millimeter tall, like raised text on the side of a part, gets roughly three or four layers at point two eight.
+[07:18.85 -> 07:21.11] At point one two, it gets about eight.
+[07:21.29 -> 07:23.25] Text facing straight up is different.
+[07:23.43 -> 07:27.41] Its outline depends on line width, so thinner layers won't make it much crisper.
+[07:27.59 -> 07:29.97] Overhangs get a small boost from thin layers.
+[07:30.15 -> 07:35.22] Each layer sticks out a little less past the one below, so a borderline overhang can come out cleaner.
+[07:35.40 -> 07:36.89] It won't save a steep one, though.
+[07:37.07 -> 07:40.52] Past about forty five degrees, you'll usually still want supports.
+[07:40.70 -> 07:44.48] And if you change layer height on a print with supports, check the support gap too.
+[07:44.66 -> 07:50.83] A good gap is about half a layer to one full layer, so a gap that worked at point two can act differently at point two eight.
+[07:51.01 -> 07:52.69] My supports video goes into it.
+[07:52.87 -> 07:54.52] So here's my pick for each job.
+[07:54.70 -> 07:57.01] Point two is my starting point for most things.
+[07:57.19 -> 08:00.11] Brackets, boxes, organizers, everyday parts.
+[08:00.29 -> 08:03.73] It's the default on Bambu's printers, it looks good, and it's quick.
+[08:03.91 -> 08:07.12] Use point one two for prints people will look at closely.
+[08:07.30 -> 08:12.35] Figures, miniatures, busts, anything with gentle curves or small details on its sides.
+[08:12.53 -> 08:15.56] You'll pay for it in time, so save it for the parts where it shows.
+[08:15.74 -> 08:19.66] And if you print in several colors, every layer with two colors means filament swaps.
+[08:19.84 -> 08:23.72] So thin layers mean more swaps, more waste and a much longer print.
+[08:23.90 -> 08:29.44] Use point two eight for big, plain parts where looks don't matter much, and for a quick first test print.
+[08:29.62 -> 08:31.78] Just skip it for parts that have to hold weight.
+[08:31.96 -> 08:33.48] And check the preview first.
+[08:33.66 -> 08:38.22] If the part is mostly infill and walls, your printer may already be close to its flow limit.
+[08:38.40 -> 08:42.56] Then point two eight might not save you much, and point two four is a good middle step.
+[08:42.74 -> 08:48.14] And for parts with a gap above or below, like print-in-place hinges, stay at point two or thinner.
+[08:48.32 -> 08:50.97] That way, the heights land closer to where you drew them.
+[08:51.15 -> 08:53.35] You can compare print times without printing anything.
+[08:53.53 -> 08:55.01] Load a part you print often.
+[08:55.19 -> 08:57.63] Slice it at point two and write down the time.
+[08:57.81 -> 09:02.60] Then change only the layer height to point one two and slice again, then point two eight.
+[09:02.78 -> 09:09.71] If the point two eight time is barely shorter, the thicker layers aren't buying you much on that part, and you're probably better off staying at point two.
+[09:09.89 -> 09:15.95] If you do want to print something, try a small dome or a figure's head at point one two and point two.
+[09:16.13 -> 09:19.92] Hold them side by side under a lamp, with the light coming in from the side.
+[09:20.11 -> 09:21.60] That's where you'll see the difference.
+[09:21.78 -> 09:23.09] So, back to that block.
+[09:23.27 -> 09:27.96] Point two eight saved less than a minute because the block was already close to the flow limit at point two.
+[09:28.14 -> 09:30.80] Thicker layers mostly meant the nozzle had to move slower.
+[09:30.98 -> 09:34.72] And they made the solid top and bottom thicker, which added a bit of filament back.
+[09:34.90 -> 09:37.30] Thinner layers cost time on every part.
+[09:37.48 -> 09:40.76] Thicker layers save the most when the printer isn't already near that limit.
+[09:40.94 -> 09:43.00] So the preview is worth checking every time.
+[09:43.18 -> 09:46.35] What layer height do you print at most, and have you tried going thicker?
+[09:46.52 -> 09:47.62] Tell me in the comments.
+[09:47.80 -> 09:49.33] If this helped, give it a like.
+[09:49.50 -> 09:55.16] Share it with a friend who prints everything at point two eight, and subscribe for more simple answers to the settings in your slicer.

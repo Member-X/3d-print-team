@@ -1,0 +1,457 @@
+{
+ "scale": 2,
+ "w": 1080,
+ "h": 1920,
+ "marks": [
+  {
+   "name": "hookLift",
+   "t": 2.99
+  },
+  {
+   "name": "cut",
+   "t": 8.31
+  },
+  {
+   "name": "sketchTab",
+   "t": 8.78,
+   "box": {
+    "x": 318.5625,
+    "y": 0,
+    "width": 88.21875,
+    "height": 44
+   }
+  },
+  {
+   "name": "sketchTab:click",
+   "t": 9.14,
+   "box": {
+    "x": 318.5625,
+    "y": 0,
+    "width": 88.21875,
+    "height": 44
+   }
+  },
+  {
+   "name": "cut",
+   "t": 9.3
+  },
+  {
+   "name": "extrudeSketch",
+   "t": 9.82,
+   "box": {
+    "x": 8,
+    "y": 69.671875,
+    "width": 91.703125,
+    "height": 43
+   }
+  },
+  {
+   "name": "extrudeSketch:click",
+   "t": 10.21,
+   "box": {
+    "x": 8,
+    "y": 69.671875,
+    "width": 91.703125,
+    "height": 43
+   }
+  },
+  {
+   "name": "cut",
+   "t": 10.37
+  },
+  {
+   "name": "importSvg",
+   "t": 10.83,
+   "box": {
+    "x": 428,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "importSvg:click",
+   "t": 11.11,
+   "box": {
+    "x": 428,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "importSvgItem",
+   "t": 11.82,
+   "box": {
+    "x": 316,
+    "y": 125.171875,
+    "width": 258,
+    "height": 54
+   }
+  },
+  {
+   "name": "importSvgItem:click",
+   "t": 12.2,
+   "box": {
+    "x": 316,
+    "y": 125.171875,
+    "width": 258,
+    "height": 54
+   }
+  },
+  {
+   "name": "cut",
+   "t": 12.2
+  },
+  {
+   "name": "addImage",
+   "t": 12.82,
+   "box": {
+    "x": 567.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "finish",
+   "t": 14.94,
+   "box": {
+    "x": 833.125,
+    "y": 69.671875,
+    "width": 83.90625,
+    "height": 43
+   }
+  },
+  {
+   "name": "finish:click",
+   "t": 15.62,
+   "box": {
+    "x": 833.125,
+    "y": 69.671875,
+    "width": 83.90625,
+    "height": 43
+   }
+  },
+  {
+   "name": "cut",
+   "t": 15.78
+  },
+  {
+   "name": "width",
+   "t": 16.25,
+   "box": {
+    "x": 965.4375,
+    "y": 750.640625,
+    "width": 58,
+    "height": 29
+   }
+  },
+  {
+   "name": "length",
+   "t": 17.43,
+   "box": {
+    "x": 965.4375,
+    "y": 671.640625,
+    "width": 58,
+    "height": 29
+   }
+  },
+  {
+   "name": "height",
+   "t": 18.93,
+   "box": {
+    "x": 965.4375,
+    "y": 829.640625,
+    "width": 58,
+    "height": 29
+   }
+  },
+  {
+   "name": "height:click",
+   "t": 19.49,
+   "box": {
+    "x": 965.4375,
+    "y": 829.640625,
+    "width": 58,
+    "height": 29
+   }
+  },
+  {
+   "name": "cut",
+   "t": 20.32
+  },
+  {
+   "name": "hollow",
+   "t": 20.85,
+   "box": {
+    "x": 637.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "hollow:click",
+   "t": 21.2,
+   "box": {
+    "x": 637.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "cut",
+   "t": 21.32
+  },
+  {
+   "name": "wall",
+   "t": 22.28,
+   "box": {
+    "x": 970.203125,
+    "y": 346.5,
+    "width": 50,
+    "height": 29
+   }
+  },
+  {
+   "name": "top",
+   "t": 23.39,
+   "box": {
+    "x": 741,
+    "y": 443.5,
+    "width": 99.328125,
+    "height": 30
+   }
+  },
+  {
+   "name": "cut",
+   "t": 23.89
+  },
+  {
+   "name": "lid",
+   "t": 24.47,
+   "box": {
+    "x": 671.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "lid:click",
+   "t": 24.82,
+   "box": {
+    "x": 671.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "cut",
+   "t": 24.93
+  },
+  {
+   "name": "pushIn",
+   "t": 25.41,
+   "box": {
+    "x": 741,
+    "y": 333.5,
+    "width": 152,
+    "height": 30
+   }
+  },
+  {
+   "name": "pushIn:click",
+   "t": 25.83,
+   "box": {
+    "x": 741,
+    "y": 333.5,
+    "width": 152,
+    "height": 30
+   }
+  },
+  {
+   "name": "clickBumps",
+   "t": 26.5,
+   "box": {
+    "x": 741,
+    "y": 1177.5,
+    "width": 310,
+    "height": 18
+   }
+  },
+  {
+   "name": "clickBumps:click",
+   "t": 27.03,
+   "box": {
+    "x": 741,
+    "y": 1177.5,
+    "width": 310,
+    "height": 18
+   }
+  },
+  {
+   "name": "makeLid",
+   "t": 27.71,
+   "box": {
+    "x": 956.640625,
+    "y": 1859,
+    "width": 94.359375,
+    "height": 32
+   }
+  },
+  {
+   "name": "makeLid:click",
+   "t": 28.12,
+   "box": {
+    "x": 956.640625,
+    "y": 1859,
+    "width": 94.359375,
+    "height": 32
+   }
+  },
+  {
+   "name": "cut",
+   "t": 28.29
+  },
+  {
+   "name": "lidMade",
+   "t": 28.29
+  },
+  {
+   "name": "cut",
+   "t": 35
+  },
+  {
+   "name": "importSvg2",
+   "t": 36.91,
+   "box": {
+    "x": 428,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "importSvg2:click",
+   "t": 37.21,
+   "box": {
+    "x": 428,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "importSvgItem2",
+   "t": 37.92,
+   "box": {
+    "x": 316,
+    "y": 125.171875,
+    "width": 258,
+    "height": 54
+   }
+  },
+  {
+   "name": "importSvgItem2:click",
+   "t": 38.26,
+   "box": {
+    "x": 316,
+    "y": 125.171875,
+    "width": 258,
+    "height": 54
+   }
+  },
+  {
+   "name": "cut",
+   "t": 38.26
+  },
+  {
+   "name": "cut",
+   "t": 38.26
+  },
+  {
+   "name": "cuffHeight",
+   "t": 38.9,
+   "box": {
+    "x": 965.4375,
+    "y": 829.640625,
+    "width": 58,
+    "height": 29
+   }
+  },
+  {
+   "name": "cuffHeight:click",
+   "t": 39.41,
+   "box": {
+    "x": 965.4375,
+    "y": 829.640625,
+    "width": 58,
+    "height": 29
+   }
+  },
+  {
+   "name": "white",
+   "t": 40.13
+  },
+  {
+   "name": "cut",
+   "t": 41.57
+  },
+  {
+   "name": "cut",
+   "t": 41.57
+  },
+  {
+   "name": "loopSelected",
+   "t": 43.78
+  },
+  {
+   "name": "combine",
+   "t": 45.01,
+   "box": {
+    "x": 262.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "combine:click",
+   "t": 45.29,
+   "box": {
+    "x": 262.125,
+    "y": 74.171875,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "group",
+   "t": 46.17,
+   "box": {
+    "x": 255.125,
+    "y": 122,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "group:click",
+   "t": 46.53,
+   "box": {
+    "x": 255.125,
+    "y": 122,
+    "width": 34,
+    "height": 34
+   }
+  },
+  {
+   "name": "cut",
+   "t": 46.84
+  }
+ ]
+}

@@ -49,3 +49,6 @@ ul.note { padding-left:16px; }
 .row { display: flex; gap: 6px; margin-bottom: 4px; }
 
 #viewBar .detail { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+
+input[type=color] { width: 56px; height: 30px; padding: 2px; border-radius: 6px; border: 1px solid #ffffff22; background: transparent; cursor: pointer; }
+#colorsMatch { margin-top: 6px; }

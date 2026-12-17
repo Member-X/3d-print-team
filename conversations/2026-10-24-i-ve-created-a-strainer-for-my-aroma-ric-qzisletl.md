@@ -4,7 +4,7 @@ agent: 3d-director
 title: I've created a strainer for my aroma rice cooker for when I wash my ri
 project: Rice Strainer
 status: approved
-updated: 2026-11-07T21:18:09.893Z
+updated: 2026-12-13T19:27:48.248Z
 ---
 
 # I've created a strainer for my aroma rice cooker for when I wash my ri

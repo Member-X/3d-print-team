@@ -1,0 +1,172 @@
+[00:00.00 -> 00:01.34] Watch where the water goes.
+[00:01.52 -> 00:05.58] It runs out of five little holes in the bottom of this pot and into the saucer.
+[00:05.76 -> 00:09.19] Then I lift the saucer, and the paper towel under it is still dry.
+[00:09.37 -> 00:12.67] Both parts came straight off the printer, with no sealant and no paint.
+[00:12.85 -> 00:16.15] So how do you print one part that's meant to leak and another that isn't?
+[00:16.33 -> 00:19.52] That's what we're building today, a plant pot and its saucer.
+[00:19.70 -> 00:25.04] We'll start with why a pot needs holes at all, and why printed parts tend to leak where you don't want them to.
+[00:25.22 -> 00:29.65] Then we'll design both parts in Layerling, a free CAD program that runs in your browser.
+[00:29.83 -> 00:34.03] I'll show you a mistake I made on the first try, and the check that caught it before I printed.
+[00:34.22 -> 00:37.93] After that, we'll pick a filament, and then I'll show you the real test, start to finish.
+[00:38.11 -> 00:40.50] At the end I'll answer the question I had going in.
+[00:40.68 -> 00:42.99] Does a printed saucer need sealing to hold water?
+[00:43.17 -> 00:45.19] Roots need air as well as water.
+[00:45.37 -> 00:47.48] Potting mix is full of tiny pockets.
+[00:47.66 -> 00:50.82] After you water, the bigger ones should drain and fill back up with air.
+[00:51.00 -> 00:53.43] The small ones hold on to the water the roots drink.
+[00:53.61 -> 00:56.82] In a pot with no way out, the extra water just sits there.
+[00:57.00 -> 01:01.66] If the bottom of the mix stays soaked for long, the roots can run short of oxygen and start to rot.
+[01:01.84 -> 01:05.49] Root rot is hard to spot until the plant's already struggling, and it can kill it.
+[01:05.67 -> 01:07.83] Drainage holes let that extra water out.
+[01:08.01 -> 01:09.26] There's a second job too.
+[01:09.44 -> 01:14.89] Tap water and fertilizer leave salts behind in the mix, and water running through the pot carries some of them out with it.
+[01:15.07 -> 01:18.33] Holes won't save a plant from heavy soil or too much watering, though.
+[01:18.52 -> 01:21.72] You still want a good potting mix and a sensible watering routine.
+[01:21.90 -> 01:25.67] You might have heard you can skip the holes and put a layer of gravel in the bottom instead.
+[01:25.85 -> 01:27.82] Gravel doesn't give the water a way out.
+[01:28.00 -> 01:33.71] It can even make the wet layer sit higher in the pot, right where the roots are, though how much depends on the mix.
+[01:33.89 -> 01:34.95] So keep the holes.
+[01:35.13 -> 01:36.97] On a printed pot, they cost you nothing.
+[01:37.15 -> 01:39.82] So the pot is meant to leak, but only through the holes.
+[01:40.00 -> 01:41.67] The saucer isn't meant to leak at all.
+[01:41.85 -> 01:44.94] And printed parts have a habit of leaking in places you didn't plan.
+[01:45.12 -> 01:50.11] The nozzle presses filament into flattened lines, laid side by side and stacked layer on layer.
+[01:50.29 -> 01:52.07] They don't always fuse completely.
+[01:52.25 -> 01:57.92] Tiny gaps can stay between the lines, at the seam where each layer starts, or where the floor meets the wall.
+[01:58.10 -> 02:00.19] Water can find its way through those gaps.
+[02:00.37 -> 02:03.22] Some leaks show up right away, and some take hours.
+[02:03.40 -> 02:07.33] The fixes all help those lines bond better, or make the water's path longer.
+[02:07.51 -> 02:11.90] More walls help, because water has to get through several lines instead of one or two.
+[02:12.08 -> 02:16.98] A little more temperature or flow, within the filament maker's range, helps the lines melt together.
+[02:17.16 -> 02:21.73] A thicker bottom helps too, and so does a good first layer, squished firmly onto the plate.
+[02:21.91 -> 02:26.48] Dry filament matters as well, because a damp spool can print bubbly lines with gaps in them.
+[02:26.66 -> 02:29.68] If you want to be sure, a suitable coating can help seal a print.
+[02:29.86 -> 02:33.10] Follow its curing and safety instructions, and test it afterwards.
+[02:33.28 -> 02:34.66] You might not need one at all.
+[02:34.84 -> 02:35.73] We'll find out.
+[02:35.91 -> 02:36.98] Now let's build it.
+[02:37.16 -> 02:42.50] In Layerling, the Vase shape is in the shape library, and it's made for vases, pots and lampshades.
+[02:42.68 -> 02:46.15] Drag it onto the workplane, and all its settings show up on the right.
+[02:46.33 -> 02:47.76] First, the body form.
+[02:47.94 -> 02:50.64] I picked Funnel, which is wider at the top than at the bottom.
+[02:50.82 -> 02:53.53] That matters later, when the plant outgrows the pot.
+[02:53.71 -> 02:58.28] A shape that narrows toward the bottom makes it easier to slide the root ball out in one piece.
+[02:58.47 -> 03:02.11] A pot that bulges in the middle with a narrow opening can trap the roots in there.
+[03:02.29 -> 03:03.69] Next, set the size.
+[03:03.87 -> 03:08.97] Mine is a hundred millimeters across the top, that's about four inches, and ninety millimeters tall.
+[03:09.15 -> 03:12.93] It's a small test pot, sized for a young herb or a small succulent.
+[03:13.11 -> 03:14.01] Then the build.
+[03:14.19 -> 03:15.50] There are two choices here.
+[03:15.68 -> 03:20.74] Solid is for your slicer's vase mode, which prints a few bottom layers and then one wall in a spiral.
+[03:20.92 -> 03:26.98] That's quick, but there's only one line of filament for water to get through, and Layerling's drain holes need a real bottom to cut into.
+[03:27.16 -> 03:28.78] So I chose Hollow with wall.
+[03:28.96 -> 03:31.90] That gives a proper wall and bottom, printed the normal way.
+[03:32.08 -> 03:35.37] I set the wall to two millimeters and the bottom to two point four.
+[03:35.54 -> 03:37.90] Drainage lives in the Bottom and wall section.
+[03:38.08 -> 03:41.66] I set Drain holes to five, one in the middle and four around it.
+[03:41.84 -> 03:45.43] Then the Hole diameter to six millimeters, which is about a quarter inch.
+[03:45.61 -> 03:47.35] That's a common size for pot holes.
+[03:47.53 -> 03:51.28] A single hole can be enough for a small pot, and there's no rule for the count.
+[03:51.46 -> 03:53.80] More holes just give the water more ways out.
+[03:53.98 -> 03:59.33] If your mix is fine and starts to wash out, a scrap of mesh or a coffee filter over the holes keeps it in.
+[03:59.51 -> 04:00.98] Next is Slope to the hole.
+[04:01.16 -> 04:07.31] It tilts the inside of the floor down toward the holes, so water runs out instead of sitting in a thin puddle between them.
+[04:07.49 -> 04:12.06] I typed in three millimeters, and Layerling told me it had limited the slope to one point two.
+[04:12.24 -> 04:15.30] A two point four millimeter bottom only has so much to give.
+[04:15.48 -> 04:17.47] It keeps enough filament under the holes.
+[04:17.65 -> 04:20.12] If you want a steeper slope, make the bottom thicker.
+[04:20.30 -> 04:21.46] Now for my mistake.
+[04:21.64 -> 04:25.89] Layerling has a Hollow foot setting, which lifts the pot on a ring so air can get underneath.
+[04:26.07 -> 04:28.73] I set four millimeters, and then I ran the print check.
+[04:28.91 -> 04:30.35] It flagged a big overhang.
+[04:30.53 -> 04:34.16] With the foot hollow, most of the floor of the pot was now hanging over thin air.
+[04:34.34 -> 04:37.99] A printer can bridge a short gap, but a span that wide is likely to sag.
+[04:38.17 -> 04:40.66] The fix was easy, because I didn't need the foot at all.
+[04:40.84 -> 04:44.00] The saucer we're about to make has its own rests that lift the pot.
+[04:44.18 -> 04:48.54] So I set the foot back to zero, ran the check again, and it came back with no warnings.
+[04:48.71 -> 04:50.71] That's the pot, and it's supposed to leak.
+[04:50.89 -> 04:53.05] The saucer's the part that has to hold water.
+[04:53.23 -> 04:56.34] It's the one I was most curious about, so let's build that next.
+[04:56.52 -> 04:58.28] The saucer isn't a separate design.
+[04:58.46 -> 05:00.39] It's on the vase's Accessories card.
+[05:00.57 -> 05:04.37] Under Saucer, I picked Bowl, and Layerling sizes it to the pot by itself.
+[05:04.55 -> 05:10.45] You can still change its height, its wall, and the Gap to the pot, which is the space between the pot and the saucer's rim.
+[05:10.63 -> 05:11.51] Look inside it.
+[05:11.69 -> 05:13.53] Those ribs are called Rests.
+[05:13.71 -> 05:17.37] The pot stands on them, two and a half millimeters above the saucer's floor.
+[05:17.55 -> 05:21.20] That way the last bit of drained water isn't soaking straight back up into the pot.
+[05:21.38 -> 05:24.90] At the end of each rib there's a small tab that keeps the pot centered.
+[05:25.08 -> 05:30.79] There's also a little spout at the front, for tipping the water out, and a dip at the back so you can get a finger under it.
+[05:30.97 -> 05:35.14] Click Lay out accessories, and the saucer appears beside the pot, ready to print.
+[05:35.32 -> 05:38.21] It's a part of its own, so you could even print it in a different color.
+[05:38.39 -> 05:40.95] Whatever you print it in, tip it out after watering.
+[05:41.13 -> 05:44.75] A saucer that stays full brings back the soggy-roots problem from the start.
+[05:44.93 -> 05:46.31] Here's a setting to know about.
+[05:46.49 -> 05:52.69] Layerling has a box called Must hold water, and if you tick it on the pot, it warns you that it clashes with drain holes.
+[05:52.87 -> 05:55.62] That makes sense, because the pot is meant to let water out.
+[05:55.80 -> 05:57.86] The saucer is the part that has to hold it.
+[05:58.04 -> 06:00.75] Filament for a pot mostly comes down to where it'll live.
+[06:00.94 -> 06:06.18] I did a whole video on picking filament by the job, and it's linked in the description, so here's the short version.
+[06:06.36 -> 06:09.87] For a pot indoors or in the shade, PETG is a good pick.
+[06:10.05 -> 06:14.76] It handles water well, and it's tougher than PLA, so a knock is less likely to crack it.
+[06:14.94 -> 06:19.82] For a pot out in full sun, go with ASA, because it's made to stand up to sunlight.
+[06:20.00 -> 06:23.52] Print it with good ventilation, and follow your printer's guidance for an enclosure.
+[06:23.70 -> 06:30.40] PLA outdoors in the sun is the one to avoid, because the heat can soften it, and long sun exposure can wear it down over time.
+[06:30.58 -> 06:36.60] And if your pot stays outside through the winter, water trapped in tiny gaps in the print can freeze, expand and crack it.
+[06:36.78 -> 06:39.52] Thicker walls help, and so do those drain holes.
+[06:39.70 -> 06:40.96] One more thing about color.
+[06:41.14 -> 06:44.48] I printed this one in translucent PETG so you can see the water.
+[06:44.66 -> 06:46.79] For a pot you'll keep, pick a solid color.
+[06:46.97 -> 06:51.91] Light coming through the wall can grow algae on the inside, and roots generally prefer the dark.
+[06:52.09 -> 06:56.45] If you're growing herbs to eat, that raises a separate question about the filament itself.
+[06:56.63 -> 07:02.75] My food-safe filaments video gives some background, and it's linked too, but it doesn't certify a printed pot for growing food.
+[07:02.93 -> 07:04.14] Time to print it for real.
+[07:04.32 -> 07:09.25] Pot and saucer went on one plate, in translucent PETG, on a Bambu P2S.
+[07:09.43 -> 07:15.91] I used the P2S point two millimeter Standard preset, with wall loops set to two, fifteen percent infill and no supports.
+[07:16.09 -> 07:17.44] It's not in vase mode.
+[07:17.62 -> 07:23.83] The slicer estimated just under four hours and about eighty-three grams of filament, with a little prime tower included in that.
+[07:24.01 -> 07:25.13] Then the water test.
+[07:25.31 -> 07:27.16] I poured water into the empty pot.
+[07:27.34 -> 07:29.46] It ran out of the holes and into the saucer.
+[07:29.64 -> 07:33.26] When I lifted the pot, the water was sitting in the saucer, right where it should be.
+[07:33.44 -> 07:34.87] Then I lifted the saucer.
+[07:35.05 -> 07:36.90] The paper towel under it was dry.
+[07:37.08 -> 07:39.69] Then I tipped the water still in the saucer onto the towel.
+[07:39.87 -> 07:42.84] There's the wet patch, so you can see what a leak would have looked like.
+[07:43.02 -> 07:46.04] So for this test, both parts did their jobs straight off the printer.
+[07:46.22 -> 07:50.35] It was a quick check, though, and a houseplant saucer gets wet over and over for months.
+[07:50.53 -> 07:54.54] For long-term use, I'd follow Layerling's own advice for parts that must hold water.
+[07:54.72 -> 07:59.94] That means at least three wall lines and five bottom layers, and a little more flow or temperature.
+[08:00.12 -> 08:01.73] Then check the sliced preview.
+[08:01.91 -> 08:06.39] And whatever you print, test it with water over the sink before it goes near your furniture.
+[08:06.57 -> 08:09.61] Before we finish, two more options on that Accessories card.
+[08:09.79 -> 08:11.91] The first is a saucer hidden in the foot.
+[08:12.09 -> 08:17.85] Instead of a dish that sits under the pot, it tucks up inside a hollow foot, so you see one clean shape on the shelf.
+[08:18.03 -> 08:19.42] The foot has to be tall enough.
+[08:19.60 -> 08:24.02] Layerling wants at least five and a half millimeters, and I tried fifteen in the design.
+[08:24.20 -> 08:28.09] That brings back the hollow foot from earlier, though, so run the print check before you print it.
+[08:28.27 -> 08:30.44] The second is a self-watering insert.
+[08:30.62 -> 08:31.88] This is a different setup.
+[08:32.06 -> 08:37.03] The outer pot becomes the water tank, so it has no drain holes, and it needs to be watertight.
+[08:37.21 -> 08:39.92] A basket with a holey floor sits at the top of the tank.
+[08:40.10 -> 08:43.53] A tube at the side lets you top up the water without lifting the plant.
+[08:43.71 -> 08:48.87] Water moves up into the mix by capillary action, the same way a paper towel soaks up a spill.
+[08:49.05 -> 08:51.30] That only works while something connects the two.
+[08:51.48 -> 08:54.05] Soil touching the water will do it while the tank is full.
+[08:54.23 -> 08:59.98] To keep it going as the level drops, thread a cotton or nylon cord through the middle hole, down into the tank.
+[09:00.16 -> 09:03.82] I haven't tested this insert with a plant yet, so treat it as a starting point.
+[09:04.00 -> 09:06.92] Water from the top at first, until the roots grow down.
+[09:07.10 -> 09:11.45] If it lives outside, keep the rain off it, because this tank has no overflow hole.
+[09:11.63 -> 09:14.44] So, does a printed saucer need sealing to hold water?
+[09:14.62 -> 09:16.15] In my quick test, no.
+[09:16.33 -> 09:20.86] A PETG saucer on standard settings held the water, and the towel underneath stayed dry.
+[09:21.03 -> 09:25.55] Your printer and filament might bond those layers differently, so test yours over the sink first.
+[09:25.73 -> 09:28.95] If it seeps, add walls and bottom layers before you reach for a coating.
+[09:29.13 -> 09:30.32] And the pot itself?
+[09:30.50 -> 09:36.59] Give it holes, slope the floor toward them, sit it on the saucer's rests, and tip out the saucer after watering.
+[09:36.76 -> 09:38.71] Run the print check before you hit print.
+[09:38.89 -> 09:41.66] It caught a mistake of mine that could've wasted a four-hour print.
+[09:41.84 -> 09:43.50] What would you grow in a printed pot?
+[09:43.68 -> 09:44.71] Tell me in the comments.
+[09:44.89 -> 09:48.46] If this helped, give it a like and share it with someone who's been meaning to print one.
+[09:48.64 -> 09:51.08] And subscribe, because there's more Layerling coming.

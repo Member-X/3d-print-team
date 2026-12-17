@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.796,
+  "text": "Print-in-place joints fused, or flopping around?"
+ },
+ {
+  "i": 1,
+  "start": 2.976,
+  "end": 5.366,
+  "text": "Your gap or your print settings could be the problem."
+ },
+ {
+  "i": 2,
+  "start": 5.546,
+  "end": 7.33,
+  "text": "Here's how to find a gap that works."
+ },
+ {
+  "i": 3,
+  "start": 7.51,
+  "end": 11.815,
+  "text": "Joints like these need a small gap between the moving parts, so they don't fuse together."
+ },
+ {
+  "i": 4,
+  "start": 11.995,
+  "end": 14.057,
+  "text": "Too small, and the parts fuse."
+ },
+ {
+  "i": 5,
+  "start": 14.237,
+  "end": 16.952,
+  "text": "Too big, and the joint wobbles or comes apart."
+ },
+ {
+  "i": 6,
+  "start": 17.132,
+  "end": 21.108,
+  "text": "In Layerling, Flexi joints start at zero point four millimeters on each side."
+ },
+ {
+  "i": 7,
+  "start": 21.288,
+  "end": 25.125,
+  "text": "They don't use the fit test number from the lids video, because these parts print together."
+ },
+ {
+  "i": 8,
+  "start": 25.305,
+  "end": 28.602,
+  "text": "So make three matching strips, each with two or three joints."
+ },
+ {
+  "i": 9,
+  "start": 28.782,
+  "end": 35.852,
+  "text": "Give them zero point three, zero point four and zero point five millimeters of clearance, and print them together with the settings you'll really use."
+ },
+ {
+  "i": 10,
+  "start": 36.032,
+  "end": 38.429,
+  "text": "Once they cool, work each joint gently."
+ },
+ {
+  "i": 11,
+  "start": 38.609,
+  "end": 43.412,
+  "text": "The smallest gap that moves freely and still holds together is your starting point for joints like these."
+ },
+ {
+  "i": 12,
+  "start": 43.592,
+  "end": 46.471,
+  "text": "If even zero point three moves, try a smaller one."
+ },
+ {
+  "i": 13,
+  "start": 46.651,
+  "end": 49.042,
+  "text": "Write the number down with the filament and layer height."
+ },
+ {
+  "i": 14,
+  "start": 49.222,
+  "end": 54.525,
+  "text": "Before you print, Layerling's Check clearance can flag links that overlap, touch or sit too close."
+ },
+ {
+  "i": 15,
+  "start": 54.705,
+  "end": 58.451,
+  "text": "It can't promise a joint will move, though, so the printed test still decides."
+ },
+ {
+  "i": 16,
+  "start": 58.631,
+  "end": 62.935,
+  "text": "The full video shows the three tricks behind print-in-place, and builds the joints in Layerling."
+ },
+ {
+  "i": 17,
+  "start": 63.115,
+  "end": 64.951,
+  "text": "Like, share and subscribe for more."
+ }
+]

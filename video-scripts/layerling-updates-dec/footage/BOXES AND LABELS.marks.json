@@ -1,0 +1,45 @@
+{
+ "slot": 39.69,
+ "marks": [
+  {
+   "phrase": "The Nordic Box",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "label holder",
+   "target": 2.83,
+   "actual": 2.84
+  },
+  {
+   "phrase": "forty five degrees",
+   "target": 9.55,
+   "actual": 9.56
+  },
+  {
+   "phrase": "new part called Label",
+   "target": 14.12,
+   "actual": 14.12
+  },
+  {
+   "phrase": "grip notches",
+   "target": 22.03,
+   "actual": 22.03
+  },
+  {
+   "phrase": "left, front and right",
+   "target": 27.58,
+   "actual": 27.58
+  },
+  {
+   "phrase": "front notch goes away",
+   "target": 29.11,
+   "actual": 30.35
+  },
+  {
+   "phrase": "Hang a box",
+   "target": 33.14,
+   "actual": 33.14
+  }
+ ]
+}

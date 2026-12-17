@@ -1,0 +1,1440 @@
+{
+ "title": "Which Layer Height Should You Use",
+ "duration": 595.336,
+ "shots": [
+  {
+   "id": "b001",
+   "start": 0,
+   "end": 2.524,
+   "line": "I sliced the same little dome three times.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b002",
+   "start": 2.524,
+   "end": 6.37,
+   "line": "At point one two millimeters, Bambu Studio says it takes twenty minutes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b003",
+   "start": 6.37,
+   "end": 8.405,
+   "line": "At point two, about thirteen.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b004",
+   "start": 8.405,
+   "end": 11.208,
+   "line": "At point two eight, just under ten.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b005",
+   "start": 11.208,
+   "end": 12.966,
+   "line": "So the thick layers win, right?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b006",
+   "start": 12.966,
+   "end": 17.808,
+   "line": "Then I sliced a plain block, and going from point two to point two eight saved less than a minute.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b007",
+   "start": 17.808,
+   "end": 20.863,
+   "line": "Layer height is one of the first settings you see in your slicer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b008",
+   "start": 20.863,
+   "end": 27.149,
+   "line": "In this video we'll look at what it changes and what it doesn't. That covers time, looks, strength and fit.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b009",
+   "start": 27.149,
+   "end": 33.32,
+   "line": "Then I'll give you a pick for each kind of print. And by the end, you'll know why the thick layers saved so little time on that block.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b010",
+   "start": 33.32,
+   "end": 37.017,
+   "line": "Your printer builds a part out of flat slices, one on top of another.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b011",
+   "start": 37.017,
+   "end": 39.534,
+   "line": "Layer height is how tall each slice is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b012",
+   "start": 39.534,
+   "end": 51.761,
+   "line": "For a quick estimate, divide the part's height by the layer height. A part two centimeters tall gets about a hundred layers at point two. At point one two, that's about a hundred and sixty seven. At point two eight, about seventy one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b013",
+   "start": 51.761,
+   "end": 62.017,
+   "line": "One exception is the very first layer. Bambu Studio keeps it at point two whatever you pick, because a thicker first layer sticks to the plate better. So your slicer's count can be off by one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b014",
+   "start": 62.017,
+   "end": 73.609,
+   "line": "It's easy to mix this up with nozzle size. The slicer's line width sets how wide each line is, side to side, and the nozzle size decides what widths make sense. Layer height sets how tall the line is.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b015",
+   "start": 73.609,
+   "end": 76.901,
+   "line": "I covered nozzles in their own video, and it's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b016",
+   "start": 76.901,
+   "end": 91.669,
+   "line": "There's a limit to how thick you can go. A common rule of thumb is to keep layers under about three quarters of the nozzle width. With the standard point four nozzle, that's around point three. Bambu Studio's own limit for that nozzle is point two eight, so point two eight is right at the ceiling.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b017",
+   "start": 91.669,
+   "end": 110.894,
+   "line": "Bambu Studio gives these heights names, and the names depend on your printer. On the X1, P1 and A1 printers, point one two is Fine and point two is Standard. Point two four is Draft, and point two eight is Extra Draft. Newer printers like the P2S use names like High Quality and Standard, and their list stops at point two four.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b018",
+   "start": 110.894,
+   "end": 118.871,
+   "line": "You can still type your own value into the layer height box, anywhere from point zero eight to point two eight. Go past that and Bambu Studio warns you.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b019",
+   "start": 118.871,
+   "end": 129.442,
+   "line": "One thing to know before you compare presets. Picking a different preset can change more than the layer height. On the P2S, for example, the point one two preset also slows the walls right down.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b020",
+   "start": 129.442,
+   "end": 138.597,
+   "line": "So for my tests, I started from the point two Standard profile and changed only the layer height. That way, the differences come from the layer height, not from other preset changes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b021",
+   "start": 138.597,
+   "end": 144.614,
+   "line": "Here's the dome. It's thirty millimeters across and thirty tall, sliced for PLA on a point four nozzle.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b022",
+   "start": 144.614,
+   "end": 160.3,
+   "line": "These are all Bambu Studio's estimates. At point two, it says twelve minutes and fifty seconds. Drop to point one two and it goes up to twenty minutes and twenty two seconds. That's about sixty percent longer. Go all the way down to point zero eight, and it's almost thirty minutes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b023",
+   "start": 160.3,
+   "end": 165.289,
+   "line": "Going thinner costs time in a fairly steady way. Smaller layers mean more of them to print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b024",
+   "start": 165.289,
+   "end": 173.365,
+   "line": "Dropping from point two to point one two added about sixty percent on both test parts. The block went from thirteen minutes to twenty one, just like the dome.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b025",
+   "start": 173.365,
+   "end": 182.27,
+   "line": "The filament barely changed on the dome. The slicer estimated just under seven grams at every height. Other shapes can shift a little more, and we'll see why in a moment.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b026",
+   "start": 182.27,
+   "end": 189.736,
+   "line": "These are slicer estimates for one printer and two simple parts. Your numbers will be different, so it's worth slicing your own and comparing.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b027",
+   "start": 189.736,
+   "end": 198.98,
+   "line": "Now the other direction. On the dome, going from point two up to point two eight cut the time from twelve minutes fifty to nine minutes forty seven. That's about a quarter of the time gone.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b028",
+   "start": 198.98,
+   "end": 202.864,
+   "line": "On the block, the same change saved less than a minute, out of thirteen.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b029",
+   "start": 202.864,
+   "end": 218.187,
+   "line": "The main reason is a limit on how fast filament can be melted. Bambu Studio has a setting called max volumetric speed for each filament. It's the profile's limit for how many cubic millimeters the hot end melts every second. For Bambu's own PLA Basic profile it's twenty one.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b030",
+   "start": 218.187,
+   "end": 226.731,
+   "line": "A thicker layer puts down more filament for every millimeter the nozzle moves. So once the printer is already at that limit, a thicker layer just makes the nozzle move slower.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b031",
+   "start": 226.731,
+   "end": 233.71,
+   "line": "It's like filling buckets from a tap that's already turned all the way up. A bigger bucket doesn't fill any faster. It just takes longer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b032",
+   "start": 233.71,
+   "end": 242.57,
+   "line": "The block is mostly infill, walls and solid top and bottom, and those print fast. At point two they were already close to the limit, and at point two eight they hit it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b033",
+   "start": 242.57,
+   "end": 254.712,
+   "line": "There's a second, smaller reason. Top and bottom skins are set as a number of layers, five on top in this profile. Thicker layers make those skins thicker. So the block at point two eight actually used a little more filament, not less.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b034",
+   "start": 254.712,
+   "end": 271.379,
+   "line": "The dome is different. Each of its layers is small and only takes a few seconds. The filament profile makes the printer spend at least four seconds on every layer, so each one can cool. So the dome never came near the flow limit. Its time depends mostly on how many layers it has, and fewer layers saved real time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b035",
+   "start": 271.379,
+   "end": 287.998,
+   "line": "I also tried Bambu's generic PLA profile. Its flow limit is twelve instead of twenty one, and it waits longer on each layer to cool. Everything got slower. At point two, the block went from about thirteen minutes to almost nineteen and a half. Point two eight only won back a little over two minutes of that.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b036",
+   "start": 287.998,
+   "end": 294.859,
+   "line": "So the filament profile changed the time more than the layer height did. Check your print time in the preview before you give up quality for speed.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b037",
+   "start": 294.859,
+   "end": 300.675,
+   "line": "And there's one more thing thick layers change that's easy to miss. That's the fit, and we'll get to it in a minute.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b038",
+   "start": 300.675,
+   "end": 304.855,
+   "line": "So what do thin layers buy you? Mostly, smoother slopes and curves.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b039",
+   "start": 304.855,
+   "end": 318.267,
+   "line": "On a straight wall, every layer sits right on top of the one below, so there's no staircase at any height. You'll see finer lines at point one two if you look closely, and the light catches them a bit differently. But a vertical wall still looks clean at point two eight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b040",
+   "start": 318.267,
+   "end": 331.276,
+   "line": "Slopes are where it shows. Every time the shape steps in, it leaves a little ledge. On a forty five degree slope, each ledge sticks out about as far as the layer is tall. On a gentle slope near the top of a dome, the ledges get much wider.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b041",
+   "start": 331.276,
+   "end": 335.474,
+   "line": "Thinner layers make every one of those ledges smaller, so curves look smoother.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b042",
+   "start": 335.474,
+   "end": 343.906,
+   "line": "Flat tops don't have that staircase. If yours look rough, check the top shell and the flow first. Ironing can smooth them too, but it adds time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b043",
+   "start": 343.906,
+   "end": 356.932,
+   "line": "And if only part of your model has curves, you don't have to pick one height for the whole thing. Adaptive layer height uses thinner layers at the heights where the shape needs them, and thicker layers everywhere else. I made a whole video on it, and it's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b044",
+   "start": 356.932,
+   "end": 365.112,
+   "line": "You'll hear people say thin layers are stronger, and you'll hear the opposite. Between about point one and point two, tests usually find only small differences.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b045",
+   "start": 365.112,
+   "end": 372.674,
+   "line": "But very thick layers can bond worse. In one CNC Kitchen test, point three layers held only about half the load across the layers.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b046",
+   "start": 372.674,
+   "end": 385.685,
+   "line": "How well layers stick also depends on temperature, cooling and the filament itself. And the biggest win is turning the part on the plate, so the load doesn't pull the layers apart. After that come more walls and the right infill, which I covered in an earlier video.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b047",
+   "start": 385.685,
+   "end": 396.005,
+   "line": "So for a part that has to hold weight, stay at point two or a little under. Then handle the rest with the part's direction on the plate, its walls and its infill. And if it really matters, print one and test it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b048",
+   "start": 396.005,
+   "end": 408.299,
+   "line": "Here's the fit thing I promised. With fixed layers, every flat surface in your part has to land on a layer. So a step or the top of a slot can shift by up to about half a layer. At point two eight, that's about a seventh of a millimeter.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b049",
+   "start": 408.299,
+   "end": 414.476,
+   "line": "That won't matter much side to side. Most lids and push fits depend on line width and flow, not layer height.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b050",
+   "start": 414.476,
+   "end": 430.111,
+   "line": "But a gap above or below a part is different, like the gap in a print-in-place hinge. A flat gap like that needs at least one full layer of air. At point two eight, the gap you drew can come out tight or too loose. I covered that in the print-in-place hinges video, and it's linked in the description.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b051",
+   "start": 430.111,
+   "end": 441.194,
+   "line": "Small details work the same way. A detail about a millimeter tall, like raised text on the side of a part, gets roughly three or four layers at point two eight. At point one two, it gets about eight.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b052",
+   "start": 441.194,
+   "end": 447.487,
+   "line": "Text facing straight up is different. Its outline depends on line width, so thinner layers won't make it much crisper.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b053",
+   "start": 447.487,
+   "end": 460.597,
+   "line": "Overhangs get a small boost from thin layers. Each layer sticks out a little less past the one below, so a borderline overhang can come out cleaner. It won't save a steep one, though. Past about forty five degrees, you'll usually still want supports.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b054",
+   "start": 460.597,
+   "end": 472.766,
+   "line": "And if you change layer height on a print with supports, check the support gap too. A good gap is about half a layer to one full layer, so a gap that worked at point two can act differently at point two eight. My supports video goes into it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b055",
+   "start": 472.766,
+   "end": 474.604,
+   "line": "So here's my pick for each job.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b056",
+   "start": 474.604,
+   "end": 483.81,
+   "line": "Point two is my starting point for most things. Brackets, boxes, organizers, everyday parts. It's the default on Bambu's printers, it looks good, and it's quick.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b057",
+   "start": 483.81,
+   "end": 495.635,
+   "line": "Use point one two for prints people will look at closely. Figures, miniatures, busts, anything with gentle curves or small details on its sides. You'll pay for it in time, so save it for the parts where it shows.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b058",
+   "start": 495.635,
+   "end": 503.801,
+   "line": "And if you print in several colors, every layer with two colors means filament swaps. So thin layers mean more swaps, more waste and a much longer print.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b059",
+   "start": 503.801,
+   "end": 522.643,
+   "line": "Use point two eight for big, plain parts where looks don't matter much, and for a quick first test print. Just skip it for parts that have to hold weight. And check the preview first. If the part is mostly infill and walls, your printer may already be close to its flow limit. Then point two eight might not save you much, and point two four is a good middle step.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b060",
+   "start": 522.643,
+   "end": 531.048,
+   "line": "And for parts with a gap above or below, like print-in-place hinges, stay at point two or thinner. That way, the heights land closer to where you drew them.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b061",
+   "start": 531.048,
+   "end": 549.791,
+   "line": "You can compare print times without printing anything. Load a part you print often. Slice it at point two and write down the time. Then change only the layer height to point one two and slice again, then point two eight. If the point two eight time is barely shorter, the thicker layers aren't buying you much on that part, and you're probably better off staying at point two.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b062",
+   "start": 549.791,
+   "end": 561.682,
+   "line": "If you do want to print something, try a small dome or a figure's head at point one two and point two. Hold them side by side under a lamp, with the light coming in from the side. That's where you'll see the difference.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b063",
+   "start": 561.682,
+   "end": 574.803,
+   "line": "So, back to that block. Point two eight saved less than a minute because the block was already close to the flow limit at point two. Thicker layers mostly meant the nozzle had to move slower. And they made the solid top and bottom thicker, which added a bit of filament back.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b064",
+   "start": 574.803,
+   "end": 583.082,
+   "line": "Thinner layers cost time on every part. Thicker layers save the most when the printer isn't already near that limit. So the preview is worth checking every time.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.35,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b065",
+   "start": 583.082,
+   "end": 587.701,
+   "line": "What layer height do you print at most, and have you tried going thicker? Tell me in the comments.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "b066",
+   "start": 587.701,
+   "end": 595.336,
+   "line": "If this helped, give it a like. Share it with a friend who prints everything at point two eight, and subscribe for more simple answers to the settings in your slicer.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 595.336,
+   "mood": "playful",
+   "intensity": 0.34
+  }
+ ],
+ "sfx": []
+}

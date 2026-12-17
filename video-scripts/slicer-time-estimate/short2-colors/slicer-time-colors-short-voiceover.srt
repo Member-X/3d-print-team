@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:05,671
+At about a minute each, two hundred color changes add over three hours to a print, just swapping filament.
+
+2
+00:00:05,851 --> 00:00:13,592
+On a single-nozzle printer with an AMS, every change means cutting the filament, pulling it back, loading the next one, and purging the old color out the chute.
+
+3
+00:00:13,772 --> 00:00:17,200
+Depending on the printer, that's anywhere from half a minute to a couple of minutes.
+
+4
+00:00:17,380 --> 00:00:20,686
+A model that switches color on every layer can rack up hundreds of them.
+
+5
+00:00:20,866 --> 00:00:23,084
+Bambu Studio counts those changes.
+
+6
+00:00:23,264 --> 00:00:26,432
+It adds load and unload times and estimates the purge.
+
+7
+00:00:26,612 --> 00:00:29,224
+But real swaps vary, so the estimate can drift.
+
+8
+00:00:29,404 --> 00:00:33,474
+Check the change count in the slicer before you print, and cut down switches where you can.
+
+9
+00:00:33,654 --> 00:00:38,307
+Flushing into infill cuts waste and can trim some time too, so compare the estimates.
+
+10
+00:00:38,487 --> 00:00:40,307
+Tool changers swap in seconds.
+
+11
+00:00:40,487 --> 00:00:42,307
+The full video is on the channel.
+
+12
+00:00:42,487 --> 00:00:45,604
+Two hundred changes at a minute each, over three hours of swapping.
+

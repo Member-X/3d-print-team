@@ -4,7 +4,7 @@ agent: sub:meigen-ai-design/image-generator
 title: Create ONE photorealistic lifestyle image for an Etsy listing, using t
 project: Grinch Pole Ornament
 status: archived
-updated: 2026-11-07T21:18:09.894Z
+updated: 2026-12-13T19:27:48.249Z
 ---
 
 # Create ONE photorealistic lifestyle image for an Etsy listing, using t

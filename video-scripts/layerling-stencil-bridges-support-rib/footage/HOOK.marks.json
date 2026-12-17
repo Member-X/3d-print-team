@@ -1,0 +1,30 @@
+{
+ "slot": 17.01,
+ "marks": [
+  {
+   "phrase": "print it",
+   "target": 1.46,
+   "actual": 1.46
+  },
+  {
+   "phrase": "drop straight out",
+   "target": 3.87,
+   "actual": 3.88
+  },
+  {
+   "phrase": "A few clicks",
+   "target": 5.66,
+   "actual": 6.55
+  },
+  {
+   "phrase": "every letter keeps",
+   "target": 8.15,
+   "actual": 8.16
+  },
+  {
+   "phrase": "And in the second half",
+   "target": 9.82,
+   "actual": 10.12
+  }
+ ]
+}

@@ -1,0 +1,930 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "My",
+   "start": 0.0,
+   "end": 0.153
+  },
+  {
+   "word": "3D",
+   "start": 0.166,
+   "end": 0.319
+  },
+  {
+   "word": "printer",
+   "start": 0.332,
+   "end": 0.676
+  },
+  {
+   "word": "ran",
+   "start": 0.706,
+   "end": 0.897
+  },
+  {
+   "word": "three",
+   "start": 0.914,
+   "end": 1.181
+  },
+  {
+   "word": "thousand",
+   "start": 1.205,
+   "end": 1.587
+  },
+  {
+   "word": "four",
+   "start": 1.62,
+   "end": 1.849
+  },
+  {
+   "word": "hundred",
+   "start": 1.869,
+   "end": 2.213
+  },
+  {
+   "word": "and",
+   "start": 2.243,
+   "end": 2.434
+  },
+  {
+   "word": "fifty",
+   "start": 2.451,
+   "end": 2.718
+  },
+  {
+   "word": "hours",
+   "start": 2.741,
+   "end": 3.009
+  },
+  {
+   "word": "over",
+   "start": 3.032,
+   "end": 3.261
+  },
+  {
+   "word": "the",
+   "start": 3.281,
+   "end": 3.472
+  },
+  {
+   "word": "past",
+   "start": 3.489,
+   "end": 3.718
+  },
+  {
+   "word": "year.",
+   "start": 3.738,
+   "end": 4.006
+  },
+  {
+   "word": "I",
+   "start": 4.209,
+   "end": 4.308
+  },
+  {
+   "word": "worked",
+   "start": 4.316,
+   "end": 4.58
+  },
+  {
+   "word": "out",
+   "start": 4.603,
+   "end": 4.768
+  },
+  {
+   "word": "the",
+   "start": 4.782,
+   "end": 4.947
+  },
+  {
+   "word": "electricity",
+   "start": 4.961,
+   "end": 5.39
+  },
+  {
+   "word": "for",
+   "start": 5.427,
+   "end": 5.592
+  },
+  {
+   "word": "all",
+   "start": 5.606,
+   "end": 5.771
+  },
+  {
+   "word": "of",
+   "start": 5.786,
+   "end": 5.917
+  },
+  {
+   "word": "it",
+   "start": 5.929,
+   "end": 6.061
+  },
+  {
+   "word": "at",
+   "start": 6.072,
+   "end": 6.204
+  },
+  {
+   "word": "about",
+   "start": 6.215,
+   "end": 6.446
+  },
+  {
+   "word": "a",
+   "start": 6.466,
+   "end": 6.565
+  },
+  {
+   "word": "hundred",
+   "start": 6.574,
+   "end": 6.87
+  },
+  {
+   "word": "and",
+   "start": 6.896,
+   "end": 7.061
+  },
+  {
+   "word": "nineteen",
+   "start": 7.075,
+   "end": 7.405
+  },
+  {
+   "word": "dollars.",
+   "start": 7.434,
+   "end": 7.763
+  },
+  {
+   "word": "After",
+   "start": 7.972,
+   "end": 8.27
+  },
+  {
+   "word": "a",
+   "start": 8.296,
+   "end": 8.424
+  },
+  {
+   "word": "few",
+   "start": 8.435,
+   "end": 8.648
+  },
+  {
+   "word": "minutes",
+   "start": 8.666,
+   "end": 9.049
+  },
+  {
+   "word": "of",
+   "start": 9.082,
+   "end": 9.253
+  },
+  {
+   "word": "warm-up,",
+   "start": 9.268,
+   "end": 9.693
+  },
+  {
+   "word": "Bambu",
+   "start": 9.73,
+   "end": 10.028
+  },
+  {
+   "word": "lists",
+   "start": 10.054,
+   "end": 10.352
+  },
+  {
+   "word": "the",
+   "start": 10.378,
+   "end": 10.591
+  },
+  {
+   "word": "P2S",
+   "start": 10.609,
+   "end": 10.822
+  },
+  {
+   "word": "at",
+   "start": 10.841,
+   "end": 11.011
+  },
+  {
+   "word": "one",
+   "start": 11.026,
+   "end": 11.239
+  },
+  {
+   "word": "to",
+   "start": 11.257,
+   "end": 11.427
+  },
+  {
+   "word": "two",
+   "start": 11.442,
+   "end": 11.655
+  },
+  {
+   "word": "hundred",
+   "start": 11.674,
+   "end": 12.057
+  },
+  {
+   "word": "watts",
+   "start": 12.09,
+   "end": 12.388
+  },
+  {
+   "word": "while",
+   "start": 12.414,
+   "end": 12.712
+  },
+  {
+   "word": "it",
+   "start": 12.738,
+   "end": 12.908
+  },
+  {
+   "word": "prints",
+   "start": 12.923,
+   "end": 13.263
+  },
+  {
+   "word": "PLA,",
+   "start": 13.293,
+   "end": 13.548
+  },
+  {
+   "word": "depending",
+   "start": 13.571,
+   "end": 14.039
+  },
+  {
+   "word": "on",
+   "start": 14.08,
+   "end": 14.25
+  },
+  {
+   "word": "the",
+   "start": 14.265,
+   "end": 14.478
+  },
+  {
+   "word": "page.",
+   "start": 14.496,
+   "end": 14.794
+  },
+  {
+   "word": "I",
+   "start": 15.0,
+   "end": 15.108
+  },
+  {
+   "word": "haven't",
+   "start": 15.118,
+   "end": 15.443
+  },
+  {
+   "word": "measured",
+   "start": 15.471,
+   "end": 15.832
+  },
+  {
+   "word": "mine,",
+   "start": 15.863,
+   "end": 16.116
+  },
+  {
+   "word": "so",
+   "start": 16.138,
+   "end": 16.282
+  },
+  {
+   "word": "I",
+   "start": 16.295,
+   "end": 16.403
+  },
+  {
+   "word": "used",
+   "start": 16.413,
+   "end": 16.629
+  },
+  {
+   "word": "two",
+   "start": 16.648,
+   "end": 16.829
+  },
+  {
+   "word": "hundred",
+   "start": 16.844,
+   "end": 17.169
+  },
+  {
+   "word": "to",
+   "start": 17.197,
+   "end": 17.342
+  },
+  {
+   "word": "be",
+   "start": 17.354,
+   "end": 17.499
+  },
+  {
+   "word": "safe.",
+   "start": 17.511,
+   "end": 17.764
+  },
+  {
+   "word": "Two",
+   "start": 17.966,
+   "end": 18.148
+  },
+  {
+   "word": "hundred",
+   "start": 18.164,
+   "end": 18.491
+  },
+  {
+   "word": "watts",
+   "start": 18.519,
+   "end": 18.773
+  },
+  {
+   "word": "for",
+   "start": 18.796,
+   "end": 18.977
+  },
+  {
+   "word": "three",
+   "start": 18.993,
+   "end": 19.247
+  },
+  {
+   "word": "thousand",
+   "start": 19.27,
+   "end": 19.633
+  },
+  {
+   "word": "four",
+   "start": 19.665,
+   "end": 19.883
+  },
+  {
+   "word": "hundred",
+   "start": 19.901,
+   "end": 20.229
+  },
+  {
+   "word": "and",
+   "start": 20.257,
+   "end": 20.439
+  },
+  {
+   "word": "fifty",
+   "start": 20.454,
+   "end": 20.709
+  },
+  {
+   "word": "hours",
+   "start": 20.731,
+   "end": 20.985
+  },
+  {
+   "word": "is",
+   "start": 21.007,
+   "end": 21.153
+  },
+  {
+   "word": "six",
+   "start": 21.165,
+   "end": 21.347
+  },
+  {
+   "word": "hundred",
+   "start": 21.363,
+   "end": 21.69
+  },
+  {
+   "word": "and",
+   "start": 21.718,
+   "end": 21.9
+  },
+  {
+   "word": "ninety",
+   "start": 21.916,
+   "end": 22.207
+  },
+  {
+   "word": "kilowatt",
+   "start": 22.232,
+   "end": 22.595
+  },
+  {
+   "word": "hours.",
+   "start": 22.627,
+   "end": 22.918
+  },
+  {
+   "word": "At",
+   "start": 23.123,
+   "end": 23.275
+  },
+  {
+   "word": "my",
+   "start": 23.288,
+   "end": 23.44
+  },
+  {
+   "word": "rate,",
+   "start": 23.453,
+   "end": 23.718
+  },
+  {
+   "word": "about",
+   "start": 23.741,
+   "end": 24.007
+  },
+  {
+   "word": "sixteen",
+   "start": 24.03,
+   "end": 24.371
+  },
+  {
+   "word": "cents",
+   "start": 24.401,
+   "end": 24.666
+  },
+  {
+   "word": "a",
+   "start": 24.689,
+   "end": 24.803
+  },
+  {
+   "word": "kilowatt",
+   "start": 24.813,
+   "end": 25.192
+  },
+  {
+   "word": "hour,",
+   "start": 25.225,
+   "end": 25.491
+  },
+  {
+   "word": "that's",
+   "start": 25.514,
+   "end": 25.817
+  },
+  {
+   "word": "about",
+   "start": 25.843,
+   "end": 26.109
+  },
+  {
+   "word": "a",
+   "start": 26.132,
+   "end": 26.246
+  },
+  {
+   "word": "hundred",
+   "start": 26.256,
+   "end": 26.597
+  },
+  {
+   "word": "and",
+   "start": 26.627,
+   "end": 26.816
+  },
+  {
+   "word": "thirteen",
+   "start": 26.833,
+   "end": 27.212
+  },
+  {
+   "word": "dollars.",
+   "start": 27.245,
+   "end": 27.624
+  },
+  {
+   "word": "Leaving",
+   "start": 27.837,
+   "end": 28.197
+  },
+  {
+   "word": "it",
+   "start": 28.229,
+   "end": 28.389
+  },
+  {
+   "word": "on",
+   "start": 28.403,
+   "end": 28.563
+  },
+  {
+   "word": "between",
+   "start": 28.577,
+   "end": 28.937
+  },
+  {
+   "word": "prints",
+   "start": 28.969,
+   "end": 29.289
+  },
+  {
+   "word": "adds",
+   "start": 29.317,
+   "end": 29.557
+  },
+  {
+   "word": "about",
+   "start": 29.578,
+   "end": 29.858
+  },
+  {
+   "word": "seven",
+   "start": 29.883,
+   "end": 30.163
+  },
+  {
+   "word": "more.",
+   "start": 30.187,
+   "end": 30.468
+  },
+  {
+   "word": "So",
+   "start": 30.672,
+   "end": 30.811
+  },
+  {
+   "word": "it's",
+   "start": 30.823,
+   "end": 31.032
+  },
+  {
+   "word": "about",
+   "start": 31.05,
+   "end": 31.293
+  },
+  {
+   "word": "three",
+   "start": 31.314,
+   "end": 31.558
+  },
+  {
+   "word": "cents",
+   "start": 31.579,
+   "end": 31.822
+  },
+  {
+   "word": "per",
+   "start": 31.843,
+   "end": 32.017
+  },
+  {
+   "word": "hour",
+   "start": 32.032,
+   "end": 32.241
+  },
+  {
+   "word": "of",
+   "start": 32.259,
+   "end": 32.398
+  },
+  {
+   "word": "printing.",
+   "start": 32.41,
+   "end": 32.793
+  },
+  {
+   "word": "Even",
+   "start": 33.006,
+   "end": 33.22
+  },
+  {
+   "word": "at",
+   "start": 33.238,
+   "end": 33.381
+  },
+  {
+   "word": "thirty",
+   "start": 33.393,
+   "end": 33.678
+  },
+  {
+   "word": "cents",
+   "start": 33.702,
+   "end": 33.952
+  },
+  {
+   "word": "a",
+   "start": 33.973,
+   "end": 34.08
+  },
+  {
+   "word": "kilowatt",
+   "start": 34.089,
+   "end": 34.445
+  },
+  {
+   "word": "hour,",
+   "start": 34.476,
+   "end": 34.725
+  },
+  {
+   "word": "it",
+   "start": 34.747,
+   "end": 34.89
+  },
+  {
+   "word": "would",
+   "start": 34.902,
+   "end": 35.151
+  },
+  {
+   "word": "be",
+   "start": 35.173,
+   "end": 35.315
+  },
+  {
+   "word": "about",
+   "start": 35.328,
+   "end": 35.577
+  },
+  {
+   "word": "two",
+   "start": 35.598,
+   "end": 35.776
+  },
+  {
+   "word": "hundred",
+   "start": 35.792,
+   "end": 36.112
+  },
+  {
+   "word": "and",
+   "start": 36.14,
+   "end": 36.318
+  },
+  {
+   "word": "twenty",
+   "start": 36.334,
+   "end": 36.618
+  },
+  {
+   "word": "dollars.",
+   "start": 36.643,
+   "end": 36.999
+  },
+  {
+   "word": "And",
+   "start": 37.21,
+   "end": 37.401
+  },
+  {
+   "word": "the",
+   "start": 37.417,
+   "end": 37.608
+  },
+  {
+   "word": "filament",
+   "start": 37.625,
+   "end": 38.006
+  },
+  {
+   "word": "I",
+   "start": 38.039,
+   "end": 38.154
+  },
+  {
+   "word": "bought,",
+   "start": 38.164,
+   "end": 38.507
+  },
+  {
+   "word": "about",
+   "start": 38.537,
+   "end": 38.804
+  },
+  {
+   "word": "five",
+   "start": 38.827,
+   "end": 39.056
+  },
+  {
+   "word": "hundred",
+   "start": 39.076,
+   "end": 39.419
+  },
+  {
+   "word": "and",
+   "start": 39.449,
+   "end": 39.64
+  },
+  {
+   "word": "twenty",
+   "start": 39.657,
+   "end": 39.962
+  },
+  {
+   "word": "dollars,",
+   "start": 39.988,
+   "end": 40.37
+  },
+  {
+   "word": "cost",
+   "start": 40.403,
+   "end": 40.632
+  },
+  {
+   "word": "more",
+   "start": 40.652,
+   "end": 40.881
+  },
+  {
+   "word": "than",
+   "start": 40.901,
+   "end": 41.129
+  },
+  {
+   "word": "four",
+   "start": 41.149,
+   "end": 41.378
+  },
+  {
+   "word": "times",
+   "start": 41.398,
+   "end": 41.665
+  },
+  {
+   "word": "my",
+   "start": 41.688,
+   "end": 41.841
+  },
+  {
+   "word": "power.",
+   "start": 41.854,
+   "end": 42.159
+  },
+  {
+   "word": "The",
+   "start": 42.366,
+   "end": 42.551
+  },
+  {
+   "word": "full",
+   "start": 42.567,
+   "end": 42.788
+  },
+  {
+   "word": "video,",
+   "start": 42.808,
+   "end": 43.103
+  },
+  {
+   "word": "with",
+   "start": 43.129,
+   "end": 43.35
+  },
+  {
+   "word": "filament",
+   "start": 43.37,
+   "end": 43.739
+  },
+  {
+   "word": "and",
+   "start": 43.771,
+   "end": 43.956
+  },
+  {
+   "word": "parts,",
+   "start": 43.972,
+   "end": 44.267
+  },
+  {
+   "word": "is",
+   "start": 44.293,
+   "end": 44.44
+  },
+  {
+   "word": "on",
+   "start": 44.453,
+   "end": 44.601
+  },
+  {
+   "word": "the",
+   "start": 44.614,
+   "end": 44.799
+  },
+  {
+   "word": "channel.",
+   "start": 44.815,
+   "end": 45.184
+  },
+  {
+   "word": "That's",
+   "start": 45.396,
+   "end": 45.676
+  },
+  {
+   "word": "about",
+   "start": 45.701,
+   "end": 45.946
+  },
+  {
+   "word": "a",
+   "start": 45.967,
+   "end": 46.073
+  },
+  {
+   "word": "hundred",
+   "start": 46.082,
+   "end": 46.397
+  },
+  {
+   "word": "and",
+   "start": 46.425,
+   "end": 46.6
+  },
+  {
+   "word": "nineteen",
+   "start": 46.615,
+   "end": 46.966
+  },
+  {
+   "word": "dollars",
+   "start": 46.996,
+   "end": 47.312
+  },
+  {
+   "word": "of",
+   "start": 47.339,
+   "end": 47.479
+  },
+  {
+   "word": "power,",
+   "start": 47.491,
+   "end": 47.772
+  },
+  {
+   "word": "for",
+   "start": 47.796,
+   "end": 47.971
+  },
+  {
+   "word": "a",
+   "start": 47.987,
+   "end": 48.092
+  },
+  {
+   "word": "printer",
+   "start": 48.101,
+   "end": 48.416
+  },
+  {
+   "word": "that",
+   "start": 48.444,
+   "end": 48.654
+  },
+  {
+   "word": "averaged",
+   "start": 48.672,
+   "end": 49.023
+  },
+  {
+   "word": "nine",
+   "start": 49.053,
+   "end": 49.264
+  },
+  {
+   "word": "and",
+   "start": 49.282,
+   "end": 49.457
+  },
+  {
+   "word": "a",
+   "start": 49.473,
+   "end": 49.578
+  },
+  {
+   "word": "half",
+   "start": 49.587,
+   "end": 49.797
+  },
+  {
+   "word": "hours",
+   "start": 49.815,
+   "end": 50.061
+  },
+  {
+   "word": "a",
+   "start": 50.082,
+   "end": 50.187
+  },
+  {
+   "word": "day.",
+   "start": 50.196,
+   "end": 50.407
+  }
+ ]
+}

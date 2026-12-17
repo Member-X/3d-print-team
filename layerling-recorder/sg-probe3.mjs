@@ -1,0 +1,40 @@
+// Stocking Short probe 3: after the UI import, set height 40, Hollow 2, Lid Push in + Click bumps, find Group.
+import fs from "node:fs";
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const SHOTS = "C:/Users/steve/AppData/Local/Temp/claude/231bb4ad4a36b687/1c97ff31-355f-4cfd-ba8d-438e2d5c4b2f/scratchpad/sg";
+const SVG = "H:/ClaudeStuff/3d-print-team/video-scripts/shaped-boxes-lids/samples/lids/stocking-body.svg";
+const W = 1080, H = 1920;
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: W, height: H, scale: 1, screen: { width: 3000, height: 3000 } });
+const shot = (n) => page.screenshot({ path: `${SHOTS}/${n}.png` });
+const btn = (name) => page.locator(`button[title^="${name}"], button[aria-label^="${name}"]`).filter({ visible: true }).first();
+const txt = (re, scope = "") => page.locator(`${scope} button`).filter({ hasText: re }).filter({ visible: true }).first();
+const lab = (re, scope = "") => page.locator(`${scope} label`).filter({ hasText: re }).filter({ visible: true }).first();
+const log = async (tag, scope = "body") => console.log(tag, JSON.stringify((await page.locator(`${scope} button, ${scope} label, ${scope} summary`).filter({ visible: true }).evaluateAll((els) => els.map((e) => (e.getAttribute("aria-label") || e.getAttribute("title") || e.textContent || "").trim().replace(/\s+/g, " ").slice(0, 40)))).filter(Boolean)));
+const typeIn = async (loc, v) => { await loc.click({ clickCount: 3 }); await page.keyboard.press("Control+A"); await page.keyboard.type(String(v)); await page.keyboard.press("Enter"); await sleep(600); };
+try {
+  await btn("Sketch").click(); await sleep(1200);
+  await txt(/^\s*Extrude sketch\s*$/).click(); await sleep(1500);
+  await btn("Import SVG").click(); await sleep(600);
+  const item = page.locator("button, [role=menuitem]").filter({ hasText: /^\s*Import SVG\s*$/ }).filter({ visible: true }).last();
+  const [fc] = await Promise.all([page.waitForEvent("filechooser", { timeout: 8000 }), item.click()]);
+  await fc.setFiles(SVG); await sleep(2000);
+  await btn("Finish sketch").click(); await sleep(2500);
+  const hf = page.locator("label, div").filter({ hasText: /^\s*Height\s*mm\s*$/ }).locator("input").first();
+  console.log("height input count", await page.locator("input").filter({ visible: true }).count());
+  const heightIn = page.getByRole("textbox", { name: /Height/ }).filter({ visible: true }).first();
+  console.log("heightbox", await heightIn.count());
+  await typeIn(heightIn, 40); await shot("20-h40");
+  await btn("Hollow").click(); await sleep(1500); await shot("21-hollow"); await log("HOLLOW", ".shell-panel");
+  const wall = page.locator(".shell-panel label").filter({ hasText: /Wall thickness/ }).filter({ visible: true }).locator("input").first();
+  console.log("wall val", await wall.inputValue().catch(() => "?"));
+  const apply = page.locator(".shell-panel button").filter({ hasText: /^\s*Hollow\s*$/ }).filter({ visible: true }).last();
+  await apply.click(); await sleep(3000); await shot("22-hollowed");
+  await btn("Lid").click(); await sleep(1500); await log("LID", ".lid-panel");
+  await txt(/^\s*Push in\s*$/, ".lid-panel").click(); await sleep(600);
+  await lab(/Click bumps/, ".lid-panel").click(); await sleep(800); await shot("23-lid-panel"); await log("LID2", ".lid-panel");
+  await txt(/^\s*Make lid\s*$/, ".lid-panel").click(); await sleep(4000); await shot("24-lid-made");
+  console.log("OBJS", JSON.stringify((await lay.call("layerling_list_objects")).objects.map((o) => [o.id, o.name, o.x, o.z, o.elevation, o.width, o.depth, o.height])));
+  await btn("Combine").click(); await sleep(700); await shot("25-combine"); await log("COMBINE");
+} catch (e) { console.log("ERR", e.message); await shot("29-error"); await log("AT ERROR"); }
+await browser.close(); lay.close(); process.exit(0);

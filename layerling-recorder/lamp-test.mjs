@@ -1,0 +1,41 @@
+// dry run of the lamp build through the MCP: checks group/cut out/hull/punch and the camera framing
+import fs from "node:fs";
+import { Layerling, openEditor, sleep } from "./lib.mjs";
+const SH = "C:/Users/steve/AppData/Local/Temp/claude/231bb4ad4a36b687/951bef6d-5aa4-4da4-a290-2612e73d8792/scratchpad/lamp-probe";
+const lay = new Layerling(); await lay.init();
+const { browser, page } = await openEditor(lay, { width: 1920, height: 1080 });
+const shot = (n) => page.screenshot({ path: `${SH}/${n}.png` });
+const objs = async () => (await lay.call("layerling_list_objects")).objects;
+const last = async () => (await objs()).at(-1).id;
+const c = async (a) => { await lay.call("layerling_create_shape", a); return last(); };
+const log = (...a) => console.log(...a);
+try {
+  const loft = await c({ kind: "loft", name: "Foot", width: 110, depth: 110, height: 24, loftBottomOutline: "round", loftTopOutline: "polygon", loftTopSides: 8, loftBottomWidth: 110, loftBottomDepth: 110, loftTopWidth: 82, loftTopDepth: 82, loftSmooth: 0.6 });
+  const ledge = await c({ kind: "polygon", name: "Ledge", sides: 8, width: 82, depth: 82, height: 6, elevation: 24 });
+  const seat = await c({ kind: "polygon", name: "Seat", sides: 8, width: 76.6, depth: 76.6, height: 6, elevation: 30 });
+  await sleep(1500); await shot("t1-parts");
+  log(JSON.stringify((await objs()).map((o) => [o.name, o.position, o.dimensions, o.rotation])));
+  await lay.call("layerling_group_objects", { ids: [loft, ledge, seat], name: "Base" });
+  let base = await last();
+  const light = await c({ kind: "cylinder", name: "Light", width: 59.5, depth: 59.5, height: 9, elevation: 27, color: "#9ca3af" });
+  const r = await lay.call("layerling_cut_out", { partId: light, hostId: base, clearance: 0.4, timeoutMs: 60000 });
+  log("CUTOUT", JSON.stringify(r).slice(0, 400));
+  base = (await objs()).find((o) => o.name !== "Light").id;
+  await lay.call("layerling_update_object", { id: light, hidden: true });
+  const h1 = await c({ kind: "cylinder", name: "Slit 1", width: 5, depth: 5, height: 40, elevation: -1, z: -28.5, x: 0.0001, hole: true });
+  const h2 = await c({ kind: "cylinder", name: "Slit 2", width: 5, depth: 5, height: 40, elevation: -1, z: -62, x: 0.0001, hole: true });
+  await lay.call("layerling_hull_objects", { ids: [h1, h2] }).catch((e) => log("HULL ERR", e.message));
+  const hull = await last();
+  await lay.call("layerling_group_objects", { ids: [base, hull], name: "Base" });
+  base = await last();
+  let o = (await objs()).find((x) => x.id === base); log("BASE GROUP", JSON.stringify([o.position, o.dimensions]));
+  await lay.call("layerling_update_object", { id: base, rotationPivot: { x: 0, z: 0, elevation: 0 } });
+  await lay.call("layerling_update_object", { id: base, rotation: 22.5 });
+  o = (await objs()).find((x) => x.id === base); log("BASE ROT", JSON.stringify([o.position, o.dimensions, o.rotation]));
+  await sleep(1500); await shot("t2-base");
+  const shade = await c({ kind: "loft", name: "Shade", width: 82, depth: 82, height: 140, elevation: 30, loftBottomOutline: "polygon", loftTopOutline: "polygon", loftBottomSides: 8, loftTopSides: 8, loftBottomWidth: 82, loftBottomDepth: 82, loftTopWidth: 66, loftTopDepth: 66, loftWall: 2, rotation: 22.5, color: "#f5f5f4" });
+  const star = await c({ kind: "star", name: "Star", width: 8, depth: 8, height: 4, starPoints: 5, starInnerSize: 3.8, rotationX: 270, x: -7, z: 70, elevation: 45, color: "#facc15" });
+  o = (await objs()).find((x) => x.id === star); log("STAR", JSON.stringify([o.position, o.dimensions, o.rotation]));
+  await sleep(1500); await shot("t3-shade");
+} catch (e) { console.error(e); await shot("t-err"); }
+await browser.close(); lay.close();

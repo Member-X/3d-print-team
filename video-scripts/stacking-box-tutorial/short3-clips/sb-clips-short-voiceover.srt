@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:03,615
+Two clips link these stacked boxes, so they can't come apart by accident.
+
+2
+00:00:03,795 --> 00:00:05,615
+But there's one catch with the pins.
+
+3
+00:00:05,795 --> 00:00:09,907
+In Layerling's shape library, under the enclosure shapes, there's one called Latch.
+
+4
+00:00:10,087 --> 00:00:15,248
+Set it to Pins and clip, and put it on the side so the seam between the boxes runs between the two pins.
+
+5
+00:00:15,428 --> 00:00:18,049
+I set Pin spacing to twenty-four millimeters.
+
+6
+00:00:18,229 --> 00:00:22,837
+The Latch shape is made for a lid that prints upside down, so its top pin is built the other way up.
+
+7
+00:00:23,017 --> 00:00:26,220
+On a box that prints the right way up, that pin would hang in the air.
+
+8
+00:00:26,400 --> 00:00:31,735
+So, Separate Parts, delete the top pin, copy the bottom one, and move it up twenty-four millimeters.
+
+9
+00:00:31,915 --> 00:00:33,735
+Group each pin with its box.
+
+10
+00:00:33,915 --> 00:00:35,735
+The full build is on the channel.
+
+11
+00:00:35,915 --> 00:00:38,876
+With heavy stuff inside, still carry the stack from underneath.
+
+12
+00:00:39,056 --> 00:00:40,876
+And here's the stack, clipped together.
+

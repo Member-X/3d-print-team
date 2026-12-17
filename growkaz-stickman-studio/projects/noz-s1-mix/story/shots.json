@@ -1,0 +1,203 @@
+{
+ "title": "Nozzle Short 1",
+ "duration": 59.083,
+ "shots": [
+  {
+   "id": "c001",
+   "start": 0,
+   "end": 3.108,
+   "line": "Does a 0.8 nozzle really cut your print time in half?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c002",
+   "start": 3.108,
+   "end": 8.688,
+   "line": "I sliced two very different phone stands to find out, and got almost exactly the same answer twice.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c003",
+   "start": 8.688,
+   "end": 15.424,
+   "line": "Same printer, same filament, a standard 0.4 against a 0.8 High Flow, each with Bambu's profile.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c004",
+   "start": 15.424,
+   "end": 27.239,
+   "line": "The ribbed stand went from two hours thirteen to an hour thirteen. The chunky truss went from just under two hours to an hour and three. Both about forty five percent less. So, a bit under half.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c005",
+   "start": 27.239,
+   "end": 40.793,
+   "line": "Bambu Studio's Line type view shows why. On the truss, infill time dropped by about three quarters. But the walls only took about forty percent less time, because the 0.8's walls are twice as thick. And walls are the biggest share of this stand.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c006",
+   "start": 40.793,
+   "end": 45.236,
+   "line": "Mine's a High Flow hot end, too. A standard 0.8 saves less.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c007",
+   "start": 45.236,
+   "end": 52.938,
+   "line": "Then I printed the truss both ways. The 0.4 took two hours and three minutes. The 0.8 took an hour and six minutes.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -17
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "c008",
+   "start": 52.938,
+   "end": 59.083,
+   "line": "The filament it cost and the detail close-ups are in the full video on the channel. Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -13
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

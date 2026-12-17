@@ -1,0 +1,104 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.059,
+  "text": "How does a printer make a joint that already moves, when it builds everything as one stack of hot layers?"
+ },
+ {
+  "i": 1,
+  "start": 5.239,
+  "end": 6.939,
+  "text": "Why doesn't it weld itself shut?"
+ },
+ {
+  "i": 2,
+  "start": 7.119,
+  "end": 8.633,
+  "text": "The first trick is a gap."
+ },
+ {
+  "i": 3,
+  "start": 8.813,
+  "end": 14.48,
+  "text": "The parts are designed with a thin ring of air all the way round the joint, usually a few tenths of a millimeter on each side."
+ },
+ {
+  "i": 4,
+  "start": 14.66,
+  "end": 17.324,
+  "text": "Layerling's flexi joints start at zero point four."
+ },
+ {
+  "i": 5,
+  "start": 17.504,
+  "end": 18.652,
+  "text": "Next, the shape."
+ },
+ {
+  "i": 6,
+  "start": 18.832,
+  "end": 23.081,
+  "text": "The knuckle is two cones at forty-five degrees from straight up, fat in the middle."
+ },
+ {
+  "i": 7,
+  "start": 23.261,
+  "end": 27.87,
+  "text": "Each layer rests at least halfway on the one below, which helps keep the filament out of the gap."
+ },
+ {
+  "i": 8,
+  "start": 28.05,
+  "end": 30.492,
+  "text": "The fat middle also traps the knuckle in its socket."
+ },
+ {
+  "i": 9,
+  "start": 30.672,
+  "end": 31.601,
+  "text": "Then the printing."
+ },
+ {
+  "i": 10,
+  "start": 31.781,
+  "end": 35.845,
+  "text": "With the cooling fan on, each line firms up quickly, before it can sag into the gap."
+ },
+ {
+  "i": 11,
+  "start": 36.025,
+  "end": 41.74,
+  "text": "Print it flat with supports and brim off, and watch the first layer, because a squished first layer can close the gap."
+ },
+ {
+  "i": 12,
+  "start": 41.92,
+  "end": 44.112,
+  "text": "A few thin strands can still cross the gap."
+ },
+ {
+  "i": 13,
+  "start": 44.292,
+  "end": 47.372,
+  "text": "Once it's cool, bend each joint gently until it frees up."
+ },
+ {
+  "i": 14,
+  "start": 47.552,
+  "end": 49.475,
+  "text": "If it won't move, don't force it."
+ },
+ {
+  "i": 15,
+  "start": 49.655,
+  "end": 55.086,
+  "text": "The full video builds a flexi fish, a folding keychain and a cone hinge in Layerling, free in your browser."
+ },
+ {
+  "i": 16,
+  "start": 55.266,
+  "end": 57.291,
+  "text": "Like, share and subscribe for more."
+ }
+]

@@ -4,7 +4,7 @@ agent: 3d-director
 title: Have the marketer and researcher look to see if there is anyone sellin
 project: Cat planter
 status: archived
-updated: 2026-11-07T21:18:09.888Z
+updated: 2026-12-13T19:27:48.241Z
 ---
 
 # Have the marketer and researcher look to see if there is anyone sellin

@@ -1,0 +1,80 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.894,
+  "text": "By my numbers, a small box like this costs about two dollars and ten cents to print, and the filament is only part of it."
+ },
+ {
+  "i": 1,
+  "start": 6.074,
+  "end": 9.311,
+  "text": "Say it uses a hundred grams of filament and takes four hours."
+ },
+ {
+  "i": 2,
+  "start": 9.491,
+  "end": 14.202,
+  "text": "At thirteen dollars a kilo, filament is about one point three cents a gram, so a dollar thirty."
+ },
+ {
+  "i": 3,
+  "start": 14.382,
+  "end": 17.044,
+  "text": "Power for four hours is about thirteen cents."
+ },
+ {
+  "i": 4,
+  "start": 17.224,
+  "end": 24.304,
+  "text": "My parts and supplies, like hot ends, build plates and glue, work out to about five cents per printing hour, so about twenty cents."
+ },
+ {
+  "i": 5,
+  "start": 24.484,
+  "end": 26.538,
+  "text": "That's about a dollar sixty-four to run it."
+ },
+ {
+  "i": 6,
+  "start": 26.718,
+  "end": 31.209,
+  "text": "Then there's the printer and its two AMS units, about twelve hundred dollars at list price."
+ },
+ {
+  "i": 7,
+  "start": 31.389,
+  "end": 33.209,
+  "text": "I spread that over three years."
+ },
+ {
+  "i": 8,
+  "start": 33.389,
+  "end": 38.332,
+  "text": "At how much I print, that's about twelve cents an hour, so forty-seven cents for this box."
+ },
+ {
+  "i": 9,
+  "start": 38.512,
+  "end": 41.348,
+  "text": "Those hundred grams include supports and purge too."
+ },
+ {
+  "i": 10,
+  "start": 41.528,
+  "end": 46.773,
+  "text": "Put your price per kilo in your slicer's filament settings, and it shows the filament cost before you print."
+ },
+ {
+  "i": 11,
+  "start": 46.953,
+  "end": 50.128,
+  "text": "The full video, with my whole year of costs, is on the channel."
+ },
+ {
+  "i": 12,
+  "start": 50.308,
+  "end": 53.29,
+  "text": "So that hundred-gram box costs me about two dollars ten."
+ }
+]

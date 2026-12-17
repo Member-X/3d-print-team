@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.671,
+  "text": "At about a minute each, two hundred color changes add over three hours to a print, just swapping filament."
+ },
+ {
+  "i": 1,
+  "start": 5.851,
+  "end": 13.592,
+  "text": "On a single-nozzle printer with an AMS, every change means cutting the filament, pulling it back, loading the next one, and purging the old color out the chute."
+ },
+ {
+  "i": 2,
+  "start": 13.772,
+  "end": 17.2,
+  "text": "Depending on the printer, that's anywhere from half a minute to a couple of minutes."
+ },
+ {
+  "i": 3,
+  "start": 17.38,
+  "end": 20.686,
+  "text": "A model that switches color on every layer can rack up hundreds of them."
+ },
+ {
+  "i": 4,
+  "start": 20.866,
+  "end": 23.084,
+  "text": "Bambu Studio counts those changes."
+ },
+ {
+  "i": 5,
+  "start": 23.264,
+  "end": 26.432,
+  "text": "It adds load and unload times and estimates the purge."
+ },
+ {
+  "i": 6,
+  "start": 26.612,
+  "end": 29.224,
+  "text": "But real swaps vary, so the estimate can drift."
+ },
+ {
+  "i": 7,
+  "start": 29.404,
+  "end": 33.474,
+  "text": "Check the change count in the slicer before you print, and cut down switches where you can."
+ },
+ {
+  "i": 8,
+  "start": 33.654,
+  "end": 38.307,
+  "text": "Flushing into infill cuts waste and can trim some time too, so compare the estimates."
+ },
+ {
+  "i": 9,
+  "start": 38.487,
+  "end": 40.307,
+  "text": "Tool changers swap in seconds."
+ },
+ {
+  "i": 10,
+  "start": 40.487,
+  "end": 42.307,
+  "text": "The full video is on the channel."
+ },
+ {
+  "i": 11,
+  "start": 42.487,
+  "end": 45.604,
+  "text": "Two hundred changes at a minute each, over three hours of swapping."
+ }
+]

@@ -1,0 +1,50 @@
+{
+ "slot": 70.64999999999998,
+ "marks": [
+  {
+   "phrase": "Check clearance",
+   "target": 0.71,
+   "actual": 0.72
+  },
+  {
+   "phrase": "only the small gaps",
+   "target": 6.47,
+   "actual": 6.47
+  },
+  {
+   "phrase": "parts go on the plate",
+   "target": 11.4,
+   "actual": 11.4
+  },
+  {
+   "phrase": "standing on their feet",
+   "target": 14.89,
+   "actual": 34.01
+  },
+  {
+   "phrase": "rough estimate",
+   "target": 21.54,
+   "actual": 36.62
+  },
+  {
+   "phrase": "elephant's foot",
+   "target": 36.83,
+   "actual": 39.83
+  },
+  {
+   "phrase": "snap each lid clip",
+   "target": 47.74,
+   "actual": 47.74
+  },
+  {
+   "phrase": "pull its tab",
+   "target": 63.28,
+   "actual": 63.28
+  },
+  {
+   "phrase": "carry the stack from underneath",
+   "target": 66.83,
+   "actual": 66.84
+  }
+ ]
+}

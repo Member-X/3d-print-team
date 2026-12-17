@@ -1,0 +1,65 @@
+{
+ "slot": 75.45000000000005,
+ "marks": [
+  {
+   "phrase": "I click Lid",
+   "target": 4.07,
+   "actual": 4.08
+  },
+  {
+   "phrase": "Type, Push in",
+   "target": 5.62,
+   "actual": 8.58
+  },
+  {
+   "phrase": "I click Stacking top",
+   "target": 11.59,
+   "actual": 11.96
+  },
+  {
+   "phrase": "another stackable box",
+   "target": 16.63,
+   "actual": 16.63
+  },
+  {
+   "phrase": "plug comes down",
+   "target": 24.34,
+   "actual": 24.34
+  },
+  {
+   "phrase": "Then Latches",
+   "target": 30.28,
+   "actual": 30.29
+  },
+  {
+   "phrase": "battery door",
+   "target": 37.84,
+   "actual": 39.22
+  },
+  {
+   "phrase": "Next, the fit",
+   "target": 43.94,
+   "actual": 43.95
+  },
+  {
+   "phrase": "fit test",
+   "target": 53.14,
+   "actual": 53.15
+  },
+  {
+   "phrase": "Click Make lid",
+   "target": 56.4,
+   "actual": 56.4
+  },
+  {
+   "phrase": "The lid prints upright",
+   "target": 59.1,
+   "actual": 69.98
+  },
+  {
+   "phrase": "Matching stacking lid",
+   "target": 70.77,
+   "actual": 83.56
+  }
+ ]
+}

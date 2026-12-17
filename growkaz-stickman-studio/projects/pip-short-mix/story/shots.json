@@ -1,0 +1,207 @@
+{
+ "title": "Why Print-in-Place Joints Dont Weld Shut Short",
+ "duration": 57.471,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 7.019,
+   "line": "How does a printer make a joint that already moves, when it builds everything as one stack of hot layers? Why doesn't it weld itself shut?",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "kick",
+     "gain": -14
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s02",
+   "start": 7.019,
+   "end": 14.56,
+   "line": "The first trick is a gap. The parts are designed with a thin ring of air all the way round the joint, usually a few tenths of a millimeter on each side.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s03",
+   "start": 14.56,
+   "end": 17.404,
+   "line": "Layerling's flexi joints start at zero point four.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s04",
+   "start": 17.404,
+   "end": 27.95,
+   "line": "Next, the shape. The knuckle is two cones at forty-five degrees from straight up, fat in the middle. Each layer rests at least halfway on the one below, which helps keep the filament out of the gap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s05",
+   "start": 27.95,
+   "end": 30.572,
+   "line": "The fat middle also traps the knuckle in its socket.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s06",
+   "start": 30.572,
+   "end": 41.82,
+   "line": "Then the printing. With the cooling fan on, each line firms up quickly, before it can sag into the gap. Print it flat with supports and brim off, and watch the first layer, because a squished first layer can close the gap.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s07",
+   "start": 41.82,
+   "end": 49.555,
+   "line": "A few thin strands can still cross the gap. Once it's cool, bend each joint gently until it frees up. If it won't move, don't force it.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s08",
+   "start": 49.555,
+   "end": 55.166,
+   "line": "The full video builds a flexi fish, a folding keychain and a cone hinge in Layerling, free in your browser.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -16
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "s09",
+   "start": 55.166,
+   "end": 57.471,
+   "line": "Like, share and subscribe for more.",
+   "scene": "",
+   "set": "paper",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "notes": ""
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 17.404,
+   "mood": "wonder",
+   "intensity": 0.42
+  },
+  {
+   "start": 17.404,
+   "end": 41.82,
+   "mood": "playful",
+   "intensity": 0.42
+  },
+  {
+   "start": 41.82,
+   "end": 57.471,
+   "mood": "hopeful",
+   "intensity": 0.52
+  }
+ ],
+ "sfx": []
+}

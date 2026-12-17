@@ -1,0 +1,915 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "I",
+   "start": 0.0,
+   "end": 0.115
+  },
+  {
+   "word": "sliced",
+   "start": 0.125,
+   "end": 0.432
+  },
+  {
+   "word": "the",
+   "start": 0.459,
+   "end": 0.651
+  },
+  {
+   "word": "same",
+   "start": 0.667,
+   "end": 0.898
+  },
+  {
+   "word": "block",
+   "start": 0.918,
+   "end": 1.186
+  },
+  {
+   "word": "in",
+   "start": 1.21,
+   "end": 1.363
+  },
+  {
+   "word": "Bambu",
+   "start": 1.377,
+   "end": 1.645
+  },
+  {
+   "word": "Studio",
+   "start": 1.669,
+   "end": 1.976
+  },
+  {
+   "word": "with",
+   "start": 2.002,
+   "end": 2.233
+  },
+  {
+   "word": "twelve",
+   "start": 2.253,
+   "end": 2.56
+  },
+  {
+   "word": "different",
+   "start": 2.586,
+   "end": 3.009
+  },
+  {
+   "word": "infill",
+   "start": 3.045,
+   "end": 3.352
+  },
+  {
+   "word": "patterns.",
+   "start": 3.379,
+   "end": 3.801
+  },
+  {
+   "word": "Same",
+   "start": 4.018,
+   "end": 4.293
+  },
+  {
+   "word": "printer",
+   "start": 4.316,
+   "end": 4.728
+  },
+  {
+   "word": "profile,",
+   "start": 4.764,
+   "end": 5.222
+  },
+  {
+   "word": "same",
+   "start": 5.261,
+   "end": 5.536
+  },
+  {
+   "word": "settings,",
+   "start": 5.56,
+   "end": 6.063
+  },
+  {
+   "word": "twenty",
+   "start": 6.107,
+   "end": 6.473
+  },
+  {
+   "word": "percent",
+   "start": 6.505,
+   "end": 6.917
+  },
+  {
+   "word": "infill.",
+   "start": 6.952,
+   "end": 7.364
+  },
+  {
+   "word": "Here's",
+   "start": 7.58,
+   "end": 7.859
+  },
+  {
+   "word": "what",
+   "start": 7.883,
+   "end": 8.092
+  },
+  {
+   "word": "the",
+   "start": 8.111,
+   "end": 8.285
+  },
+  {
+   "word": "estimates",
+   "start": 8.3,
+   "end": 8.684
+  },
+  {
+   "word": "showed.",
+   "start": 8.717,
+   "end": 9.031
+  },
+  {
+   "word": "Most",
+   "start": 9.238,
+   "end": 9.469
+  },
+  {
+   "word": "came",
+   "start": 9.489,
+   "end": 9.721
+  },
+  {
+   "word": "out",
+   "start": 9.741,
+   "end": 9.934
+  },
+  {
+   "word": "at",
+   "start": 9.951,
+   "end": 10.105
+  },
+  {
+   "word": "about",
+   "start": 10.118,
+   "end": 10.388
+  },
+  {
+   "word": "twenty",
+   "start": 10.412,
+   "end": 10.72
+  },
+  {
+   "word": "minutes.",
+   "start": 10.747,
+   "end": 11.132
+  },
+  {
+   "word": "Grid,",
+   "start": 11.346,
+   "end": 11.786
+  },
+  {
+   "word": "rectilinear,",
+   "start": 11.825,
+   "end": 12.705
+  },
+  {
+   "word": "triangles,",
+   "start": 12.782,
+   "end": 13.537
+  },
+  {
+   "word": "cubic,",
+   "start": 13.603,
+   "end": 14.106
+  },
+  {
+   "word": "even",
+   "start": 14.15,
+   "end": 14.527
+  },
+  {
+   "word": "concentric.",
+   "start": 14.56,
+   "end": 15.378
+  },
+  {
+   "word": "Adaptive",
+   "start": 15.629,
+   "end": 16.04
+  },
+  {
+   "word": "cubic",
+   "start": 16.076,
+   "end": 16.364
+  },
+  {
+   "word": "was",
+   "start": 16.389,
+   "end": 16.595
+  },
+  {
+   "word": "a",
+   "start": 16.613,
+   "end": 16.736
+  },
+  {
+   "word": "touch",
+   "start": 16.747,
+   "end": 17.035
+  },
+  {
+   "word": "quicker,",
+   "start": 17.06,
+   "end": 17.471
+  },
+  {
+   "word": "and",
+   "start": 17.507,
+   "end": 17.713
+  },
+  {
+   "word": "it",
+   "start": 17.73,
+   "end": 17.895
+  },
+  {
+   "word": "used",
+   "start": 17.909,
+   "end": 18.156
+  },
+  {
+   "word": "less",
+   "start": 18.178,
+   "end": 18.424
+  },
+  {
+   "word": "filament",
+   "start": 18.446,
+   "end": 18.857
+  },
+  {
+   "word": "than",
+   "start": 18.893,
+   "end": 19.14
+  },
+  {
+   "word": "plain",
+   "start": 19.161,
+   "end": 19.449
+  },
+  {
+   "word": "cubic.",
+   "start": 19.474,
+   "end": 19.803
+  },
+  {
+   "word": "Three",
+   "start": 20.012,
+   "end": 20.272
+  },
+  {
+   "word": "were",
+   "start": 20.295,
+   "end": 20.518
+  },
+  {
+   "word": "slower.",
+   "start": 20.537,
+   "end": 20.872
+  },
+  {
+   "word": "Cross",
+   "start": 21.081,
+   "end": 21.377
+  },
+  {
+   "word": "hatch",
+   "start": 21.403,
+   "end": 21.699
+  },
+  {
+   "word": "took",
+   "start": 21.724,
+   "end": 21.978
+  },
+  {
+   "word": "about",
+   "start": 22.0,
+   "end": 22.296
+  },
+  {
+   "word": "twenty-four",
+   "start": 22.322,
+   "end": 22.871
+  },
+  {
+   "word": "minutes,",
+   "start": 22.919,
+   "end": 23.342
+  },
+  {
+   "word": "gyroid",
+   "start": 23.379,
+   "end": 23.717
+  },
+  {
+   "word": "about",
+   "start": 23.746,
+   "end": 24.042
+  },
+  {
+   "word": "twenty-eight,",
+   "start": 24.068,
+   "end": 24.702
+  },
+  {
+   "word": "and",
+   "start": 24.757,
+   "end": 24.969
+  },
+  {
+   "word": "honeycomb",
+   "start": 24.987,
+   "end": 25.452
+  },
+  {
+   "word": "about",
+   "start": 25.493,
+   "end": 25.789
+  },
+  {
+   "word": "thirty.",
+   "start": 25.814,
+   "end": 26.195
+  },
+  {
+   "word": "Those",
+   "start": 26.408,
+   "end": 26.685
+  },
+  {
+   "word": "curves",
+   "start": 26.709,
+   "end": 27.026
+  },
+  {
+   "word": "and",
+   "start": 27.053,
+   "end": 27.251
+  },
+  {
+   "word": "turns",
+   "start": 27.268,
+   "end": 27.545
+  },
+  {
+   "word": "can",
+   "start": 27.569,
+   "end": 27.767
+  },
+  {
+   "word": "hold",
+   "start": 27.785,
+   "end": 28.022
+  },
+  {
+   "word": "the",
+   "start": 28.043,
+   "end": 28.241
+  },
+  {
+   "word": "nozzle",
+   "start": 28.258,
+   "end": 28.574
+  },
+  {
+   "word": "back.",
+   "start": 28.602,
+   "end": 28.879
+  },
+  {
+   "word": "Lightning",
+   "start": 29.083,
+   "end": 29.551
+  },
+  {
+   "word": "was",
+   "start": 29.591,
+   "end": 29.804
+  },
+  {
+   "word": "the",
+   "start": 29.822,
+   "end": 30.035
+  },
+  {
+   "word": "surprise.",
+   "start": 30.054,
+   "end": 30.521
+  },
+  {
+   "word": "It",
+   "start": 30.742,
+   "end": 30.897
+  },
+  {
+   "word": "used",
+   "start": 30.91,
+   "end": 31.142
+  },
+  {
+   "word": "about",
+   "start": 31.162,
+   "end": 31.433
+  },
+  {
+   "word": "half",
+   "start": 31.457,
+   "end": 31.689
+  },
+  {
+   "word": "the",
+   "start": 31.709,
+   "end": 31.902
+  },
+  {
+   "word": "filament",
+   "start": 31.919,
+   "end": 32.306
+  },
+  {
+   "word": "of",
+   "start": 32.339,
+   "end": 32.494
+  },
+  {
+   "word": "grid,",
+   "start": 32.508,
+   "end": 32.778
+  },
+  {
+   "word": "seven",
+   "start": 32.802,
+   "end": 33.073
+  },
+  {
+   "word": "grams",
+   "start": 33.096,
+   "end": 33.367
+  },
+  {
+   "word": "instead",
+   "start": 33.39,
+   "end": 33.738
+  },
+  {
+   "word": "of",
+   "start": 33.769,
+   "end": 33.923
+  },
+  {
+   "word": "thirteen,",
+   "start": 33.937,
+   "end": 34.362
+  },
+  {
+   "word": "but",
+   "start": 34.399,
+   "end": 34.593
+  },
+  {
+   "word": "the",
+   "start": 34.609,
+   "end": 34.803
+  },
+  {
+   "word": "estimate",
+   "start": 34.82,
+   "end": 35.206
+  },
+  {
+   "word": "was",
+   "start": 35.24,
+   "end": 35.433
+  },
+  {
+   "word": "about",
+   "start": 35.45,
+   "end": 35.721
+  },
+  {
+   "word": "the",
+   "start": 35.744,
+   "end": 35.938
+  },
+  {
+   "word": "same",
+   "start": 35.955,
+   "end": 36.187
+  },
+  {
+   "word": "time.",
+   "start": 36.207,
+   "end": 36.477
+  },
+  {
+   "word": "On",
+   "start": 36.681,
+   "end": 36.838
+  },
+  {
+   "word": "a",
+   "start": 36.852,
+   "end": 36.969
+  },
+  {
+   "word": "block",
+   "start": 36.98,
+   "end": 37.254
+  },
+  {
+   "word": "this",
+   "start": 37.278,
+   "end": 37.514
+  },
+  {
+   "word": "small,",
+   "start": 37.534,
+   "end": 37.848
+  },
+  {
+   "word": "every",
+   "start": 37.875,
+   "end": 38.15
+  },
+  {
+   "word": "layer",
+   "start": 38.174,
+   "end": 38.448
+  },
+  {
+   "word": "gets",
+   "start": 38.472,
+   "end": 38.708
+  },
+  {
+   "word": "a",
+   "start": 38.728,
+   "end": 38.846
+  },
+  {
+   "word": "minimum",
+   "start": 38.856,
+   "end": 39.209
+  },
+  {
+   "word": "time",
+   "start": 39.24,
+   "end": 39.476
+  },
+  {
+   "word": "to",
+   "start": 39.496,
+   "end": 39.653
+  },
+  {
+   "word": "cool,",
+   "start": 39.667,
+   "end": 39.941
+  },
+  {
+   "word": "and",
+   "start": 39.965,
+   "end": 40.161
+  },
+  {
+   "word": "the",
+   "start": 40.178,
+   "end": 40.375
+  },
+  {
+   "word": "walls",
+   "start": 40.392,
+   "end": 40.666
+  },
+  {
+   "word": "and",
+   "start": 40.69,
+   "end": 40.886
+  },
+  {
+   "word": "solid",
+   "start": 40.903,
+   "end": 41.178
+  },
+  {
+   "word": "layers",
+   "start": 41.202,
+   "end": 41.516
+  },
+  {
+   "word": "take",
+   "start": 41.543,
+   "end": 41.779
+  },
+  {
+   "word": "time",
+   "start": 41.799,
+   "end": 42.035
+  },
+  {
+   "word": "too.",
+   "start": 42.055,
+   "end": 42.291
+  },
+  {
+   "word": "Lightning",
+   "start": 42.491,
+   "end": 42.926
+  },
+  {
+   "word": "is",
+   "start": 42.964,
+   "end": 43.123
+  },
+  {
+   "word": "mainly",
+   "start": 43.136,
+   "end": 43.453
+  },
+  {
+   "word": "there",
+   "start": 43.48,
+   "end": 43.758
+  },
+  {
+   "word": "to",
+   "start": 43.782,
+   "end": 43.94
+  },
+  {
+   "word": "hold",
+   "start": 43.954,
+   "end": 44.191
+  },
+  {
+   "word": "up",
+   "start": 44.212,
+   "end": 44.37
+  },
+  {
+   "word": "the",
+   "start": 44.384,
+   "end": 44.582
+  },
+  {
+   "word": "top",
+   "start": 44.599,
+   "end": 44.797
+  },
+  {
+   "word": "surfaces,",
+   "start": 44.814,
+   "end": 45.249
+  },
+  {
+   "word": "not",
+   "start": 45.287,
+   "end": 45.485
+  },
+  {
+   "word": "to",
+   "start": 45.502,
+   "end": 45.661
+  },
+  {
+   "word": "reinforce",
+   "start": 45.675,
+   "end": 46.11
+  },
+  {
+   "word": "the",
+   "start": 46.148,
+   "end": 46.346
+  },
+  {
+   "word": "part.",
+   "start": 46.363,
+   "end": 46.64
+  },
+  {
+   "word": "And",
+   "start": 46.844,
+   "end": 47.074
+  },
+  {
+   "word": "this",
+   "start": 47.094,
+   "end": 47.371
+  },
+  {
+   "word": "is",
+   "start": 47.395,
+   "end": 47.579
+  },
+  {
+   "word": "one",
+   "start": 47.595,
+   "end": 47.826
+  },
+  {
+   "word": "small",
+   "start": 47.846,
+   "end": 48.168
+  },
+  {
+   "word": "block.",
+   "start": 48.196,
+   "end": 48.565
+  },
+  {
+   "word": "A",
+   "start": 48.777,
+   "end": 48.903
+  },
+  {
+   "word": "bulkier",
+   "start": 48.914,
+   "end": 49.293
+  },
+  {
+   "word": "part",
+   "start": 49.326,
+   "end": 49.579
+  },
+  {
+   "word": "spends",
+   "start": 49.601,
+   "end": 49.938
+  },
+  {
+   "word": "more",
+   "start": 49.967,
+   "end": 50.22
+  },
+  {
+   "word": "time",
+   "start": 50.242,
+   "end": 50.494
+  },
+  {
+   "word": "on",
+   "start": 50.516,
+   "end": 50.685
+  },
+  {
+   "word": "infill,",
+   "start": 50.699,
+   "end": 51.078
+  },
+  {
+   "word": "so",
+   "start": 51.111,
+   "end": 51.28
+  },
+  {
+   "word": "the",
+   "start": 51.294,
+   "end": 51.505
+  },
+  {
+   "word": "gaps",
+   "start": 51.523,
+   "end": 51.776
+  },
+  {
+   "word": "can",
+   "start": 51.798,
+   "end": 52.008
+  },
+  {
+   "word": "grow.",
+   "start": 52.027,
+   "end": 52.321
+  },
+  {
+   "word": "Check",
+   "start": 52.527,
+   "end": 52.787
+  },
+  {
+   "word": "your",
+   "start": 52.81,
+   "end": 53.032
+  },
+  {
+   "word": "own",
+   "start": 53.052,
+   "end": 53.237
+  },
+  {
+   "word": "slicer's",
+   "start": 53.253,
+   "end": 53.625
+  },
+  {
+   "word": "estimate.",
+   "start": 53.657,
+   "end": 54.065
+  },
+  {
+   "word": "The",
+   "start": 54.281,
+   "end": 54.447
+  },
+  {
+   "word": "full",
+   "start": 54.461,
+   "end": 54.66
+  },
+  {
+   "word": "video",
+   "start": 54.677,
+   "end": 54.909
+  },
+  {
+   "word": "covers",
+   "start": 54.929,
+   "end": 55.194
+  },
+  {
+   "word": "how",
+   "start": 55.217,
+   "end": 55.382
+  },
+  {
+   "word": "to",
+   "start": 55.397,
+   "end": 55.529
+  },
+  {
+   "word": "choose",
+   "start": 55.541,
+   "end": 55.805
+  },
+  {
+   "word": "a",
+   "start": 55.828,
+   "end": 55.928
+  },
+  {
+   "word": "pattern",
+   "start": 55.936,
+   "end": 56.234
+  },
+  {
+   "word": "for",
+   "start": 56.26,
+   "end": 56.426
+  },
+  {
+   "word": "the",
+   "start": 56.44,
+   "end": 56.606
+  },
+  {
+   "word": "job.",
+   "start": 56.62,
+   "end": 56.819
+  },
+  {
+   "word": "Like,",
+   "start": 57.016,
+   "end": 57.354
+  },
+  {
+   "word": "share",
+   "start": 57.383,
+   "end": 57.722
+  },
+  {
+   "word": "and",
+   "start": 57.751,
+   "end": 57.992
+  },
+  {
+   "word": "subscribe",
+   "start": 58.014,
+   "end": 58.545
+  },
+  {
+   "word": "for",
+   "start": 58.591,
+   "end": 58.833
+  },
+  {
+   "word": "more.",
+   "start": 58.854,
+   "end": 59.192
+  }
+ ]
+}

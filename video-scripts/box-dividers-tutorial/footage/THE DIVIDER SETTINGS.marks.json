@@ -1,0 +1,80 @@
+{
+ "slot": 52.550000000000004,
+ "marks": [
+  {
+   "phrase": "I drag a box",
+   "target": 2.92,
+   "actual": 2.93
+  },
+  {
+   "phrase": "and click Hollow",
+   "target": 5.26,
+   "actual": 5.26
+  },
+  {
+   "phrase": "Wall thickness, two",
+   "target": 6.35,
+   "actual": 7.46
+  },
+  {
+   "phrase": "open Box extras",
+   "target": 11.06,
+   "actual": 11.07
+  },
+  {
+   "phrase": "click Dividers",
+   "target": 12.4,
+   "actual": 12.62
+  },
+  {
+   "phrase": "Even grid is the quick way",
+   "target": 13.53,
+   "actual": 14.67
+  },
+  {
+   "phrase": "One slider sets",
+   "target": 15.53,
+   "actual": 15.68
+  },
+  {
+   "phrase": "the other the dividers along",
+   "target": 17.52,
+   "actual": 17.59
+  },
+  {
+   "phrase": "up to eight each",
+   "target": 19.14,
+   "actual": 19.4
+  },
+  {
+   "phrase": "every compartment shows its size",
+   "target": 22.97,
+   "actual": 22.98
+  },
+  {
+   "phrase": "Divider thickness",
+   "target": 29.82,
+   "actual": 29.82
+  },
+  {
+   "phrase": "quick buttons for twenty-five",
+   "target": 35.47,
+   "actual": 35.48
+  },
+  {
+   "phrase": "And Flush",
+   "target": 38.71,
+   "actual": 40.54
+  },
+  {
+   "phrase": "Or drag the slider",
+   "target": 41.35,
+   "actual": 42.28
+  },
+  {
+   "phrase": "By hand",
+   "target": 45.13,
+   "actual": 45.14
+  }
+ ]
+}

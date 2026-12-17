@@ -3,7 +3,7 @@ thread: ncw3qhlm
 agent: 3d-director
 title: Review this print to viability and printability.  This is  a scaled do
 status: archived
-updated: 2026-11-07T21:18:09.892Z
+updated: 2026-12-13T19:27:48.246Z
 ---
 
 # Review this print to viability and printability.  This is  a scaled do

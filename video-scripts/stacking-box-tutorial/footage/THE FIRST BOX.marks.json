@@ -1,0 +1,45 @@
+{
+ "slot": 39.55,
+ "marks": [
+  {
+   "phrase": "I drag a box",
+   "target": 2.4,
+   "actual": 2.41
+  },
+  {
+   "phrase": "A hundred and twenty wide",
+   "target": 5.24,
+   "actual": 10.35
+  },
+  {
+   "phrase": "make it blue",
+   "target": 9.47,
+   "actual": 20.2
+  },
+  {
+   "phrase": "I click Hollow",
+   "target": 14.45,
+   "actual": 28.63
+  },
+  {
+   "phrase": "Wall thickness",
+   "target": 18.98,
+   "actual": 33.03
+  },
+  {
+   "phrase": "down to point eight",
+   "target": 25.66,
+   "actual": 35.81
+  },
+  {
+   "phrase": "Open sides stays on Top",
+   "target": 29.64,
+   "actual": 38.02
+  },
+  {
+   "phrase": "plain open box",
+   "target": 36.26,
+   "actual": 40.73
+  }
+ ]
+}

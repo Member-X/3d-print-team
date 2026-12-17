@@ -1,0 +1,579 @@
+1
+00:00:00,000 --> 00:00:02,352
+A pegboard full of hooks you designed yourself.
+
+2
+00:00:02,532 --> 00:00:08,237
+A J hook for your headphones, a fork for your pliers, a little shelf and a rack for your keys.
+
+3
+00:00:08,417 --> 00:00:12,630
+A tray with a pocket for every tool in your drawer, made from one photo taken on your phone.
+
+4
+00:00:12,810 --> 00:00:16,796
+And a lamp shade with an open wall of cells, like a honeycomb that grew wild.
+
+5
+00:00:16,976 --> 00:00:20,271
+They all come from Layerling's last few updates, and they're all free.
+
+6
+00:00:20,451 --> 00:00:25,447
+Layerling is a free 3D design program that runs in your web browser, so there's nothing to install.
+
+7
+00:00:25,627 --> 00:00:30,016
+Its last three updates added a lot, so in this video we'll go through five of the best.
+
+8
+00:00:30,196 --> 00:00:33,131
+New hook styles for pegboards, with a board to hang them on.
+
+9
+00:00:33,311 --> 00:00:35,793
+A brand new tool insert, made from a photo.
+
+10
+00:00:35,973 --> 00:00:37,793
+Open walls in the Hollow tool.
+
+11
+00:00:37,973 --> 00:00:39,792
+Partial cylinders and rings.
+
+12
+00:00:39,972 --> 00:00:42,269
+And two new options for surface textures.
+
+13
+00:00:42,449 --> 00:00:45,378
+And at the end, I'll tell you which one I'd try first, and why.
+
+14
+00:00:45,558 --> 00:00:49,801
+Layerling's pegboard parts now have their own section in the shape library, called Wall-System.
+
+15
+00:00:49,981 --> 00:00:57,933
+They're made for IKEA Skådis pegboards, five by fifteen millimeter slots on a forty millimeter grid, on boards about five millimeters thick.
+
+16
+00:00:58,113 --> 00:01:02,787
+There's the Nordic Hook, the Nordic Box, the Nordic Cup, and the Nordic Board itself.
+
+17
+00:01:02,967 --> 00:01:06,229
+The hook had been around for a while as a plain plate with hooks on the back.
+
+18
+00:01:06,409 --> 00:01:09,707
+What's new is Hook style, which picks what it holds out in front.
+
+19
+00:01:13,387 --> 00:01:16,406
+Standard is still the plain plate, for a holder of your own.
+
+20
+00:01:16,586 --> 00:01:20,236
+J hook is an arm that curves up, for headphones or a coil of cable.
+
+21
+00:01:20,416 --> 00:01:30,748
+Arm length sets how far it reaches out, Arm thickness how thick the arm is, Tip height how high the end turns up so nothing slides off, and Curve width how wide the curve is inside.
+
+22
+00:01:30,928 --> 00:01:34,958
+Double hook gives you two straight arms side by side, each with a raised end.
+
+23
+00:01:35,138 --> 00:01:39,616
+Fork is two prongs with a gap between them, for pliers or a screwdriver hanging by its neck.
+
+24
+00:01:39,796 --> 00:01:42,079
+Fork gap sets how wide that gap is.
+
+25
+00:01:42,259 --> 00:01:46,426
+Shelf is a small ledge with a raised front edge, for little things that would roll off.
+
+26
+00:01:46,606 --> 00:01:50,144
+And Pin rack is a row of pins with knobs on the end, for keys.
+
+27
+00:01:50,324 --> 00:01:57,666
+Round edges takes the sharp corners off the hooks and pegs that go into the slots, up to one and a half millimeters, so they still pass through and catch behind.
+
+28
+00:01:57,846 --> 00:02:02,687
+A separate setting, Rounded inner corners, rounds the corner where each hook leaves the plate.
+
+29
+00:02:02,867 --> 00:02:05,978
+Layerling's own notes say that helps it break less easily there.
+
+30
+00:02:09,658 --> 00:02:11,478
+Now let's give them somewhere to hang.
+
+31
+00:02:11,658 --> 00:02:13,478
+Drag in a Nordic Board.
+
+32
+00:02:13,658 --> 00:02:18,283
+Set its width and height, and Layerling tells you how many slots and screw holes you'll get.
+
+33
+00:02:18,463 --> 00:02:26,346
+The slots come in columns twenty millimeters apart, with every second column twenty millimeters higher, a staggered pattern on the common forty millimeter grid.
+
+34
+00:02:26,526 --> 00:02:31,786
+You can only print it as big as your print bed allows, so a small board like this is a good way to try the system.
+
+35
+00:02:31,966 --> 00:02:37,855
+In the corners there are holes for four millimeter countersunk screws, with little bosses behind them that hold the board off the wall.
+
+36
+00:02:38,035 --> 00:02:41,661
+The hooks reach a few millimeters behind the board, so they need that gap.
+
+37
+00:02:41,841 --> 00:02:44,312
+Use screws and wall plugs that suit your wall.
+
+38
+00:02:44,492 --> 00:02:47,698
+Then I add one of each hook style, and hang them on the board in a row.
+
+39
+00:02:47,878 --> 00:02:51,862
+A J hook, a double hook, a fork, a shelf and a pin rack.
+
+40
+00:02:52,042 --> 00:02:58,485
+Put them side by side like this, and you can see how far each one sticks out and how much room it takes before you print a single part.
+
+41
+00:03:02,165 --> 00:03:03,985
+Two things to check before you print.
+
+42
+00:03:04,165 --> 00:03:06,008
+The first is Room in the slot.
+
+43
+00:03:06,188 --> 00:03:11,206
+That's the gap on each side between the hooks and the slots, and it starts at two tenths of a millimeter.
+
+44
+00:03:11,386 --> 00:03:13,909
+If a hook is hard to hang, make it bigger.
+
+45
+00:03:14,089 --> 00:03:15,909
+If it wobbles, make it smaller.
+
+46
+00:03:16,089 --> 00:03:21,279
+A printed board has the same kind of setting for its slots, because printed holes come out a little smaller than drawn.
+
+47
+00:03:21,459 --> 00:03:23,279
+The second is supports.
+
+48
+00:03:23,459 --> 00:03:29,716
+The lips that reach behind the board stick out with nothing under them, and the pin rack's pins reach out sideways while they print.
+
+49
+00:03:29,896 --> 00:03:32,357
+So check your slicer for supports before you send it.
+
+50
+00:03:32,537 --> 00:03:35,929
+I covered when you need supports in an earlier video, linked in the description.
+
+51
+00:03:39,609 --> 00:03:41,954
+The Nordic Box has two new extras as well.
+
+52
+00:03:42,134 --> 00:03:47,785
+Turn on the label holder, and the front gets a pocket, open at the top, so you can slide a label in from above.
+
+53
+00:03:47,965 --> 00:03:53,020
+Its undersides are angled at forty five degrees, so the box still prints upright with no supports.
+
+54
+00:03:53,200 --> 00:03:57,276
+There's also a new part called Label, a flat tag sized to fit that pocket.
+
+55
+00:03:57,456 --> 00:03:59,761
+You can put text on it and print it in a different color.
+
+56
+00:03:59,941 --> 00:04:02,733
+The box and the cup can also get grip notches.
+
+57
+00:04:02,913 --> 00:04:08,670
+That's a U-shaped cut down from the rim, so you can reach in for small parts, on the left, front and right.
+
+58
+00:04:08,850 --> 00:04:12,873
+The front notch goes away while the label holder is on, because they'd be in the same place.
+
+59
+00:04:13,053 --> 00:04:15,615
+Hang a box under the hooks, and the display board is done.
+
+60
+00:04:19,295 --> 00:04:24,723
+Still coming up, the open wall of cells, half a ring, and a texture that looks like the end of a sawn log.
+
+61
+00:04:24,903 --> 00:04:27,257
+But first, a tray you make from a photo.
+
+62
+00:04:27,437 --> 00:04:31,105
+This one is the tool insert, in the shape library next to Gridfinity.
+
+63
+00:04:31,285 --> 00:04:37,169
+If you haven't met Gridfinity, it's a free, open storage system of little bins that sit on a forty two millimeter grid.
+
+64
+00:04:37,349 --> 00:04:43,467
+The tool insert makes a tray with a pocket cut to the outline of each tool, for a toolbox, a drawer, or a Gridfinity bin.
+
+65
+00:04:43,647 --> 00:04:45,467
+You make it from a photo.
+
+66
+00:04:45,647 --> 00:04:49,681
+Lay your tools on a plain sheet of paper, on a table that's darker than the paper.
+
+67
+00:04:49,861 --> 00:04:57,340
+Use even light, without hard shadows, and take the picture from straight above, from as high up as you can, with all four corners of the sheet in the shot.
+
+68
+00:04:57,520 --> 00:05:01,772
+Shooting from high up matters, because a thick tool close to the camera looks bigger than it is.
+
+69
+00:05:01,952 --> 00:05:09,383
+Here's mine, a digital caliper, an electric screwdriver, a hobby knife, some needle-nose pliers and a deburring tool, on a sheet of Letter paper.
+
+70
+00:05:09,563 --> 00:05:12,231
+Choose the photo, and tell Layerling the sheet size.
+
+71
+00:05:12,411 --> 00:05:14,349
+The paper is how it knows the scale.
+
+72
+00:05:14,529 --> 00:05:18,647
+It finds the sheet's four corners, straightens the photo, and traces each tool.
+
+73
+00:05:18,827 --> 00:05:21,073
+If a corner is off, drag it to the right spot.
+
+74
+00:05:21,253 --> 00:05:25,825
+If a light-colored tool gets missed, or a shadow gets picked up, change the Sensitivity.
+
+75
+00:05:26,075 --> 00:05:27,895
+Check the outlines before you go on.
+
+76
+00:05:28,145 --> 00:05:33,441
+In my photo, the pliers sat too close to the deburring tool, so the two got traced as one big pocket.
+
+77
+00:05:33,691 --> 00:05:36,110
+Taking that pocket out would take both tools with it.
+
+78
+00:05:36,360 --> 00:05:40,655
+So either retake the photo with more space between the tools, or leave one tool out.
+
+79
+00:05:40,905 --> 00:05:45,112
+I removed the deburring tool from the picture with image software, and chose the new photo.
+
+80
+00:05:45,362 --> 00:05:48,200
+You can also use an SVG drawing instead of a photo.
+
+81
+00:05:48,380 --> 00:05:52,360
+Every closed outline becomes a pocket, and you type in how wide the drawing is.
+
+82
+00:05:56,040 --> 00:05:58,622
+Keep the panel open, there's more to set before you make it.
+
+83
+00:05:58,802 --> 00:06:04,564
+Insert for chooses Box or drawer, a flat tray, or Gridfinity, which rounds it up to whole cells.
+
+84
+00:06:04,744 --> 00:06:06,678
+Depth sets how deep the pockets go.
+
+85
+00:06:06,858 --> 00:06:10,243
+Every pocket gets the same depth, so set it for your thickest tool.
+
+86
+00:06:10,423 --> 00:06:14,839
+Room all round is the gap around each tool, so it slides in and out without a fight.
+
+87
+00:06:15,019 --> 00:06:17,400
+Then click in the picture to add grip recesses.
+
+88
+00:06:17,580 --> 00:06:20,926
+That's a scoop beside a pocket, so you can get a finger under the tool.
+
+89
+00:06:21,106 --> 00:06:23,957
+Grip recess shape can be straight or round.
+
+90
+00:06:24,137 --> 00:06:29,891
+If a shadow or a speck turned into a pocket, switch A click in the picture to Takes a pocket out, and click it.
+
+91
+00:06:30,071 --> 00:06:33,089
+Its outline turns dashed, and it's left out of the tray.
+
+92
+00:06:33,269 --> 00:06:35,089
+Click it again to bring it back.
+
+93
+00:06:35,269 --> 00:06:37,089
+Two more settings help a lot.
+
+94
+00:06:37,269 --> 00:06:42,277
+Bevel on the pockets angles the top edges at forty five degrees, so the tools drop in more easily.
+
+95
+00:06:42,457 --> 00:06:47,494
+And Smooth the outlines fills in ragged edges from a rough photo, without making any pocket smaller.
+
+96
+00:06:47,674 --> 00:06:50,738
+Now click Make insert, and the tray lands on the workplane.
+
+97
+00:06:50,918 --> 00:06:54,935
+Before you print the whole thing, measure one tool in the view against the real tool.
+
+98
+00:06:55,115 --> 00:06:57,542
+Then print one pocket as a test and try the fit.
+
+99
+00:07:01,222 --> 00:07:04,570
+Add a cylinder, or an egg shape, or almost any body you like.
+
+100
+00:07:04,750 --> 00:07:06,570
+Open the Hollow tool.
+
+101
+00:07:06,750 --> 00:07:10,190
+There's a new row called Open wall, with a button for Voronoi cells.
+
+102
+00:07:10,370 --> 00:07:14,577
+Those are the uneven, natural-looking cells you see on lamp shades and plant pots.
+
+103
+00:07:14,757 --> 00:07:17,325
+Turn it on, and the cells are cut right through the wall.
+
+104
+00:07:17,505 --> 00:07:22,557
+Cell size sets how big they are, and Web between the cells sets how thick the bars between them are.
+
+105
+00:07:22,737 --> 00:07:24,557
+Don't like the pattern?
+
+106
+00:07:24,737 --> 00:07:26,557
+Click Another layout for a new one.
+
+107
+00:07:26,737 --> 00:07:31,265
+Layerling keeps the hollowed body and only redraws the cells, so it comes back quickly.
+
+108
+00:07:31,445 --> 00:07:34,527
+If the cut fails, try bigger cells or a thinner web.
+
+109
+00:07:34,707 --> 00:07:38,146
+The bottom it stands on stays closed, so the first layer prints whole.
+
+110
+00:07:38,326 --> 00:07:40,439
+And an open top keeps a solid rim.
+
+111
+00:07:40,619 --> 00:07:44,829
+Use it for a lamp shade, a plant pot cover, or an egg with a little scene inside.
+
+112
+00:07:45,009 --> 00:07:48,175
+If you put a light in it, use an LED, and never a candle.
+
+113
+00:07:48,355 --> 00:07:50,175
+One thing to know before you click.
+
+114
+00:07:50,355 --> 00:07:52,881
+Once the cells are cut, the body becomes a mesh.
+
+115
+00:07:53,061 --> 00:07:59,959
+Undo gives you back the closed one, but it's best to finish your other changes first, like the size and the shape, and cut the cells last.
+
+116
+00:08:03,639 --> 00:08:05,848
+Some of the basic shapes now take an angle.
+
+117
+00:08:06,028 --> 00:08:07,848
+A cylinder has an Angle setting.
+
+118
+00:08:08,028 --> 00:08:10,787
+At three hundred sixty degrees, it's the full cylinder.
+
+119
+00:08:10,967 --> 00:08:16,041
+Lower it, and you get a slice, like a piece of pie, starting at twelve o'clock and going clockwise.
+
+120
+00:08:16,221 --> 00:08:18,938
+The torus, the ring shape, has two angles.
+
+121
+00:08:19,118 --> 00:08:22,702
+Ring angle cuts the ring itself, so you get an arc with flat ends.
+
+122
+00:08:22,882 --> 00:08:25,045
+Tube angle cuts into the tube from the top.
+
+123
+00:08:25,225 --> 00:08:29,071
+At a hundred and eighty degrees, the tube keeps its lower half, flat on top.
+
+124
+00:08:29,251 --> 00:08:33,774
+Turn on Hollow, and that half tube becomes an open channel, with the wall thickness you choose.
+
+125
+00:08:33,954 --> 00:08:35,774
+The box got one too.
+
+126
+00:08:35,954 --> 00:08:42,752
+Turn on Open frame, and the box becomes just its edges, an open cube frame with bars two millimeters thick to start with.
+
+127
+00:08:42,932 --> 00:08:45,468
+It's greyed out on sloped or tapered boxes.
+
+128
+00:08:49,148 --> 00:08:50,968
+Last, textures.
+
+129
+00:08:51,148 --> 00:08:53,137
+Make a round disc, like a coaster.
+
+130
+00:08:53,317 --> 00:08:57,651
+Open Surface texture, choose Image, and there's a new picture: tree rings.
+
+131
+00:08:57,831 --> 00:09:04,722
+Rings around a middle that sits a little off center, a few drying cracks, and a band of rough bark around the edge, like the end of a sawn log.
+
+132
+00:09:04,902 --> 00:09:06,803
+On a round top, it sits right in the middle.
+
+133
+00:09:06,983 --> 00:09:09,323
+The other new trick saves a lot of clicks.
+
+134
+00:09:09,503 --> 00:09:12,295
+When you've got a texture just right, click Copy texture.
+
+135
+00:09:12,475 --> 00:09:16,290
+Select another body that already has a texture, and click Paste texture.
+
+136
+00:09:16,470 --> 00:09:20,499
+It takes the copied pattern and settings, on the area that body already had textured.
+
+137
+00:09:20,679 --> 00:09:25,516
+On a body with no texture yet, open Surface texture, and it starts with the one you copied.
+
+138
+00:09:25,696 --> 00:09:27,516
+Just click Apply texture.
+
+139
+00:09:31,196 --> 00:09:33,016
+So which one would I try first?
+
+140
+00:09:33,196 --> 00:09:35,016
+The tool insert.
+
+141
+00:09:35,196 --> 00:09:39,405
+All you need is your phone and a sheet of paper, and every tool in the drawer gets its own spot.
+
+142
+00:09:39,585 --> 00:09:44,937
+Then the hooks, because one small board and a few hooks will tell you what fits your wall before you print a big one.
+
+143
+00:09:45,117 --> 00:09:46,937
+Which of these would you make first?
+
+144
+00:09:47,117 --> 00:09:48,937
+Tell me in the comments.
+
+145
+00:09:49,117 --> 00:09:54,776
+If this helped, give it a like, share it with someone who prints, and subscribe for more on 3D printing and design.

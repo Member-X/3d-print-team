@@ -4,7 +4,7 @@ agent: 3d-director
 title: I current have 20% disability rating with the VA. I 10% for spondyloli
 project: VA
 status: approved
-updated: 2026-11-07T21:18:09.893Z
+updated: 2026-12-13T19:27:48.247Z
 ---
 
 # I current have 20% disability rating with the VA. I 10% for spondyloli

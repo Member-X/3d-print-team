@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:05,338
+Cut the word BOOK through a plate and print it, and the middles of the O's and the B fall straight out.
+
+2
+00:00:05,518 --> 00:00:07,338
+Here's the fix.
+
+3
+00:00:07,518 --> 00:00:14,600
+In Layerling, a free CAD program in your browser, select the plate, open Split and Shape, and pick Stencil bridges.
+
+4
+00:00:14,780 --> 00:00:18,268
+It looks at the plate from above and finds every piece sitting inside a hole.
+
+5
+00:00:18,448 --> 00:00:20,385
+For BOOK, that's four.
+
+6
+00:00:20,565 --> 00:00:25,357
+Click Create, and each one gets two little bridges, spread around it and turned to keep them short.
+
+7
+00:00:25,537 --> 00:00:28,544
+You don't need a stencil font, but check that every middle is held.
+
+8
+00:00:28,724 --> 00:00:33,059
+Bridges start one and a half millimeters wide, a good place to start with a point four nozzle.
+
+9
+00:00:33,239 --> 00:00:37,023
+Thinner hides better, but too thin can snap when you peel the stencil off.
+
+10
+00:00:37,203 --> 00:00:41,744
+Every bridge is just a box grouped with the plate, so you can move or delete any you don't like.
+
+11
+00:00:41,924 --> 00:00:45,679
+The full video also covers the support rib, for tilted parts that tip over.
+
+12
+00:00:45,859 --> 00:00:47,831
+Here's BOOK, with every middle held.
+

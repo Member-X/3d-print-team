@@ -1,0 +1,60 @@
+1
+00:00:00,000 --> 00:00:03,615
+I wanted moon-shaped holes in a lamp shade, printed with no supports.
+
+2
+00:00:03,795 --> 00:00:07,582
+But the crescent in Layerling's shape library kept flagging an overhang at the top.
+
+3
+00:00:07,762 --> 00:00:11,931
+Every hole in a standing wall has a top edge, and the printer has to build across it.
+
+4
+00:00:12,111 --> 00:00:14,538
+The flatter that edge is, the more it can droop.
+
+5
+00:00:14,718 --> 00:00:19,686
+With the warning set to forty five degrees from straight up, Show overhangs paints those faces red.
+
+6
+00:00:19,866 --> 00:00:25,112
+The library crescent kept a shallow, almost flat red stretch across the top, at every tilt I tried.
+
+7
+00:00:25,292 --> 00:00:27,492
+So I made my own moon from two circles.
+
+8
+00:00:27,672 --> 00:00:33,545
+A cylinder twelve millimeters across, and a bigger round hole that bites most of it away, moved to the right and a little up.
+
+9
+00:00:33,725 --> 00:00:37,154
+Now only about four millimeters of the curved top edge gets flagged.
+
+10
+00:00:37,334 --> 00:00:39,375
+That's short enough for the printer to bridge.
+
+11
+00:00:39,555 --> 00:00:42,743
+I punched them into the shade, and they printed clean, straight up the wall.
+
+12
+00:00:42,923 --> 00:00:45,187
+The shade printed upright with no supports.
+
+13
+00:00:45,367 --> 00:00:48,984
+For plain round holes in a wall, Layerling has a Teardrop hole shape.
+
+14
+00:00:49,164 --> 00:00:50,831
+The full lamp build is on the channel.
+
+15
+00:00:51,011 --> 00:00:52,776
+Like, share and subscribe.
+

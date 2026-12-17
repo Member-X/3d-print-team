@@ -1,0 +1,40 @@
+{
+ "slot": 33.52999999999997,
+ "marks": [
+  {
+   "phrase": "Hirth joint",
+   "target": 2.16,
+   "actual": 2.16
+  },
+  {
+   "phrase": "ring of teeth",
+   "target": 5.45,
+   "actual": 8.8
+  },
+  {
+   "phrase": "Flip a copy",
+   "target": 7.1,
+   "actual": 11.68
+  },
+  {
+   "phrase": "center the two halves",
+   "target": 12.22,
+   "actual": 18.02
+  },
+  {
+   "phrase": "Put a bolt through",
+   "target": 14.82,
+   "actual": 19.64
+  },
+  {
+   "phrase": "Loosen it",
+   "target": 18.64,
+   "actual": 21.24
+  },
+  {
+   "phrase": "More teeth means",
+   "target": 23.51,
+   "actual": 24.72
+  }
+ ]
+}

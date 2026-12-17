@@ -1,0 +1,30 @@
+{
+ "slot": 28.2,
+ "marks": [
+  {
+   "phrase": "three hundred millimeters",
+   "target": 0.96,
+   "actual": 0.98
+  },
+  {
+   "phrase": "two fifty-six",
+   "target": 4.38,
+   "actual": 11.6
+  },
+  {
+   "phrase": "A couple of clicks",
+   "target": 10.76,
+   "actual": 14.01
+  },
+  {
+   "phrase": "slide together",
+   "target": 14.19,
+   "actual": 36.19
+  },
+  {
+   "phrase": "I'll show you nine",
+   "target": 19.98,
+   "actual": 38.15
+  }
+ ]
+}

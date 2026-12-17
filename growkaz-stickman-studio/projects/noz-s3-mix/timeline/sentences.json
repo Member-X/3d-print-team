@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.492,
+  "text": "I built a detail test into this phone stand."
+ },
+ {
+  "i": 1,
+  "start": 2.672,
+  "end": 8.14,
+  "text": "There's a row of grooves from four tenths of a millimeter up to one point six, and raised lettering on the front."
+ },
+ {
+  "i": 2,
+  "start": 8.32,
+  "end": 10.294,
+  "text": "Then I printed it with two nozzles."
+ },
+ {
+  "i": 3,
+  "start": 10.474,
+  "end": 14.724,
+  "text": "Before printing, I ran Print check in Layerling, which is free and runs in your browser."
+ },
+ {
+  "i": 4,
+  "start": 14.904,
+  "end": 17.44,
+  "text": "It highlights walls thinner than two lines of your nozzle."
+ },
+ {
+  "i": 5,
+  "start": 17.62,
+  "end": 19.973,
+  "text": "With a 0.4, nothing showed up."
+ },
+ {
+  "i": 6,
+  "start": 20.153,
+  "end": 24.409,
+  "text": "Switch it to 0.8, and the lettering and the edges of the narrowest grooves light up."
+ },
+ {
+  "i": 7,
+  "start": 24.589,
+  "end": 27.561,
+  "text": "A flagged wall can still print, so I printed both to see."
+ },
+ {
+  "i": 8,
+  "start": 27.741,
+  "end": 32.916,
+  "text": "Here's the standard 0.4 next to a 0.8 High Flow, each with Bambu's profile."
+ },
+ {
+  "i": 9,
+  "start": 33.096,
+  "end": 36.746,
+  "text": "On the 0.4, all six grooves are clean, square slots."
+ },
+ {
+  "i": 10,
+  "start": 36.926,
+  "end": 42.166,
+  "text": "On the 0.8, they're all still there, but the narrowest is barely a line and the edges are rough."
+ },
+ {
+  "i": 11,
+  "start": 42.346,
+  "end": 45.5,
+  "text": "Its lettering is softer too, but it still holds a phone fine."
+ },
+ {
+  "i": 12,
+  "start": 45.68,
+  "end": 51.245,
+  "text": "The 0.8 profile also uses twice the layer height, so you can see little steps on the leaning rails."
+ },
+ {
+  "i": 13,
+  "start": 51.425,
+  "end": 54.997,
+  "text": "So check thin walls and the slicer preview before you swap nozzles."
+ },
+ {
+  "i": 14,
+  "start": 55.177,
+  "end": 57.839,
+  "text": "How much time it saved is in the full video on the channel."
+ },
+ {
+  "i": 15,
+  "start": 58.019,
+  "end": 60.181,
+  "text": "Like, share and subscribe for more."
+ }
+]

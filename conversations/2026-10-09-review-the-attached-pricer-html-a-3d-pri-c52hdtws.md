@@ -3,7 +3,7 @@ thread: c52hdtws
 agent: etsy-market-research
 title: Review the attached pricer.html, a 3D print pricing tool I use for ret
 status: archived
-updated: 2026-11-07T21:18:09.891Z
+updated: 2026-12-13T19:27:48.245Z
 ---
 
 # Review the attached pricer.html, a 3D print pricing tool I use for ret

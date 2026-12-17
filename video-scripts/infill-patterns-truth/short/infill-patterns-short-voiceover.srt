@@ -1,0 +1,80 @@
+1
+00:00:00,000 --> 00:00:02,030
+Which infill pattern is the strongest?
+
+2
+00:00:02,210 --> 00:00:04,283
+Gyroid, cubic, triangles?
+
+3
+00:00:04,463 --> 00:00:05,568
+Each one can win.
+
+4
+00:00:05,748 --> 00:00:07,678
+It depends on how the part gets loaded.
+
+5
+00:00:07,858 --> 00:00:13,921
+If a weight presses straight down the part, like the feet on a heavy planter printed upright, column patterns hold up well.
+
+6
+00:00:14,101 --> 00:00:17,727
+Triangles and grid stack straight up, and they print faster than honeycomb.
+
+7
+00:00:17,907 --> 00:00:22,141
+If it gets pushed from different sides, or you're not sure, use gyroid or cubic.
+
+8
+00:00:22,321 --> 00:00:26,341
+Their lines shift every layer, so they brace the part in all three directions.
+
+9
+00:00:26,521 --> 00:00:28,875
+Pulled one way, like a strap printed flat?
+
+10
+00:00:29,055 --> 00:00:31,318
+A printed line is strongest along its length.
+
+11
+00:00:31,498 --> 00:00:35,162
+PrusaSlicer, Bambu Studio and Orca have aligned rectilinear.
+
+12
+00:00:35,342 --> 00:00:36,963
+Point its lines along the pull.
+
+13
+00:00:37,143 --> 00:00:40,254
+For soft TPU, try concentric or gyroid.
+
+14
+00:00:40,434 --> 00:00:44,089
+And for a figurine that nothing pushes on, lightning saves a lot of filament.
+
+15
+00:00:44,269 --> 00:00:45,167
+One catch.
+
+16
+00:00:45,347 --> 00:00:50,018
+If the part bends, like a shelf bracket, sort how it sits on the plate and its walls first.
+
+17
+00:00:50,198 --> 00:00:52,808
+No pattern fixes a weak bond between layers.
+
+18
+00:00:52,988 --> 00:00:56,367
+And in a lot of tests, the infill percentage mattered more than the pattern.
+
+19
+00:00:56,547 --> 00:01:00,039
+The full video goes through the main patterns and what I'd pick for that shelf bracket.
+
+20
+00:01:00,219 --> 00:01:02,135
+Like, share and subscribe for more.
+

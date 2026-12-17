@@ -4,7 +4,7 @@ agent: 3d-director
 title: I want you to test my print pricer as www.owensdev.us, I put some samp
 project: Pricer Testing
 status: archived
-updated: 2026-11-07T21:18:09.897Z
+updated: 2026-12-13T19:27:48.252Z
 ---
 
 # I want you to test my print pricer as www.owensdev.us, I put some samp

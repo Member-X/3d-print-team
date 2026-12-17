@@ -1,0 +1,142 @@
+[00:00.00 -> 00:02.48] I designed two very different phone stands.
+[00:02.65 -> 00:06.41] One has a back made of thin ribs, and the other is built from chunky bars.
+[00:06.59 -> 00:14.06] I sliced each one twice, once with a standard 0.4 hot end and once with a 0.8 High Flow, using Bambu's profile for each.
+[00:14.24 -> 00:16.22] I expected very different savings.
+[00:16.40 -> 00:21.61] Instead, the slicer said the big nozzle would save about forty five percent on both, roughly an hour each.
+[00:21.79 -> 00:25.99] The slicer's own breakdown shows why, and it tells you which parts are worth swapping for.
+[00:26.17 -> 00:30.06] I built both stands in Layerling, a free CAD program that runs in your browser.
+[00:30.24 -> 00:32.22] Each one has a detail test built in.
+[00:32.40 -> 00:40.66] By the end you'll know what the slicer predicted for both, how long the second stand really took, what the bigger nozzle cost in filament, and which details it couldn't keep up with.
+[00:40.84 -> 00:44.51] The first stand has a back made from one wide panel, built with a Loft.
+[00:44.69 -> 00:50.94] A loft joins one outline to another, and you can add sections in between, each one moved a little forward or back.
+[00:51.12 -> 00:52.94] Nine of them give the panel a wave.
+[00:53.12 -> 01:01.28] Then I cut twenty five thin slots into the top of it, using Pattern, so the top two thirds turns into a comb of ribs, each about one point four millimeters thick.
+[01:01.46 -> 01:05.25] It looks great on screen, but those ribs turned out to be a poor shape to print.
+[01:05.43 -> 01:11.69] Every layer up there is two dozen tiny separate strips, so the nozzle keeps stopping, moving across and starting again.
+[01:11.87 -> 01:18.71] My 0.4 print strung between the ribs, even after I dried the filament, and the tall thin ribs moved as the nozzle went past.
+[01:18.89 -> 01:20.71] So I designed a second stand.
+[01:20.89 -> 01:23.52] The second stand is a truss, like a little bridge.
+[01:23.70 -> 01:25.90] Two side frames, joined by cross bars.
+[01:26.08 -> 01:31.37] Every bar is about seven millimeters thick and joined at both ends, so nothing thin stands on its own.
+[01:31.55 -> 01:33.37] Most of it is plain boxes.
+[01:33.55 -> 01:39.49] For the two rails the phone leans on, I shifted the top of the box back, so they lean back twenty two degrees from upright.
+[01:39.67 -> 01:41.49] The diagonals are done the same way.
+[01:41.67 -> 01:45.20] Two seats hold the bottom of the phone, with a gap between them for the charging plug.
+[01:45.38 -> 01:52.35] Each seat sits on a solid wedge at forty five degrees, and every bar that crosses open air has a pointed arch or a sloped corner under it.
+[01:52.53 -> 01:54.69] So the whole stand prints without supports.
+[01:54.87 -> 01:57.30] The detail test is on the front and the sides.
+[01:57.48 -> 02:03.61] The lip has a raised "0.4" on one half and "0.8" on the other, about seven millimeters tall.
+[02:03.78 -> 02:09.71] And on the outside of each base rail there's a row of grooves, from four tenths of a millimeter wide up to one point six.
+[02:09.89 -> 02:13.64] Narrow grooves are a good test, because a wide nozzle tends to fill them in.
+[02:13.82 -> 02:18.58] Before printing, I added a model of a phone to the design, for display and to check the fit.
+[02:18.76 -> 02:23.34] It's the size of a Pixel in a case, with a USB-C plug about twenty two millimeters long.
+[02:23.52 -> 02:26.96] Check clearance showed no unwanted overlaps around the seats and rails.
+[02:27.14 -> 02:29.42] The real phone still gets a fit test at the end.
+[02:29.60 -> 02:31.42] The cable was the real problem.
+[02:31.60 -> 02:35.94] In my first version, the end of the plug sat only about fourteen millimeters above the desk.
+[02:36.12 -> 02:38.93] That looked far too tight for a charging cable to curve.
+[02:39.11 -> 02:45.06] A cable that's forced into a tight bend pushes back on the plug, and that can strain the port or lift the phone.
+[02:45.24 -> 02:48.76] So I raised the seats fifteen millimeters, to leave more room under the plug.
+[02:48.94 -> 02:53.56] Then I cut a small arch into each low cross bar, so the cable can run straight out the back.
+[02:53.74 -> 02:55.72] Print check in Layerling has a nozzle setting.
+[02:55.90 -> 02:58.61] It highlights walls thinner than two lines of that nozzle.
+[02:58.79 -> 03:02.00] A flagged wall might still print fine, but it shows you where to look.
+[03:02.19 -> 03:11.67] On the wave stand, set to 0.8, almost the whole comb lights up, about fifteen thousand square millimeters, because every rib is thinner than two lines of a 0.8.
+[03:11.85 -> 03:15.69] On the truss, the 0.4 gives no thin-wall warnings at all.
+[03:15.87 -> 03:22.22] Switch it to 0.8, and only the lettering and the edges of the narrowest grooves show up, under a hundred square millimeters.
+[03:22.40 -> 03:25.43] So for detail, the truss looks like the better fit for a big nozzle.
+[03:25.61 -> 03:27.50] Speed turned out to be a different story.
+[03:27.68 -> 03:29.84] So why is a bigger nozzle faster at all?
+[03:30.02 -> 03:32.82] It's about how much filament goes down with every move.
+[03:33.00 -> 03:40.08] On a Bambu printer, a 0.4 nozzle lays a line a bit over four tenths of a millimeter wide, at a layer height of two tenths.
+[03:40.26 -> 03:45.28] Bambu's 0.8 profile lays a line about twice as wide, with layers twice as thick.
+[03:45.46 -> 03:50.90] Twice as wide times twice as tall is about four times the filament in every millimeter of line.
+[03:51.08 -> 03:57.87] That can make a part print a lot faster, but the final time also depends on the walls, the moves, and how much filament the profile adds.
+[03:58.05 -> 04:00.99] And the hot end can only melt so much filament per second.
+[04:01.17 -> 04:03.97] Slicers call that the maximum volumetric speed.
+[04:04.15 -> 04:09.54] Push four times the filament through every millimeter, and the head has to slow down to stay under that limit.
+[04:09.72 -> 04:14.12] High Flow hot ends are built to melt more, and the 0.8 I used is one of them.
+[04:14.30 -> 04:20.61] In my nozzle sizes video, a 0.6 only cut the print time by about a fifth, because my printer is already fast.
+[04:20.79 -> 04:25.22] This time it's a bigger nozzle and a High Flow hot end, so let's see what that buys.
+[04:25.40 -> 04:27.22] Here are the estimates.
+[04:27.40 -> 04:31.11] Each one includes about seven minutes of preparation, heating and calibrating.
+[04:31.29 -> 04:37.22] The wave stand: two hours thirteen with the 0.4, an hour thirteen with the 0.8.
+[04:37.40 -> 04:39.22] That's an hour saved.
+[04:39.40 -> 04:45.07] The truss: just under two hours with the 0.4, and an hour and three with the 0.8.
+[04:45.25 -> 04:47.07] That's fifty four minutes saved.
+[04:47.25 -> 04:51.50] Two completely different shapes, and both came out at about forty five percent less time.
+[04:51.68 -> 04:55.44] Leave out the prep, and the printing itself is close to twice as fast on both.
+[04:55.62 -> 04:58.59] That's a big win, but a long way short of four times.
+[04:58.77 -> 05:00.74] Bambu Studio can show you why.
+[05:00.92 -> 05:05.52] Set the color scheme to Line type, and it lists how long each kind of line takes.
+[05:05.70 -> 05:11.36] On the truss, the walls take about forty eight minutes with the 0.4, and thirty with the 0.8.
+[05:11.54 -> 05:13.61] That's only about forty percent less time.
+[05:13.79 -> 05:18.70] Both profiles trace two walls round every bar, and the 0.8's walls are twice as thick.
+[05:18.88 -> 05:22.72] So they need about seventy percent more filament, and that eats most of the gain.
+[05:22.90 -> 05:26.51] Travel, the moves between bars, drops by about a third.
+[05:26.69 -> 05:29.39] The big win is the infill inside the bars.
+[05:29.57 -> 05:32.54] It falls from about twenty five minutes to just over six.
+[05:32.72 -> 05:34.54] That's about three quarters less.
+[05:34.72 -> 05:39.79] But on a stand made of bars, walls and travel are most of the job, so the total lands near half.
+[05:39.97 -> 05:45.68] I didn't break down the wave, but its thin ribs are mostly wall as well, so landing in the same place isn't a surprise.
+[05:45.86 -> 05:49.16] So the more of your part is infill, the more a big nozzle should save.
+[05:49.34 -> 05:52.83] On wall-heavy parts like these two, expect something nearer half.
+[05:53.01 -> 05:54.83] Now the filament.
+[05:55.01 -> 05:59.13] On the wave, the slicer said the 0.8 would use about eighteen grams more.
+[05:59.31 -> 06:05.80] On the truss, about twenty grams more, fifty grams with the 0.4 and seventy one with the 0.8.
+[06:05.98 -> 06:09.18] That's about forty percent more filament for the exact same stand.
+[06:09.36 -> 06:11.18] Most of it goes into the walls.
+[06:11.36 -> 06:17.71] Two walls with a 0.4 are under a millimeter thick, and two walls with a 0.8 are about one point six.
+[06:17.89 -> 06:22.48] On a bar that's only seven millimeters wide, those thicker walls take up a big share of it.
+[06:22.66 -> 06:26.44] The 0.8 profile's thicker top and bottom layers add some too.
+[06:26.62 -> 06:31.68] In money it's small on one print, eighty cents against a dollar thirteen at my filament price.
+[06:31.86 -> 06:35.98] But with these settings, the 0.8 uses more filament on every part like this.
+[06:36.16 -> 06:38.37] Then I printed the truss with both nozzles.
+[06:38.55 -> 06:41.26] The 0.4 took two hours and three minutes.
+[06:41.44 -> 06:44.18] The 0.8 took an hour and six minutes.
+[06:44.36 -> 06:50.07] Both ran a few minutes over the slicer's estimate, six on the 0.4 and three on the 0.8.
+[06:50.25 -> 06:53.49] So the real saving was fifty seven minutes, a bit under half.
+[06:53.67 -> 06:59.81] For the record, the wave stand with the 0.4 took two hours and eighteen minutes, five minutes over its estimate.
+[06:60.00 -> 07:02.15] Here's what the big nozzle gave up on the truss.
+[07:02.33 -> 07:06.40] On the 0.4 stand, all six grooves are clean, square slots.
+[07:06.58 -> 07:12.88] On the 0.8, all six are still there, but the narrowest one is barely more than a line, and every groove has rough edges.
+[07:13.06 -> 07:16.55] The raised lettering on the lip is sharper on the 0.4 too.
+[07:16.73 -> 07:22.30] Overall the 0.8 print is still tidy, just a little softer, and neither one strung between its bars.
+[07:22.48 -> 07:24.30] The layer lines show too.
+[07:24.48 -> 07:29.82] On the 0.8 print they're twice as tall, so you can see little steps on the leaning rails and diagonals.
+[07:30.00 -> 07:32.50] To be fair to the big nozzle, it still does the job.
+[07:32.68 -> 07:36.43] The phone sits securely in both, and the cable runs out through the arch at the back.
+[07:36.61 -> 07:38.43] In the hand, they both feel solid.
+[07:38.61 -> 07:43.31] The 0.8 doesn't have the crisp detail, but for a phone stand it's perfectly serviceable.
+[07:43.49 -> 07:50.80] In my nozzle sizes video, I covered CNC Kitchen's tests, which put stronger big nozzle parts down mostly to more filament in the walls.
+[07:50.98 -> 07:53.14] This one has about twenty extra grams.
+[07:53.32 -> 07:55.29] So when is the 0.8 worth it?
+[07:55.47 -> 08:01.46] It's worth trying on chunky parts with lots of infill, and on quick prototypes, especially when fine detail doesn't matter.
+[08:01.64 -> 08:06.12] Think bins, planters and blocky brackets, where you want something in your hand fast.
+[08:06.30 -> 08:10.50] On wall-heavy parts like these stands, plan on saving a bit under half the time.
+[08:10.68 -> 08:14.47] Keep the 0.4 for small parts, lettering and thin features.
+[08:14.65 -> 08:20.86] And if a design has walls under about one point six millimeters, look at the slicer preview before you print it with a 0.8.
+[08:21.04 -> 08:22.86] The High Flow matters too.
+[08:23.04 -> 08:25.79] I sliced the truss with a standard 0.8 as well.
+[08:25.97 -> 08:30.39] It came out at an hour and twelve minutes of printing, against fifty six with the High Flow.
+[08:30.57 -> 08:38.20] In Bambu's PLA profiles, the High Flow is allowed to melt about twice as much filament per second, so a standard 0.8 saves less.
+[08:38.38 -> 08:44.85] Both 0.8 hot ends Bambu sells for this printer are hardened steel, which resists abrasive fillers like carbon fiber.
+[08:45.03 -> 08:49.69] Still, check your filament's compatibility with your exact hot end, especially with High Flow.
+[08:49.87 -> 08:52.36] If you do swap, a few things are worth knowing.
+[08:52.54 -> 08:54.36] First, safety.
+[08:54.54 -> 08:57.71] Unload the filament and let the hot end cool to room temperature.
+[08:57.88 -> 09:02.81] Then switch off and unplug the printer before you touch it, and follow the hot end guide for your printer.
+[09:02.99 -> 09:05.16] Next, tell the printer and the slicer.
+[09:05.34 -> 09:08.82] Set the new nozzle on the printer's screen, including whether it's High Flow.
+[09:09.00 -> 09:15.13] In Bambu Studio, pick the printer with that nozzle, set the High Flow option there too, and use a print profile made for it.
+[09:15.31 -> 09:17.33] Otherwise the time estimate won't match.
+[09:17.51 -> 09:21.08] Then run a flow dynamics calibration, so the first print comes out right.
+[09:21.26 -> 09:24.46] If you're torn between the two, there's also the 0.6.
+[09:24.64 -> 09:29.66] Like I said in the nozzle sizes video, if you only buy one extra, make it a 0.6.
+[09:29.84 -> 09:35.27] So two very different stands, and the slicer said the 0.8 would save about forty five percent on both.
+[09:35.45 -> 09:39.16] When I printed the truss, the real saving came out the same, just under half.
+[09:39.34 -> 09:42.94] The walls hold it back, and the infill is where a big nozzle wins.
+[09:43.12 -> 09:46.87] Check the Line type breakdown on your own part, and you'll know before you swap.
+[09:47.05 -> 09:49.03] What would you print with a 0.8?
+[09:49.21 -> 09:51.03] Tell me in the comments.
+[09:51.21 -> 09:57.31] If this helped, give it a like, share it with someone who's thinking about a bigger nozzle, and subscribe for more designs you can make in Layerling.

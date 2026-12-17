@@ -1,0 +1,1005 @@
+{
+ "source": "script:script.srt",
+ "words": [
+  {
+   "word": "Which",
+   "start": 0.0,
+   "end": 0.291
+  },
+  {
+   "word": "infill",
+   "start": 0.316,
+   "end": 0.648
+  },
+  {
+   "word": "pattern",
+   "start": 0.677,
+   "end": 1.05
+  },
+  {
+   "word": "is",
+   "start": 1.083,
+   "end": 1.249
+  },
+  {
+   "word": "the",
+   "start": 1.263,
+   "end": 1.471
+  },
+  {
+   "word": "strongest?",
+   "start": 1.489,
+   "end": 1.987
+  },
+  {
+   "word": "Gyroid,",
+   "start": 2.21,
+   "end": 2.802
+  },
+  {
+   "word": "cubic,",
+   "start": 2.853,
+   "end": 3.379
+  },
+  {
+   "word": "triangles?",
+   "start": 3.425,
+   "end": 4.214
+  },
+  {
+   "word": "Each",
+   "start": 4.463,
+   "end": 4.74
+  },
+  {
+   "word": "one",
+   "start": 4.764,
+   "end": 4.995
+  },
+  {
+   "word": "can",
+   "start": 5.015,
+   "end": 5.247
+  },
+  {
+   "word": "win.",
+   "start": 5.267,
+   "end": 5.544
+  },
+  {
+   "word": "It",
+   "start": 5.748,
+   "end": 5.896
+  },
+  {
+   "word": "depends",
+   "start": 5.909,
+   "end": 6.242
+  },
+  {
+   "word": "on",
+   "start": 6.271,
+   "end": 6.419
+  },
+  {
+   "word": "how",
+   "start": 6.432,
+   "end": 6.617
+  },
+  {
+   "word": "the",
+   "start": 6.633,
+   "end": 6.818
+  },
+  {
+   "word": "part",
+   "start": 6.834,
+   "end": 7.056
+  },
+  {
+   "word": "gets",
+   "start": 7.075,
+   "end": 7.297
+  },
+  {
+   "word": "loaded.",
+   "start": 7.316,
+   "end": 7.649
+  },
+  {
+   "word": "If",
+   "start": 7.858,
+   "end": 8.011
+  },
+  {
+   "word": "a",
+   "start": 8.024,
+   "end": 8.139
+  },
+  {
+   "word": "weight",
+   "start": 8.149,
+   "end": 8.454
+  },
+  {
+   "word": "presses",
+   "start": 8.481,
+   "end": 8.825
+  },
+  {
+   "word": "straight",
+   "start": 8.855,
+   "end": 9.237
+  },
+  {
+   "word": "down",
+   "start": 9.27,
+   "end": 9.499
+  },
+  {
+   "word": "the",
+   "start": 9.519,
+   "end": 9.71
+  },
+  {
+   "word": "part,",
+   "start": 9.727,
+   "end": 9.994
+  },
+  {
+   "word": "like",
+   "start": 10.017,
+   "end": 10.247
+  },
+  {
+   "word": "the",
+   "start": 10.267,
+   "end": 10.458
+  },
+  {
+   "word": "feet",
+   "start": 10.474,
+   "end": 10.703
+  },
+  {
+   "word": "on",
+   "start": 10.723,
+   "end": 10.876
+  },
+  {
+   "word": "a",
+   "start": 10.889,
+   "end": 11.004
+  },
+  {
+   "word": "heavy",
+   "start": 11.014,
+   "end": 11.282
+  },
+  {
+   "word": "planter",
+   "start": 11.305,
+   "end": 11.649
+  },
+  {
+   "word": "printed",
+   "start": 11.679,
+   "end": 12.022
+  },
+  {
+   "word": "upright,",
+   "start": 12.052,
+   "end": 12.434
+  },
+  {
+   "word": "column",
+   "start": 12.468,
+   "end": 12.773
+  },
+  {
+   "word": "patterns",
+   "start": 12.8,
+   "end": 13.182
+  },
+  {
+   "word": "hold",
+   "start": 13.215,
+   "end": 13.444
+  },
+  {
+   "word": "up",
+   "start": 13.464,
+   "end": 13.617
+  },
+  {
+   "word": "well.",
+   "start": 13.63,
+   "end": 13.898
+  },
+  {
+   "word": "Triangles",
+   "start": 14.101,
+   "end": 14.518
+  },
+  {
+   "word": "and",
+   "start": 14.554,
+   "end": 14.744
+  },
+  {
+   "word": "grid",
+   "start": 14.76,
+   "end": 14.988
+  },
+  {
+   "word": "stack",
+   "start": 15.008,
+   "end": 15.273
+  },
+  {
+   "word": "straight",
+   "start": 15.296,
+   "end": 15.675
+  },
+  {
+   "word": "up,",
+   "start": 15.708,
+   "end": 15.898
+  },
+  {
+   "word": "and",
+   "start": 15.914,
+   "end": 16.104
+  },
+  {
+   "word": "they",
+   "start": 16.12,
+   "end": 16.347
+  },
+  {
+   "word": "print",
+   "start": 16.367,
+   "end": 16.633
+  },
+  {
+   "word": "faster",
+   "start": 16.656,
+   "end": 16.959
+  },
+  {
+   "word": "than",
+   "start": 16.985,
+   "end": 17.213
+  },
+  {
+   "word": "honeycomb.",
+   "start": 17.233,
+   "end": 17.687
+  },
+  {
+   "word": "If",
+   "start": 17.907,
+   "end": 18.069
+  },
+  {
+   "word": "it",
+   "start": 18.083,
+   "end": 18.246
+  },
+  {
+   "word": "gets",
+   "start": 18.26,
+   "end": 18.503
+  },
+  {
+   "word": "pushed",
+   "start": 18.524,
+   "end": 18.849
+  },
+  {
+   "word": "from",
+   "start": 18.877,
+   "end": 19.121
+  },
+  {
+   "word": "different",
+   "start": 19.142,
+   "end": 19.588
+  },
+  {
+   "word": "sides,",
+   "start": 19.627,
+   "end": 19.952
+  },
+  {
+   "word": "or",
+   "start": 19.98,
+   "end": 20.142
+  },
+  {
+   "word": "you're",
+   "start": 20.156,
+   "end": 20.481
+  },
+  {
+   "word": "not",
+   "start": 20.509,
+   "end": 20.712
+  },
+  {
+   "word": "sure,",
+   "start": 20.73,
+   "end": 21.014
+  },
+  {
+   "word": "use",
+   "start": 21.038,
+   "end": 21.241
+  },
+  {
+   "word": "gyroid",
+   "start": 21.259,
+   "end": 21.584
+  },
+  {
+   "word": "or",
+   "start": 21.612,
+   "end": 21.774
+  },
+  {
+   "word": "cubic.",
+   "start": 21.788,
+   "end": 22.113
+  },
+  {
+   "word": "Their",
+   "start": 22.321,
+   "end": 22.599
+  },
+  {
+   "word": "lines",
+   "start": 22.624,
+   "end": 22.902
+  },
+  {
+   "word": "shift",
+   "start": 22.926,
+   "end": 23.205
+  },
+  {
+   "word": "every",
+   "start": 23.229,
+   "end": 23.507
+  },
+  {
+   "word": "layer,",
+   "start": 23.531,
+   "end": 23.849
+  },
+  {
+   "word": "so",
+   "start": 23.877,
+   "end": 24.036
+  },
+  {
+   "word": "they",
+   "start": 24.05,
+   "end": 24.289
+  },
+  {
+   "word": "brace",
+   "start": 24.309,
+   "end": 24.588
+  },
+  {
+   "word": "the",
+   "start": 24.612,
+   "end": 24.811
+  },
+  {
+   "word": "part",
+   "start": 24.828,
+   "end": 25.067
+  },
+  {
+   "word": "in",
+   "start": 25.087,
+   "end": 25.247
+  },
+  {
+   "word": "all",
+   "start": 25.26,
+   "end": 25.459
+  },
+  {
+   "word": "three",
+   "start": 25.476,
+   "end": 25.755
+  },
+  {
+   "word": "directions.",
+   "start": 25.779,
+   "end": 26.296
+  },
+  {
+   "word": "Pulled",
+   "start": 26.521,
+   "end": 26.861
+  },
+  {
+   "word": "one",
+   "start": 26.89,
+   "end": 27.103
+  },
+  {
+   "word": "way,",
+   "start": 27.121,
+   "end": 27.376
+  },
+  {
+   "word": "like",
+   "start": 27.398,
+   "end": 27.653
+  },
+  {
+   "word": "a",
+   "start": 27.675,
+   "end": 27.802
+  },
+  {
+   "word": "strap",
+   "start": 27.813,
+   "end": 28.111
+  },
+  {
+   "word": "printed",
+   "start": 28.136,
+   "end": 28.519
+  },
+  {
+   "word": "flat?",
+   "start": 28.552,
+   "end": 28.849
+  },
+  {
+   "word": "A",
+   "start": 29.055,
+   "end": 29.171
+  },
+  {
+   "word": "printed",
+   "start": 29.181,
+   "end": 29.528
+  },
+  {
+   "word": "line",
+   "start": 29.558,
+   "end": 29.789
+  },
+  {
+   "word": "is",
+   "start": 29.809,
+   "end": 29.964
+  },
+  {
+   "word": "strongest",
+   "start": 29.977,
+   "end": 30.401
+  },
+  {
+   "word": "along",
+   "start": 30.438,
+   "end": 30.708
+  },
+  {
+   "word": "its",
+   "start": 30.731,
+   "end": 30.924
+  },
+  {
+   "word": "length.",
+   "start": 30.941,
+   "end": 31.288
+  },
+  {
+   "word": "PrusaSlicer,",
+   "start": 31.498,
+   "end": 32.182
+  },
+  {
+   "word": "Bambu",
+   "start": 32.241,
+   "end": 32.583
+  },
+  {
+   "word": "Studio",
+   "start": 32.613,
+   "end": 33.004
+  },
+  {
+   "word": "and",
+   "start": 33.038,
+   "end": 33.282
+  },
+  {
+   "word": "Orca",
+   "start": 33.303,
+   "end": 33.597
+  },
+  {
+   "word": "have",
+   "start": 33.622,
+   "end": 33.915
+  },
+  {
+   "word": "aligned",
+   "start": 33.941,
+   "end": 34.38
+  },
+  {
+   "word": "rectilinear.",
+   "start": 34.419,
+   "end": 35.103
+  },
+  {
+   "word": "Point",
+   "start": 35.342,
+   "end": 35.617
+  },
+  {
+   "word": "its",
+   "start": 35.641,
+   "end": 35.837
+  },
+  {
+   "word": "lines",
+   "start": 35.854,
+   "end": 36.129
+  },
+  {
+   "word": "along",
+   "start": 36.153,
+   "end": 36.427
+  },
+  {
+   "word": "the",
+   "start": 36.451,
+   "end": 36.647
+  },
+  {
+   "word": "pull.",
+   "start": 36.664,
+   "end": 36.939
+  },
+  {
+   "word": "For",
+   "start": 37.143,
+   "end": 37.447
+  },
+  {
+   "word": "soft",
+   "start": 37.474,
+   "end": 37.839
+  },
+  {
+   "word": "TPU,",
+   "start": 37.871,
+   "end": 38.236
+  },
+  {
+   "word": "try",
+   "start": 38.268,
+   "end": 38.573
+  },
+  {
+   "word": "concentric",
+   "start": 38.599,
+   "end": 39.33
+  },
+  {
+   "word": "or",
+   "start": 39.394,
+   "end": 39.637
+  },
+  {
+   "word": "gyroid.",
+   "start": 39.658,
+   "end": 40.206
+  },
+  {
+   "word": "And",
+   "start": 40.434,
+   "end": 40.617
+  },
+  {
+   "word": "for",
+   "start": 40.633,
+   "end": 40.815
+  },
+  {
+   "word": "a",
+   "start": 40.831,
+   "end": 40.941
+  },
+  {
+   "word": "figurine",
+   "start": 40.95,
+   "end": 41.316
+  },
+  {
+   "word": "that",
+   "start": 41.348,
+   "end": 41.567
+  },
+  {
+   "word": "nothing",
+   "start": 41.586,
+   "end": 41.915
+  },
+  {
+   "word": "pushes",
+   "start": 41.944,
+   "end": 42.236
+  },
+  {
+   "word": "on,",
+   "start": 42.261,
+   "end": 42.444
+  },
+  {
+   "word": "lightning",
+   "start": 42.46,
+   "end": 42.862
+  },
+  {
+   "word": "saves",
+   "start": 42.897,
+   "end": 43.153
+  },
+  {
+   "word": "a",
+   "start": 43.175,
+   "end": 43.285
+  },
+  {
+   "word": "lot",
+   "start": 43.294,
+   "end": 43.477
+  },
+  {
+   "word": "of",
+   "start": 43.493,
+   "end": 43.639
+  },
+  {
+   "word": "filament.",
+   "start": 43.652,
+   "end": 44.054
+  },
+  {
+   "word": "One",
+   "start": 44.269,
+   "end": 44.587
+  },
+  {
+   "word": "catch.",
+   "start": 44.614,
+   "end": 45.123
+  },
+  {
+   "word": "If",
+   "start": 45.347,
+   "end": 45.502
+  },
+  {
+   "word": "the",
+   "start": 45.515,
+   "end": 45.709
+  },
+  {
+   "word": "part",
+   "start": 45.726,
+   "end": 45.958
+  },
+  {
+   "word": "bends,",
+   "start": 45.978,
+   "end": 46.288
+  },
+  {
+   "word": "like",
+   "start": 46.315,
+   "end": 46.547
+  },
+  {
+   "word": "a",
+   "start": 46.567,
+   "end": 46.683
+  },
+  {
+   "word": "shelf",
+   "start": 46.694,
+   "end": 46.965
+  },
+  {
+   "word": "bracket,",
+   "start": 46.988,
+   "end": 47.375
+  },
+  {
+   "word": "sort",
+   "start": 47.409,
+   "end": 47.641
+  },
+  {
+   "word": "how",
+   "start": 47.661,
+   "end": 47.855
+  },
+  {
+   "word": "it",
+   "start": 47.872,
+   "end": 48.027
+  },
+  {
+   "word": "sits",
+   "start": 48.04,
+   "end": 48.272
+  },
+  {
+   "word": "on",
+   "start": 48.293,
+   "end": 48.448
+  },
+  {
+   "word": "the",
+   "start": 48.461,
+   "end": 48.655
+  },
+  {
+   "word": "plate",
+   "start": 48.671,
+   "end": 48.942
+  },
+  {
+   "word": "and",
+   "start": 48.966,
+   "end": 49.16
+  },
+  {
+   "word": "its",
+   "start": 49.176,
+   "end": 49.37
+  },
+  {
+   "word": "walls",
+   "start": 49.387,
+   "end": 49.658
+  },
+  {
+   "word": "first.",
+   "start": 49.681,
+   "end": 49.991
+  },
+  {
+   "word": "No",
+   "start": 50.198,
+   "end": 50.379
+  },
+  {
+   "word": "pattern",
+   "start": 50.395,
+   "end": 50.803
+  },
+  {
+   "word": "fixes",
+   "start": 50.838,
+   "end": 51.155
+  },
+  {
+   "word": "a",
+   "start": 51.183,
+   "end": 51.319
+  },
+  {
+   "word": "weak",
+   "start": 51.331,
+   "end": 51.602
+  },
+  {
+   "word": "bond",
+   "start": 51.626,
+   "end": 51.898
+  },
+  {
+   "word": "between",
+   "start": 51.922,
+   "end": 52.329
+  },
+  {
+   "word": "layers.",
+   "start": 52.365,
+   "end": 52.773
+  },
+  {
+   "word": "And",
+   "start": 52.988,
+   "end": 53.159
+  },
+  {
+   "word": "in",
+   "start": 53.174,
+   "end": 53.31
+  },
+  {
+   "word": "a",
+   "start": 53.322,
+   "end": 53.425
+  },
+  {
+   "word": "lot",
+   "start": 53.434,
+   "end": 53.604
+  },
+  {
+   "word": "of",
+   "start": 53.619,
+   "end": 53.756
+  },
+  {
+   "word": "tests,",
+   "start": 53.768,
+   "end": 54.041
+  },
+  {
+   "word": "the",
+   "start": 54.065,
+   "end": 54.236
+  },
+  {
+   "word": "infill",
+   "start": 54.25,
+   "end": 54.524
+  },
+  {
+   "word": "percentage",
+   "start": 54.548,
+   "end": 54.957
+  },
+  {
+   "word": "mattered",
+   "start": 54.993,
+   "end": 55.335
+  },
+  {
+   "word": "more",
+   "start": 55.364,
+   "end": 55.569
+  },
+  {
+   "word": "than",
+   "start": 55.587,
+   "end": 55.792
+  },
+  {
+   "word": "the",
+   "start": 55.81,
+   "end": 55.981
+  },
+  {
+   "word": "pattern.",
+   "start": 55.996,
+   "end": 56.337
+  },
+  {
+   "word": "The",
+   "start": 56.547,
+   "end": 56.701
+  },
+  {
+   "word": "full",
+   "start": 56.715,
+   "end": 56.9
+  },
+  {
+   "word": "video",
+   "start": 56.916,
+   "end": 57.133
+  },
+  {
+   "word": "goes",
+   "start": 57.151,
+   "end": 57.337
+  },
+  {
+   "word": "through",
+   "start": 57.353,
+   "end": 57.631
+  },
+  {
+   "word": "the",
+   "start": 57.655,
+   "end": 57.809
+  },
+  {
+   "word": "main",
+   "start": 57.823,
+   "end": 58.008
+  },
+  {
+   "word": "patterns",
+   "start": 58.024,
+   "end": 58.333
+  },
+  {
+   "word": "and",
+   "start": 58.36,
+   "end": 58.515
+  },
+  {
+   "word": "what",
+   "start": 58.528,
+   "end": 58.713
+  },
+  {
+   "word": "I'd",
+   "start": 58.729,
+   "end": 58.884
+  },
+  {
+   "word": "pick",
+   "start": 58.897,
+   "end": 59.083
+  },
+  {
+   "word": "for",
+   "start": 59.099,
+   "end": 59.253
+  },
+  {
+   "word": "that",
+   "start": 59.267,
+   "end": 59.452
+  },
+  {
+   "word": "shelf",
+   "start": 59.468,
+   "end": 59.684
+  },
+  {
+   "word": "bracket.",
+   "start": 59.703,
+   "end": 60.012
+  },
+  {
+   "word": "Like,",
+   "start": 60.219,
+   "end": 60.513
+  },
+  {
+   "word": "share",
+   "start": 60.538,
+   "end": 60.832
+  },
+  {
+   "word": "and",
+   "start": 60.858,
+   "end": 61.068
+  },
+  {
+   "word": "subscribe",
+   "start": 61.086,
+   "end": 61.547
+  },
+  {
+   "word": "for",
+   "start": 61.588,
+   "end": 61.797
+  },
+  {
+   "word": "more.",
+   "start": 61.816,
+   "end": 62.109
+  }
+ ]
+}

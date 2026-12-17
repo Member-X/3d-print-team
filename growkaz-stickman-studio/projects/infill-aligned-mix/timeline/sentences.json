@@ -1,0 +1,98 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.205,
+  "text": "Your slicer's plain line infill, often called rectilinear, turns ninety degrees on every layer."
+ },
+ {
+  "i": 1,
+  "start": 5.385,
+  "end": 10.501,
+  "text": "So if one direction follows a pull, like on a strap, roughly half the infill layers run across it."
+ },
+ {
+  "i": 2,
+  "start": 10.681,
+  "end": 13.37,
+  "text": "A printed line carries a pull well along its own length."
+ },
+ {
+  "i": 3,
+  "start": 13.55,
+  "end": 16.358,
+  "text": "Across the lines, the joints between them carry it instead."
+ },
+ {
+  "i": 4,
+  "start": 16.538,
+  "end": 21.577,
+  "text": "PrusaSlicer, Bambu Studio and Orca have a pattern called aligned rectilinear."
+ },
+ {
+  "i": 5,
+  "start": 21.757,
+  "end": 24.064,
+  "text": "It lays every infill layer the same way."
+ },
+ {
+  "i": 6,
+  "start": 24.244,
+  "end": 28.99,
+  "text": "Then set the infill angle, or turn the part on the plate, so the lines point along the pull."
+ },
+ {
+  "i": 7,
+  "start": 29.17,
+  "end": 30.062,
+  "text": "Check the preview."
+ },
+ {
+  "i": 8,
+  "start": 30.242,
+  "end": 33.464,
+  "text": "On my test block, the estimated print time barely changed."
+ },
+ {
+  "i": 9,
+  "start": 33.644,
+  "end": 38.316,
+  "text": "In Cura, pick lines and enter a single angle under infill line directions."
+ },
+ {
+  "i": 10,
+  "start": 38.496,
+  "end": 40.027,
+  "text": "It only changes the infill."
+ },
+ {
+  "i": 11,
+  "start": 40.207,
+  "end": 44.052,
+  "text": "On a thin strap, the walls carry a lot of the pull, so add walls first."
+ },
+ {
+  "i": 12,
+  "start": 44.232,
+  "end": 46.676,
+  "text": "It won't remove the risk of splitting between layers."
+ },
+ {
+  "i": 13,
+  "start": 46.856,
+  "end": 51.119,
+  "text": "And for loads from different directions, gyroid or cubic is a good starting point."
+ },
+ {
+  "i": 14,
+  "start": 51.299,
+  "end": 53.327,
+  "text": "The full video covers every main pattern."
+ },
+ {
+  "i": 15,
+  "start": 53.507,
+  "end": 55.681,
+  "text": "Like, share and subscribe for more."
+ }
+]

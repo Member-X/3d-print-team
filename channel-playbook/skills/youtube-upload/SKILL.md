@@ -22,6 +22,9 @@ Uploads with the official YouTube upload tool for apps (YouTube Data API v3). Th
 4. Report the link from `UPLOAD_OK`, the Studio edit link, and whether the thumbnail went on. The script writes `uploaded.json` in the folder and refuses to upload the same folder twice unless `--force` is passed.
 5. For a video plus its Short, upload the main video first, then the Short.
 
+## Related video on Shorts
+Not in the API. After the Long is public, `channel-playbook/tools/release/set-related-batch.ps1 -Long <id> -Shorts a,b,c -Name <abbr>` sets it in Studio (signed-in Chrome profile D:\ClaudeWork\studio-profile, headless). Schedule it per release; see the release-video skill step 4b. `check_related.py` verifies.
+
 ## Errors
 - `UPLOAD_FAILED: Google libraries missing`: the user runs `pip install google-api-python-client google-auth-oauthlib google-auth-httplib2` themselves.
 - `login file not found`: setup step 4 below wasn't finished.

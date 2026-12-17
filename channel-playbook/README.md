@@ -27,7 +27,7 @@ channel-playbook/
 ├── tools/
 │   ├── voice/             voiceover.py (Kokoro + Azure, one or two hosts), voices.json, pronunciations.json, Kokoro setup
 │   ├── review/            sheets.sh, zoom.sh, final_check.sh: the frame-by-frame review
-│   └── release/           mix_long.sh (render + music/voice mix), bluesky_task.ps1 (scheduled Bluesky posts)
+│   └── release/           mix_long.sh (render + music/voice mix), bluesky_task.ps1 (scheduled Bluesky posts), set-related*.mjs/.ps1 (Shorts' Related video in Studio)
 ├── pipeline/layerling-demo/   the screen-recorded CAD tutorial pipeline (recorder → sync → edit → Shorts), with its own README
 └── examples/stacking-box-tutorial/   a complete real project's text files: script, fact-check reports, descriptions, Short scripts and captions
 ```
@@ -37,7 +37,7 @@ channel-playbook/
 ### People and roles
 | Who | Does |
 |---|---|
-| **Owner** | Picks topics, approves the script, listens to the voiceover, watches the Long, approves the release dates, sets each Short's Related video in YouTube Studio, uploads micro-drama MP4s by hand. |
+| **Owner** | Picks topics, approves the script, listens to the voiceover, watches the Long, approves the release dates, signs Chrome in to YouTube Studio once (for the Related-video task), uploads micro-drama MP4s by hand. |
 | **Main agent** | Runs the whole pipeline through skills and tools. It stops at the four checkpoints. |
 | **Helper agents** | Fact-checkers (a Claude checker plus an independent reviewer; Codex/OpenAI runs as a CLI) and optional specialists. They read and report only; they never edit the script. |
 
@@ -56,7 +56,7 @@ channel-playbook/
    ─▶ mix (voice + ducked music, -14 LUFS) ─▶ frame-by-frame review ─▶ [3 VIDEO OK]
    ─▶ 3 Short scripts (fact-checked, voiced) ─▶ Shorts cut from the Long's footage ─▶ review ─▶ covers + thumbnail
    ─▶ release-video: descriptions + chapters ─▶ [4 DATES OK] ─▶ YouTube (scheduled) ─▶ Bluesky tasks ─▶ TikTok via Buffer
-   ─▶ open to-dos (Related videos, TikTok drafts waiting for queue space)
+   ─▶ open to-dos (TikTok drafts waiting for queue space); Related videos set by a scheduled task
 ```
 
 ### How the pieces connect

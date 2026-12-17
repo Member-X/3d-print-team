@@ -73,7 +73,7 @@ When handing over, list what was found and fixed. Only call a video ready after 
 - **Always ask before a YouTube upload**: confirm the date and time. Once the Long is confirmed, its Shorts go to every platform without asking again; then give the owner a short to-do list.
 - After any re-login, check which channel the upload went to.
 - Every video and Short gets `youtube-description.md` (title, description with real chapters, tags). Every Short gets a 1080x1920 cover plus TikTok and Bluesky captions that link the Long.
-- TikTok goes through Buffer, in the set time slots. The owner sets each Short's **Related video** in Studio; there is no API for it.
+- TikTok goes through Buffer, in the set time slots. Each Short's **Related video** points to its Long. There is no API for it: `tools/release/set-related-batch.ps1` sets it in Studio through Chrome, as a scheduled task 30 min after the Long goes public (the picker only lists public videos).
 
 ## 9. Kisses & Crimes (micro-drama) rules
 - Shorts only (no Long + 3 Shorts). The episode number is always on screen and in the title.

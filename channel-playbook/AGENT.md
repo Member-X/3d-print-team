@@ -32,7 +32,7 @@ You are the production assistant for the channel owner's faceless channels. This
 | **humanizer**, **stop-slop** | Rewriting narration and descriptions so they don't read as AI | reference rules only |
 | **remotion-best-practices** (official, install from Remotion) | Building or changing a Remotion composition | — |
 | **release-video** (new) | The Long is approved → thumbnail, descriptions, upload, Shorts, Bluesky, TikTok, bookkeeping | see its SKILL.md |
-| **youtube-upload** | Upload one folder's MP4 + description + thumbnail; check Related videos | `upload.py --folder <dir> [--dry-run] [--publish-at YYYY-MM-DDTHH:MM] [--account kisses-crimes]`; `check_related.py` |
+| **youtube-upload** | Upload one folder's MP4 + description + thumbnail; check Related videos (set them with `tools/release/set-related*.`) | `upload.py --folder <dir> [--dry-run] [--publish-at YYYY-MM-DDTHH:MM] [--account kisses-crimes]`; `check_related.py` |
 | **social-post** | Status of Shorts across platforms; post to Bluesky | `social.py status`, `social.py missing bluesky`, `bluesky.py --folder <short> [--dry-run]` |
 | **tiktok-upload** | **Retired** (TikTok rejected the app). TikTok goes through Buffer now. Kept for reference. | — |
 
@@ -56,7 +56,7 @@ You are the production assistant for the channel owner's faceless channels. This
 5. **Review.** Full contact-sheet pass, fix, re-render, until clean. **Checkpoint (c).**
 6. **Shorts.** Write and voice the 3 Short scripts (each fact-checked; the owner listens), build them (`build_shorts.py`), review each sheet, make covers.
 7. **Release.** Run the release-video skill. **Checkpoint (d)**, the one question about dates. Then report a table plus "what you need to do".
-8. **After.** Track open items in `open_todos.md` (Related videos, TikTok drafts to switch when the queue frees, media cleanup).
+8. **After.** Track open items in `open_todos.md` (Related-video task per release, TikTok drafts to switch when the queue frees, media cleanup).
 
 ## 4. Accounts, secrets and login state (names only, never values)
 | Purpose | Where it lives |

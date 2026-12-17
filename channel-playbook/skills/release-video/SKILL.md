@@ -36,16 +36,25 @@ After the yes:
 - For each Short: `tools/release/bluesky_task.ps1 -Name <abbr>-short<N> -Folder "<short>" -At "<release + 5 min>"`.
 - Print the tasks and check the Execute path ends in `\<name>.cmd`.
 
+## 4b. Related video on each Short (automated since 2026-12-17)
+YouTube has no API for it, so `tools/release/set-related.mjs` sets it in Studio through Chrome, using the signed-in profile `D:\ClaudeWork\studio-profile` (channel owner signs in once; no other window may have that profile open).
+- Studio's picker only lists PUBLIC videos, so it can only run once the Long is live. It works on private/scheduled Shorts.
+- Register one Windows task per release, Long publish time + 30 min:
+  `Register-ScheduledTask "Layers Related video <abbr>"` running `pwsh -NoProfile -WindowStyle Hidden -File tools/release/set-related-batch.ps1 -Long <LONG_ID> -Shorts <id1>,<id2>,<id3> -Name <abbr>` (trigger -Once at that time, -StartWhenAvailable).
+- The batch runs headless (normal Chrome user agent; Studio blocks "HeadlessChrome"), tries each Short 3 times, logs to `related-logs/<abbr>.log`, and pops up a message if one fails.
+- One-off / test: `node tools/release/set-related.mjs <shortId> <longId> <shotDir>` (dry run), add `--save` to save.
+- Verify any time: `check_related.py` lists public Shorts whose Related video is missing or wrong.
+
 ## 5. TikTok via Buffer (claude.ai Buffer connector)
 - Upload the MP4s to the hosting release: `gh release upload tiktok-media <mp4s> --repo Member-X/tiktok-app-pages --clobber`; HEAD-check each URL returns 200.
 - `list_posts` for the TikTok channel (status scheduled + draft). Free plan: **10 scheduled per channel**; drafts don't count.
 - Slots: Mon/Sun 9–10 AM, Tue 7–8 AM, Fri 8–9 PM, Sat 7–8 PM (ET), the first free ones after the YouTube release, one Short per slot.
-- `create_post`: channelId, schedulingType automatic, mode customScheduled, dueAt with ET offset, text = caption between the `---` lines, assets `[{video:{url, metadata:{thumbnailOffset:1500}}}]`. If the queue is full use `saveToDraft: true` and add the draft IDs to the open to-do list.
+- `create_post`: channelId, schedulingType automatic, mode customScheduled, dueAt with ET offset, text = caption between the `---` lines, assets `[{video:{url, metadata:{thumbnailOffset:1500}}}]`. If the queue is full use `saveToDraft: true` and add the draft IDs to the open to-do list. The cloud task "Layers TikTok Buffer queue filler" (every 3 h) switches drafts to scheduled at their stored times as room frees up; a draft whose time passed stays a draft and needs a new time.
 
 ## 6. Bookkeeping
 - Project memory: IDs, times, Bluesky task names, TikTok post/draft IDs. One-line update in the memory index.
-- Open to-do list: "set Related video on each Short once the Long is public" (Studio only; `check_related.py` verifies), TikTok drafts to switch, media to delete from the release after posts send.
+- Open to-do list: the Related-video task name and time (step 4b), TikTok drafts waiting for queue space, media to delete from the release after posts send.
 - Offer to clean up raw footage/renders once the Long is live (ask per batch, the dev drive is small).
 
 ## 7. Report to the user
-A table: video, goes-live time, link. Then a short "what you need to do" list (Related videos, anything that failed). Report failures as failures; never retry a publish blindly.
+A table: video, goes-live time, link. Then a short "what you need to do" list (anything that failed; Related videos are set by the step 4b task). Report failures as failures; never retry a publish blindly.

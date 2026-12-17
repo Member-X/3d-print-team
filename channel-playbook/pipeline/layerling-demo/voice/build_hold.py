@@ -21,7 +21,7 @@ for ph, p in MID.items():
     k = next(i for i, c in enumerate(cues) if c[2].startswith(ph))
     pauses.append([round((cues[k - 1][1] + cues[k][0]) / 2, 3), p])
 pauses.sort()
-shift = lambda t: sum(p for at, p in pauses if at <= t + 0.05  # a line can start a few ms before the section mark)
+shift = lambda t: sum(p for at, p in pauses if at <= t + 0.05)  # a line can start a few ms before the section mark
 idx = lambda t: int(round(t * rate)) * ch
 out = array.array("h"); last = 0.0
 for at, p in pauses:

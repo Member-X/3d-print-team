@@ -69,6 +69,7 @@ import { StackBoxLong, SB_TOTAL } from './stackbox/StackBoxLong';
 import { MoldDieLong, MD_TOTAL } from './molddie/MoldDieLong';
 import { StencilRibLong, SR_TOTAL } from './stencilrib/StencilRibLong';
 import { BoxDivLong, BD_TOTAL } from './boxdiv/BoxDivLong';
+import { ShapedLong, SHAPED_TOTAL } from './shaped/ShapedLong';
 import { SketchLong, SK_TOTAL } from './sketchvid/SketchLong';
 import { TrayLong, TRAY_TOTAL, TrayThumb } from './traysnack/TrayLong';
 import { PromptCard, SafetyCard } from './traysnack/TrayShortCards';
@@ -277,6 +278,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MoldDieLong" component={MoldDieLong} durationInFrames={Math.round(MD_TOTAL * 30)} fps={30} width={1920} height={1080} />
     <Composition id="StencilRibLong" component={StencilRibLong} durationInFrames={Math.round(SR_TOTAL * 30)} fps={30} width={1920} height={1080} />
     <Composition id="BoxDivLong" component={BoxDivLong} durationInFrames={Math.round(BD_TOTAL * 30)} fps={30} width={1920} height={1080} />
+      <Composition id="ShapedLong" component={ShapedLong} durationInFrames={Math.round(SHAPED_TOTAL * 30)} fps={30} width={1920} height={1080} />
     <Composition id="StackBoxLong" component={StackBoxLong} durationInFrames={Math.round(SB_TOTAL * 30)} fps={30} width={1920} height={1080} defaultProps={{ withAudio: false }} />
     <Composition id="NewLidsLong" component={NewLidsLong} durationInFrames={Math.round(NL_TOTAL * 30)} fps={30} width={1920} height={1080} defaultProps={{ withAudio: false }} />
     <Composition id="TrayPromptCard" component={PromptCard} durationInFrames={18 * 30} fps={30} width={1080} height={1920} />

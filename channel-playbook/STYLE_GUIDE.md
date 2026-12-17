@@ -12,7 +12,8 @@ Two channels share the pipeline:
 - **Every video = one Long + 3 Shorts.** Don't ask about length.
 - **Long ≥ 8:00** so YouTube allows mid-roll ads. Aim for the voiceover at **8:10 or more**. If it's short, add real content (more steps, a real tip), never filler.
 - **Shorts**: 40–60 s, vertical 1080x1920. Each one has its own hook and one strongest point, and ends on the same item it showed in the hook. Close with "full video on the channel". **No like/share/subscribe in Shorts.**
-- **Long outro** asks for **like, share AND subscribe**.
+- **Early like-ask** (Longs): right after the first real payoff, about 2–3 min in, ask for a like in one or two sentences ("If you're finding this useful so far, give the video a like. It really helps the channel grow, and it means a lot to us."), with a small like pill on screen. Many viewers leave before the outro. Not in Shorts.
+- **Long outro** asks for **like, share AND subscribe**. Keep it even with the early ask.
 - Shorts are released 1–2 days apart after the Long (see the release-video skill).
 
 ## 2. Words

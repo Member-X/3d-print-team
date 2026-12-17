@@ -123,6 +123,7 @@ LONG VERSION (8–10 MINUTES) STRUCTURE — use instead of the above when Long i
 1. HOOK (0:00–0:30) — the strongest moment or question of the whole video, shown first.
 2. SETUP (0:30–1:15) — why it matters, what the viewer will get, and one open question you promise to answer at the end.
 3. CHAPTERS (1:15–8:00) — 6–8 chapters of roughly 45–75 seconds each. Each chapter gets its own short header name (it becomes a YouTube chapter title), one clear point with a concrete example or story, and a hand-off line into the next. Vary chapter shapes (a story, a quick myth-check, a side-by-side, a "try this") so it doesn't feel like the same block repeated.
+4b. EARLY LIKE-ASK (the boss's rule, 2026-12-17) — right after the first real payoff, about 2:00–3:00 in (e.g. after the first build or first big point), one or two sentences asking for a like because it helps the channel grow and means a lot to us, e.g. "If you're finding this useful so far, give the video a like. It really helps the channel grow, and it means a lot to us." Then straight back to the content. Many viewers leave before the outro, so don't save the only ask for the end. Keep the outro ask too. Longs and Standard videos only, never Shorts.
 4. MID-VIDEO RE-HOOK (around 4:00–5:00) — one line that teases what's still coming ("the last one surprised me the most") so viewers don't drop off halfway.
 5. PAYOFF (8:00–9:00) — answer the open question from the setup; pull the chapters together.
 6. OUTRO (9:00–9:45) — closing line + comment question + subscribe, tied to the topic.

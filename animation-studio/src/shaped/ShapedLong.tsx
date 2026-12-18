@@ -42,7 +42,7 @@ const Chip: React.FC<{ text: string; color: string }> = ({ text, color }) => {
 const Card: React.FC<{ lines: { text: string; color?: string; size?: number }[]; y?: number; t0?: number; low?: boolean; bl?: boolean; tl?: boolean }> = ({ lines, y = 150, t0 = 0, low, bl, tl }) => {
   const t = useT(); const k = pop(t, t0, 0.5);
   return (
-    <div style={tl ? { position: 'absolute', left: 90, top: 110, display: 'flex' } : bl ? { position: 'absolute', left: 90, bottom: 110, display: 'flex' } : low ? { position: 'absolute', right: 40, bottom: 40, display: 'flex' } : { position: 'absolute', left: 240, right: 0, top: y, display: 'flex', justifyContent: 'center' }}>
+    <div style={tl ? { position: 'absolute', left: 90, top: 110, display: 'flex' } : bl ? { position: 'absolute', left: 90, bottom: 175, display: 'flex' } : low ? { position: 'absolute', right: 40, bottom: 40, display: 'flex' } : { position: 'absolute', left: 240, right: 0, top: y, display: 'flex', justifyContent: 'center' }}>
       <div style={{ background: C.bg, borderRadius: low ? 26 : 36, padding: low ? '14px 34px 18px' : '22px 56px 28px', transformOrigin: tl ? 'left top' : bl ? 'left bottom' : low ? 'right bottom' : undefined, boxShadow: '0 14px 40px rgba(0,0,0,.35)', scale: `${k}`, opacity: Math.min(1, k * 1.5), textAlign: 'center' }}>
         {lines.map((l, i) => <div key={i} style={{ fontFamily: 'Fredoka', fontWeight: 700, fontSize: (l.size ?? 72) * (low ? 0.66 : 1), color: l.color ?? C.ink, lineHeight: 1.1 }}>{l.text}</div>)}
       </div>

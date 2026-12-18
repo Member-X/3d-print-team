@@ -104,8 +104,10 @@ async function library(quiet = false) {
 const libBtn = (name) => page.getByRole("button", { name: new RegExp(`^${name}`) }).filter({ visible: true }).first();
 async function scrollTo(loc) { await loc.evaluate((el) => el.scrollIntoView({ block: "center" })); await sleep(150); }
 /** Pick a shape in the library, click it onto the workplane, then size/colour it by MCP (a size caption shows). */
-async function place(name, size, label, { pre } = {}) {
-  await library(); if (pre) await pre(); const b = libBtn(name); await scrollTo(b);
+async function place(name, size, label, { pre, cam } = {}) {
+  // with cam, the finished box stays on screen; the cut goes straight to a clear plate with the library open
+  if (cam) { rec?.pause(); await camFor(cam, cam === "cap" ? 0.55 : 0.5); await library(true); rec?.resume(); } else await library();
+  if (pre) await pre(); const b = libBtn(name); await scrollTo(b);
   await clickOn(page, b, { label: label ?? name, after: 200, hold: 400 });
   const n0 = (await objs()).length;
   await clickAt(page, W * 0.42, H * 0.6, { label: "Click to place", after: 300 }); rec?.pause(); await sleep(700);
@@ -260,9 +262,9 @@ S["WHAT CHANGES ON A SHAPED BOX"] = async () => {
   await finish();
 };
 S["THE HEXAGON BOX"] = async () => {
-  await camFor("hex");
+  await show("hex", { fill: 0.6 }); await cursor(false);
   await start("THE HEXAGON BOX");
-  await say("First, the hexagon", 0.8); const p = await place("Polygon", { color: COL.hex }, "Polygon");
+  await say("First, the hexagon", 0.8); await cursor(true); const p = await place("Polygon", { color: COL.hex }, "Polygon", { cam: "hex" });
   await say("Sides set to six"); await field(ifield(/^\s*Sides/), 6, "Sides: 6", 400);
   await say("a hundred and thirty wide"); await upd({ id: p, width: 130, depth: 150, height: 50 }); await lab("130 × 150 × 50 mm"); await reframe(0.5); await select([p]);
   await say("That keeps it a regular hexagon"); await lab("Flat sides left and right, points front and back");
@@ -292,8 +294,8 @@ S["THE ROUND TWIST BOX"] = async () => {
   await say("One box down"); await lab("1 OF 6");
   await say("give the video a like"); await lab(null); // the like pill is drawn in Remotion
   await say("It really helps");
-  await say("Next, a round box"); await lab(null); await cursor(true); rec.pause(); await camFor("round"); rec.resume();
-  await say("A Cylinder"); const c = await place("Cylinder", { width: 100, depth: 100, height: 60, color: COL.round }, "Cylinder"); await lab("Ø 100 × 60 mm");
+  await say("Next, a round box"); await lab(null); rec.pause(); await show("round", { fill: 0.6 }); rec.resume();
+  await say("A Cylinder"); await cursor(true); const c = await place("Cylinder", { width: 100, depth: 100, height: 60, color: COL.round }, "Cylinder", { cam: "round" }); await lab("Ø 100 × 60 mm");
   await say("hollowed with walls"); await lab(null); await openHollow(c); await field(hfield(/Wall thickness/), 2.4, "Wall thickness: 2.4 mm", 200); const h = await applyHollow(false); await select([]);
   await say("A round body opens up"); await openLid(h);
   await say("Screw on is a cap"); await point(lbtn(/^\s*Screw on\s*$/), "Screw on: a cap with a thread", 1600);
@@ -317,9 +319,9 @@ S["THE ROUND TWIST BOX"] = async () => {
   await finish();
 };
 S["THE HEART BOX"] = async () => {
-  await camFor("heart");
+  await show("heart", { fill: 0.6 }); await cursor(false);
   await start("THE HEART BOX");
-  await say("Now a heart", 0.5); const p = await place("Heart", { color: COL.heart }, "Heart", { pre: async () => { const d = libBtn("Decorative outlines"); await scrollTo(d); await point(d, "Decorative outlines", 900); } });
+  await say("Now a heart", 0.5); await cursor(true); const p = await place("Heart", { color: COL.heart }, "Heart", { cam: "heart", pre: async () => { const d = libBtn("Decorative outlines"); await scrollTo(d); await point(d, "Decorative outlines", 900); } });
   await say("a hundred and forty wide"); await upd({ id: p, width: 140, depth: 130, height: 40 }); await lab("140 × 130 × 40 mm"); await reframe(0.5); await select([p]);
   await say("hollow it with two point four"); await lab(null); await openHollow(p); await field(hfield(/Wall thickness/), 2.4, "Wall thickness: 2.4 mm", 200);
   await say("This one's for two people"); await extras(false); await dividersOn(false);
@@ -364,9 +366,9 @@ S["THE CAPSULE PENCIL BOX"] = async () => {
   await finish();
 };
 S["THE STAR BOX"] = async () => {
-  await camFor("star");
+  await show("star", { fill: 0.6 }); await cursor(false);
   await start("THE STAR BOX");
-  await say("Fifth, a star", 0.8); const p = await place("Star", { color: COL.star }, "Star");
+  await say("Fifth, a star", 0.8); await cursor(true); const p = await place("Star", { color: COL.star }, "Star", { cam: "star" });
   await say("Its points are long and thin"); await cap("Long, thin points", 1600);
   await say("almost nothing left inside"); await cap("Walls leave little room in each point", 2000);
   await say("First I type the size"); await field(ifield(/Outer dimension/), 170, "Outer dimension: 170 mm", 200); await field(ifield(/^\s*Height/), 40, "Height: 40 mm", 200); await reframe(0.5); await select([p]);

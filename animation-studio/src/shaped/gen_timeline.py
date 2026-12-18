@@ -57,7 +57,8 @@ for f in os.listdir(PROJ + "footage"):
     mk = PROJ + "footage/" + f[:-4] + ".marks.json"
     if k in slot and os.path.exists(mk):
         s0 = next(x[1] for x in sj0["sections"] if safe(x[0]) == k); ps = sj.get("pauses", [])
-        marks = [dict(m, target=m["target"] + sum(p for at, p in ps if s0 < at <= s0 + m["target"] + 1e-6)) for m in json.load(open(mk))["marks"]]
+        # marks run ~0.2 s ahead of the .srt, so a pause just before the words still counts
+        marks = [dict(m, target=m["target"] + sum(p for at, p in ps if s0 < at <= s0 + m["target"] + 0.35)) for m in json.load(open(mk))["marks"]]
         warp(src, dst, marks, slot[k]); clips[k] = round(dur(dst) - 4.0, 2)
         # fastest stretch, for the review (over ~1.6x reads as rushed)
         pts = relax([(0.0, 0.0)] + [(m["actual"], m["target"]) for m in marks])

@@ -271,325 +271,325 @@ It's in the library under Decorative outlines.
 I make it a hundred and forty wide, a hundred and thirty deep, and forty tall, and hollow it with two point four millimeter walls.
 
 69
-00:04:06,435 --> 00:04:09,697
+00:04:07,635 --> 00:04:10,897
 This one's for two people, so I want one wall straight down the middle.
 
 70
-00:04:09,877 --> 00:04:12,770
+00:04:11,077 --> 00:04:13,970
 Even grid does that with one divider across and none along.
 
 71
-00:04:13,650 --> 00:04:15,852
+00:04:14,850 --> 00:04:17,052
 I set the height to Flush, right up to the rim.
 
 72
-00:04:16,032 --> 00:04:17,852
+00:04:17,232 --> 00:04:19,052
 That matters for the labels in a minute.
 
 73
-00:04:18,732 --> 00:04:21,305
+00:04:19,932 --> 00:04:22,505
 For a heart, I don't want a hinge or a clip showing.
 
 74
-00:04:21,485 --> 00:04:24,521
+00:04:22,685 --> 00:04:25,721
 So the lid is Push in, and I tick Magnets in the corners.
 
 75
-00:04:24,701 --> 00:04:31,128
+00:04:25,901 --> 00:04:32,328
 Layerling puts four magnet pockets in the box, six by two millimeters by default, with matching pockets in the lid right above them.
 
 76
-00:04:32,008 --> 00:04:34,708
+00:04:33,208 --> 00:04:35,908
 When you fit them, press the magnets into the box first.
 
 77
-00:04:34,888 --> 00:04:41,224
+00:04:36,088 --> 00:04:42,424
 Then put one more magnet on top of each, so it snaps on the right way round, and press the lid down onto those, with a drop of glue if they're loose.
 
 78
-00:04:41,404 --> 00:04:44,194
+00:04:42,604 --> 00:04:45,394
 That way each pair pulls together instead of pushing apart.
 
 79
-00:04:45,074 --> 00:04:46,894
+00:04:46,274 --> 00:04:48,094
 Then labels.
 
 80
-00:04:47,074 --> 00:04:50,783
+00:04:48,274 --> 00:04:51,983
 These dividers reach the rim, so Labels for the compartments works here.
 
 81
-00:04:50,963 --> 00:04:54,585
+00:04:52,163 --> 00:04:55,785
 I pick Outside, and type HIS on one side and HERS on the other.
 
 82
-00:04:54,765 --> 00:04:56,585
+00:04:55,965 --> 00:04:57,785
 You can type any names you like.
 
 83
-00:04:57,465 --> 00:05:01,076
+00:04:58,665 --> 00:05:02,276
 They're cut into the top of the lid, not raised, so it still prints flat.
 
 84
-00:05:04,756 --> 00:05:07,961
+00:05:05,956 --> 00:05:09,161
 The fourth shape is a capsule, a long box with round ends.
 
 85
-00:05:08,141 --> 00:05:09,998
+00:05:09,341 --> 00:05:11,198
 It's called Capsule in the library.
 
 86
-00:05:10,878 --> 00:05:14,807
+00:05:12,078 --> 00:05:16,007
 A regular pencil is about nineteen centimeters long, so the box needs length.
 
 87
-00:05:14,987 --> 00:05:20,640
+00:05:16,187 --> 00:05:21,840
 I make it two hundred and forty long, eighty wide, and forty tall, and hollow it with two millimeter walls.
 
 88
-00:05:21,520 --> 00:05:27,466
+00:05:24,220 --> 00:05:30,166
 This time I switch to By hand, click Remove all walls, and add one Wall across, running the whole length.
 
 89
-00:05:27,646 --> 00:05:33,388
+00:05:30,346 --> 00:05:36,088
 That makes two long lanes, pens in one and pencils in the other, and the round ends hold an eraser or a sharpener.
 
 90
-00:05:34,268 --> 00:05:38,712
+00:05:36,968 --> 00:05:41,412
 I keep the divider low, twenty-five millimeters, so you can roll a pencil over it and pick it up.
 
 91
-00:05:39,592 --> 00:05:44,587
+00:05:42,292 --> 00:05:47,287
 For the lid, Push in, with a Hinge at the back, a three millimeter pin, and Print the pin too.
 
 92
-00:05:44,767 --> 00:05:48,649
+00:05:47,467 --> 00:05:51,349
 Then I set Latches to one, and under Kind, I pick Hook clasps.
 
 93
-00:05:49,529 --> 00:05:54,595
+00:05:52,229 --> 00:05:57,295
 A hook on the front of the box swings up and over a stud on the lid, like on a small treasure chest.
 
 94
-00:05:54,775 --> 00:05:59,262
+00:05:57,475 --> 00:06:01,962
 I covered the hook clasp in more detail in my new lid features video, linked in the description.
 
 95
-00:06:02,942 --> 00:06:04,762
+00:06:05,642 --> 00:06:07,462
 Fifth, a star.
 
 96
-00:06:04,942 --> 00:06:08,369
+00:06:07,642 --> 00:06:11,069
 It's a fun shape, but the default star has a problem for a box.
 
 97
-00:06:09,249 --> 00:06:11,097
+00:06:11,949 --> 00:06:13,797
 Its points are long and thin.
 
 98
-00:06:11,277 --> 00:06:14,655
+00:06:13,977 --> 00:06:17,355
 Once the walls go in, there's almost nothing left inside each point.
 
 99
-00:06:15,535 --> 00:06:17,355
+00:06:18,235 --> 00:06:20,055
 So the order matters here.
 
 100
-00:06:17,535 --> 00:06:21,919
+00:06:20,235 --> 00:06:24,619
 First I type the size, a hundred and seventy by a hundred and seventy, and forty tall.
 
 101
-00:06:22,099 --> 00:06:26,266
+00:06:26,299 --> 00:06:30,466
 Then, in the star's settings, I raise Inner dimension from twenty to fifty-five.
 
 102
-00:06:26,446 --> 00:06:28,843
+00:06:30,646 --> 00:06:33,043
 That makes the star chunkier, with fat points.
 
 103
-00:06:29,023 --> 00:06:33,497
+00:06:33,223 --> 00:06:37,697
 Outer fillet at eight and Inner fillet at six round off the tips and the inside corners.
 
 104
-00:06:34,377 --> 00:06:36,123
+00:06:38,577 --> 00:06:40,323
 Hollow, two millimeter walls.
 
 105
-00:06:36,303 --> 00:06:41,014
+00:06:40,503 --> 00:06:45,214
 Even grid, one divider each way, with Divider height at thirty, so four compartments.
 
 106
-00:06:41,194 --> 00:06:44,279
+00:06:45,394 --> 00:06:48,479
 Each divider stops where it meets a wall, even in the notches.
 
 107
-00:06:45,159 --> 00:06:49,650
+00:06:49,359 --> 00:06:53,850
 For the lid, I pick Over the top, so its rim wraps around the outside of every point.
 
 108
-00:06:49,830 --> 00:06:51,650
+00:06:54,030 --> 00:06:55,850
 Then I tick Click bumps.
 
 109
-00:06:51,830 --> 00:06:57,899
+00:06:56,030 --> 00:07:02,099
 Small bumps inside the rim snap into matching dimples that Layerling cuts into the box wall, so the cap clicks on.
 
 110
-00:06:58,779 --> 00:07:04,588
+00:07:02,979 --> 00:07:08,788
 On a shape with this many points, I like a lid that wraps the outside, because there's no lip to line up inside each point.
 
 111
-00:07:04,768 --> 00:07:07,294
+00:07:08,968 --> 00:07:11,494
 Check the fit with a test print, like every lid here.
 
 112
-00:07:10,974 --> 00:07:12,794
+00:07:15,174 --> 00:07:16,994
 Last, the triangle.
 
 113
-00:07:12,974 --> 00:07:15,055
+00:07:17,174 --> 00:07:19,255
 It's a Polygon with Sides set to three.
 
 114
-00:07:15,235 --> 00:07:20,577
+00:07:19,435 --> 00:07:24,777
 The Roof shape is also a triangle, but it lies on its side, so for a box I use the Polygon.
 
 115
-00:07:21,457 --> 00:07:25,189
+00:07:25,657 --> 00:07:29,389
 A hundred and eighty wide, a hundred and fifty-six deep, forty tall.
 
 116
-00:07:25,369 --> 00:07:27,189
+00:07:31,069 --> 00:07:32,889
 Hollow, two millimeters.
 
 117
-00:07:28,069 --> 00:07:30,154
+00:07:33,769 --> 00:07:35,854
 Here, an even grid doesn't work well.
 
 118
-00:07:30,334 --> 00:07:34,774
+00:07:36,034 --> 00:07:40,474
 Straight walls across a triangle leave thin slivers in the corners that you can't get a finger into.
 
 119
-00:07:35,654 --> 00:07:38,038
+00:07:41,354 --> 00:07:43,738
 So, By hand, and Remove all walls.
 
 120
-00:07:38,218 --> 00:07:40,824
+00:07:43,918 --> 00:07:46,524
 One wall runs from the middle of the back toward the center.
 
 121
-00:07:41,004 --> 00:07:43,472
+00:07:46,704 --> 00:07:49,172
 Then two more go from there out to the sides.
 
 122
-00:07:43,652 --> 00:07:46,812
+00:07:49,352 --> 00:07:52,512
 I drag one end of each off its line, so they run at an angle.
 
 123
-00:07:46,992 --> 00:07:48,925
+00:07:52,692 --> 00:07:54,625
 Now there's one section in each corner.
 
 124
-00:07:49,105 --> 00:07:51,577
+00:07:54,805 --> 00:07:57,277
 I set them Flush, so each lid will rest on them.
 
 125
-00:07:52,457 --> 00:07:55,745
+00:07:58,157 --> 00:08:01,445
 I want a lid for each section, so you open only the one you need.
 
 126
-00:07:55,925 --> 00:07:59,627
+00:08:01,625 --> 00:08:05,327
 Split the lid does that on a square box, but it only cuts in straight rows.
 
 127
-00:08:00,507 --> 00:08:06,626
+00:08:06,207 --> 00:08:12,326
 So I make one Push in lid, and cut it myself with the Split tool, once along each wall, turning the cut to match.
 
 128
-00:08:06,806 --> 00:08:11,837
+00:08:12,506 --> 00:08:17,537
 The front section comes out in two halves, so I select both and Group them back into one piece.
 
 129
-00:08:12,717 --> 00:08:15,291
+00:08:18,417 --> 00:08:20,991
 That's three lids, one over each corner.
 
 130
-00:08:15,471 --> 00:08:18,477
+00:08:21,171 --> 00:08:24,177
 It takes a minute longer, but the same trick works on any shape.
 
 131
-00:08:22,157 --> 00:08:24,103
+00:08:27,857 --> 00:08:29,803
 Before you print, three quick things.
 
 132
-00:08:24,983 --> 00:08:26,803
+00:08:30,683 --> 00:08:32,503
 First, size.
 
 133
-00:08:26,983 --> 00:08:30,252
+00:08:32,683 --> 00:08:35,952
 The capsule is two hundred and forty long, so it needs a big bed.
 
 134
-00:08:30,432 --> 00:08:35,598
+00:08:36,132 --> 00:08:41,298
 On a smaller printer, make it shorter in Layerling before you export, and use it for pens and markers.
 
 135
-00:08:35,778 --> 00:08:39,515
+00:08:41,478 --> 00:08:45,215
 The box and lid can go on separate plates, but each part still has to fit.
 
 136
-00:08:40,395 --> 00:08:42,215
+00:08:46,095 --> 00:08:47,915
 Second, fit.
 
 137
-00:08:42,395 --> 00:08:44,642
+00:08:48,095 --> 00:08:50,342
 Print one small box and its lid first.
 
 138
-00:08:44,822 --> 00:08:47,568
+00:08:50,522 --> 00:08:53,268
 If the lid's too tight, pick a looser Fit in the Lid panel.
 
 139
-00:08:47,748 --> 00:08:52,400
+00:08:53,448 --> 00:08:58,100
 My every-lid video has a small fit test print that gives you a starting point for your printer.
 
 140
-00:08:53,280 --> 00:08:55,100
+00:08:58,980 --> 00:09:00,800
 And third, filament.
 
 141
-00:08:55,280 --> 00:09:01,064
+00:09:00,980 --> 00:09:06,764
 PLA can work for the boxes and the printed pin hinges, and it's worth testing a clip before you print a whole box.
 
 142
-00:09:01,244 --> 00:09:07,852
+00:09:06,944 --> 00:09:13,552
 The flip-top cap is the one part where Layerling recommends PETG or polypropylene, because its strip bends every time you open it.
 
 143
-00:09:08,032 --> 00:09:09,813
+00:09:13,732 --> 00:09:15,513
 So that's six shaped boxes.
 
 144
-00:09:09,993 --> 00:09:14,557
+00:09:15,693 --> 00:09:20,257
 A hexagon with its clip on a flat side, and a round box with a twist lock and a flip-top.
 
 145
-00:09:15,437 --> 00:09:22,013
+00:09:21,137 --> 00:09:27,713
 A heart with magnets and names, a capsule for pencils, a chunky star with a click-on cap, and a triangle with three lids.
 
 146
-00:09:22,893 --> 00:09:24,713
+00:09:28,593 --> 00:09:30,413
 Which shape would you build first?
 
 147
-00:09:24,893 --> 00:09:26,713
+00:09:30,593 --> 00:09:32,413
 Tell me in the comments.
 
 148
-00:09:27,593 --> 00:09:33,700
+00:09:33,293 --> 00:09:39,400
 If this helped, give it a like, share it with someone who loves a good organizer, and subscribe for more free CAD tutorials.
 
 149
-00:09:34,580 --> 00:09:36,400
+00:09:40,280 --> 00:09:42,100
 See you in the next one.

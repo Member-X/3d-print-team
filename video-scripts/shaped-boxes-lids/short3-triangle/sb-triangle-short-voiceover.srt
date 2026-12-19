@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:03,760
+A triangle box with three lids, so you open only the corner you need.
+
+2
+00:00:03,940 --> 00:00:11,638
+It's a Polygon with Sides set to three, a hundred and eighty wide, a hundred and fifty-six deep, and forty tall, hollowed with two millimeter walls.
+
+3
+00:00:11,818 --> 00:00:14,434
+An even grid leaves thin slivers in the corners.
+
+4
+00:00:14,614 --> 00:00:17,212
+So I switch to By hand and remove all walls.
+
+5
+00:00:17,392 --> 00:00:23,555
+One wall runs from the middle of the back to the center, and two more angle out to the sides, each with one end dragged off its line.
+
+6
+00:00:23,735 --> 00:00:26,156
+That's one section per corner, set Flush.
+
+7
+00:00:26,336 --> 00:00:29,401
+Layerling's Split the lid option only cuts straight rows.
+
+8
+00:00:29,581 --> 00:00:33,528
+So I make one Push in lid and split it down the middle, along the back wall.
+
+9
+00:00:33,708 --> 00:00:36,553
+Then I split each half along its own angled wall.
+
+10
+00:00:36,733 --> 00:00:39,112
+The two front pieces get Grouped back into one.
+
+11
+00:00:39,292 --> 00:00:42,033
+Select one half at a time, or the cut goes through both.
+
+12
+00:00:42,213 --> 00:00:45,240
+Use that trick whenever Split the lid can't follow your walls.
+
+13
+00:00:45,420 --> 00:00:47,397
+The full video has five more boxes.
+

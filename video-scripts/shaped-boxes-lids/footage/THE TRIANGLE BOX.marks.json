@@ -1,0 +1,100 @@
+{
+ "slot": 67.69,
+ "marks": [
+  {
+   "phrase": "Last, the triangle",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "Sides set to three",
+   "target": 2.77,
+   "actual": 4.87
+  },
+  {
+   "phrase": "The Roof shape",
+   "target": 3.96,
+   "actual": 7.08
+  },
+  {
+   "phrase": "A hundred and eighty wide",
+   "target": 10.19,
+   "actual": 11.53
+  },
+  {
+   "phrase": "Hollow, two",
+   "target": 14.1,
+   "actual": 14.1
+  },
+  {
+   "phrase": "an even grid doesn't work",
+   "target": 17.14,
+   "actual": 17.14
+  },
+  {
+   "phrase": "thin slivers in the corners",
+   "target": 20.8,
+   "actual": 21.19
+  },
+  {
+   "phrase": "So, By hand",
+   "target": 24.38,
+   "actual": 24.39
+  },
+  {
+   "phrase": "One wall runs from the middle",
+   "target": 26.95,
+   "actual": 28.22
+  },
+  {
+   "phrase": "two more go from there",
+   "target": 30.01,
+   "actual": 31.22
+  },
+  {
+   "phrase": "I drag one end of each",
+   "target": 32.38,
+   "actual": 37.33
+  },
+  {
+   "phrase": "one section in each corner",
+   "target": 36.32,
+   "actual": 42.85
+  },
+  {
+   "phrase": "I set them Flush",
+   "target": 37.83,
+   "actual": 44.42
+  },
+  {
+   "phrase": "I want a lid for each section",
+   "target": 41.19,
+   "actual": 46.36
+  },
+  {
+   "phrase": "Split the lid does that",
+   "target": 44.65,
+   "actual": 49.16
+  },
+  {
+   "phrase": "So I make one Push in lid",
+   "target": 49.24,
+   "actual": 51.56
+  },
+  {
+   "phrase": "The front section comes out",
+   "target": 55.54,
+   "actual": 60.62
+  },
+  {
+   "phrase": "That's three lids",
+   "target": 61.45,
+   "actual": 64.22
+  },
+  {
+   "phrase": "the same trick works",
+   "target": 65.61,
+   "actual": 66.77
+  }
+ ]
+}

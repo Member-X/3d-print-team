@@ -1,0 +1,85 @@
+{
+ "slot": 54.68000000000001,
+ "marks": [
+  {
+   "phrase": "The fourth shape is a capsule",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "A regular pencil",
+   "target": 5.82,
+   "actual": 5.82
+  },
+  {
+   "phrase": "two hundred and forty long",
+   "target": 10.46,
+   "actual": 10.46
+  },
+  {
+   "phrase": "hollow it with two",
+   "target": 13.68,
+   "actual": 13.69
+  },
+  {
+   "phrase": "I switch to By hand",
+   "target": 17.03,
+   "actual": 17.35
+  },
+  {
+   "phrase": "Remove all walls",
+   "target": 18.56,
+   "actual": 19.34
+  },
+  {
+   "phrase": "add one Wall across",
+   "target": 19.8,
+   "actual": 20.84
+  },
+  {
+   "phrase": "That makes two long lanes",
+   "target": 22.59,
+   "actual": 23.65
+  },
+  {
+   "phrase": "I keep the divider low",
+   "target": 29.21,
+   "actual": 29.21
+  },
+  {
+   "phrase": "For the lid",
+   "target": 34.53,
+   "actual": 34.53
+  },
+  {
+   "phrase": "a three millimeter pin",
+   "target": 37.08,
+   "actual": 41.58
+  },
+  {
+   "phrase": "Print the pin too",
+   "target": 38.57,
+   "actual": 43.44
+  },
+  {
+   "phrase": "Then I set Latches to one",
+   "target": 39.71,
+   "actual": 45.37
+  },
+  {
+   "phrase": "Hook clasps",
+   "target": 42.84,
+   "actual": 47
+  },
+  {
+   "phrase": "A hook on the front",
+   "target": 44.47,
+   "actual": 48.9
+  },
+  {
+   "phrase": "I covered the hook clasp",
+   "target": 49.71,
+   "actual": 51.11
+  }
+ ]
+}

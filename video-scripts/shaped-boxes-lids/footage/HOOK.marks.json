@@ -1,0 +1,50 @@
+{
+ "slot": 26.43,
+ "marks": [
+  {
+   "phrase": "A hexagon with",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "A round box",
+   "target": 1.7,
+   "actual": 2.13
+  },
+  {
+   "phrase": "A heart",
+   "target": 3.92,
+   "actual": 3.95
+  },
+  {
+   "phrase": "pencil capsule",
+   "target": 7.26,
+   "actual": 7.27
+  },
+  {
+   "phrase": "a star",
+   "target": 8.18,
+   "actual": 8.19
+  },
+  {
+   "phrase": "a triangle with three lids",
+   "target": 8.87,
+   "actual": 8.88
+  },
+  {
+   "phrase": "Six boxes",
+   "target": 10.61,
+   "actual": 10.62
+  },
+  {
+   "phrase": "In Layerling",
+   "target": 13.5,
+   "actual": 13.51
+  },
+  {
+   "phrase": "The dividers and the lid follow",
+   "target": 19.13,
+   "actual": 19.14
+  }
+ ]
+}

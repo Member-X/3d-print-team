@@ -1,0 +1,70 @@
+{
+ "slot": 45.86999999999995,
+ "marks": [
+  {
+   "phrase": "First, size",
+   "target": 2.52,
+   "actual": 2.53
+  },
+  {
+   "phrase": "so it needs a big bed",
+   "target": 6.69,
+   "actual": 6.69
+  },
+  {
+   "phrase": "On a smaller printer",
+   "target": 7.97,
+   "actual": 7.98
+  },
+  {
+   "phrase": "separate plates",
+   "target": 14.63,
+   "actual": 14.63
+  },
+  {
+   "phrase": "Second, fit",
+   "target": 17.93,
+   "actual": 17.94
+  },
+  {
+   "phrase": "Print one small box",
+   "target": 19.93,
+   "actual": 19.94
+  },
+  {
+   "phrase": "pick a looser Fit",
+   "target": 23.48,
+   "actual": 23.49
+  },
+  {
+   "phrase": "My every-lid video",
+   "target": 25.29,
+   "actual": 27.24
+  },
+  {
+   "phrase": "And third, filament",
+   "target": 30.82,
+   "actual": 30.82
+  },
+  {
+   "phrase": "PLA can work",
+   "target": 32.82,
+   "actual": 32.83
+  },
+  {
+   "phrase": "worth testing a clip",
+   "target": 36.07,
+   "actual": 36.07
+  },
+  {
+   "phrase": "The flip-top cap",
+   "target": 38.78,
+   "actual": 38.79
+  },
+  {
+   "phrase": "every time you open it",
+   "target": 44.22,
+   "actual": 44.22
+  }
+ ]
+}

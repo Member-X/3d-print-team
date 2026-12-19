@@ -1,0 +1,130 @@
+{
+ "slot": 80.22000000000003,
+ "marks": [
+  {
+   "phrase": "One box down",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "give the video a like",
+   "target": 3.5,
+   "actual": 3.51
+  },
+  {
+   "phrase": "It really helps",
+   "target": 4.72,
+   "actual": 4.73
+  },
+  {
+   "phrase": "Next, a round box",
+   "target": 7.65,
+   "actual": 7.66
+  },
+  {
+   "phrase": "A Cylinder",
+   "target": 9.65,
+   "actual": 9.65
+  },
+  {
+   "phrase": "hollowed with walls",
+   "target": 12.1,
+   "actual": 12.73
+  },
+  {
+   "phrase": "A round body opens up",
+   "target": 15.06,
+   "actual": 17.71
+  },
+  {
+   "phrase": "Screw on is a cap",
+   "target": 18.46,
+   "actual": 19.77
+  },
+  {
+   "phrase": "Screw in is a plug",
+   "target": 21.06,
+   "actual": 21.98
+  },
+  {
+   "phrase": "And Bayonet is a twist lock",
+   "target": 23.63,
+   "actual": 24.13
+  },
+  {
+   "phrase": "I'm using Bayonet",
+   "target": 25.63,
+   "actual": 25.63
+  },
+  {
+   "phrase": "It puts lugs",
+   "target": 28.33,
+   "actual": 28.34
+  },
+  {
+   "phrase": "Push the cap down",
+   "target": 33.76,
+   "actual": 33.76
+  },
+  {
+   "phrase": "Three lugs is the default",
+   "target": 37.7,
+   "actual": 37.7
+  },
+  {
+   "phrase": "slope at forty-five",
+   "target": 41.92,
+   "actual": 41.93
+  },
+  {
+   "phrase": "designed to print without supports",
+   "target": 44.6,
+   "actual": 44.6
+  },
+  {
+   "phrase": "called the Detent",
+   "target": 50.33,
+   "actual": 50.34
+  },
+  {
+   "phrase": "one more option, Flip-top",
+   "target": 54.77,
+   "actual": 54.77
+  },
+  {
+   "phrase": "It cuts a round opening",
+   "target": 56.53,
+   "actual": 56.58
+  },
+  {
+   "phrase": "I set the Opening",
+   "target": 59.19,
+   "actual": 59.2
+  },
+  {
+   "phrase": "That's why this box has no divider",
+   "target": 62.17,
+   "actual": 62.18
+  },
+  {
+   "phrase": "It's a shaker",
+   "target": 64.6,
+   "actual": 64.61
+  },
+  {
+   "phrase": "A thin strip at the back",
+   "target": 70.51,
+   "actual": 70.52
+  },
+  {
+   "phrase": "recommends PETG",
+   "target": 73.96,
+   "actual": 73.97
+  },
+  {
+   "phrase": "In PLA",
+   "target": 76.8,
+   "actual": 76.8
+  }
+ ]
+}

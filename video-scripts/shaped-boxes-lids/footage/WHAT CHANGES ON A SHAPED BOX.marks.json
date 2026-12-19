@@ -1,0 +1,85 @@
+{
+ "slot": 46.529999999999994,
+ "marks": [
+  {
+   "phrase": "If you saw my box dividers",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "You pick a shape",
+   "target": 4.02,
+   "actual": 4.02
+  },
+  {
+   "phrase": "set the wall thickness",
+   "target": 5.74,
+   "actual": 6.01
+  },
+  {
+   "phrase": "and add dividers",
+   "target": 7.03,
+   "actual": 7.44
+  },
+  {
+   "phrase": "Even grid for quick",
+   "target": 8.13,
+   "actual": 10.63
+  },
+  {
+   "phrase": "or By hand",
+   "target": 10.72,
+   "actual": 13.02
+  },
+  {
+   "phrase": "dividers stop at the wall",
+   "target": 14.74,
+   "actual": 14.75
+  },
+  {
+   "phrase": "On a curve or a slant",
+   "target": 17.19,
+   "actual": 20.17
+  },
+  {
+   "phrase": "The lid follows the outline",
+   "target": 22.86,
+   "actual": 22.87
+  },
+  {
+   "phrase": "A Push in lid",
+   "target": 24.86,
+   "actual": 28.1
+  },
+  {
+   "phrase": "an Over the top lid",
+   "target": 28.08,
+   "actual": 30.16
+  },
+  {
+   "phrase": "some lids care about the shape",
+   "target": 31.88,
+   "actual": 32.18
+  },
+  {
+   "phrase": "Screw on, Screw in and Bayonet",
+   "target": 33.61,
+   "actual": 33.62
+  },
+  {
+   "phrase": "Clips need a straight wall",
+   "target": 37.04,
+   "actual": 37.23
+  },
+  {
+   "phrase": "when a lid splits",
+   "target": 39.23,
+   "actual": 39.24
+  },
+  {
+   "phrase": "Most of these boxes",
+   "target": 43.21,
+   "actual": 43.21
+  }
+ ]
+}

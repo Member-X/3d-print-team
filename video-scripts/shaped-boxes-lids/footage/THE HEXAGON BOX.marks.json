@@ -1,0 +1,115 @@
+{
+ "slot": 74.42999999999999,
+ "marks": [
+  {
+   "phrase": "First, the hexagon",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "Sides set to six",
+   "target": 3.53,
+   "actual": 3.54
+  },
+  {
+   "phrase": "a hundred and thirty wide",
+   "target": 5.75,
+   "actual": 5.97
+  },
+  {
+   "phrase": "That keeps it a regular hexagon",
+   "target": 9.43,
+   "actual": 9.44
+  },
+  {
+   "phrase": "Flat side in front",
+   "target": 15.76,
+   "actual": 15.77
+  },
+  {
+   "phrase": "Hollow, two millimeter",
+   "target": 18.96,
+   "actual": 18.97
+  },
+  {
+   "phrase": "Even grid, two dividers",
+   "target": 20.96,
+   "actual": 23.14
+  },
+  {
+   "phrase": "Divider thickness to one point six",
+   "target": 25.55,
+   "actual": 26.61
+  },
+  {
+   "phrase": "Divider height is measured",
+   "target": 27.76,
+   "actual": 28.45
+  },
+  {
+   "phrase": "Look at the compartments",
+   "target": 33.37,
+   "actual": 33.38
+  },
+  {
+   "phrase": "The dividers run right up",
+   "target": 35.37,
+   "actual": 36.8
+  },
+  {
+   "phrase": "Now the lid",
+   "target": 39.06,
+   "actual": 39.06
+  },
+  {
+   "phrase": "Push in, then Hinge",
+   "target": 41.06,
+   "actual": 41.36
+  },
+  {
+   "phrase": "A clip latch needs",
+   "target": 43.06,
+   "actual": 45.41
+  },
+  {
+   "phrase": "With points at the front",
+   "target": 46.92,
+   "actual": 47.44
+  },
+  {
+   "phrase": "So I set Hinge side to Left",
+   "target": 51.29,
+   "actual": 51.29
+  },
+  {
+   "phrase": "I set the pin to three",
+   "target": 53.29,
+   "actual": 53.37
+  },
+  {
+   "phrase": "Then I set Latches to one",
+   "target": 58.8,
+   "actual": 58.81
+  },
+  {
+   "phrase": "I pick Clips",
+   "target": 61.44,
+   "actual": 61.45
+  },
+  {
+   "phrase": "The clip lands on the flat right side",
+   "target": 62.42,
+   "actual": 63.02
+  },
+  {
+   "phrase": "It snaps over a pin",
+   "target": 66.19,
+   "actual": 66.19
+  },
+  {
+   "phrase": "When it's open",
+   "target": 71.32,
+   "actual": 71.33
+  }
+ ]
+}

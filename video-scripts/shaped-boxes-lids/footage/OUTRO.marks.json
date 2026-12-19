@@ -1,0 +1,50 @@
+{
+ "slot": 29.870000000000005,
+ "marks": [
+  {
+   "phrase": "six shaped boxes",
+   "target": 0.36,
+   "actual": 0.37
+  },
+  {
+   "phrase": "A hexagon with its clip",
+   "target": 1.66,
+   "actual": 1.68
+  },
+  {
+   "phrase": "a round box with a twist",
+   "target": 3.92,
+   "actual": 3.92
+  },
+  {
+   "phrase": "A heart with magnets",
+   "target": 7.11,
+   "actual": 7.11
+  },
+  {
+   "phrase": "a capsule for pencils",
+   "target": 8.85,
+   "actual": 8.86
+  },
+  {
+   "phrase": "a chunky star",
+   "target": 10.1,
+   "actual": 10.1
+  },
+  {
+   "phrase": "a triangle with three lids",
+   "target": 12.22,
+   "actual": 12.23
+  },
+  {
+   "phrase": "Which shape would you build",
+   "target": 14.56,
+   "actual": 14.57
+  },
+  {
+   "phrase": "If this helped",
+   "target": 19.26,
+   "actual": 19.26
+  }
+ ]
+}

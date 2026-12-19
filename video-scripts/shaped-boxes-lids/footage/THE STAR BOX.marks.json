@@ -1,0 +1,80 @@
+{
+ "slot": 64.53000000000003,
+ "marks": [
+  {
+   "phrase": "Fifth, a star",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "Its points are long and thin",
+   "target": 6.01,
+   "actual": 6.02
+  },
+  {
+   "phrase": "almost nothing left inside",
+   "target": 9.53,
+   "actual": 9.54
+  },
+  {
+   "phrase": "First I type the size",
+   "target": 14.3,
+   "actual": 14.3
+  },
+  {
+   "phrase": "I raise Inner dimension",
+   "target": 20.42,
+   "actual": 20.42
+  },
+  {
+   "phrase": "That makes the star chunkier",
+   "target": 23.21,
+   "actual": 23.21
+  },
+  {
+   "phrase": "Outer fillet at eight",
+   "target": 25.78,
+   "actual": 25.79
+  },
+  {
+   "phrase": "Hollow, two millimeter",
+   "target": 31.14,
+   "actual": 31.14
+  },
+  {
+   "phrase": "Even grid, one divider",
+   "target": 33.06,
+   "actual": 33.82
+  },
+  {
+   "phrase": "Each divider stops",
+   "target": 37.95,
+   "actual": 37.95
+  },
+  {
+   "phrase": "For the lid",
+   "target": 41.92,
+   "actual": 42.95
+  },
+  {
+   "phrase": "Then I tick Click bumps",
+   "target": 46.59,
+   "actual": 47.16
+  },
+  {
+   "phrase": "Small bumps inside the rim",
+   "target": 48.59,
+   "actual": 49.49
+  },
+  {
+   "phrase": "On a shape with this many points",
+   "target": 55.54,
+   "actual": 55.54
+  },
+  {
+   "phrase": "Check the fit",
+   "target": 61.53,
+   "actual": 61.54
+  }
+ ]
+}

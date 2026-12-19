@@ -28,7 +28,7 @@ Two channels share the pipeline:
 - Run the humanizer + stop-slop pass on every script: no "not X, it's Y", no one-line dramatic closers, no forced threes, no em dashes, sentences under ~25 words.
 
 ## 3. Voice
-- Narration must sound **upbeat**. Default Layerling/explainer voice: **ryan-uk-hd** (Azure HD, about 188 wpm). Kokoro "heart-kore" (Kory) is the free fallback. Caleb was too flat; he's on trial only.
+- Narration must sound **upbeat**. Default Layerling/explainer voice: **ryan-uk-hd** (Azure HD, about 188 wpm). Kokoro "heart-kore" (Kory) is the free fallback. Caleb was too flat and his trial ended 2026-12-19 (lower retention, likes and subs than Ryan); don't use him.
 - Fix mispronunciations in `tools/voice/pronunciations.json` (examples: IKEA = "eye-key-yah", Skådis = "Skay-diss"), then re-voice.
 - **Stop after voicing.** The owner listens to the voiceover before any video is built.
 - To fix one word, splice a newly voiced sentence into the old wav if it fits. That keeps every timing.

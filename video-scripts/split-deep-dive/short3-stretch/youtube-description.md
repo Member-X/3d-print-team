@@ -7,7 +7,7 @@ The Storage jar by WebLabor (MakerWorld, CC BY-NC) is only an STL, and Layerling
 
 Model: Storage jar by WebLabor Tecnologia e Passione, MakerWorld (CC BY-NC): https://makerworld.com/en/models/2163353
 
-Full video, all four jobs of the Split tool: https://youtu.be/LONG_ID
+Full video, all four jobs of the Split tool: https://youtu.be/-zJXjoa-CJ8
 
 #layerling #3dprinting #shorts
 ---

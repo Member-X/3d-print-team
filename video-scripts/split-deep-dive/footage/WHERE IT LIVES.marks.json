@@ -1,0 +1,65 @@
+{
+ "slot": 50.940000000000005,
+ "marks": [
+  {
+   "phrase": "Split is in the toolbar",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "Select one or more parts",
+   "target": 2.76,
+   "actual": 2.76
+  },
+  {
+   "phrase": "a see-through plane",
+   "target": 4.83,
+   "actual": 4.88
+  },
+  {
+   "phrase": "A white line marks",
+   "target": 7.5,
+   "actual": 7.5
+  },
+  {
+   "phrase": "Nothing changes until you apply",
+   "target": 10.99,
+   "actual": 11
+  },
+  {
+   "phrase": "a Mode row",
+   "target": 17.79,
+   "actual": 17.79
+  },
+  {
+   "phrase": "Your slicer can cut too",
+   "target": 23.48,
+   "actual": 23.49
+  },
+  {
+   "phrase": "Layerling adds many cuts",
+   "target": 26.53,
+   "actual": 26.54
+  },
+  {
+   "phrase": "One thing to know first",
+   "target": 32.4,
+   "actual": 32.4
+  },
+  {
+   "phrase": "If you forget, Undo",
+   "target": 40.42,
+   "actual": 40.42
+  },
+  {
+   "phrase": "I covered dowels",
+   "target": 43.37,
+   "actual": 43.38
+  },
+  {
+   "phrase": "Today you'll see a lip",
+   "target": 48.26,
+   "actual": 48.25
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slot": 62.28,
+ "marks": [
+  {
+   "phrase": "That's the first job done",
+   "target": 0,
+   "actual": 0.3
+  },
+  {
+   "phrase": "give the video a like",
+   "target": 3.1,
+   "actual": 3.1
+  },
+  {
+   "phrase": "Next, a trick",
+   "target": 7.42,
+   "actual": 7.43
+  },
+  {
+   "phrase": "I want to cut a lid off",
+   "target": 13.39,
+   "actual": 13.4
+  },
+  {
+   "phrase": "Click Pick face",
+   "target": 16.97,
+   "actual": 16.97
+  },
+  {
+   "phrase": "then click the top of the box",
+   "target": 17.93,
+   "actual": 19
+  },
+  {
+   "phrase": "A blue plane under the pointer",
+   "target": 19.8,
+   "actual": 22.57
+  },
+  {
+   "phrase": "Now a new field shows up",
+   "target": 26.39,
+   "actual": 26.4
+  },
+  {
+   "phrase": "I type minus fifteen",
+   "target": 32.22,
+   "actual": 32.22
+  },
+  {
+   "phrase": "and the plane drops",
+   "target": 33.39,
+   "actual": 34.9
+  },
+  {
+   "phrase": "under Connectors I pick Lip",
+   "target": 41.5,
+   "actual": 43
+  },
+  {
+   "phrase": "A ring stands up",
+   "target": 45.1,
+   "actual": 46.61
+  },
+  {
+   "phrase": "Split model, and the box",
+   "target": 51.05,
+   "actual": 52.56
+  },
+  {
+   "phrase": "Pick face works on a sloped face",
+   "target": 54.85,
+   "actual": 56.43
+  }
+ ]
+}

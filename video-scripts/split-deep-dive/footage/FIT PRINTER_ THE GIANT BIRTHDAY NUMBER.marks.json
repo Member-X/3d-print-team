@@ -1,0 +1,105 @@
+{
+ "slot": 81.79999999999995,
+ "marks": [
+  {
+   "phrase": "Even pieces are fine",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "A part that's too big in two directions",
+   "target": 2.63,
+   "actual": 2.63
+  },
+  {
+   "phrase": "This is a birthday number two",
+   "target": 6.25,
+   "actual": 6.26
+  },
+  {
+   "phrase": "It's way too big",
+   "target": 10.76,
+   "actual": 10.77
+  },
+  {
+   "phrase": "Switch the mode to Fit printer",
+   "target": 14.71,
+   "actual": 14.71
+  },
+  {
+   "phrase": "It takes the plate size",
+   "target": 16.71,
+   "actual": 18.32
+  },
+  {
+   "phrase": "an even grid of cuts",
+   "target": 21.37,
+   "actual": 21.89
+  },
+  {
+   "phrase": "Each piece keeps a margin",
+   "target": 26.56,
+   "actual": 26.56
+  },
+  {
+   "phrase": "With no printer in the settings",
+   "target": 30.45,
+   "actual": 30.46
+  },
+  {
+   "phrase": "you can type your own plate size",
+   "target": 34.22,
+   "actual": 34.24
+  },
+  {
+   "phrase": "Before you cut, the panel shows the plan",
+   "target": 37.41,
+   "actual": 37.41
+  },
+  {
+   "phrase": "On a plate that's longer",
+   "target": 46.88,
+   "actual": 46.89
+  },
+  {
+   "phrase": "This plate is square",
+   "target": 52.99,
+   "actual": 53
+  },
+  {
+   "phrase": "I add dowels",
+   "target": 56.2,
+   "actual": 56.21
+  },
+  {
+   "phrase": "A peg or tongue that sticks out",
+   "target": 58.48,
+   "actual": 58.48
+  },
+  {
+   "phrase": "so none gets cut in half",
+   "target": 64.18,
+   "actual": 64.18
+  },
+  {
+   "phrase": "Split model, and every piece",
+   "target": 66.29,
+   "actual": 66.29
+  },
+  {
+   "phrase": "The status bar tells you",
+   "target": 68.89,
+   "actual": 68.9
+  },
+  {
+   "phrase": "One limit to know",
+   "target": 71.88,
+   "actual": 71.88
+  },
+  {
+   "phrase": "For a grid like this",
+   "target": 78.21,
+   "actual": 78.22
+  }
+ ]
+}

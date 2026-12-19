@@ -1,0 +1,100 @@
+{
+ "slot": 61.31999999999999,
+ "marks": [
+  {
+   "phrase": "This is a cylinder",
+   "target": 1.7,
+   "actual": 1.71
+  },
+  {
+   "phrase": "I want a pen holder",
+   "target": 6.36,
+   "actual": 6.38
+  },
+  {
+   "phrase": "Plane orientation has three choices",
+   "target": 9.33,
+   "actual": 9.34
+  },
+  {
+   "phrase": "Y between front and back",
+   "target": 13.4,
+   "actual": 13.4
+  },
+  {
+   "phrase": "Z makes a level cut",
+   "target": 15.25,
+   "actual": 15.25
+  },
+  {
+   "phrase": "I pick Z",
+   "target": 17.71,
+   "actual": 17.73
+  },
+  {
+   "phrase": "The plane starts in the middle",
+   "target": 20.41,
+   "actual": 20.42
+  },
+  {
+   "phrase": "type a number",
+   "target": 23.64,
+   "actual": 23.64
+  },
+  {
+   "phrase": "grab the arrow",
+   "target": 24.52,
+   "actual": 25.09
+  },
+  {
+   "phrase": "The arrow keys nudge",
+   "target": 26.66,
+   "actual": 26.71
+  },
+  {
+   "phrase": "two rotation sliders",
+   "target": 30.8,
+   "actual": 30.81
+  },
+  {
+   "phrase": "and the cut runs at a slant",
+   "target": 33.69,
+   "actual": 33.69
+  },
+  {
+   "phrase": "press T for See-through",
+   "target": 37.53,
+   "actual": 37.54
+  },
+  {
+   "phrase": "It only changes the view",
+   "target": 38.87,
+   "actual": 39.47
+  },
+  {
+   "phrase": "Then Split model",
+   "target": 42.1,
+   "actual": 42.1
+  },
+  {
+   "phrase": "Each part the plane crosses",
+   "target": 44.72,
+   "actual": 44.73
+  },
+  {
+   "phrase": "I delete the top",
+   "target": 49.89,
+   "actual": 49.89
+  },
+  {
+   "phrase": "Its flat bottom",
+   "target": 52.97,
+   "actual": 52.97
+  },
+  {
+   "phrase": "Lay flat on face",
+   "target": 58,
+   "actual": 58.01
+  }
+ ]
+}

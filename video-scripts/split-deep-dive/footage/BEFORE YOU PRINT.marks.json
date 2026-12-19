@@ -1,0 +1,45 @@
+{
+ "slot": 33.01999999999998,
+ "marks": [
+  {
+   "phrase": "A few quick things",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "Pick a print side",
+   "target": 2.47,
+   "actual": 2.47
+  },
+  {
+   "phrase": "Keep pegs and tongues off the bed",
+   "target": 9.13,
+   "actual": 9.14
+  },
+  {
+   "phrase": "For dowels, plugs and teeth",
+   "target": 13.49,
+   "actual": 13.5
+  },
+  {
+   "phrase": "If you've done the fit test",
+   "target": 18.16,
+   "actual": 18.16
+  },
+  {
+   "phrase": "Printer play",
+   "target": 21.79,
+   "actual": 21.8
+  },
+  {
+   "phrase": "And print one seam first",
+   "target": 25.17,
+   "actual": 25.18
+  },
+  {
+   "phrase": "It's a small print",
+   "target": 29.97,
+   "actual": 29.97
+  }
+ ]
+}

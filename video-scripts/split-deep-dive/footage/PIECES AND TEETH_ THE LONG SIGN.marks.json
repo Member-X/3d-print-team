@@ -1,0 +1,120 @@
+{
+ "slot": 92.74000000000002,
+ "marks": [
+  {
+   "phrase": "This sign is six hundred",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "It won't fit this printer",
+   "target": 2.27,
+   "actual": 2.28
+  },
+  {
+   "phrase": "I choose X",
+   "target": 6.06,
+   "actual": 7.27
+  },
+  {
+   "phrase": "then set Pieces to three",
+   "target": 8.58,
+   "actual": 10.49
+  },
+  {
+   "phrase": "Two planes appear",
+   "target": 10.3,
+   "actual": 12.5
+  },
+  {
+   "phrase": "The cuts are evenly spaced",
+   "target": 15.98,
+   "actual": 17.18
+  },
+  {
+   "phrase": "You can go up to ten pieces",
+   "target": 21.98,
+   "actual": 23.19
+  },
+  {
+   "phrase": "The pieces are numbered",
+   "target": 26.28,
+   "actual": 27.49
+  },
+  {
+   "phrase": "I'll use the new connector, Teeth",
+   "target": 33.49,
+   "actual": 34.69
+  },
+  {
+   "phrase": "It turns each seam",
+   "target": 35.29,
+   "actual": 36.73
+  },
+  {
+   "phrase": "The pieces mesh together",
+   "target": 40.24,
+   "actual": 41.44
+  },
+  {
+   "phrase": "Tooth shape gives you",
+   "target": 44.04,
+   "actual": 45.26
+  },
+  {
+   "phrase": "I pick Triangle",
+   "target": 48.12,
+   "actual": 49.32
+  },
+  {
+   "phrase": "Tooth depth sets",
+   "target": 50.12,
+   "actual": 51.33
+  },
+  {
+   "phrase": "A white wave on the plane",
+   "target": 54.18,
+   "actual": 55.39
+  },
+  {
+   "phrase": "Teeth don't lock on their own",
+   "target": 57.39,
+   "actual": 58.6
+  },
+  {
+   "phrase": "they line the pieces up",
+   "target": 60.59,
+   "actual": 62.21
+  },
+  {
+   "phrase": "The teeth add a few millimeters",
+   "target": 65.79,
+   "actual": 67
+  },
+  {
+   "phrase": "With plugs and lips",
+   "target": 69.1,
+   "actual": 70.31
+  },
+  {
+   "phrase": "Swap sides turns the plane around",
+   "target": 73.57,
+   "actual": 74.77
+  },
+  {
+   "phrase": "A dovetail can swap by itself",
+   "target": 77.94,
+   "actual": 79.15
+  },
+  {
+   "phrase": "And with dowels",
+   "target": 82.9,
+   "actual": 84.12
+  },
+  {
+   "phrase": "Place by hand lets you click",
+   "target": 85.26,
+   "actual": 86.47
+  }
+ ]
+}

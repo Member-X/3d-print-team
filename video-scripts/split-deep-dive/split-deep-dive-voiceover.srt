@@ -1,0 +1,664 @@
+1
+00:00:00,000 --> 00:00:03,899
+A split tool sounds like it does one thing: it cuts a model in half.
+
+2
+00:00:04,779 --> 00:00:09,673
+In Layerling, a free CAD program that runs in your browser, the Split button has four jobs.
+
+3
+00:00:10,553 --> 00:00:14,206
+It cuts a part in two, at any angle, with connectors that line the pieces up.
+
+4
+00:00:14,386 --> 00:00:17,726
+It chops a model that's too big for your printer into pieces that fit.
+
+5
+00:00:18,606 --> 00:00:22,042
+It makes a part longer, without stretching the bits that should stay the same.
+
+6
+00:00:22,222 --> 00:00:26,925
+And it splits a painted model into one part per color, so a printer with one spool can print it.
+
+7
+00:00:27,805 --> 00:00:31,783
+I'll show you all four, with real projects, and the settings that make each one work.
+
+8
+00:00:31,963 --> 00:00:34,838
+Split is in the toolbar, under Split and shape.
+
+9
+00:00:35,018 --> 00:00:39,578
+Select one or more parts, click it, and a see-through plane shows where the cut will go.
+
+10
+00:00:39,758 --> 00:00:42,367
+A white line marks where that plane meets the part.
+
+11
+00:00:43,247 --> 00:00:47,264
+Nothing changes until you apply it, so you can move the plane around as much as you like.
+
+12
+00:00:48,144 --> 00:00:54,858
+At the top of the panel there's a Mode row with the four jobs: Split in two, Stretch, Fit printer, and By colour.
+
+13
+00:00:55,738 --> 00:00:58,609
+Your slicer can cut too, usually one cut at a time.
+
+14
+00:00:58,789 --> 00:01:03,776
+Layerling adds many cuts at once, cutting to fit your plate, stretching, and splitting by color.
+
+15
+00:01:04,656 --> 00:01:06,476
+One thing to know first.
+
+16
+00:01:06,656 --> 00:01:10,500
+The parts that come out are plain meshes, so their size and text settings are gone.
+
+17
+00:01:10,680 --> 00:01:12,500
+Finish those before you split.
+
+18
+00:01:12,680 --> 00:01:14,752
+If you forget, Undo brings it back.
+
+19
+00:01:15,632 --> 00:01:20,335
+I covered dowels, dovetails, lips and magnets in my joining parts video, linked in the description.
+
+20
+00:01:20,515 --> 00:01:22,716
+Today you'll see a lip and the new teeth.
+
+21
+00:01:22,896 --> 00:01:24,716
+Let's start simple.
+
+22
+00:01:24,896 --> 00:01:29,381
+This is a cylinder, eighty across and a hundred and twenty tall, hollowed with an open top.
+
+23
+00:01:29,561 --> 00:01:31,651
+I want a pen holder with a slanted rim.
+
+24
+00:01:32,531 --> 00:01:34,510
+Plane orientation has three choices.
+
+25
+00:01:34,690 --> 00:01:40,734
+X cuts between left and right, Y between front and back, and Z makes a level cut, top from bottom.
+
+26
+00:01:40,914 --> 00:01:42,734
+I pick Z.
+
+27
+00:01:43,614 --> 00:01:45,434
+The plane starts in the middle.
+
+28
+00:01:45,614 --> 00:01:49,677
+You can drag the slider, type a number, or grab the arrow on the plane and pull it.
+
+29
+00:01:49,857 --> 00:01:51,677
+The arrow keys nudge it too.
+
+30
+00:01:52,557 --> 00:01:55,049
+Under the position there are two rotation sliders.
+
+31
+00:01:55,229 --> 00:01:58,294
+I turn the plane thirty degrees, and the cut runs at a slant.
+
+32
+00:01:59,174 --> 00:02:01,892
+If the part hides the cut line, press T for See-through.
+
+33
+00:02:02,072 --> 00:02:04,423
+It only changes the view, not the model.
+
+34
+00:02:05,303 --> 00:02:07,745
+Then Split model, or press Enter.
+
+35
+00:02:07,925 --> 00:02:12,906
+Each part the plane crosses becomes two closed parts, named with a plus and a minus for their side.
+
+36
+00:02:13,086 --> 00:02:15,292
+I delete the top, and there's my pen holder.
+
+37
+00:02:16,172 --> 00:02:19,472
+Its flat bottom is already on the plate, so it prints as it is.
+
+38
+00:02:19,652 --> 00:02:24,045
+For a piece that's cut loose, Lay flat on face turns it onto any flat face you click.
+
+39
+00:02:24,225 --> 00:02:26,045
+That's the first job done.
+
+40
+00:02:26,225 --> 00:02:28,797
+If this is useful so far, give the video a like.
+
+41
+00:02:28,977 --> 00:02:31,757
+It really helps the channel grow, and it means a lot to us.
+
+42
+00:02:31,937 --> 00:02:33,757
+Next, a trick I use a lot.
+
+43
+00:02:33,937 --> 00:02:37,729
+This box is hollow and closed on every side, with three millimeter walls.
+
+44
+00:02:37,909 --> 00:02:40,609
+I want to cut a lid off the top, fifteen millimeters tall.
+
+45
+00:02:41,489 --> 00:02:44,140
+Click Pick face, then click the top of the box.
+
+46
+00:02:44,320 --> 00:02:50,026
+A blue plane under the pointer shows which face it will take, and the cut plane jumps onto it, turned to match.
+
+47
+00:02:50,906 --> 00:02:53,847
+Now a new field shows up, called From face.
+
+48
+00:02:54,027 --> 00:02:56,562
+It's how far the plane sits from the face you picked.
+
+49
+00:02:56,742 --> 00:03:00,761
+I type minus fifteen, and the plane drops fifteen millimeters below the top.
+
+50
+00:03:00,941 --> 00:03:02,761
+No math needed.
+
+51
+00:03:03,641 --> 00:03:07,443
+A lid that just sits there would slide off, so under Connectors I pick Lip.
+
+52
+00:03:07,623 --> 00:03:09,443
+It's made for hollow parts.
+
+53
+00:03:09,623 --> 00:03:14,686
+A ring stands up from the wall of one half and fits into a recess in the other, so the lid presses on.
+
+54
+00:03:15,566 --> 00:03:18,492
+Split model, and the box has a lid that pushes into place.
+
+55
+00:03:19,372 --> 00:03:24,816
+Pick face works on a sloped face too, so you can cut parallel to a slant without working out any angles.
+
+56
+00:03:24,996 --> 00:03:27,395
+This sign is six hundred millimeters long.
+
+57
+00:03:27,575 --> 00:03:30,477
+It won't fit this printer, so it needs more than one cut.
+
+58
+00:03:31,357 --> 00:03:35,420
+I choose X, with both rotations at zero, then set Pieces to three.
+
+59
+00:03:35,600 --> 00:03:40,395
+Two planes appear, two hundred millimeters apart, so the sign is cut into thirds along its length.
+
+60
+00:03:41,275 --> 00:03:43,295
+The cuts are evenly spaced by length.
+
+61
+00:03:43,475 --> 00:03:46,403
+On a part that's thicker at one end, the pieces won't weigh the same.
+
+62
+00:03:47,283 --> 00:03:51,397
+You can go up to ten pieces at once, and one Undo puts the whole thing back.
+
+63
+00:03:51,577 --> 00:03:57,189
+The pieces are numbered along the cut, one of three, two of three, and three of three, so you know the order.
+
+64
+00:03:58,069 --> 00:04:00,413
+For the seams, I'll use the new connector, Teeth.
+
+65
+00:04:00,593 --> 00:04:05,356
+It turns each seam into a row of interlocking teeth that runs straight through the thickness of the sign.
+
+66
+00:04:05,536 --> 00:04:08,463
+The pieces mesh together and print flat, with no supports.
+
+67
+00:04:09,343 --> 00:04:13,241
+Tooth shape gives you Triangle, a sawtooth, or Square, for finger joints.
+
+68
+00:04:13,421 --> 00:04:15,241
+I pick Triangle.
+
+69
+00:04:15,421 --> 00:04:19,303
+Tooth depth sets how far the teeth reach across the seam, half into each side.
+
+70
+00:04:19,483 --> 00:04:21,809
+A white wave on the plane shows where they'll be.
+
+71
+00:04:22,689 --> 00:04:25,523
+Teeth don't lock on their own, so you still glue the seams.
+
+72
+00:04:25,703 --> 00:04:30,912
+But they line the pieces up along the whole seam, and the zigzag gives the glue more surface than a straight cut.
+
+73
+00:04:31,092 --> 00:04:33,524
+The teeth add a few millimeters to each piece, too.
+
+74
+00:04:34,404 --> 00:04:38,689
+With plugs and lips, the part that sticks out goes on the half behind the plane's arrow.
+
+75
+00:04:38,869 --> 00:04:43,062
+Swap sides turns the plane around, so the halves trade jobs without moving the cut.
+
+76
+00:04:43,242 --> 00:04:47,325
+A dovetail can swap by itself when that gives it more room, so check the preview.
+
+77
+00:04:48,205 --> 00:04:56,359
+And with dowels, plugs, magnets or a dovetail, Place by hand lets you click on the plane to put each one exactly where you want, like on the thick part of a model.
+
+78
+00:04:56,539 --> 00:04:59,286
+Even pieces are fine for a long, flat part.
+
+79
+00:04:59,466 --> 00:05:02,209
+A part that's too big in two directions needs a grid.
+
+80
+00:05:03,089 --> 00:05:07,424
+This is a birthday number two, about two hundred and eighty wide and four hundred long.
+
+81
+00:05:07,604 --> 00:05:10,666
+It's way too big for a two hundred and fifty-six millimeter plate.
+
+82
+00:05:11,546 --> 00:05:13,366
+Switch the mode to Fit printer.
+
+83
+00:05:13,546 --> 00:05:16,986
+It takes the plate size from the printer chosen in the design's settings.
+
+84
+00:05:17,166 --> 00:05:22,519
+Then it works out an even grid of cuts, in X, Y and Z at once, with as few pieces as it can.
+
+85
+00:05:23,399 --> 00:05:27,108
+Each piece keeps a margin from the edge of the plate, five millimeters to start.
+
+86
+00:05:27,288 --> 00:05:33,367
+With no printer in the settings, it uses the workplane, with no height limit, and you can type your own plate size for this one cut.
+
+87
+00:05:34,247 --> 00:05:36,513
+Before you cut, the panel shows the plan.
+
+88
+00:05:36,693 --> 00:05:42,844
+Here, that's two by two, so four pieces, each at most a hundred and forty by two hundred, before connectors.
+
+89
+00:05:43,724 --> 00:05:49,650
+On a plate that's longer one way than the other, it also tries the part turned ninety degrees, and tells you if that needs fewer pieces.
+
+90
+00:05:49,830 --> 00:05:52,164
+This plate is square, so turning wouldn't help.
+
+91
+00:05:53,044 --> 00:05:55,143
+I add dowels to line the pieces up.
+
+92
+00:05:55,323 --> 00:06:02,249
+A peg or tongue that sticks out of a piece counts toward its size, and the connectors stay clear of the other cuts, so none gets cut in half.
+
+93
+00:06:03,129 --> 00:06:05,553
+Split model, and every piece gets measured again.
+
+94
+00:06:05,733 --> 00:06:07,838
+The status bar tells you if they all fit.
+
+95
+00:06:08,718 --> 00:06:10,538
+One limit to know.
+
+96
+00:06:10,718 --> 00:06:14,871
+A dovetail, a lip or teeth only work when the part is cut in one direction.
+
+97
+00:06:15,051 --> 00:06:18,157
+For a grid like this, use dowels, plugs or magnets.
+
+98
+00:06:18,337 --> 00:06:20,829
+Next is Stretch, and it's one of my favorites.
+
+99
+00:06:21,009 --> 00:06:24,939
+It's for models you downloaded as an STL, with no CAD file to change.
+
+100
+00:06:25,119 --> 00:06:28,968
+I've got two from MakerWorld, both credited on screen and in the description.
+
+101
+00:06:29,848 --> 00:06:32,837
+First, Box with compartments by Wiciu121.
+
+102
+00:06:33,017 --> 00:06:35,534
+Say one column is too short for your screwdrivers.
+
+103
+00:06:35,714 --> 00:06:40,648
+Switch to Stretch, put the plane through that column, and type the extra length in Longer by.
+
+104
+00:06:40,828 --> 00:06:42,648
+I type forty.
+
+105
+00:06:43,528 --> 00:06:49,779
+A dashed outline shows where the far end will land, and a moment later the stretched box appears see-through over the old one.
+
+106
+00:06:50,659 --> 00:06:52,479
+Click Stretch.
+
+107
+00:06:52,659 --> 00:06:56,770
+The walls and floor along that column get longer, and the other compartments keep their size.
+
+108
+00:06:56,950 --> 00:07:00,164
+Flip direction turns the arrow around, so the box grows the other way.
+
+109
+00:07:01,044 --> 00:07:07,167
+A minus number takes a slice out instead, on the arrow's side, so keep that slice clear of dividers and corners.
+
+110
+00:07:08,047 --> 00:07:09,867
+Now a round one.
+
+111
+00:07:10,047 --> 00:07:15,896
+This storage jar by WebLabor is eighty across and sixty tall, with grooves down the side and a screw thread at the top.
+
+112
+00:07:16,076 --> 00:07:17,896
+I want it taller.
+
+113
+00:07:18,776 --> 00:07:23,064
+I pick Z, so the plane lies level, and put it halfway up, where the wall runs straight.
+
+114
+00:07:23,244 --> 00:07:25,175
+Longer by forty, and Stretch.
+
+115
+00:07:26,055 --> 00:07:27,893
+The jar is now a hundred tall.
+
+116
+00:07:28,073 --> 00:07:33,092
+The grooves just got longer, and the thread at the top didn't change, so the same cap still screws on.
+
+117
+00:07:33,972 --> 00:07:35,792
+That's the rule for round parts.
+
+118
+00:07:35,972 --> 00:07:38,591
+The wall has to run straight in the direction you stretch.
+
+119
+00:07:38,771 --> 00:07:40,591
+A cylinder standing up is fine.
+
+120
+00:07:40,771 --> 00:07:46,571
+Put the plane through a curve, like the rounded bottom of a bowl, and the cut gets drawn out straight, so the shape changes.
+
+121
+00:07:47,451 --> 00:07:49,384
+Stretch needs a closed mesh, too.
+
+122
+00:07:49,564 --> 00:07:53,367
+If Layerling finds openings it can't close, repair the STL first.
+
+123
+00:07:54,247 --> 00:07:59,310
+The last one is a grip I made in Layerling, with a smooth ring at the bottom and a diamond knurl above it.
+
+124
+00:07:59,490 --> 00:08:03,196
+Stretched with the normal fill, the diamonds would turn into long stripes.
+
+125
+00:08:04,076 --> 00:08:05,909
+So under Fill with, I pick Pattern.
+
+126
+00:08:06,089 --> 00:08:10,161
+Put the plane inside the pattern, with at least one full row of diamonds behind it.
+
+127
+00:08:10,341 --> 00:08:13,984
+Layerling finds how far apart they repeat and lays in whole rows.
+
+128
+00:08:14,164 --> 00:08:17,418
+Each copy gets drawn out a little so the length comes out exactly.
+
+129
+00:08:18,298 --> 00:08:20,118
+And Replace does something else.
+
+130
+00:08:20,298 --> 00:08:22,412
+It wipes a texture off and keeps the length.
+
+131
+00:08:22,592 --> 00:08:28,330
+Put the plane on the smooth ring, with the arrow toward the knurl, set Replace over, and click Replace.
+
+132
+00:08:28,510 --> 00:08:32,235
+The smooth ring now runs further up the grip, and the length stays the same.
+
+133
+00:08:32,415 --> 00:08:35,756
+The last job is for anyone without a color changer on their printer.
+
+134
+00:08:36,636 --> 00:08:41,250
+If the color is only on top, like a name, a filament change at a set height is easier.
+
+135
+00:08:41,430 --> 00:08:43,302
+I showed that in my name ornament video.
+
+136
+00:08:43,482 --> 00:08:47,477
+But this die has dots on all six sides, and a height change can't do that.
+
+137
+00:08:48,357 --> 00:08:50,177
+The die is one body.
+
+138
+00:08:50,357 --> 00:08:54,612
+I used Paint, from the Surface group, with Circle, and clicked each dot to paint it white.
+
+139
+00:08:55,492 --> 00:08:57,533
+Now Split, mode By colour.
+
+140
+00:08:57,713 --> 00:08:59,533
+The panel lists the colors it found.
+
+141
+00:08:59,713 --> 00:09:04,602
+The color with the most area stays as the main part, and every other color gets cut out of it.
+
+142
+00:09:05,482 --> 00:09:08,158
+Each color goes in as deep as its size suggests.
+
+143
+00:09:08,338 --> 00:09:11,501
+Thin lines go a millimeter or two, and bigger spots go deeper.
+
+144
+00:09:11,681 --> 00:09:14,506
+Leave Depth at zero for that, or set your own limit.
+
+145
+00:09:15,386 --> 00:09:21,771
+Click Split by colour, and all the white comes out as one new part, made of separate dots, sitting in matching pockets in the die.
+
+146
+00:09:22,651 --> 00:09:25,086
+Print the die in one color and the dots in the other.
+
+147
+00:09:25,266 --> 00:09:29,659
+The pockets are cut to the exact size, with no extra room, so test one dot first.
+
+148
+00:09:29,839 --> 00:09:32,217
+If it's tight, sand it a little, then glue them in.
+
+149
+00:09:33,097 --> 00:09:38,206
+And if a piece is still too big for your plate, check the box underneath, and it goes on through Fit printer, too.
+
+150
+00:09:38,386 --> 00:09:40,283
+A few quick things before you print.
+
+151
+00:09:41,163 --> 00:09:42,983
+Pick a print side for each piece.
+
+152
+00:09:43,163 --> 00:09:47,641
+A broad, flat face usually goes down, and flat parts like the sign just stay flat.
+
+153
+00:09:47,821 --> 00:09:51,303
+Keep pegs and tongues off the bed, and check for overhangs in your slicer.
+
+154
+00:09:52,183 --> 00:09:56,673
+For dowels, plugs and teeth, the clearance starts at point two millimeters on each side.
+
+155
+00:09:56,853 --> 00:10:02,976
+If you've done the fit test from my every-lid video and saved your result under Printer play, it starts from your printer's own number.
+
+156
+00:10:03,856 --> 00:10:08,478
+And print one seam first, in the same filament and the same way up, before the whole model.
+
+157
+00:10:08,658 --> 00:10:11,230
+It's a small print, and it tells you if the fit is right.
+
+158
+00:10:11,410 --> 00:10:13,655
+So that's the Split tool, with all four jobs.
+
+159
+00:10:13,835 --> 00:10:17,355
+Split in two, at any angle, from a face, or into pieces with teeth.
+
+160
+00:10:17,535 --> 00:10:19,652
+Fit printer, for models that are too big.
+
+161
+00:10:20,532 --> 00:10:23,376
+Stretch, to make a part longer without stretching the rest.
+
+162
+00:10:23,556 --> 00:10:26,406
+And By colour, for multi-color prints with one spool.
+
+163
+00:10:27,286 --> 00:10:29,106
+Which one will you try first?
+
+164
+00:10:29,286 --> 00:10:31,106
+Tell me in the comments.
+
+165
+00:10:31,986 --> 00:10:38,112
+If this helped, give it a like, share it with someone who prints big projects, and subscribe for more free CAD tutorials.
+
+166
+00:10:38,992 --> 00:10:40,812
+See you in the next one.
+

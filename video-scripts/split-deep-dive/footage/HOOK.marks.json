@@ -1,0 +1,45 @@
+{
+ "slot": 31.96,
+ "marks": [
+  {
+   "phrase": "A split tool sounds like",
+   "target": 0,
+   "actual": 0.31
+  },
+  {
+   "phrase": "In Layerling, a free CAD",
+   "target": 4.48,
+   "actual": 4.48
+  },
+  {
+   "phrase": "the Split button has four jobs",
+   "target": 7.71,
+   "actual": 7.71
+  },
+  {
+   "phrase": "It cuts a part in two",
+   "target": 10.25,
+   "actual": 10.26
+  },
+  {
+   "phrase": "It chops a model",
+   "target": 14.09,
+   "actual": 14.09
+  },
+  {
+   "phrase": "It makes a part longer",
+   "target": 18.31,
+   "actual": 18.32
+  },
+  {
+   "phrase": "And it splits a painted model",
+   "target": 21.92,
+   "actual": 21.92
+  },
+  {
+   "phrase": "I'll show you all four",
+   "target": 27.5,
+   "actual": 27.51
+  }
+ ]
+}

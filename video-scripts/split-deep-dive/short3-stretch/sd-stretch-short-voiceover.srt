@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:05,250
+This jar is just an STL, and I made it forty millimeters taller without touching the screw thread.
+
+2
+00:00:05,430 --> 00:00:10,596
+It's the Storage jar by WebLabor, from MakerWorld, eighty millimeters across and sixty tall.
+
+3
+00:00:10,776 --> 00:00:12,596
+I only have the STL to work with.
+
+4
+00:00:12,776 --> 00:00:15,557
+In Layerling's Split tool, I switch the mode to Stretch.
+
+5
+00:00:15,737 --> 00:00:20,654
+I pick Z, so the plane lies level, and put it halfway up, where the wall runs straight.
+
+6
+00:00:20,834 --> 00:00:22,775
+Longer by forty, and Stretch.
+
+7
+00:00:22,955 --> 00:00:24,775
+The jar is now a hundred tall.
+
+8
+00:00:24,955 --> 00:00:30,801
+The grooves down the side just got longer, and the thread at the top didn't change, so the same cap should still screw on.
+
+9
+00:00:30,981 --> 00:00:34,227
+That works cleanly where the wall runs straight in the direction you stretch.
+
+10
+00:00:34,407 --> 00:00:40,081
+Put the plane through a curve, like the bottom of a bowl, and the curve gets drawn out straight, so the shape changes.
+
+11
+00:00:40,261 --> 00:00:43,606
+Stretch also needs a closed mesh, with no gaps in the surface.
+
+12
+00:00:43,786 --> 00:00:48,369
+The full video stretches a box and a knurled grip too, and this jar is the easy one.
+

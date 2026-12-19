@@ -1,0 +1,52 @@
+1
+00:00:00,000 --> 00:00:03,530
+A hollow box can give you its own lid, and you don't have to measure a thing.
+
+2
+00:00:03,710 --> 00:00:06,726
+This one is closed on every side, with three millimeter walls.
+
+3
+00:00:06,906 --> 00:00:11,166
+In Layerling I open Split, click Pick face, then click the top of the box.
+
+4
+00:00:11,346 --> 00:00:13,411
+The cut plane jumps onto that face.
+
+5
+00:00:13,591 --> 00:00:16,437
+A new field shows up, called From face.
+
+6
+00:00:16,617 --> 00:00:19,053
+It's how far the plane sits from the face you picked.
+
+7
+00:00:19,233 --> 00:00:21,053
+I type minus fifteen.
+
+8
+00:00:21,233 --> 00:00:23,697
+The plane drops fifteen millimeters below the top.
+
+9
+00:00:23,877 --> 00:00:27,994
+A lid that just sits there could slide sideways, so under Connectors I pick Lip.
+
+10
+00:00:28,174 --> 00:00:29,994
+It's made for hollow parts.
+
+11
+00:00:30,174 --> 00:00:33,983
+A ring stands up from the wall of one half and fits into a recess in the other.
+
+12
+00:00:34,163 --> 00:00:37,125
+Split model, and the box has a lid that pushes into place.
+
+13
+00:00:37,305 --> 00:00:42,230
+The full video shows three more jobs for the Split tool, but this lid is the trick I use most.
+

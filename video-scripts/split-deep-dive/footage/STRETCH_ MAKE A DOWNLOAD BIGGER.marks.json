@@ -1,5 +1,5 @@
 {
- "slot": 135.57,
+ "slot": 147.28,
  "marks": [
   {
    "phrase": "Next is Stretch",
@@ -19,157 +19,157 @@
   {
    "phrase": "Say one column is too short",
    "target": 14.38,
-   "actual": 14.38
+   "actual": 14.39
   },
   {
    "phrase": "Switch to Stretch",
    "target": 17.07,
-   "actual": 17.07
+   "actual": 17.09
   },
   {
    "phrase": "put the plane through that column",
    "target": 18.08,
-   "actual": 21.2
+   "actual": 21.34
   },
   {
    "phrase": "I type forty",
    "target": 22.19,
-   "actual": 22.95
+   "actual": 24.93
   },
   {
    "phrase": "A dashed outline shows",
    "target": 24.89,
-   "actual": 26.4
+   "actual": 29.57
   },
   {
    "phrase": "the stretched box appears",
    "target": 28.41,
-   "actual": 29.92
+   "actual": 33.09
   },
   {
    "phrase": "Click Stretch",
    "target": 32.02,
-   "actual": 33.52
+   "actual": 36.71
   },
   {
    "phrase": "the other compartments keep",
    "target": 36.41,
-   "actual": 37.91
+   "actual": 41.1
   },
   {
    "phrase": "Flip direction turns the arrow",
    "target": 38.31,
-   "actual": 40.33
+   "actual": 43.51
   },
   {
    "phrase": "A minus number takes a slice out",
    "target": 42.4,
-   "actual": 43.91
+   "actual": 47.38
   },
   {
    "phrase": "keep that slice clear",
    "target": 46.01,
-   "actual": 47.51
+   "actual": 51
   },
   {
    "phrase": "Now a round one",
    "target": 49.41,
-   "actual": 50.91
+   "actual": 54.39
   },
   {
    "phrase": "I want it taller",
    "target": 57.44,
-   "actual": 58.94
+   "actual": 62.42
   },
   {
    "phrase": "I pick Z",
    "target": 60.14,
-   "actual": 61.64
+   "actual": 65.12
   },
   {
    "phrase": "put it halfway up",
    "target": 62.06,
-   "actual": 66.2
+   "actual": 69.79
   },
   {
    "phrase": "Longer by forty",
    "target": 64.6,
-   "actual": 67.89
+   "actual": 71.82
   },
   {
    "phrase": "The jar is now a hundred tall",
    "target": 67.42,
-   "actual": 70.96
+   "actual": 74.92
   },
   {
    "phrase": "the thread at the top",
    "target": 71.06,
-   "actual": 72.56
+   "actual": 78.27
   },
   {
    "phrase": "That's the rule for round parts",
    "target": 75.33,
-   "actual": 76.84
+   "actual": 82.55
   },
   {
    "phrase": "Stretch needs a closed mesh",
    "target": 88.81,
-   "actual": 90.32
+   "actual": 96.02
   },
   {
    "phrase": "The last one is a grip",
    "target": 95.61,
-   "actual": 97.12
+   "actual": 102.82
   },
   {
    "phrase": "Stretched with the normal fill",
    "target": 100.85,
-   "actual": 102.35
+   "actual": 108.06
   },
   {
    "phrase": "I pick Pattern",
    "target": 106.48,
-   "actual": 111.57
+   "actual": 116.45
   },
   {
    "phrase": "Put the plane inside the pattern",
    "target": 107.45,
-   "actual": 114.24
+   "actual": 118.67
   },
   {
    "phrase": "Layerling finds how far apart",
    "target": 111.7,
-   "actual": 116.46
+   "actual": 123.13
   },
   {
    "phrase": "Each copy gets drawn out",
    "target": 115.52,
-   "actual": 118.46
+   "actual": 126.96
   },
   {
    "phrase": "And Replace does something else",
    "target": 119.66,
-   "actual": 122.04
+   "actual": 131.09
   },
   {
    "phrase": "Put the plane on the smooth ring",
    "target": 123.95,
-   "actual": 125.46
+   "actual": 135.37
   },
   {
    "phrase": "set Replace over",
    "target": 127.68,
-   "actual": 129.19
+   "actual": 139.1
   },
   {
    "phrase": "and click Replace",
    "target": 128.69,
-   "actual": 132.27
+   "actual": 142.28
   },
   {
    "phrase": "The smooth ring now runs",
    "target": 129.87,
-   "actual": 133.67
+   "actual": 143.67
   }
  ]
 }

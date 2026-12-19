@@ -202,7 +202,7 @@ S["WHERE IT LIVES"] = async () => {
   await say("a see-through plane"); await cap("The cut plane", 1600);
   await say("A white line marks"); await cap("White line: where the cut meets the part", 2200);
   await say("Nothing changes until you apply"); await cap("Nothing changes until you apply", 2400);
-  await say("a Mode row"); for (const m of ["Split in two", "Stretch", "Fit printer", "By colour"]) await point(modeBtn(m), m, 700);
+  await say("under Mode"); for (const m of ["Split in two", "Stretch", "Fit printer", "By colour"]) await point(modeBtn(m), m, 700);
   await say("Your slicer can cut too"); await cap("Slicer: one cut at a time", 2000);
   await say("Layerling adds many cuts"); await cap("Many cuts · fit the plate · stretch · by color", 2600);
   await say("One thing to know first"); await lab("SPLIT PARTS = MESHES · FINISH SIZES + TEXT FIRST");
@@ -250,7 +250,7 @@ S["PICK FACE: A LID FROM ANY BOX"] = async () => {
   await say("then click the top of the box"); await clickTopFace();
   await say("A blue plane under the pointer"); { const v = await posField().inputValue().catch(() => "?"); console.log("  pick face -> position", v); } await cap("The plane jumps onto the face", 1800);
   await say("Now a new field shows up"); { const ff = page.getByRole("textbox", { name: "Distance of the split plane from the picked face" }).first(); if (await ff.count()) { await point(ff, "From face", 1400); await say("I type minus fifteen"); await field(ff, -15, "From face: -15", 300); } else { console.log("  NO From face field"); await say("I type minus fifteen"); await field(posField(), 45, "45 mm", 300); } }
-  await say("and the plane drops"); await cap("-15 = 15 mm BELOW THE FACE", 2200);
+  await say("The plane drops"); await cap("-15 = 15 mm BELOW THE FACE", 2200);
   await say("under Connectors I pick Lip"); await press(conBtn("Lip"), "Connectors: Lip", 400);
   await say("A ring stands up"); await cap("A ring on one half, a recess in the other", 2400);
   await say("Split model, and the box"); await apply(true);
@@ -338,8 +338,8 @@ S["STRETCH: MAKE A DOWNLOAD BIGGER"] = async () => {
   await say("Stretch needs a closed mesh"); await lab("CLOSED MESH NEEDED");
   await say("The last one is a grip"); rec.pause(); const gp = await show(B.grip, { face: "front", fill: 0.5, tilt: false }); rec.resume(); await lab("Smooth ring + diamond knurl");
   await say("Stretched with the normal fill"); await lab(null); await openSplit([gp]); await mode("Stretch", false); await axisBtn("Z").click(); await sleep(300);
-  await quiet(posField(), 50); await field(sfield(/Longer by/), 30, "Longer by: 30 mm", 300); await sleep(1500); await cap("Cut: diamonds turn into stripes", 1800);
-  await say("I pick Pattern"); await press(fillBtn("Pattern"), "Fill with: Pattern", 1500);
+  rec.pause(); await quiet(posField(), 50); await quiet(sfield(/Longer by/), 30); await sleep(1500); rec.resume(); await cap("Cut: diamonds turn into stripes", 2200);
+  await say("I pick Pattern"); await press(fillBtn("Pattern"), "Fill with: Pattern", 500); await pw(3000);
   await say("Put the plane inside the pattern"); await cap("At least one full row behind the plane", 2200);
   await say("Layerling finds how far apart"); await cap("Spacing found · whole rows laid in", 2000);
   await say("Each copy gets drawn out"); await apply(true, 3000); await reframe(0.55); await lab("Pattern: +30 mm of diamonds"); await sleep(2200);
@@ -366,6 +366,8 @@ S["BY COLOUR: A DIE WITH PAINTED DOTS"] = async () => {
   await say("Click Split by colour"); await apply(true, 4000); { rec.pause(); const w = (await objs()).find((o) => o.color?.toLowerCase() === "#ffffff"); if (w) await upd({ id: w.id, elevation: 45 }); await select([]); await frameObj({ fill: 0.65, ms: 200 }); rec.resume(); }
   await say("sitting in matching pockets"); await cap("One white part · pockets in the die", 2200);
   await say("Print the die in one color"); await lab("Die: red · dots: white");
+  await say("This is great if you don't have an AMS"); await lab("No AMS? Each color prints on its own");
+  await say("Each color prints on its own"); await lab("No filament swaps · no purge waste");
   await say("so test one dot first"); await lab("Exact size: test one dot, sand if tight");
   await say("glue them in"); await lab("Then glue them in");
   await say("And if a piece is still too big"); await lab("Then cut pieces too large for the printer to fit"); await sleep(2400); await lab(null);

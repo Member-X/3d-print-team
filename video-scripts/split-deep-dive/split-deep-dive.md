@@ -27,7 +27,7 @@ I'll show you all four, with real projects, and the settings that make each one 
 [NARRATION]
 Split is in the toolbar, under Split and shape. Select one or more parts, click it, and a see-through plane shows where the cut will go. A white line marks where that plane meets the part. (pause)
 Nothing changes until you apply it, so you can move the plane around as much as you like. (pause)
-At the top of the panel there's a Mode row with the four jobs: Split in two, Stretch, Fit printer, and By colour. (pause)
+At the top of the panel, under Mode, you'll find the four jobs: Split in two, Stretch, Fit printer, and By colour. (pause)
 Your slicer can cut too, usually one cut at a time. Layerling adds many cuts at once, cutting to fit your plate, stretching, and splitting by color. (pause)
 One thing to know first. The parts that come out are plain meshes, so their size and text settings are gone. Finish those before you split. If you forget, Undo brings it back. (pause)
 I covered dowels, dovetails, lips and magnets in my joining parts video, linked in the description. Today you'll see a lip and the new teeth.
@@ -52,7 +52,7 @@ That's the first job done. If this is useful so far, give the video a like. It r
 [NARRATION]
 Next, a trick I use a lot. This box is hollow and closed on every side, with three millimeter walls. I want to cut a lid off the top, fifteen millimeters tall. (pause)
 Click Pick face, then click the top of the box. A blue plane under the pointer shows which face it will take, and the cut plane jumps onto it, turned to match. (pause)
-Now a new field shows up, called From face. It's how far the plane sits from the face you picked. I type minus fifteen, and the plane drops fifteen millimeters below the top. No math needed. (pause)
+Now a new field shows up, called From face. It's how far the plane sits from the face you picked. I type minus fifteen. The plane drops fifteen millimeters below the top. No math needed. (pause)
 A lid that just sits there would slide off, so under Connectors I pick Lip. It's made for hollow parts. A ring stands up from the wall of one half and fits into a recess in the other, so the lid presses on. (pause)
 Split model, and the box has a lid that pushes into place. (pause)
 Pick face works on a sloped face too, so you can cut parallel to a slant without working out any angles.
@@ -108,7 +108,7 @@ The die is one body. I used Paint, from the Surface group, with Circle, and clic
 Now Split, mode By colour. The panel lists the colors it found. The color with the most area stays as the main part, and every other color gets cut out of it. (pause)
 Each color goes in as deep as its size suggests. Thin lines go a millimeter or two, and bigger spots go deeper. Leave Depth at zero for that, or set your own limit. (pause)
 Click Split by colour, and all the white comes out as one new part, made of separate dots, sitting in matching pockets in the die. (pause)
-Print the die in one color and the dots in the other. The pockets are cut to the exact size, with no extra room, so test one dot first. If it's tight, sand it a little, then glue them in. (pause)
+Print the die in one color and the dots in the other. This is great if you don't have an AMS or another color changer. Each color prints on its own, so there are no filament swaps and no purge waste. The pockets are cut to the exact size, with no extra room, so test one dot first. If it's tight, sand it a little, then glue them in. (pause)
 And if a piece is still too big for your plate, check the box underneath, and it goes on through Fit printer, too.
 [VISUAL] Die 50 mm, one body. Paint panel, Paint with: Circle, click each dot, white, die turns to show all six faces. Split > By colour: list "Colours found: 2" with swatches, "Colour 1 (what is left of the body)" row highlighted. Depth (0 = automatic). Split by colour button highlighted. White part lifts out, section view of a dot in its pocket. Print layout: die and dots. One dot dry-fitted. Checkbox "Then cut pieces too large for the printer to fit" highlighted.
 

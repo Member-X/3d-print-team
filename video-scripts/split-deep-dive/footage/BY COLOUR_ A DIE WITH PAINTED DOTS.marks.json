@@ -1,5 +1,5 @@
 {
- "slot": 65.98000000000002,
+ "slot": 74.69000000000004,
  "marks": [
   {
    "phrase": "The last job is for anyone",
@@ -9,7 +9,7 @@
   {
    "phrase": "If the color is only on top",
    "target": 3.93,
-   "actual": 3.94
+   "actual": 3.93
   },
   {
    "phrase": "I showed that in my name ornament",
@@ -29,57 +29,67 @@
   {
    "phrase": "Now Split, mode By colour",
    "target": 22.78,
-   "actual": 22.79
+   "actual": 22.8
   },
   {
    "phrase": "The panel lists the colors",
    "target": 25,
-   "actual": 26.6
+   "actual": 26.58
   },
   {
    "phrase": "The color with the most area",
    "target": 27,
-   "actual": 28.92
+   "actual": 28.9
   },
   {
    "phrase": "Each color goes in as deep",
    "target": 32.77,
-   "actual": 32.77
+   "actual": 34.01
   },
   {
    "phrase": "Leave Depth at zero",
    "target": 38.97,
-   "actual": 38.97
+   "actual": 40.21
   },
   {
    "phrase": "Click Split by colour",
    "target": 42.68,
-   "actual": 42.68
+   "actual": 43.92
   },
   {
    "phrase": "sitting in matching pockets",
    "target": 47.15,
-   "actual": 47.16
+   "actual": 48.39
   },
   {
    "phrase": "Print the die in one color",
    "target": 49.94,
-   "actual": 49.95
+   "actual": 51.19
+  },
+  {
+   "phrase": "This is great if you don't have an AMS",
+   "target": 52.56,
+   "actual": 53.8
+  },
+  {
+   "phrase": "Each color prints on its own",
+   "target": 55.78,
+   "actual": 57.02
   },
   {
    "phrase": "so test one dot first",
-   "target": 55.76,
-   "actual": 55.76
+   "target": 63.23,
+   "actual": 64.48
   },
   {
    "phrase": "glue them in",
-   "target": 58.9,
-   "actual": 58.91
+   "target": 66.37,
+   "actual": 67.61
   },
   {
    "phrase": "And if a piece is still too big",
-   "target": 60.39,
-   "actual": 60.39
+   "target": 67.86,
+   "actual": 69.1
   }
  ]
 }

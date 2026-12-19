@@ -51,7 +51,8 @@ for n, s0, e0 in secs:
         if need > 0.15:
             at = quietest(s0 + t1 - 0.1, span=0.3)
             seg = A[idx(at - 0.02):idx(at + 0.02)]
-            if sum(abs(v) for v in seg) / max(1, len(seg)) > 0.05 * LOUD:  # not a real gap: use the gap before this sentence
+            mid = any(c[0] + 0.05 < at < c[1] - 0.05 for c in cues)  # a comma inside a sentence sounds like a glitch (user 2026-12-19)
+            if mid or sum(abs(v) for v in seg) / max(1, len(seg)) > 0.05 * LOUD:  # not a real gap: use the gap before this sentence
                 k = max(i for i, c in enumerate(cues) if c[0] <= s0 + t1 + 0.35)
                 gap = round((cues[k - 1][1] + cues[k][0]) / 2, 3)
                 if gap > s0 + t0 + 0.35: at = gap

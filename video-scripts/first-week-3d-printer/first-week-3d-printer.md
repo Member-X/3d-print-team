@@ -102,5 +102,5 @@ If this helped, give it a like, share it with someone who just got a printer, an
 [VISUAL] End card: The Layers Explained, links to the Layerling series, plate cleaning and filament by job videos.
 
 ---
-CHAPTER LIST (estimated)
-0:00 Intro · 0:55 Where to find models · 2:10 Pick a good download · 3:30 Pick a free design tool · 4:40 Your first design · 6:55 Watch the first layer · 7:55 Which way up · 8:45 Keep it running · 9:50 Download or design?
+CHAPTER LIST (real, from the 9:04 Ryan voiceover .srt)
+0:00 Intro · 0:48 Where to find models · 2:12 Pick a good download · 3:21 Pick a free design tool · 4:34 Your first design · 5:56 Watch the first layer · 6:46 Which way up · 7:25 Keep it running · 8:27 Download or design?

@@ -1,7 +1,7 @@
 // Flat and curved lithophane panels, each standing in a slot in its own light base.
 // Pure geometry, no DOM. Units are mm, Z is up, the front faces -Y.
 import { clamp, sample, sweep, finish } from './geometry.js';
-import { isJersey, jerseyShape, jerseyColumns, edgeDistance } from './jersey.js';
+import { isJersey, jerseyShape, jerseyColumns, jerseyBand, edgeDistance } from './jersey.js';
 
 const DEG = Math.PI / 180;
 
@@ -107,6 +107,29 @@ function buildJersey(p, image, res) {
     const [x, z] = point(i, j);
     return { p: [x, 0, z], tag: -1 };
   });
+}
+
+// The colored outline: a thin frame that prints flat and glues onto the plain band on the front.
+const TRIM_T = 1.2;
+function buildTrim(p) {
+  const { outer, inner } = jerseyBand(p, SLOT, SIDE);
+  const pos = [], idx = [], ids = new Map();
+  const id = ([x, y], z) => {
+    const key = `${x},${y},${z}`;
+    if (!ids.has(key)) { ids.set(key, pos.length / 3); pos.push(x, y, z); }
+    return ids.get(key);
+  };
+  const tri = (a, b, c) => { if (a !== b && b !== c && a !== c) idx.push(a, b, c); };
+  const quad = (a, b, c, e) => { tri(a, b, c); tri(a, c, e); };
+  for (let i = 0; i < outer.length; i++) {
+    const j = (i + 1) % outer.length;
+    const [a, b, c, e] = [outer[i], outer[j], inner[j], inner[i]];
+    quad(id(a, TRIM_T), id(b, TRIM_T), id(c, TRIM_T), id(e, TRIM_T));   // top
+    quad(id(a, 0), id(e, 0), id(c, 0), id(b, 0));                       // underside
+    quad(id(a, 0), id(b, 0), id(b, TRIM_T), id(a, TRIM_T));             // outer wall
+    quad(id(e, 0), id(e, TRIM_T), id(c, TRIM_T), id(c, 0));             // inner wall
+  }
+  return finish(pos, idx, null);
 }
 
 // Closed solid between two (nx+1) x (ny+1) grids of points that share the same layout.
@@ -229,6 +252,10 @@ function join(a, b) {
 export function buildPanelParts(p, images, res) {
   const d = panelDims(p), coarse = Math.max(res, 0.5);
   const [u, n] = [d.u, d.n];
+  const trim = isJersey(p) && p.trim
+    ? [{ key: 'trim', name: 'Jersey outline', qty: 1, print: buildTrim(p),
+      place: (x, y, z) => [x, -p.borderT - z, y + d.top - SLOT] }]
+    : [];
   return [
     { key: 'cup', name: isJersey(p) ? 'Jersey lithophane' : d.curved ? 'Curved lithophane' : 'Flat lithophane', qty: 1,
       print: (isJersey(p) ? buildJersey : buildPanel)(p, images.front, res), place: (x, y, z) => [x, y, z + d.top - SLOT] },
@@ -239,5 +266,6 @@ export function buildPanelParts(p, images, res) {
     // the foot prints lying on its side
     { key: 'foot', name: 'Angle foot', qty: 1, print: prism(d.profile, 0, FOOT_W),
       place: (x, y, z) => [FOOT_W / 2 - z, d.holderY + x, d.top + y] },
+    ...trim,
   ];
 }

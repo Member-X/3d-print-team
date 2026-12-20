@@ -73,23 +73,27 @@ $('#handles').onchange = e => { params.handles = e.target.value; changed(); };
 
 // part colors: they change the preview and which color each part opens in from the 3MF
 const colorInputs = {};
-for (const [key, label] of [['baseColor', 'Base / stand'], ['rimColor', 'Rim'], ['handleColor', 'Handles']]) {
+for (const [key, label] of [['baseColor', 'Base / stand'], ['rimColor', 'Rim'], ['handleColor', 'Handles'], ['trimColor', 'Jersey outline']]) {
   $('#colorControls').insertAdjacentHTML('beforeend', `<label class="field">${label}<input type="color" aria-label="${label} color"></label>`);
   const input = (colorInputs[key] = $('#colorControls').lastElementChild.querySelector('input'));
   input.value = params[key];
   input.oninput = () => { params[key] = input.value; show(); };
 }
+$('#colorControls').insertAdjacentHTML('beforeend', '<label class="check"><input type="checkbox" id="trim"> Colored outline on the jersey</label>');
+$('#trim').onchange = e => { params.trim = e.target.checked; changed(); };
 $('#colorsMatch').onclick = () => {
-  for (const [k, input] of Object.entries(colorInputs)) input.value = params[k] = params.baseColor;
+  for (const [k, input] of Object.entries(colorInputs)) if (k !== 'trimColor') input.value = params[k] = params.baseColor;
   show();
 };
 function syncColors() {
   const rim = params.shape === 'trophy' || params.shape === 'cylinder', handles = G.handleStyle(params) !== 'none';
   for (const [k, input] of Object.entries(colorInputs)) {
     input.value = params[k];
-    input.parentElement.hidden = (k === 'rimColor' && !rim) || (k === 'handleColor' && !handles);
+    input.parentElement.hidden = (k === 'rimColor' && !rim) || (k === 'handleColor' && !handles) || (k === 'trimColor' && !(G.isJersey(params) && params.trim));
   }
   $('#colorsMatch').hidden = !rim;
+  $('#trim').checked = params.trim;
+  $('#trim').parentElement.hidden = !G.isJersey(params);
 }
 
 const litho = $('#lithoControls');
@@ -400,18 +404,19 @@ function show() {
   scene.background = new THREE.Color(lit ? 0x0b0c0f : 0x2a2e36);
   hemi.intensity = lit ? 0.45 : 1.6;
   sun.intensity = lit ? 0.5 : 1.8;
-  const lift = { base: 0, cup: 0.45, cap: 0.45, handle: 0.45, ring: 0.95, foot: 0.3, holder: 0.6 };
+  const lift = { base: 0, trim: 0.45, cup: 0.45, cap: 0.45, handle: 0.45, ring: 0.95, foot: 0.3, holder: 0.6 };
   const d = G.dims(params), H = params.shape === 'football' ? d.Rm * 1.6 : d.H;
   for (const part of parts) {
     const places = part.place2 ? [part.place, part.place2] : [part.place];
     places.forEach((place, i) => {
       const dz = view === 'exploded' ? lift[part.key] * H : 0;
       const dx = view !== 'exploded' ? 0 : part.key === 'handle' ? (i ? -1 : 1) * 45 : part.key === 'cap' ? -55 : 0;
-      const fn = (x, y, z) => { const [a, b, c] = place(x, y, z); return [a + dx, b, c + dz]; };
+      const fn = (x, y, z) => { const [a, b, c] = place(x, y, z); return [a + dx, b + (view === 'exploded' && part.key === 'trim' ? -40 : 0), c + dz]; };
       const glow = lit && (part.key === 'cup' || part.key === 'cap');
       const material = glow
         ? new THREE.MeshBasicMaterial({ vertexColors: true })
         : new THREE.MeshStandardMaterial({ color: COLOR_OF[part.key] ? params[COLOR_OF[part.key]] : 0xf1efe8, roughness: 0.65, metalness: 0.05 });
+      if (part.key === 'trim' && lit) material.emissive.set(params.trimColor).multiplyScalar(0.35);   // keep the team color readable
       group.add(new THREE.Mesh(glow ? geometryFor(part.print, fn, true) : geometryFor(part.print, fn, false), material));
     });
   }

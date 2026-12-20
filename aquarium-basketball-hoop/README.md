@@ -40,3 +40,10 @@ long-finned fish such as bettas tear easily.
 
 Edit the numbers at the top of `build_hoop.py` and run it with Python 3.12
 (needs `trimesh`, `manifold3d`, `numpy`, `Pillow`). Fit clearance is `CLEAR` (0.15 mm per side).
+
+## SolidCraft version (`solidcraft/`)
+
+The same hoop rebuilt in SolidCraft: `hoop.sc` (open in SolidCraft, with the feature timeline),
+`hoop.step` for other CAD programs, and print-ready STLs in `solidcraft/stl/` with the same names
+and settings as above. To remake those STLs after an edit, export each body (Board, Border,
+Square, Rim, Net, Pole, Base) as STL and run `solidcraft/make_print_files.py <that folder>`.

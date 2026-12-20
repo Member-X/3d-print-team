@@ -33,6 +33,10 @@ The lit preview uses values measured from a printed shade test strip backlit by 
 
 Base/stand, rim and handles each have a color picker. In the 3MF the lithophane is filament 1 (white) and each different color becomes its own filament slot, with the part assigned to it. `bambu/filament-keys.json` lists the settings Bambu keeps once per filament (found by diffing 1-, 2- and 3-filament projects it wrote).
 
+## Jerseys
+
+Basketball (tank top) and football (short sleeves) outlines, printed standing like the flat panel on the same stand, light cup and angle foot. Outlines are in `jersey.js`. The football sleeves rise at 45 degrees underneath so they print without supports.
+
 ## Full wrap
 
 Set **Layout** to "Wrap all the way round" to run 1 to 8 photos right round the cup. Each gets an equal share; the middle of photo 1 faces the front and the rest follow to the right. Click a photo on the unrolled strip to crop it, move it or remove it.

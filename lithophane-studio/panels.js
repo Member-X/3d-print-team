@@ -1,6 +1,7 @@
 // Flat and curved lithophane panels, each standing in a slot in its own light base.
 // Pure geometry, no DOM. Units are mm, Z is up, the front faces -Y.
 import { clamp, sample, sweep, finish } from './geometry.js';
+import { isJersey, jerseyShape, jerseyColumns, edgeDistance } from './jersey.js';
 
 const DEG = Math.PI / 180;
 
@@ -12,18 +13,20 @@ const CUP_FLOOR = 2.4, CUP_WALL = 2;
 const TAB = { w: 28, t: 4, len: 16, inSlot: 12 };
 const FOOT_W = 44, SLOT_FLOOR = 6;
 
-export const isPanel = p => p.shape === 'flat' || p.shape === 'curved';
+export const isPanel = p => p.shape === 'flat' || p.shape === 'curved' || isJersey(p);
 
 export function panelDims(p) {
   const top = SLOT + 4;                               // top of the stand
   const curved = p.shape === 'curved';
-  const H = curved ? p.curveH : p.flatH;              // whole panel, including the part in the slot
+  const jersey = isJersey(p);
+  const H = curved ? p.curveH : jersey ? p.jerseyH : p.flatH;   // whole panel, including the part in the slot
   const cupR = p.lightDia / 2 + 0.4 + CUP_WALL;
   const cupH = CUP_FLOOR + Math.min(p.lightHeight, 10);
   // a curved panel has to leave room for the light holder inside it
   const rc = Math.max(p.curveR, cupR + 14);
   const span = p.curveSpan * DEG;
-  const width = curved ? rc * span : p.flatW;
+  const width = curved ? rc * span : jersey ? p.jerseyW : p.flatW;
+  const hem = jersey ? jerseyShape(p).hem : width;    // how wide the bottom edge is, where the stand grips it
   const total = top - SLOT + H;
 
   // the holder, in side view: y is towards the back, z is up, measured from the foot's underside
@@ -49,8 +52,8 @@ export function panelDims(p) {
   const holderY = Math.max(least, panelBack + p.lightGap - centre[0]);
   const gap = holderY + centre[0] - panelBack;        // middle of the light to the back of the panel
 
-  const rMax = curved ? rc + p.maxT + 12 : Math.max(p.flatW / 2 + 8, holderY + foot[1]);
-  return { top, H, rc, span, width, total, rMax, curved, cupR, cupH, th, u, n, reach, at, profile, foot, holderY, gap,
+  const rMax = curved ? rc + p.maxT + 12 : Math.max(width / 2 + 8, holderY + foot[1]);
+  return { top, H, rc, span, width, hem, total, rMax, curved, cupR, cupH, th, u, n, reach, at, profile, foot, holderY, gap,
     radiusRaised: curved && rc > p.curveR + 0.01 };
 }
 
@@ -79,6 +82,31 @@ export function buildPanel(p, image, res) {
     const s = d.width * i / nx, z = d.H * j / nz, t = thickness(s, z);
     return { p: at(s, z, t), tag: t };
   }, (i, j) => ({ p: at(d.width * i / nx, d.H * j / nz, 0), tag: -1 }));
+}
+
+// Flat lithophane cut to a jersey outline, with a plain band of SIDE mm all round the edge.
+function buildJersey(p, image, res) {
+  const a = panelArea(p), shape = jerseyShape(p), edge = edgeDistance(p);
+  const xs = jerseyColumns(shape, res), nz = Math.ceil(p.jerseyH / res);
+  const point = (i, j) => {
+    const x = xs[i], lo = shape.bottom(x);
+    return [x, lo + (shape.top(x) - lo) * j / nz];
+  };
+  const thickness = (x, z) => {
+    const u = x + a.width / 2;
+    if (!image || u < 0 || u > a.width || z < a.z1 || z > a.z2) return p.borderT;
+    const w = clamp(Math.min(u, a.width - u, z - a.z1, a.z2 - z, edge(x, z) - SIDE) / 1.2, 0, 1);
+    if (!w) return p.borderT;
+    const t = p.maxT - sample(image, u / a.width, (z - a.z1) / a.height) * (p.maxT - p.minT);
+    return p.borderT + (t - p.borderT) * w;
+  };
+  return slab(xs.length - 1, nz, (i, j) => {
+    const [x, z] = point(i, j), t = thickness(x, z);
+    return { p: [x, -t, z], tag: t };
+  }, (i, j) => {
+    const [x, z] = point(i, j);
+    return { p: [x, 0, z], tag: -1 };
+  });
 }
 
 // Closed solid between two (nx+1) x (ny+1) grids of points that share the same layout.
@@ -110,17 +138,17 @@ function slab(nx, ny, front, back) {
 // Rectangular stand: a slot for the panel in front, and a flat deck behind for the light holder.
 function buildFlatBase(p) {
   const d = panelDims(p), c = p.clearance;
-  const half = Math.max(p.flatW + 16, FOOT_W + 24) / 2;
+  const half = Math.max(d.hem + 16, FOOT_W + 24) / 2;
   const slot = [-p.borderT - c, c];
   const y0 = -12, y1 = d.holderY + d.foot[1] + 45;   // spare deck behind, so the light can slide back
-  const height = (x, y) => (y > slot[0] && y < slot[1] && Math.abs(x) < p.flatW / 2 + c ? d.top - SLOT : d.top);
+  const height = (x, y) => (y > slot[0] && y < slot[1] && Math.abs(x) < d.hem / 2 + c ? d.top - SLOT : d.top);
   // grid lines in pairs either side of every step, so the walls come out vertical
   const lines = (lo, hi, steps) => {
     const out = [lo, hi];
     for (const s of steps) out.push(s - 0.01, s + 0.01);
     return out.sort((m, n) => m - n);
   };
-  const xs = lines(-half, half, [-p.flatW / 2 - c, p.flatW / 2 + c]);
+  const xs = lines(-half, half, [-d.hem / 2 - c, d.hem / 2 + c]);
   const ys = lines(y0, y1, slot);
   return slab(xs.length - 1, ys.length - 1,
     (i, j) => ({ p: [xs[i], ys[j], height(xs[i], ys[j])], tag: -1 }),
@@ -202,8 +230,8 @@ export function buildPanelParts(p, images, res) {
   const d = panelDims(p), coarse = Math.max(res, 0.5);
   const [u, n] = [d.u, d.n];
   return [
-    { key: 'cup', name: d.curved ? 'Curved lithophane' : 'Flat lithophane', qty: 1,
-      print: buildPanel(p, images.front, res), place: (x, y, z) => [x, y, z + d.top - SLOT] },
+    { key: 'cup', name: isJersey(p) ? 'Jersey lithophane' : d.curved ? 'Curved lithophane' : 'Flat lithophane', qty: 1,
+      print: (isJersey(p) ? buildJersey : buildPanel)(p, images.front, res), place: (x, y, z) => [x, y, z + d.top - SLOT] },
     { key: 'base', name: 'Panel stand', qty: 1,
       print: d.curved ? buildCurvedBase(p, coarse) : buildFlatBase(p), place: (x, y, z) => [x, y, z] },
     { key: 'holder', name: 'Light cup', qty: 1, print: buildLightCup(p, coarse),

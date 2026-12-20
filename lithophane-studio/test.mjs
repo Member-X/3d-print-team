@@ -49,6 +49,10 @@ const cases = {
   flat40: { shape: 'flat', lightAngle: 40 },
   flat90: { shape: 'flat', lightAngle: 90 },
   curved40: { shape: 'curved', lightAngle: 40, lightDia: 68 },
+  bbJersey: { shape: 'bbjersey' },
+  bbJerseyBig: { shape: 'bbjersey', jerseyW: 240, jerseyH: 230 },
+  fbJersey: { shape: 'fbjersey' },
+  fbJerseySmall: { shape: 'fbjersey', jerseyW: 100, jerseyH: 110 },
 };
 for (const [name, over] of Object.entries(cases)) {
   const p = { ...G.DEFAULTS, ...over };

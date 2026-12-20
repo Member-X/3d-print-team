@@ -1,5 +1,5 @@
 // Binary STL, 3MF and zip writers. No libraries.
-import { bounds } from './geometry.js';
+import { bounds, isPanel } from './geometry.js';
 
 export function stl(mesh) {
   const { positions: P, indices: I } = mesh;
@@ -65,7 +65,7 @@ export function zip(files) {
 export function printSettings(part, shape, layer = '0.12') {
   if (part.key !== 'cup' && part.key !== 'cap') return { sparse_infill_density: '15%', enable_support: '0' };
   const s = { layer_height: layer, wall_loops: '6', sparse_infill_density: '15%', enable_support: '0' };
-  const panel = shape === 'flat' || shape === 'curved';
+  const panel = isPanel({ shape });
   if (part.key === 'cup' && (panel || shape === 'football')) Object.assign(s, { brim_type: 'outer_only', brim_width: '5' });
   if (panel) s.outer_wall_speed = '40';   // cheap on a panel; on a cup it more than doubles the print time
   return s;

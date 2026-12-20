@@ -2,6 +2,8 @@
 // The front of the trophy faces -Y. Angle "phi" is measured from the front.
 
 import { isPanel, panelDims, panelArea, buildPanelParts } from './panels.js';
+export { isPanel };
+export { isJersey, jerseyOutline } from './jersey.js';
 import { footballDims, footballArea, buildFootballParts } from './football.js';
 
 export const DEG = Math.PI / 180;
@@ -12,6 +14,7 @@ export const inArc = (phi, center, half) => Math.abs(angDiff(phi, center)) < hal
 export const SHAPES = {
   trophy: 'Trophy cup', cylinder: 'Cylinder', football: 'American football',
   flat: 'Flat panel', curved: 'Curved panel',
+  bbjersey: 'Basketball jersey', fbjersey: 'Football jersey',
 };
 export const handleStyle = p => (p.shape === 'trophy' ? p.handles : 'none');
 
@@ -39,6 +42,7 @@ export const DEFAULTS = {
   fbDia: 125, fbLength: 205, fbPhotoW: 130, fbPhotoH: 92, laces: 'top',
   flatW: 150, flatH: 120, lightAngle: 75, lightGap: 50,
   curveR: 75, curveSpan: 120, curveH: 130,
+  jerseyW: 160, jerseyH: 190,
 };
 
 // side-handle pin: w = height, t = thickness; hole = socket height; depth = how far it goes in

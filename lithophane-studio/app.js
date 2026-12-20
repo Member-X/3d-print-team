@@ -9,7 +9,7 @@ const params = { ...G.DEFAULTS };
 const photos = { front: null, back: null, wrap: [] };   // each photo: { bitmap, src, settings }
 let face = 'front', view = 'lit', sel = 0;    // sel = which wrap photo is being edited
 const MAX_WRAP = 8;
-const isFlatish = () => params.shape === 'flat' || params.shape === 'curved';   // one photo on a panel
+const isFlatish = () => G.isPanel(params);   // one photo on a panel
 const isWrap = () => params.layout === 'wrap' && !isFlatish() && params.shape !== 'football';
 const active = () => (isWrap() ? photos.wrap[sel] : photos[face]);
 
@@ -27,6 +27,7 @@ function slider(host, obj, key, label, min, max, step, unit, onChange) {
   const input = el.querySelector('input'), out = el.querySelector('output');
   const show = () => {
     const v = +input.value;
+    input.style.setProperty('--fill', `${(v - min) / (max - min) * 100}%`);   // colors the track up to the thumb
     out.textContent = unit === 'size' ? `${v} mm (${(v / 25.4).toFixed(1)} in)` : `${v}${unit}`;
   };
   const set = v => { input.value = v; show(); };
@@ -61,8 +62,10 @@ forShape('flat', 'flatH', 'Height', 60, 230, 1, 'size');
 forShape('curved', 'curveH', 'Height', 60, 230, 1, 'size');
 forShape('curved', 'curveR', 'Curve radius', 45, 110, 1, ' mm');
 forShape('curved', 'curveSpan', 'How far it wraps', 40, 180, 1, '°');
-forShape('flat curved', 'lightGap', 'Light distance from panel', 25, 130, 1, ' mm');
-forShape('flat curved', 'lightAngle', 'Light tilt (90° faces the panel)', 40, 90, 1, '°');
+forShape('bbjersey fbjersey', 'jerseyW', 'Width', 100, 240, 1, 'size');
+forShape('bbjersey fbjersey', 'jerseyH', 'Height', 110, 230, 1, 'size');
+forShape('flat curved bbjersey fbjersey', 'lightGap', 'Light distance from panel', 25, 130, 1, ' mm');
+forShape('flat curved bbjersey fbjersey', 'lightAngle', 'Light tilt (90° faces the panel)', 40, 90, 1, '°');
 shape.insertAdjacentHTML('beforeend', '<label class="field" data-shapes="trophy">Handles<select id="handles"><option value="scroll">Scroll (curled ends)</option><option value="loop">Rounded loop</option><option value="classic">Long curl to base</option><option value="square">Long angled to base</option><option value="none">None</option></select></label>');
 forShape('trophy', 'handleFlare', 'Handle flare', 14, 50, 1, ' mm');
 slider(shape, P, 'clearance', 'Fit gap (looser →)', 0.1, 0.6, 0.05, ' mm', changed);
@@ -311,6 +314,18 @@ function drawCropPreview() {
   $('#cropHint').textContent = isWrap() ? 'Drop photos here' : 'Drop a photo here';
   if (ph) paintGray(cropCanvas, prepared(ph, size, Math.max(size.width, size.height) / 560));
   else { cropCanvas.width = 280; cropCanvas.height = Math.round(280 * size.height / size.width); }
+  if (G.isJersey(params)) shadeOutside(size);
+}
+// darken the parts of the photo that the jersey outline cuts off
+function shadeOutside(size) {
+  const x = cropCanvas.getContext('2d'), w = cropCanvas.width, h = cropCanvas.height;
+  const pts = G.jerseyOutline(params).map(([a, z]) => [(a + size.width / 2) / size.width * w, (size.z2 - z) / size.height * h]);
+  x.beginPath();
+  x.rect(0, 0, w, h);
+  pts.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b)));
+  x.closePath();
+  x.fillStyle = '#000a';
+  x.fill('evenodd');
 }
 
 // ---------- 3D view ----------
@@ -332,7 +347,8 @@ scene.add(group);
 
 function lookFrom(angle) {
   const d = G.dims(params);
-  const dist = Math.max(d.total, d.rMax * 2.6) * (view === 'exploded' ? 4 : 2.3);
+  const tall = host.clientWidth / Math.max(1, host.clientHeight);   // back off on narrow screens so the sides fit
+  const dist = Math.max(d.total, d.rMax * 2.6) * (view === 'exploded' ? 4 : 2.3) * Math.max(1, 1.1 / (tall || 1.1));
   const mid = d.total * (view === 'exploded' ? 0.75 : 0.5);
   camera.position.set(Math.sin(angle) * dist, -Math.cos(angle) * dist, mid + dist * 0.12);
   controls.target.set(0, 0, mid);

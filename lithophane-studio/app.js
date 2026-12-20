@@ -521,6 +521,7 @@ function updateChecks() {
     ? ['warn', `Too big for the ${$('#printer').value} plate: ${tooBig.map(p => p.name.toLowerCase()).join(', ')}. Lower the height or diameter.`]
     : ['', `Every part fits the ${$('#printer').value} plate`]);
   if (isFlatish()) items.push(['', 'Prints standing up, no supports. Use a brim so the panel stays put.']);
+  else if (d.football && G.isShirt(params)) items.push(['', 'Prints standing on its hem. Tree supports hold up the sleeve cuffs.']);
   else if (G.isShirt(params)) items.push(d.overhang > 56 ? ['warn', `Overhang ${d.overhang.toFixed(0)}° from vertical. Make the jersey taller.`] : ['', 'Prints standing on its hem, no supports needed']);
   else items.push(d.overhang > 50 ? ['warn', `Overhang ${d.overhang.toFixed(0)}° from vertical. Lower the bowl curve or top diameter.`]
     : ['', `Steepest cup overhang ${d.overhang.toFixed(0)}°, no supports needed`]);

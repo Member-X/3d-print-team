@@ -324,7 +324,7 @@ function prism(profile, y0, y1, place) {
 }
 
 // Several closed solids in one mesh; the slicer fuses them where they overlap.
-function merge(meshes) {
+export function merge(meshes) {
   const pos = [], idx = [], tags = [];
   let base = 0;
   for (const m of meshes) {

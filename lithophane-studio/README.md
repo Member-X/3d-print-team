@@ -80,6 +80,7 @@ No part has been printed. Twist-lock fit, handle fit and shade values need a rea
 A hollow jersey (`shirt.js`) that stands on its hem in an oval base with the light inside.
 
 - The front photo faces forward. The back photo wraps round the sides and back.
+- The football jersey has hanging tube sleeves, so its 3MF turns on tree supports (build plate only) under the cuffs.
 - A name and number can be typed in; they are printed into the back picture.
 - Optional color strips (collar, sleeve ends or armholes) print flat and glue on.
 - Test slices on the P2S: about 7 1/2 hours for the jersey, under 2 hours for the base, 13 minutes for the strips.

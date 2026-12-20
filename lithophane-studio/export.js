@@ -66,6 +66,8 @@ export function printSettings(part, shape, layer = '0.12') {
   if (part.key !== 'cup' && part.key !== 'cap') return { sparse_infill_density: '15%', enable_support: '0' };
   const s = { layer_height: layer, wall_loops: '6', sparse_infill_density: '15%', enable_support: '0' };
   const panel = isPanel({ shape });
+  // the football sleeve cuffs hang in the air
+  if (part.key === 'cup' && shape === 'fbshirt') Object.assign(s, { enable_support: '1', support_type: 'tree(auto)', support_on_build_plate_only: '1' });
   if (part.key === 'cup' && (panel || shape === 'football')) Object.assign(s, { brim_type: 'outer_only', brim_width: '5' });
   if (panel) s.outer_wall_speed = '40';   // cheap on a panel; on a cup it more than doubles the print time
   return s;

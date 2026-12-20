@@ -59,15 +59,15 @@ Then build the simplest shape that does the job. A cable clip is a box with a sl
 Another easy start is changing someone else's model. Most free CAD programs can import an STL file, one of the usual download formats. If a model only comes as a 3MF file, your slicer can usually export it as an STL. Then you can add a hole, cut a slot, or put your name on it, and you learn the tools on something that already works.
 When your design is done, export it as an STL or 3MF and open it in your slicer.
 Then print a test piece before the whole thing. Print just the part that has to fit, like a short section through the slot, in the same filament and the same way up as the real part. It only takes a few minutes and a little filament.
-[VISUAL] Calipers measuring a cable, number popping up on screen. Then a printed vernier caliper with designer credit on screen ("Bambu Lab Vernier Caliper - 0.05 mm" by Runix, "Vernier Caliper Ruler - Two Lengths" by 3D Print Masters Hub, MakerWorld; names to confirm on the pages; links in description). Layerling clip: box, slot cut, cable clip done, Export. Then a thin test slice next to the full part.
+[VISUAL] Calipers measuring a cable, number popping up on screen. Then a printed vernier caliper with designer credit on screen ("Bambu Lab Vernier Caliper - 0.05 mm" by Runix, "Vernier Caliper Ruler - Two Lengths" by 3D Print Masters Hub, MakerWorld; links in description). Layerling clip: box, slot cut, cable clip done, Export. Then a thin test slice next to the full part.
 
 ## WHY HOLES PRINT SMALL (5:50)
 [NARRATION]
 That test piece matters because of something almost every beginner runs into. Holes come out smaller than you drew them, and parts that should slide together don't.
-There are a few reasons. As each line of filament cools, it shrinks a little and pulls inward, and around a hole the only place it can go is into the hole. And a round hole in an STL file is really made of lots of short straight edges, so it's a touch smaller than the circle you drew.
+There are a few reasons. As each line of filament cools, it shrinks a little, and that pulls the edge of the hole inward. And a round hole in an STL file is really made of lots of short straight edges, so it's a touch smaller than the circle you drew.
 The fix is to leave a gap. If a peg has to slide into a hole, make the hole a little bigger than the peg. About two tenths of a millimeter on each side is a common place to start, but every printer is a bit different. A fit test print tells you how much yours needs, and I showed one in Layerling, linked in the description.
 There's one more habit coming up that saves a lot of failed prints, and it only takes a minute.
-[VISUAL] Cross-section of a hole: the drawn circle vs the printed hole, cooling lines pulling inward, then the circle shown as straight edges. A peg and hole with the gap labeled 0.2 MM EACH SIDE. Fit test print with several hole sizes.
+[VISUAL] Cross-section of a hole: the drawn circle vs the printed hole, hole edge pulling inward as it cools, then the circle shown as straight edges. A peg and hole with the gap labeled 0.2 MM EACH SIDE. Fit test print with several hole sizes.
 
 ## WATCH THE FIRST LAYER (6:55)
 [NARRATION]

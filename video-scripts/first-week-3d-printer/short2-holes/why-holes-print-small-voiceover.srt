@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:04,434
+You drew a five millimeter hole for a five millimeter peg, and now the peg won't go in.
+
+2
+00:00:04,614 --> 00:00:06,883
+Almost everyone's first fit does this.
+
+3
+00:00:07,063 --> 00:00:10,642
+Even a perfect printer couldn't fit those two, because there's no room at all.
+
+4
+00:00:10,822 --> 00:00:12,642
+And printing makes it a little tighter.
+
+5
+00:00:12,822 --> 00:00:20,080
+Filament shrinks a little as it cools, and a round hole in an STL file is really lots of short straight edges, so it comes out a touch small.
+
+6
+00:00:20,260 --> 00:00:22,080
+The fix is to draw the gap yourself.
+
+7
+00:00:22,260 --> 00:00:29,057
+About two tenths of a millimeter on each side is a common place to start, so a five millimeter peg gets a five point four millimeter hole.
+
+8
+00:00:29,237 --> 00:00:31,057
+Every printer is a bit different, though.
+
+9
+00:00:31,237 --> 00:00:36,354
+So before the whole part, print a small test of just the hole, in the same filament and the same way up.
+
+10
+00:00:36,534 --> 00:00:39,338
+If it's still tight, add a little more gap and try again.
+
+11
+00:00:39,518 --> 00:00:41,338
+Then the peg slides right in.
+
+12
+00:00:41,518 --> 00:00:43,517
+The full first-week guide is on the channel.
+

@@ -10,7 +10,6 @@ Printables is run by Prusa. You download the model and slice it for your own pri
 Thingiverse is the oldest of the big ones. It started back in 2008, and it's now run by MyMiniFactory.
 And Thangs is another big catalog, with free and paid models.
 You're not stuck with your printer's own site, either. Slicers open STL files, and most open 3MF files too, though a 3MF's settings may not carry over. So a Bambu owner can print from Printables, and a Prusa owner can print from MakerWorld. Just slice it for your printer.
-Before you print, look for photos from people who actually printed it, and read the comments.
 Search with plain words, like cable clip or spice rack. You'll find plenty of free models on all four sites.
 The full first-week guide is on the channel.
 [VISUAL] Title card: 4 SITES FOR FREE MODELS. Four site cards with owner and web address: MAKERWORLD · BAMBU LAB, PRINTABLES · PRUSA, THINGIVERSE · MYMINIFACTORY, THANGS · FREE + PAID. Card: STL + 3MF · SLICE FOR YOUR PRINTER. End on all four site cards together.

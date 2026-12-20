@@ -32,7 +32,7 @@ Some models are customizable, too. On MakerWorld, look for a Customize button. Y
 ## PICK A GOOD DOWNLOAD (2:10)
 [NARRATION]
 So how do you pick the right one out of forty spice racks?
-First, look for real photos. The designer's own pictures are often renders, computer images that always look perfect. Most sites also show photos from people who actually printed the model, often called makes. Lots of makes with real photos is the best sign you'll get.
+First, look for real photos. The designer's own pictures are often renders, computer images that look perfect but don't show the model has ever been printed. Most sites also show photos from people who actually printed the model, often called makes. Lots of makes with real photos is the best sign you'll get.
 Second, read the comments. People will tell you if the parts fit too tight, or if it needs supports the designer didn't mention.
 Third, glance at the license. It says what you're allowed to do with the model, for example whether you can share a changed version, or use it for anything commercial.
 Then open it in your slicer before you print. The slicer is the program that turns a model into instructions for your printer, like Bambu Studio, PrusaSlicer or OrcaSlicer.
@@ -58,16 +58,9 @@ Get a pair of digital calipers. They're cheap, and they measure far more precise
 Then build the simplest shape that does the job. A cable clip is a box with a slot cut into it. A hook is a few boxes joined together.
 Another easy start is changing someone else's model. Most free CAD programs can import an STL file, one of the usual download formats. If a model only comes as a 3MF file, your slicer can usually export it as an STL. Then you can add a hole, cut a slot, or put your name on it, and you learn the tools on something that already works.
 When your design is done, export it as an STL or 3MF and open it in your slicer.
-Then print a test piece before the whole thing. Print just the part that has to fit, like a short section through the slot, in the same filament and the same way up as the real part. It only takes a few minutes and a little filament.
+Then print a test piece before the whole thing. Print just the part that has to fit, like a short section through the slot, in the same filament and the same way up as the real part. It only takes a few minutes and a little filament, and you'll know if it fits before you spend hours on the full print.
+Once you start printing, there's one habit that saves a lot of failed prints, and it only takes a minute.
 [VISUAL] Calipers measuring a cable, number popping up on screen. Then a printed vernier caliper with designer credit on screen ("Bambu Lab Vernier Caliper - 0.05 mm" by Runix, "Vernier Caliper Ruler - Two Lengths" by 3D Print Masters Hub, MakerWorld; links in description). Layerling clip: box, slot cut, cable clip done, Export. Then a thin test slice next to the full part.
-
-## WHY HOLES PRINT SMALL (5:50)
-[NARRATION]
-That test piece matters because of something almost every beginner runs into. Holes come out smaller than you drew them, and parts that should slide together don't.
-There are a few reasons. As each line of filament cools, it shrinks a little, and that pulls the edge of the hole inward. And a round hole in an STL file is really made of lots of short straight edges, so it's a touch smaller than the circle you drew.
-The fix is to leave a gap. If a peg has to slide into a hole, make the hole a little bigger than the peg. About two tenths of a millimeter on each side is a common place to start, but every printer is a bit different. A fit test print tells you how much yours needs, and I showed one in Layerling, linked in the description.
-There's one more habit coming up that saves a lot of failed prints, and it only takes a minute.
-[VISUAL] Cross-section of a hole: the drawn circle vs the printed hole, hole edge pulling inward as it cools, then the circle shown as straight edges. A peg and hole with the gap labeled 0.2 MM EACH SIDE. Fit test print with several hole sizes.
 
 ## WATCH THE FIRST LAYER (6:55)
 [NARRATION]
@@ -106,8 +99,8 @@ Your first design will probably need a second try. That's normal, and you'll lea
 [NARRATION]
 If you just got your first printer, tell me in the comments what you're planning to print first. And if you've been printing for a while, what do you wish someone had told you in week one?
 If this helped, give it a like, share it with someone who just got a printer, and subscribe for more videos like this.
-[VISUAL] End card: The Layers Explained, links to the Layerling series, plate cleaning, filament by job and fit test videos.
+[VISUAL] End card: The Layers Explained, links to the Layerling series, plate cleaning and filament by job videos.
 
 ---
 CHAPTER LIST (estimated)
-0:00 Intro · 0:55 Where to find models · 2:10 Pick a good download · 3:30 Pick a free design tool · 4:40 Your first design · 5:50 Why holes print small · 6:55 Watch the first layer · 7:55 Which way up · 8:45 Keep it running · 9:50 Download or design?
+0:00 Intro · 0:55 Where to find models · 2:10 Pick a good download · 3:30 Pick a free design tool · 4:40 Your first design · 6:55 Watch the first layer · 7:55 Which way up · 8:45 Keep it running · 9:50 Download or design?

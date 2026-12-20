@@ -1,0 +1,143 @@
+[00:00.00 -> 00:03.44] The two questions I see most from new 3D printer owners are simple.
+[00:03.62 -> 00:05.44] Where do I find things to print?
+[00:05.62 -> 00:07.44] And how do I make my own?
+[00:07.62 -> 00:13.33] I'll answer both in this video, plus the few habits that keep your first week from turning into a pile of failed prints.
+[00:13.51 -> 00:18.08] By the end, you'll know where the good models are and how to spot a bad one before you waste filament on it.
+[00:18.26 -> 00:21.54] You'll also know the easiest free way to design your first part.
+[00:21.71 -> 00:27.47] A new printer usually comes with a sample model or two, often a Benchy, the little test boat everyone prints first.
+[00:27.65 -> 00:31.94] You print it, it comes out great, and then you're looking at the screen wondering what to print next.
+[00:32.12 -> 00:35.78] Most of what you print in the first month will be other people's designs, and that's fine.
+[00:35.96 -> 00:42.76] Then one day you'll need a part that doesn't exist, like a bracket that fits your exact shelf, and that's when designing your own starts to make sense.
+[00:42.94 -> 00:45.75] So keep one question in mind, and I'll answer it at the end.
+[00:45.93 -> 00:48.13] When should you stop downloading and start designing?
+[00:48.31 -> 00:51.59] There are a few big model sites, and they're all worth bookmarking.
+[00:51.77 -> 00:53.72] MakerWorld is run by Bambu Lab.
+[00:53.90 -> 01:01.01] It's built into Bambu Studio and the Bambu Handy app, and many models come with a print profile you can send straight to a compatible Bambu printer.
+[01:01.19 -> 01:03.01] Printables is run by Prusa.
+[01:03.19 -> 01:06.91] You download the model and slice it for your own printer, whatever brand it is.
+[01:07.09 -> 01:09.11] Thingiverse is the oldest of the big ones.
+[01:09.29 -> 01:13.08] It started back in 2008, and it's now run by MyMiniFactory.
+[01:13.26 -> 01:17.25] It has a huge back catalog, though some of the older uploads haven't aged well.
+[01:17.43 -> 01:20.86] And Thangs is another big catalog, with free and paid models.
+[01:21.04 -> 01:26.96] It started as a search engine that finds models by their shape, so it's one more place to look when you're hunting for something specific.
+[01:27.14 -> 01:29.27] And you're not stuck with your printer's own site.
+[01:29.45 -> 01:36.03] Any slicer can open an STL, the most common model format, and most can open 3MF files too.
+[01:36.21 -> 01:40.74] So a Bambu owner can print from Printables, and a Prusa owner can print from MakerWorld.
+[01:40.92 -> 01:45.39] You'll find plenty of free downloads on all of them, and paid models are marked as paid.
+[01:45.57 -> 01:51.68] Search with plain words for what the thing does, like cable clip or spice rack, and you'll usually get dozens of choices.
+[01:51.86 -> 01:53.97] Check the size against your print bed, too.
+[01:54.15 -> 01:57.36] If a model is too big, try turning it in the slicer first.
+[01:57.54 -> 02:01.42] Splitting it keeps its size, but scaling it down changes how its parts fit.
+[02:01.60 -> 02:03.48] Some models are customizable, too.
+[02:03.66 -> 02:06.14] On MakerWorld, look for a Customize button.
+[02:06.32 -> 02:09.67] You type in your own sizes or text, and it makes the model for you.
+[02:09.85 -> 02:12.66] That's a nice halfway step between downloading and designing.
+[02:12.84 -> 02:15.57] So how do you pick the right one out of forty spice racks?
+[02:15.75 -> 02:17.72] First, look for real photos.
+[02:17.90 -> 02:23.79] The designer's own pictures are often renders, computer images that look perfect but don't show the model has ever been printed.
+[02:23.97 -> 02:28.69] Most sites also show photos from people who actually printed the model, often called makes.
+[02:28.87 -> 02:31.84] Lots of makes with real photos is the best sign you'll get.
+[02:32.02 -> 02:33.84] Second, read the comments.
+[02:34.02 -> 02:38.69] People will tell you if the parts fit too tight, or if it needs supports the designer didn't mention.
+[02:38.87 -> 02:40.69] Third, glance at the license.
+[02:40.87 -> 02:46.39] It says what you're allowed to do with the model, for example whether you can share a changed version, or use it for anything commercial.
+[02:46.57 -> 02:48.84] Then open it in your slicer before you print.
+[02:49.01 -> 02:55.53] The slicer is the program that turns a model into instructions for your printer, like Bambu Studio, PrusaSlicer or OrcaSlicer.
+[02:55.71 -> 02:58.42] Look at the preview and drag the layer slider up slowly.
+[02:58.60 -> 03:05.17] If part of the model would start printing in midair, or a wall is missing or paper thin, you'll see it here instead of four hours into the print.
+[03:05.35 -> 03:07.17] Floating parts need supports.
+[03:07.35 -> 03:10.93] Those are extra bits the printer builds underneath, and you snap them off afterward.
+[03:11.11 -> 03:15.41] A common rule is that anything leaning out more than about forty-five degrees needs them.
+[03:15.59 -> 03:19.20] If this is already saving you some wasted filament, give the video a like.
+[03:19.38 -> 03:21.20] It really helps the channel.
+[03:21.38 -> 03:23.20] Now the second big question.
+[03:23.38 -> 03:25.20] How do you make your own model?
+[03:25.38 -> 03:27.20] You don't need to buy anything.
+[03:27.38 -> 03:32.68] The program you design in is called CAD, short for computer-aided design, and there are good free ones.
+[03:32.86 -> 03:34.96] The right one depends on what you want to make.
+[03:35.14 -> 03:40.35] For boxes, brackets, holders and other practical parts, start with a beginner tool that runs in your browser.
+[03:40.53 -> 03:46.38] Tinkercad, from Autodesk, builds everything from simple shapes like boxes and cylinders that you stack, join and cut.
+[03:46.56 -> 03:53.26] Layerling works the same way, but it's made for 3D printing, with tools for things like lids, screw holes and splitting big parts.
+[03:53.44 -> 03:55.96] I've made a whole series on it, linked in the description.
+[03:56.14 -> 04:00.08] When you outgrow those, Fusion and Onshape are full CAD programs.
+[04:00.26 -> 04:03.56] You sketch a shape with exact dimensions and build it up step by step.
+[04:03.74 -> 04:06.90] Fusion has a free license for personal, non-commercial use.
+[04:07.07 -> 04:11.78] Onshape has a free plan for non-commercial use too, but anything you make on it is public.
+[04:11.96 -> 04:15.43] For organic shapes like figures and sculptures, Blender is free too.
+[04:15.61 -> 04:18.49] It's a different kind of tool, and the learning curve is steeper.
+[04:18.67 -> 04:20.49] Nomad Sculpt is another good one.
+[04:20.67 -> 04:25.26] It started on tablets like the iPad, and now it runs on Android and on computers too.
+[04:25.44 -> 04:28.29] You can try it for free, but the full version costs money.
+[04:28.47 -> 04:32.12] My advice is to pick one beginner tool and stick with it for a few weeks.
+[04:32.30 -> 04:34.60] What you learn carries over when you move on.
+[04:34.77 -> 04:36.60] So what should your first design be?
+[04:36.77 -> 04:38.85] Something small and useful that you can measure.
+[04:39.03 -> 04:40.85] Get a pair of digital calipers.
+[04:41.03 -> 04:44.06] They're cheap, and they measure far more precisely than a ruler.
+[04:44.24 -> 04:50.14] Measure the thing your part has to fit, like the width of a cable or the thickness of a shelf, and write the numbers down.
+[04:50.32 -> 04:53.81] If you want to save a little money, you can print a pair of calipers instead.
+[04:53.99 -> 04:58.65] There are free ones on MakerWorld, and all they cost is a bit of filament, with no batteries.
+[04:58.83 -> 05:05.22] Just know they're only as accurate as your printer, so they're great for rough sizes, and a digital pair is better when a part has to fit.
+[05:05.40 -> 05:07.93] Then build the simplest shape that does the job.
+[05:08.11 -> 05:10.67] A cable clip is a box with a slot cut into it.
+[05:10.85 -> 05:12.98] A hook is a few boxes joined together.
+[05:13.16 -> 05:15.87] Another easy start is changing someone else's model.
+[05:16.05 -> 05:20.79] Most free CAD programs can import an STL file, one of the usual download formats.
+[05:20.97 -> 05:25.94] If a model only comes as a 3MF file, your slicer can usually export it as an STL.
+[05:26.12 -> 05:31.73] Then you can add a hole, cut a slot, or put your name on it, and you learn the tools on something that already works.
+[05:31.91 -> 05:37.21] When your design is done, export it as an STL or 3MF and open it in your slicer.
+[05:37.39 -> 05:39.56] Then print a test piece before the whole thing.
+[05:39.74 -> 05:45.91] Print just the part that has to fit, like a short section through the slot, in the same filament and the same way up as the real part.
+[05:46.09 -> 05:51.29] It only takes a few minutes and a little filament, and you'll know if it fits before you spend hours on the full print.
+[05:51.47 -> 05:56.36] Once you start printing, there's one habit that saves a lot of failed prints, and it only takes a minute.
+[05:56.54 -> 05:59.94] Watch the first layer of every print, at least for your first week.
+[06:00.12 -> 06:02.06] It's the base everything else stands on.
+[06:02.24 -> 06:06.08] If it doesn't stick, the print can come loose halfway and turn into a tangle of filament.
+[06:06.26 -> 06:10.81] A good first layer looks like flat, smooth lines pressed together, with no gaps between them.
+[06:10.99 -> 06:14.98] Round lines that look like separate strands usually mean the nozzle is too high.
+[06:15.16 -> 06:19.60] Rough, ridged lines, or a nozzle scraping the plate, usually mean it's too low.
+[06:19.77 -> 06:24.90] Automatic bed leveling helps, but it doesn't fix everything, and a common cause is a dirty plate.
+[06:25.08 -> 06:28.29] Fingerprints leave skin oil, and oil stops filament from sticking.
+[06:28.47 -> 06:30.72] Check your plate maker's cleaning advice first.
+[06:30.90 -> 06:36.44] For most plates, that means taking it off once it has cooled and washing it now and then with dish soap and warm water.
+[06:36.62 -> 06:39.00] Dry it right away, and hold it by the edges.
+[06:39.18 -> 06:41.48] My plate cleaning video goes into the details.
+[06:41.66 -> 06:43.89] If the first layer looks wrong, stop the print.
+[06:44.07 -> 06:46.19] You lose a few minutes instead of a few hours.
+[06:46.37 -> 06:49.21] The next habit is choosing which way up the part prints.
+[06:49.39 -> 06:54.54] Your printer builds in layers, one on top of the other, and the joins between layers are the weakest direction.
+[06:54.72 -> 06:57.42] A hook printed standing up can snap along a layer line.
+[06:57.60 -> 07:01.89] Lay it down flat instead, so that looking down from above you'd see the whole hook shape.
+[07:02.07 -> 07:05.51] Now the layers run along the hook instead of across it, so it's much stronger.
+[07:05.69 -> 07:08.08] Put the biggest flat face on the plate when you can.
+[07:08.26 -> 07:11.42] It sticks better, and it often means you don't need supports.
+[07:11.60 -> 07:14.59] But if the part has to hold weight, strength comes first.
+[07:14.77 -> 07:16.59] Your slicer can turn the model for you.
+[07:16.77 -> 07:23.57] In Bambu Studio and OrcaSlicer the tool is called Lay on face, and in PrusaSlicer it's Place on face.
+[07:23.75 -> 07:25.64] Then you click the face you want on the plate.
+[07:25.82 -> 07:28.43] A few quick ones to keep your printer and your prints happy.
+[07:28.61 -> 07:30.43] Start with PLA.
+[07:30.61 -> 07:36.41] It's the easiest filament to print, and it's great for decorations, organizers and simple parts around the house.
+[07:36.59 -> 07:43.90] It starts to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius, so keep PLA parts out of hot places like a car in summer.
+[07:44.08 -> 07:47.12] My filament video goes through which one to use for which job.
+[07:47.30 -> 07:49.12] Keep filament dry.
+[07:49.30 -> 07:53.41] It soaks up moisture from the air, and wet filament can string, pop and print weak.
+[07:53.59 -> 07:57.69] Some types, like PETG and TPU, are fussier about it than PLA.
+[07:57.87 -> 08:03.42] A sealed box with a bag of desiccant keeps dry filament dry, but it won't fix a spool that's already damp.
+[08:03.60 -> 08:05.42] For that you need a filament dryer.
+[08:05.60 -> 08:11.81] PLA is often dried at around a hundred and twenty Fahrenheit, that's about fifty Celsius, but check the label on your spool.
+[08:11.99 -> 08:13.81] Change one setting at a time.
+[08:13.99 -> 08:18.43] The default profiles are good, and if you change five things at once, you won't know which one helped.
+[08:18.61 -> 08:24.58] And when a print fails, check things in this order: the first layer, then the filament, then the settings.
+[08:24.76 -> 08:27.07] The first two cause more fails than you'd think.
+[08:27.25 -> 08:29.07] Back to the question from the start.
+[08:29.25 -> 08:31.68] When should you stop downloading and start designing?
+[08:31.86 -> 08:34.29] My answer is to do both, starting this week.
+[08:34.47 -> 08:38.00] Download the things that already exist and have plenty of good makes.
+[08:38.17 -> 08:41.57] Design the small, specific parts that have to fit something in your home.
+[08:41.75 -> 08:46.01] If ten minutes of searching hasn't turned up a part that fits, that's your sign to design it.
+[08:46.19 -> 08:48.63] Your first design will probably need a second try.
+[08:48.81 -> 08:51.46] That's normal, and you'll learn a lot from that second print.
+[08:51.64 -> 08:55.52] If you just got your first printer, tell me in the comments what you're planning to print first.
+[08:55.70 -> 08:59.12] And if you've been printing for a while, what do you wish someone had told you in week one?
+[08:59.30 -> 09:04.78] If this helped, give it a like, share it with someone who just got a printer, and subscribe for more videos like this.

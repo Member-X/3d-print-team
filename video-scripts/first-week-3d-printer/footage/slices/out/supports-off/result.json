@@ -1,0 +1,92 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 97.7109375,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 7.376609802246094,
+                "Bridge": 33.9743537902832,
+                "Custom": 35.14624786376953,
+                "Inner wall": 305.2923278808594,
+                "Internal solid infill": 55.82172393798828,
+                "Outer wall": 335.6287536621094,
+                "Overhang wall": 8.819144248962402,
+                "Sparse infill": 394.5395812988281,
+                "Top surface": 9.744123458862305,
+                "Travel": 76.82276916503906,
+                "Undefined": 61.515804290771484
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 3.6930346488952637,
+                    "total_used_g": 3.6930346488952637
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 1228.047119140625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 12.0,
+                        "height": 30.0,
+                        "width": 40.0,
+                        "x": 108.0,
+                        "y": 122.0,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "test-arm.stl",
+                    "triangle_count": 24
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 0,
+                "export_gcode_time": 88,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 4,
+                "infill_generate_time": 4,
+                "infill_time": 15,
+                "ironing_time": 0,
+                "make_perimeters_time": 20,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 11,
+                "region_split_time": 0,
+                "skirt_brim_time": 0,
+                "slice_layers_time": 3,
+                "sliced_time": 135,
+                "sliced_time_with_cache": 88,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 2,
+                "wall_time": 17,
+                "wipe_tower_time": 2
+            },
+            "total_predication": 1247.8558349609375,
+            "triangle_count": 24,
+            "warning_message": "It seems object test-arm.stl has floating cantilever. Please re-orient the object or enable support generation."
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 68,
+        "export_slicedata_time": 0,
+        "export_time": 623,
+        "import_time": 1,
+        "load_slicedata_time": 0,
+        "prepare_time": 33
+    },
+    "wall_loops": 2
+}

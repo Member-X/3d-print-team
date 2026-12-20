@@ -1,0 +1,860 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.438,
+  "text": "The two questions I see most from new 3D printer owners are simple."
+ },
+ {
+  "i": 1,
+  "start": 3.618,
+  "end": 5.438,
+  "text": "Where do I find things to print?"
+ },
+ {
+  "i": 2,
+  "start": 5.618,
+  "end": 7.438,
+  "text": "And how do I make my own?"
+ },
+ {
+  "i": 3,
+  "start": 7.618,
+  "end": 13.333,
+  "text": "I'll answer both in this video, plus the few habits that keep your first week from turning into a pile of failed prints."
+ },
+ {
+  "i": 4,
+  "start": 13.513,
+  "end": 18.076,
+  "text": "By the end, you'll know where the good models are and how to spot a bad one before you waste filament on it."
+ },
+ {
+  "i": 5,
+  "start": 18.256,
+  "end": 21.535,
+  "text": "You'll also know the easiest free way to design your first part."
+ },
+ {
+  "i": 6,
+  "start": 21.715,
+  "end": 27.472,
+  "text": "A new printer usually comes with a sample model or two, often a Benchy, the little test boat everyone prints first."
+ },
+ {
+  "i": 7,
+  "start": 27.652,
+  "end": 31.938,
+  "text": "You print it, it comes out great, and then you're looking at the screen wondering what to print next."
+ },
+ {
+  "i": 8,
+  "start": 32.118,
+  "end": 35.783,
+  "text": "Most of what you print in the first month will be other people's designs, and that's fine."
+ },
+ {
+  "i": 9,
+  "start": 35.963,
+  "end": 42.759,
+  "text": "Then one day you'll need a part that doesn't exist, like a bracket that fits your exact shelf, and that's when designing your own starts to make sense."
+ },
+ {
+  "i": 10,
+  "start": 42.939,
+  "end": 45.747,
+  "text": "So keep one question in mind, and I'll answer it at the end."
+ },
+ {
+  "i": 11,
+  "start": 45.927,
+  "end": 48.131,
+  "text": "When should you stop downloading and start designing?"
+ },
+ {
+  "i": 12,
+  "start": 48.311,
+  "end": 51.593,
+  "text": "There are a few big model sites, and they're all worth bookmarking."
+ },
+ {
+  "i": 13,
+  "start": 51.773,
+  "end": 53.717,
+  "text": "MakerWorld is run by Bambu Lab."
+ },
+ {
+  "i": 14,
+  "start": 53.897,
+  "end": 61.013,
+  "text": "It's built into Bambu Studio and the Bambu Handy app, and many models come with a print profile you can send straight to a compatible Bambu printer."
+ },
+ {
+  "i": 15,
+  "start": 61.193,
+  "end": 63.013,
+  "text": "Printables is run by Prusa."
+ },
+ {
+  "i": 16,
+  "start": 63.193,
+  "end": 66.906,
+  "text": "You download the model and slice it for your own printer, whatever brand it is."
+ },
+ {
+  "i": 17,
+  "start": 67.086,
+  "end": 69.108,
+  "text": "Thingiverse is the oldest of the big ones."
+ },
+ {
+  "i": 18,
+  "start": 69.288,
+  "end": 73.084,
+  "text": "It started back in 2008, and it's now run by MyMiniFactory."
+ },
+ {
+  "i": 19,
+  "start": 73.264,
+  "end": 77.252,
+  "text": "It has a huge back catalog, though some of the older uploads haven't aged well."
+ },
+ {
+  "i": 20,
+  "start": 77.432,
+  "end": 80.856,
+  "text": "And Thangs is another big catalog, with free and paid models."
+ },
+ {
+  "i": 21,
+  "start": 81.036,
+  "end": 86.962,
+  "text": "It started as a search engine that finds models by their shape, so it's one more place to look when you're hunting for something specific."
+ },
+ {
+  "i": 22,
+  "start": 87.142,
+  "end": 89.266,
+  "text": "And you're not stuck with your printer's own site."
+ },
+ {
+  "i": 23,
+  "start": 89.446,
+  "end": 96.027,
+  "text": "Any slicer can open an STL, the most common model format, and most can open 3MF files too."
+ },
+ {
+  "i": 24,
+  "start": 96.207,
+  "end": 100.736,
+  "text": "So a Bambu owner can print from Printables, and a Prusa owner can print from MakerWorld."
+ },
+ {
+  "i": 25,
+  "start": 100.916,
+  "end": 105.388,
+  "text": "You'll find plenty of free downloads on all of them, and paid models are marked as paid."
+ },
+ {
+  "i": 26,
+  "start": 105.568,
+  "end": 111.684,
+  "text": "Search with plain words for what the thing does, like cable clip or spice rack, and you'll usually get dozens of choices."
+ },
+ {
+  "i": 27,
+  "start": 111.864,
+  "end": 113.974,
+  "text": "Check the size against your print bed, too."
+ },
+ {
+  "i": 28,
+  "start": 114.154,
+  "end": 117.362,
+  "text": "If a model is too big, try turning it in the slicer first."
+ },
+ {
+  "i": 29,
+  "start": 117.542,
+  "end": 121.421,
+  "text": "Splitting it keeps its size, but scaling it down changes how its parts fit."
+ },
+ {
+  "i": 30,
+  "start": 121.601,
+  "end": 123.48,
+  "text": "Some models are customizable, too."
+ },
+ {
+  "i": 31,
+  "start": 123.66,
+  "end": 126.143,
+  "text": "On MakerWorld, look for a Customize button."
+ },
+ {
+  "i": 32,
+  "start": 126.323,
+  "end": 129.668,
+  "text": "You type in your own sizes or text, and it makes the model for you."
+ },
+ {
+  "i": 33,
+  "start": 129.848,
+  "end": 132.656,
+  "text": "That's a nice halfway step between downloading and designing."
+ },
+ {
+  "i": 34,
+  "start": 132.836,
+  "end": 135.57,
+  "text": "So how do you pick the right one out of forty spice racks?"
+ },
+ {
+  "i": 35,
+  "start": 135.75,
+  "end": 137.723,
+  "text": "First, look for real photos."
+ },
+ {
+  "i": 36,
+  "start": 137.903,
+  "end": 143.79,
+  "text": "The designer's own pictures are often renders, computer images that look perfect but don't show the model has ever been printed."
+ },
+ {
+  "i": 37,
+  "start": 143.97,
+  "end": 148.69,
+  "text": "Most sites also show photos from people who actually printed the model, often called makes."
+ },
+ {
+  "i": 38,
+  "start": 148.87,
+  "end": 151.843,
+  "text": "Lots of makes with real photos is the best sign you'll get."
+ },
+ {
+  "i": 39,
+  "start": 152.023,
+  "end": 153.843,
+  "text": "Second, read the comments."
+ },
+ {
+  "i": 40,
+  "start": 154.023,
+  "end": 158.689,
+  "text": "People will tell you if the parts fit too tight, or if it needs supports the designer didn't mention."
+ },
+ {
+  "i": 41,
+  "start": 158.869,
+  "end": 160.693,
+  "text": "Third, glance at the license."
+ },
+ {
+  "i": 42,
+  "start": 160.873,
+  "end": 166.393,
+  "text": "It says what you're allowed to do with the model, for example whether you can share a changed version, or use it for anything commercial."
+ },
+ {
+  "i": 43,
+  "start": 166.573,
+  "end": 168.835,
+  "text": "Then open it in your slicer before you print."
+ },
+ {
+  "i": 44,
+  "start": 169.015,
+  "end": 175.532,
+  "text": "The slicer is the program that turns a model into instructions for your printer, like Bambu Studio, PrusaSlicer or OrcaSlicer."
+ },
+ {
+  "i": 45,
+  "start": 175.712,
+  "end": 178.419,
+  "text": "Look at the preview and drag the layer slider up slowly."
+ },
+ {
+  "i": 46,
+  "start": 178.599,
+  "end": 185.174,
+  "text": "If part of the model would start printing in midair, or a wall is missing or paper thin, you'll see it here instead of four hours into the print."
+ },
+ {
+  "i": 47,
+  "start": 185.354,
+  "end": 187.174,
+  "text": "Floating parts need supports."
+ },
+ {
+  "i": 48,
+  "start": 187.354,
+  "end": 190.928,
+  "text": "Those are extra bits the printer builds underneath, and you snap them off afterward."
+ },
+ {
+  "i": 49,
+  "start": 191.108,
+  "end": 195.411,
+  "text": "A common rule is that anything leaning out more than about forty-five degrees needs them."
+ },
+ {
+  "i": 50,
+  "start": 195.591,
+  "end": 199.204,
+  "text": "If this is already saving you some wasted filament, give the video a like."
+ },
+ {
+  "i": 51,
+  "start": 199.384,
+  "end": 201.204,
+  "text": "It really helps the channel."
+ },
+ {
+  "i": 52,
+  "start": 201.384,
+  "end": 203.204,
+  "text": "Now the second big question."
+ },
+ {
+  "i": 53,
+  "start": 203.384,
+  "end": 205.204,
+  "text": "How do you make your own model?"
+ },
+ {
+  "i": 54,
+  "start": 205.384,
+  "end": 207.204,
+  "text": "You don't need to buy anything."
+ },
+ {
+  "i": 55,
+  "start": 207.384,
+  "end": 212.68,
+  "text": "The program you design in is called CAD, short for computer-aided design, and there are good free ones."
+ },
+ {
+  "i": 56,
+  "start": 212.86,
+  "end": 214.96,
+  "text": "The right one depends on what you want to make."
+ },
+ {
+  "i": 57,
+  "start": 215.14,
+  "end": 220.351,
+  "text": "For boxes, brackets, holders and other practical parts, start with a beginner tool that runs in your browser."
+ },
+ {
+  "i": 58,
+  "start": 220.531,
+  "end": 226.38,
+  "text": "Tinkercad, from Autodesk, builds everything from simple shapes like boxes and cylinders that you stack, join and cut."
+ },
+ {
+  "i": 59,
+  "start": 226.56,
+  "end": 233.261,
+  "text": "Layerling works the same way, but it's made for 3D printing, with tools for things like lids, screw holes and splitting big parts."
+ },
+ {
+  "i": 60,
+  "start": 233.441,
+  "end": 235.964,
+  "text": "I've made a whole series on it, linked in the description."
+ },
+ {
+  "i": 61,
+  "start": 236.144,
+  "end": 240.084,
+  "text": "When you outgrow those, Fusion and Onshape are full CAD programs."
+ },
+ {
+  "i": 62,
+  "start": 240.264,
+  "end": 243.555,
+  "text": "You sketch a shape with exact dimensions and build it up step by step."
+ },
+ {
+  "i": 63,
+  "start": 243.735,
+  "end": 246.895,
+  "text": "Fusion has a free license for personal, non-commercial use."
+ },
+ {
+  "i": 64,
+  "start": 247.075,
+  "end": 251.783,
+  "text": "Onshape has a free plan for non-commercial use too, but anything you make on it is public."
+ },
+ {
+  "i": 65,
+  "start": 251.963,
+  "end": 255.428,
+  "text": "For organic shapes like figures and sculptures, Blender is free too."
+ },
+ {
+  "i": 66,
+  "start": 255.608,
+  "end": 258.491,
+  "text": "It's a different kind of tool, and the learning curve is steeper."
+ },
+ {
+  "i": 67,
+  "start": 258.671,
+  "end": 260.491,
+  "text": "Nomad Sculpt is another good one."
+ },
+ {
+  "i": 68,
+  "start": 260.671,
+  "end": 265.256,
+  "text": "It started on tablets like the iPad, and now it runs on Android and on computers too."
+ },
+ {
+  "i": 69,
+  "start": 265.436,
+  "end": 268.287,
+  "text": "You can try it for free, but the full version costs money."
+ },
+ {
+  "i": 70,
+  "start": 268.467,
+  "end": 272.116,
+  "text": "My advice is to pick one beginner tool and stick with it for a few weeks."
+ },
+ {
+  "i": 71,
+  "start": 272.296,
+  "end": 274.595,
+  "text": "What you learn carries over when you move on."
+ },
+ {
+  "i": 72,
+  "start": 274.775,
+  "end": 276.595,
+  "text": "So what should your first design be?"
+ },
+ {
+  "i": 73,
+  "start": 276.775,
+  "end": 278.854,
+  "text": "Something small and useful that you can measure."
+ },
+ {
+  "i": 74,
+  "start": 279.034,
+  "end": 280.854,
+  "text": "Get a pair of digital calipers."
+ },
+ {
+  "i": 75,
+  "start": 281.034,
+  "end": 284.059,
+  "text": "They're cheap, and they measure far more precisely than a ruler."
+ },
+ {
+  "i": 76,
+  "start": 284.239,
+  "end": 290.14,
+  "text": "Measure the thing your part has to fit, like the width of a cable or the thickness of a shelf, and write the numbers down."
+ },
+ {
+  "i": 77,
+  "start": 290.32,
+  "end": 293.81,
+  "text": "If you want to save a little money, you can print a pair of calipers instead."
+ },
+ {
+  "i": 78,
+  "start": 293.99,
+  "end": 298.653,
+  "text": "There are free ones on MakerWorld, and all they cost is a bit of filament, with no batteries."
+ },
+ {
+  "i": 79,
+  "start": 298.833,
+  "end": 305.221,
+  "text": "Just know they're only as accurate as your printer, so they're great for rough sizes, and a digital pair is better when a part has to fit."
+ },
+ {
+  "i": 80,
+  "start": 305.401,
+  "end": 307.927,
+  "text": "Then build the simplest shape that does the job."
+ },
+ {
+  "i": 81,
+  "start": 308.107,
+  "end": 310.67,
+  "text": "A cable clip is a box with a slot cut into it."
+ },
+ {
+  "i": 82,
+  "start": 310.85,
+  "end": 312.983,
+  "text": "A hook is a few boxes joined together."
+ },
+ {
+  "i": 83,
+  "start": 313.163,
+  "end": 315.871,
+  "text": "Another easy start is changing someone else's model."
+ },
+ {
+  "i": 84,
+  "start": 316.051,
+  "end": 320.791,
+  "text": "Most free CAD programs can import an STL file, one of the usual download formats."
+ },
+ {
+  "i": 85,
+  "start": 320.971,
+  "end": 325.943,
+  "text": "If a model only comes as a 3MF file, your slicer can usually export it as an STL."
+ },
+ {
+  "i": 86,
+  "start": 326.123,
+  "end": 331.73,
+  "text": "Then you can add a hole, cut a slot, or put your name on it, and you learn the tools on something that already works."
+ },
+ {
+  "i": 87,
+  "start": 331.91,
+  "end": 337.207,
+  "text": "When your design is done, export it as an STL or 3MF and open it in your slicer."
+ },
+ {
+  "i": 88,
+  "start": 337.387,
+  "end": 339.558,
+  "text": "Then print a test piece before the whole thing."
+ },
+ {
+  "i": 89,
+  "start": 339.738,
+  "end": 345.909,
+  "text": "Print just the part that has to fit, like a short section through the slot, in the same filament and the same way up as the real part."
+ },
+ {
+  "i": 90,
+  "start": 346.089,
+  "end": 351.289,
+  "text": "It only takes a few minutes and a little filament, and you'll know if it fits before you spend hours on the full print."
+ },
+ {
+  "i": 91,
+  "start": 351.469,
+  "end": 356.356,
+  "text": "Once you start printing, there's one habit that saves a lot of failed prints, and it only takes a minute."
+ },
+ {
+  "i": 92,
+  "start": 356.536,
+  "end": 359.942,
+  "text": "Watch the first layer of every print, at least for your first week."
+ },
+ {
+  "i": 93,
+  "start": 360.122,
+  "end": 362.056,
+  "text": "It's the base everything else stands on."
+ },
+ {
+  "i": 94,
+  "start": 362.236,
+  "end": 366.078,
+  "text": "If it doesn't stick, the print can come loose halfway and turn into a tangle of filament."
+ },
+ {
+  "i": 95,
+  "start": 366.258,
+  "end": 370.813,
+  "text": "A good first layer looks like flat, smooth lines pressed together, with no gaps between them."
+ },
+ {
+  "i": 96,
+  "start": 370.993,
+  "end": 374.983,
+  "text": "Round lines that look like separate strands usually mean the nozzle is too high."
+ },
+ {
+  "i": 97,
+  "start": 375.163,
+  "end": 379.595,
+  "text": "Rough, ridged lines, or a nozzle scraping the plate, usually mean it's too low."
+ },
+ {
+  "i": 98,
+  "start": 379.775,
+  "end": 384.9,
+  "text": "Automatic bed leveling helps, but it doesn't fix everything, and a common cause is a dirty plate."
+ },
+ {
+  "i": 99,
+  "start": 385.08,
+  "end": 388.294,
+  "text": "Fingerprints leave skin oil, and oil stops filament from sticking."
+ },
+ {
+  "i": 100,
+  "start": 388.474,
+  "end": 390.718,
+  "text": "Check your plate maker's cleaning advice first."
+ },
+ {
+  "i": 101,
+  "start": 390.898,
+  "end": 396.44,
+  "text": "For most plates, that means taking it off once it has cooled and washing it now and then with dish soap and warm water."
+ },
+ {
+  "i": 102,
+  "start": 396.62,
+  "end": 399.0,
+  "text": "Dry it right away, and hold it by the edges."
+ },
+ {
+  "i": 103,
+  "start": 399.18,
+  "end": 401.478,
+  "text": "My plate cleaning video goes into the details."
+ },
+ {
+  "i": 104,
+  "start": 401.658,
+  "end": 403.894,
+  "text": "If the first layer looks wrong, stop the print."
+ },
+ {
+  "i": 105,
+  "start": 404.074,
+  "end": 406.191,
+  "text": "You lose a few minutes instead of a few hours."
+ },
+ {
+  "i": 106,
+  "start": 406.371,
+  "end": 409.214,
+  "text": "The next habit is choosing which way up the part prints."
+ },
+ {
+  "i": 107,
+  "start": 409.394,
+  "end": 414.541,
+  "text": "Your printer builds in layers, one on top of the other, and the joins between layers are the weakest direction."
+ },
+ {
+  "i": 108,
+  "start": 414.721,
+  "end": 417.423,
+  "text": "A hook printed standing up can snap along a layer line."
+ },
+ {
+  "i": 109,
+  "start": 417.603,
+  "end": 421.895,
+  "text": "Lay it down flat instead, so that looking down from above you'd see the whole hook shape."
+ },
+ {
+  "i": 110,
+  "start": 422.075,
+  "end": 425.514,
+  "text": "Now the layers run along the hook instead of across it, so it's much stronger."
+ },
+ {
+  "i": 111,
+  "start": 425.694,
+  "end": 428.085,
+  "text": "Put the biggest flat face on the plate when you can."
+ },
+ {
+  "i": 112,
+  "start": 428.265,
+  "end": 431.423,
+  "text": "It sticks better, and it often means you don't need supports."
+ },
+ {
+  "i": 113,
+  "start": 431.603,
+  "end": 434.587,
+  "text": "But if the part has to hold weight, strength comes first."
+ },
+ {
+  "i": 114,
+  "start": 434.767,
+  "end": 436.59,
+  "text": "Your slicer can turn the model for you."
+ },
+ {
+  "i": 115,
+  "start": 436.77,
+  "end": 443.57,
+  "text": "In Bambu Studio and OrcaSlicer the tool is called Lay on face, and in PrusaSlicer it's Place on face."
+ },
+ {
+  "i": 116,
+  "start": 443.75,
+  "end": 445.641,
+  "text": "Then you click the face you want on the plate."
+ },
+ {
+  "i": 117,
+  "start": 445.821,
+  "end": 448.43,
+  "text": "A few quick ones to keep your printer and your prints happy."
+ },
+ {
+  "i": 118,
+  "start": 448.61,
+  "end": 450.43,
+  "text": "Start with PLA."
+ },
+ {
+  "i": 119,
+  "start": 450.61,
+  "end": 456.408,
+  "text": "It's the easiest filament to print, and it's great for decorations, organizers and simple parts around the house."
+ },
+ {
+  "i": 120,
+  "start": 456.588,
+  "end": 463.898,
+  "text": "It starts to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius, so keep PLA parts out of hot places like a car in summer."
+ },
+ {
+  "i": 121,
+  "start": 464.078,
+  "end": 467.119,
+  "text": "My filament video goes through which one to use for which job."
+ },
+ {
+  "i": 122,
+  "start": 467.299,
+  "end": 469.119,
+  "text": "Keep filament dry."
+ },
+ {
+  "i": 123,
+  "start": 469.299,
+  "end": 473.406,
+  "text": "It soaks up moisture from the air, and wet filament can string, pop and print weak."
+ },
+ {
+  "i": 124,
+  "start": 473.586,
+  "end": 477.689,
+  "text": "Some types, like PETG and TPU, are fussier about it than PLA."
+ },
+ {
+  "i": 125,
+  "start": 477.869,
+  "end": 483.424,
+  "text": "A sealed box with a bag of desiccant keeps dry filament dry, but it won't fix a spool that's already damp."
+ },
+ {
+  "i": 126,
+  "start": 483.604,
+  "end": 485.424,
+  "text": "For that you need a filament dryer."
+ },
+ {
+  "i": 127,
+  "start": 485.604,
+  "end": 491.808,
+  "text": "PLA is often dried at around a hundred and twenty Fahrenheit, that's about fifty Celsius, but check the label on your spool."
+ },
+ {
+  "i": 128,
+  "start": 491.988,
+  "end": 493.808,
+  "text": "Change one setting at a time."
+ },
+ {
+  "i": 129,
+  "start": 493.988,
+  "end": 498.425,
+  "text": "The default profiles are good, and if you change five things at once, you won't know which one helped."
+ },
+ {
+  "i": 130,
+  "start": 498.605,
+  "end": 504.577,
+  "text": "And when a print fails, check things in this order: the first layer, then the filament, then the settings."
+ },
+ {
+  "i": 131,
+  "start": 504.757,
+  "end": 507.067,
+  "text": "The first two cause more fails than you'd think."
+ },
+ {
+  "i": 132,
+  "start": 507.247,
+  "end": 509.067,
+  "text": "Back to the question from the start."
+ },
+ {
+  "i": 133,
+  "start": 509.247,
+  "end": 511.677,
+  "text": "When should you stop downloading and start designing?"
+ },
+ {
+  "i": 134,
+  "start": 511.857,
+  "end": 514.286,
+  "text": "My answer is to do both, starting this week."
+ },
+ {
+  "i": 135,
+  "start": 514.466,
+  "end": 517.995,
+  "text": "Download the things that already exist and have plenty of good makes."
+ },
+ {
+  "i": 136,
+  "start": 518.175,
+  "end": 521.574,
+  "text": "Design the small, specific parts that have to fit something in your home."
+ },
+ {
+  "i": 137,
+  "start": 521.754,
+  "end": 526.01,
+  "text": "If ten minutes of searching hasn't turned up a part that fits, that's your sign to design it."
+ },
+ {
+  "i": 138,
+  "start": 526.19,
+  "end": 528.631,
+  "text": "Your first design will probably need a second try."
+ },
+ {
+  "i": 139,
+  "start": 528.811,
+  "end": 531.461,
+  "text": "That's normal, and you'll learn a lot from that second print."
+ },
+ {
+  "i": 140,
+  "start": 531.641,
+  "end": 535.523,
+  "text": "If you just got your first printer, tell me in the comments what you're planning to print first."
+ },
+ {
+  "i": 141,
+  "start": 535.703,
+  "end": 539.124,
+  "text": "And if you've been printing for a while, what do you wish someone had told you in week one?"
+ },
+ {
+  "i": 142,
+  "start": 539.304,
+  "end": 544.776,
+  "text": "If this helped, give it a like, share it with someone who just got a printer, and subscribe for more videos like this."
+ }
+]

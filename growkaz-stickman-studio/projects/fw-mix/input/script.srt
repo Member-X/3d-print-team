@@ -1,0 +1,572 @@
+1
+00:00:00,000 --> 00:00:03,438
+The two questions I see most from new 3D printer owners are simple.
+
+2
+00:00:03,618 --> 00:00:05,438
+Where do I find things to print?
+
+3
+00:00:05,618 --> 00:00:07,438
+And how do I make my own?
+
+4
+00:00:07,618 --> 00:00:13,333
+I'll answer both in this video, plus the few habits that keep your first week from turning into a pile of failed prints.
+
+5
+00:00:13,513 --> 00:00:18,076
+By the end, you'll know where the good models are and how to spot a bad one before you waste filament on it.
+
+6
+00:00:18,256 --> 00:00:21,535
+You'll also know the easiest free way to design your first part.
+
+7
+00:00:21,715 --> 00:00:27,472
+A new printer usually comes with a sample model or two, often a Benchy, the little test boat everyone prints first.
+
+8
+00:00:27,652 --> 00:00:31,938
+You print it, it comes out great, and then you're looking at the screen wondering what to print next.
+
+9
+00:00:32,118 --> 00:00:35,783
+Most of what you print in the first month will be other people's designs, and that's fine.
+
+10
+00:00:35,963 --> 00:00:42,759
+Then one day you'll need a part that doesn't exist, like a bracket that fits your exact shelf, and that's when designing your own starts to make sense.
+
+11
+00:00:42,939 --> 00:00:45,747
+So keep one question in mind, and I'll answer it at the end.
+
+12
+00:00:45,927 --> 00:00:48,131
+When should you stop downloading and start designing?
+
+13
+00:00:48,311 --> 00:00:51,593
+There are a few big model sites, and they're all worth bookmarking.
+
+14
+00:00:51,773 --> 00:00:53,717
+MakerWorld is run by Bambu Lab.
+
+15
+00:00:53,897 --> 00:01:01,013
+It's built into Bambu Studio and the Bambu Handy app, and many models come with a print profile you can send straight to a compatible Bambu printer.
+
+16
+00:01:01,193 --> 00:01:03,013
+Printables is run by Prusa.
+
+17
+00:01:03,193 --> 00:01:06,906
+You download the model and slice it for your own printer, whatever brand it is.
+
+18
+00:01:07,086 --> 00:01:09,108
+Thingiverse is the oldest of the big ones.
+
+19
+00:01:09,288 --> 00:01:13,084
+It started back in 2008, and it's now run by MyMiniFactory.
+
+20
+00:01:13,264 --> 00:01:17,252
+It has a huge back catalog, though some of the older uploads haven't aged well.
+
+21
+00:01:17,432 --> 00:01:20,856
+And Thangs is another big catalog, with free and paid models.
+
+22
+00:01:21,036 --> 00:01:26,962
+It started as a search engine that finds models by their shape, so it's one more place to look when you're hunting for something specific.
+
+23
+00:01:27,142 --> 00:01:29,266
+And you're not stuck with your printer's own site.
+
+24
+00:01:29,446 --> 00:01:36,027
+Any slicer can open an STL, the most common model format, and most can open 3MF files too.
+
+25
+00:01:36,207 --> 00:01:40,736
+So a Bambu owner can print from Printables, and a Prusa owner can print from MakerWorld.
+
+26
+00:01:40,916 --> 00:01:45,388
+You'll find plenty of free downloads on all of them, and paid models are marked as paid.
+
+27
+00:01:45,568 --> 00:01:51,684
+Search with plain words for what the thing does, like cable clip or spice rack, and you'll usually get dozens of choices.
+
+28
+00:01:51,864 --> 00:01:53,974
+Check the size against your print bed, too.
+
+29
+00:01:54,154 --> 00:01:57,362
+If a model is too big, try turning it in the slicer first.
+
+30
+00:01:57,542 --> 00:02:01,421
+Splitting it keeps its size, but scaling it down changes how its parts fit.
+
+31
+00:02:01,601 --> 00:02:03,480
+Some models are customizable, too.
+
+32
+00:02:03,660 --> 00:02:06,143
+On MakerWorld, look for a Customize button.
+
+33
+00:02:06,323 --> 00:02:09,668
+You type in your own sizes or text, and it makes the model for you.
+
+34
+00:02:09,848 --> 00:02:12,656
+That's a nice halfway step between downloading and designing.
+
+35
+00:02:12,836 --> 00:02:15,570
+So how do you pick the right one out of forty spice racks?
+
+36
+00:02:15,750 --> 00:02:17,723
+First, look for real photos.
+
+37
+00:02:17,903 --> 00:02:23,790
+The designer's own pictures are often renders, computer images that look perfect but don't show the model has ever been printed.
+
+38
+00:02:23,970 --> 00:02:28,690
+Most sites also show photos from people who actually printed the model, often called makes.
+
+39
+00:02:28,870 --> 00:02:31,843
+Lots of makes with real photos is the best sign you'll get.
+
+40
+00:02:32,023 --> 00:02:33,843
+Second, read the comments.
+
+41
+00:02:34,023 --> 00:02:38,689
+People will tell you if the parts fit too tight, or if it needs supports the designer didn't mention.
+
+42
+00:02:38,869 --> 00:02:40,693
+Third, glance at the license.
+
+43
+00:02:40,873 --> 00:02:46,393
+It says what you're allowed to do with the model, for example whether you can share a changed version, or use it for anything commercial.
+
+44
+00:02:46,573 --> 00:02:48,835
+Then open it in your slicer before you print.
+
+45
+00:02:49,015 --> 00:02:55,532
+The slicer is the program that turns a model into instructions for your printer, like Bambu Studio, PrusaSlicer or OrcaSlicer.
+
+46
+00:02:55,712 --> 00:02:58,419
+Look at the preview and drag the layer slider up slowly.
+
+47
+00:02:58,599 --> 00:03:05,174
+If part of the model would start printing in midair, or a wall is missing or paper thin, you'll see it here instead of four hours into the print.
+
+48
+00:03:05,354 --> 00:03:07,174
+Floating parts need supports.
+
+49
+00:03:07,354 --> 00:03:10,928
+Those are extra bits the printer builds underneath, and you snap them off afterward.
+
+50
+00:03:11,108 --> 00:03:15,411
+A common rule is that anything leaning out more than about forty-five degrees needs them.
+
+51
+00:03:15,591 --> 00:03:19,204
+If this is already saving you some wasted filament, give the video a like.
+
+52
+00:03:19,384 --> 00:03:21,204
+It really helps the channel.
+
+53
+00:03:21,384 --> 00:03:23,204
+Now the second big question.
+
+54
+00:03:23,384 --> 00:03:25,204
+How do you make your own model?
+
+55
+00:03:25,384 --> 00:03:27,204
+You don't need to buy anything.
+
+56
+00:03:27,384 --> 00:03:32,680
+The program you design in is called CAD, short for computer-aided design, and there are good free ones.
+
+57
+00:03:32,860 --> 00:03:34,960
+The right one depends on what you want to make.
+
+58
+00:03:35,140 --> 00:03:40,351
+For boxes, brackets, holders and other practical parts, start with a beginner tool that runs in your browser.
+
+59
+00:03:40,531 --> 00:03:46,380
+Tinkercad, from Autodesk, builds everything from simple shapes like boxes and cylinders that you stack, join and cut.
+
+60
+00:03:46,560 --> 00:03:53,261
+Layerling works the same way, but it's made for 3D printing, with tools for things like lids, screw holes and splitting big parts.
+
+61
+00:03:53,441 --> 00:03:55,964
+I've made a whole series on it, linked in the description.
+
+62
+00:03:56,144 --> 00:04:00,084
+When you outgrow those, Fusion and Onshape are full CAD programs.
+
+63
+00:04:00,264 --> 00:04:03,555
+You sketch a shape with exact dimensions and build it up step by step.
+
+64
+00:04:03,735 --> 00:04:06,895
+Fusion has a free license for personal, non-commercial use.
+
+65
+00:04:07,075 --> 00:04:11,783
+Onshape has a free plan for non-commercial use too, but anything you make on it is public.
+
+66
+00:04:11,963 --> 00:04:15,428
+For organic shapes like figures and sculptures, Blender is free too.
+
+67
+00:04:15,608 --> 00:04:18,491
+It's a different kind of tool, and the learning curve is steeper.
+
+68
+00:04:18,671 --> 00:04:20,491
+Nomad Sculpt is another good one.
+
+69
+00:04:20,671 --> 00:04:25,256
+It started on tablets like the iPad, and now it runs on Android and on computers too.
+
+70
+00:04:25,436 --> 00:04:28,287
+You can try it for free, but the full version costs money.
+
+71
+00:04:28,467 --> 00:04:32,116
+My advice is to pick one beginner tool and stick with it for a few weeks.
+
+72
+00:04:32,296 --> 00:04:34,595
+What you learn carries over when you move on.
+
+73
+00:04:34,775 --> 00:04:36,595
+So what should your first design be?
+
+74
+00:04:36,775 --> 00:04:38,854
+Something small and useful that you can measure.
+
+75
+00:04:39,034 --> 00:04:40,854
+Get a pair of digital calipers.
+
+76
+00:04:41,034 --> 00:04:44,059
+They're cheap, and they measure far more precisely than a ruler.
+
+77
+00:04:44,239 --> 00:04:50,140
+Measure the thing your part has to fit, like the width of a cable or the thickness of a shelf, and write the numbers down.
+
+78
+00:04:50,320 --> 00:04:53,810
+If you want to save a little money, you can print a pair of calipers instead.
+
+79
+00:04:53,990 --> 00:04:58,653
+There are free ones on MakerWorld, and all they cost is a bit of filament, with no batteries.
+
+80
+00:04:58,833 --> 00:05:05,221
+Just know they're only as accurate as your printer, so they're great for rough sizes, and a digital pair is better when a part has to fit.
+
+81
+00:05:05,401 --> 00:05:07,927
+Then build the simplest shape that does the job.
+
+82
+00:05:08,107 --> 00:05:10,670
+A cable clip is a box with a slot cut into it.
+
+83
+00:05:10,850 --> 00:05:12,983
+A hook is a few boxes joined together.
+
+84
+00:05:13,163 --> 00:05:15,871
+Another easy start is changing someone else's model.
+
+85
+00:05:16,051 --> 00:05:20,791
+Most free CAD programs can import an STL file, one of the usual download formats.
+
+86
+00:05:20,971 --> 00:05:25,943
+If a model only comes as a 3MF file, your slicer can usually export it as an STL.
+
+87
+00:05:26,123 --> 00:05:31,730
+Then you can add a hole, cut a slot, or put your name on it, and you learn the tools on something that already works.
+
+88
+00:05:31,910 --> 00:05:37,207
+When your design is done, export it as an STL or 3MF and open it in your slicer.
+
+89
+00:05:37,387 --> 00:05:39,558
+Then print a test piece before the whole thing.
+
+90
+00:05:39,738 --> 00:05:45,909
+Print just the part that has to fit, like a short section through the slot, in the same filament and the same way up as the real part.
+
+91
+00:05:46,089 --> 00:05:51,289
+It only takes a few minutes and a little filament, and you'll know if it fits before you spend hours on the full print.
+
+92
+00:05:51,469 --> 00:05:56,356
+Once you start printing, there's one habit that saves a lot of failed prints, and it only takes a minute.
+
+93
+00:05:56,536 --> 00:05:59,942
+Watch the first layer of every print, at least for your first week.
+
+94
+00:06:00,122 --> 00:06:02,056
+It's the base everything else stands on.
+
+95
+00:06:02,236 --> 00:06:06,078
+If it doesn't stick, the print can come loose halfway and turn into a tangle of filament.
+
+96
+00:06:06,258 --> 00:06:10,813
+A good first layer looks like flat, smooth lines pressed together, with no gaps between them.
+
+97
+00:06:10,993 --> 00:06:14,983
+Round lines that look like separate strands usually mean the nozzle is too high.
+
+98
+00:06:15,163 --> 00:06:19,595
+Rough, ridged lines, or a nozzle scraping the plate, usually mean it's too low.
+
+99
+00:06:19,775 --> 00:06:24,900
+Automatic bed leveling helps, but it doesn't fix everything, and a common cause is a dirty plate.
+
+100
+00:06:25,080 --> 00:06:28,294
+Fingerprints leave skin oil, and oil stops filament from sticking.
+
+101
+00:06:28,474 --> 00:06:30,718
+Check your plate maker's cleaning advice first.
+
+102
+00:06:30,898 --> 00:06:36,440
+For most plates, that means taking it off once it has cooled and washing it now and then with dish soap and warm water.
+
+103
+00:06:36,620 --> 00:06:39,000
+Dry it right away, and hold it by the edges.
+
+104
+00:06:39,180 --> 00:06:41,478
+My plate cleaning video goes into the details.
+
+105
+00:06:41,658 --> 00:06:43,894
+If the first layer looks wrong, stop the print.
+
+106
+00:06:44,074 --> 00:06:46,191
+You lose a few minutes instead of a few hours.
+
+107
+00:06:46,371 --> 00:06:49,214
+The next habit is choosing which way up the part prints.
+
+108
+00:06:49,394 --> 00:06:54,541
+Your printer builds in layers, one on top of the other, and the joins between layers are the weakest direction.
+
+109
+00:06:54,721 --> 00:06:57,423
+A hook printed standing up can snap along a layer line.
+
+110
+00:06:57,603 --> 00:07:01,895
+Lay it down flat instead, so that looking down from above you'd see the whole hook shape.
+
+111
+00:07:02,075 --> 00:07:05,514
+Now the layers run along the hook instead of across it, so it's much stronger.
+
+112
+00:07:05,694 --> 00:07:08,085
+Put the biggest flat face on the plate when you can.
+
+113
+00:07:08,265 --> 00:07:11,423
+It sticks better, and it often means you don't need supports.
+
+114
+00:07:11,603 --> 00:07:14,587
+But if the part has to hold weight, strength comes first.
+
+115
+00:07:14,767 --> 00:07:16,590
+Your slicer can turn the model for you.
+
+116
+00:07:16,770 --> 00:07:23,570
+In Bambu Studio and OrcaSlicer the tool is called Lay on face, and in PrusaSlicer it's Place on face.
+
+117
+00:07:23,750 --> 00:07:25,641
+Then you click the face you want on the plate.
+
+118
+00:07:25,821 --> 00:07:28,430
+A few quick ones to keep your printer and your prints happy.
+
+119
+00:07:28,610 --> 00:07:30,430
+Start with PLA.
+
+120
+00:07:30,610 --> 00:07:36,408
+It's the easiest filament to print, and it's great for decorations, organizers and simple parts around the house.
+
+121
+00:07:36,588 --> 00:07:43,898
+It starts to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius, so keep PLA parts out of hot places like a car in summer.
+
+122
+00:07:44,078 --> 00:07:47,119
+My filament video goes through which one to use for which job.
+
+123
+00:07:47,299 --> 00:07:49,119
+Keep filament dry.
+
+124
+00:07:49,299 --> 00:07:53,406
+It soaks up moisture from the air, and wet filament can string, pop and print weak.
+
+125
+00:07:53,586 --> 00:07:57,689
+Some types, like PETG and TPU, are fussier about it than PLA.
+
+126
+00:07:57,869 --> 00:08:03,424
+A sealed box with a bag of desiccant keeps dry filament dry, but it won't fix a spool that's already damp.
+
+127
+00:08:03,604 --> 00:08:05,424
+For that you need a filament dryer.
+
+128
+00:08:05,604 --> 00:08:11,808
+PLA is often dried at around a hundred and twenty Fahrenheit, that's about fifty Celsius, but check the label on your spool.
+
+129
+00:08:11,988 --> 00:08:13,808
+Change one setting at a time.
+
+130
+00:08:13,988 --> 00:08:18,425
+The default profiles are good, and if you change five things at once, you won't know which one helped.
+
+131
+00:08:18,605 --> 00:08:24,577
+And when a print fails, check things in this order: the first layer, then the filament, then the settings.
+
+132
+00:08:24,757 --> 00:08:27,067
+The first two cause more fails than you'd think.
+
+133
+00:08:27,247 --> 00:08:29,067
+Back to the question from the start.
+
+134
+00:08:29,247 --> 00:08:31,677
+When should you stop downloading and start designing?
+
+135
+00:08:31,857 --> 00:08:34,286
+My answer is to do both, starting this week.
+
+136
+00:08:34,466 --> 00:08:37,995
+Download the things that already exist and have plenty of good makes.
+
+137
+00:08:38,175 --> 00:08:41,574
+Design the small, specific parts that have to fit something in your home.
+
+138
+00:08:41,754 --> 00:08:46,010
+If ten minutes of searching hasn't turned up a part that fits, that's your sign to design it.
+
+139
+00:08:46,190 --> 00:08:48,631
+Your first design will probably need a second try.
+
+140
+00:08:48,811 --> 00:08:51,461
+That's normal, and you'll learn a lot from that second print.
+
+141
+00:08:51,641 --> 00:08:55,523
+If you just got your first printer, tell me in the comments what you're planning to print first.
+
+142
+00:08:55,703 --> 00:08:59,124
+And if you've been printing for a while, what do you wish someone had told you in week one?
+
+143
+00:08:59,304 --> 00:09:04,776
+If this helped, give it a like, share it with someone who just got a printer, and subscribe for more videos like this.
+

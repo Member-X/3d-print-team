@@ -4,7 +4,7 @@ Narration: one · Voice: ryan-uk-hd · Length: short · Style: motion (Remotion)
 
 ## SHORT (0:00)
 [NARRATION]
-Your first layer tells you a lot about whether a print will work. Here's how to read it, and in your first week, watch every one.
+Your first layer tells you a lot about whether a print will work. Here's how to read it, and watch every one, especially in your first week.
 It's the base everything else stands on. If it doesn't stick, the print can come loose halfway and turn into a tangle of filament.
 A good first layer looks like flat, smooth lines pressed together, with no gaps between them.
 Round lines that look like separate strands usually mean the nozzle is too high. Rough, ridged lines, or a nozzle scraping the plate, usually mean it's too low.

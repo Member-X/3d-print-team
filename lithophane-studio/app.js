@@ -10,7 +10,9 @@ const photos = { front: null, back: null, wrap: [] };   // each photo: { bitmap,
 let face = 'front', view = 'lit', sel = 0;    // sel = which wrap photo is being edited
 const MAX_WRAP = 8;
 const isFlatish = () => G.isPanel(params);   // one photo on a panel
-const isWrap = () => params.layout === 'wrap' && !isFlatish() && params.shape !== 'football';
+// shapes with their own photo layout, so the wrap and fit options don't apply
+const ownFit = () => params.shape === 'football' || G.isShirt(params);
+const isWrap = () => params.layout === 'wrap' && !isFlatish() && !ownFit();
 const active = () => (isWrap() ? photos.wrap[sel] : photos[face]);
 
 const PRINTERS = {
@@ -64,6 +66,11 @@ forShape('curved', 'curveR', 'Curve radius', 45, 110, 1, ' mm');
 forShape('curved', 'curveSpan', 'How far it wraps', 40, 180, 1, '°');
 forShape('bbjersey fbjersey', 'jerseyW', 'Width', 100, 240, 1, 'size');
 forShape('bbjersey fbjersey', 'jerseyH', 'Height', 110, 230, 1, 'size');
+forShape('bbshirt fbshirt', 'shirtW', 'Width', 130, 240, 1, 'size');
+forShape('bbshirt fbshirt', 'shirtH', 'Height', 130, 230, 1, 'size');
+forShape('bbshirt fbshirt', 'shirtD', 'Depth, front to back', 70, 130, 1, ' mm');
+shape.insertAdjacentHTML('beforeend', ['nameText:Name on the back:16', 'numberText:Number on the back:3'].map(s => { const [k, label, max] = s.split(':'); return `<label class="field" data-shapes="bbshirt fbshirt">${label}<input type="text" id="${k}" maxlength="${max}"></label>`; }).join(''));
+for (const k of ['nameText', 'numberText']) $(`#${k}`).oninput = e => { params[k] = e.target.value; changed(); };
 forShape('flat curved bbjersey fbjersey', 'lightGap', 'Light distance from panel', 25, 130, 1, ' mm');
 forShape('flat curved bbjersey fbjersey', 'lightAngle', 'Light tilt (90° faces the panel)', 40, 90, 1, '°');
 shape.insertAdjacentHTML('beforeend', '<label class="field" data-shapes="trophy">Handles<select id="handles"><option value="scroll">Scroll (curled ends)</option><option value="loop">Rounded loop</option><option value="classic">Long curl to base</option><option value="square">Long angled to base</option><option value="none">None</option></select></label>');
@@ -73,23 +80,27 @@ $('#handles').onchange = e => { params.handles = e.target.value; changed(); };
 
 // part colors: they change the preview and which color each part opens in from the 3MF
 const colorInputs = {};
-for (const [key, label] of [['baseColor', 'Base / stand'], ['rimColor', 'Rim'], ['handleColor', 'Handles']]) {
+for (const [key, label] of [['baseColor', 'Base / stand'], ['rimColor', 'Rim'], ['handleColor', 'Handles'], ['trimColor', 'Color strips']]) {
   $('#colorControls').insertAdjacentHTML('beforeend', `<label class="field">${label}<input type="color" aria-label="${label} color"></label>`);
   const input = (colorInputs[key] = $('#colorControls').lastElementChild.querySelector('input'));
   input.value = params[key];
   input.oninput = () => { params[key] = input.value; show(); };
 }
+$('#colorControls').insertAdjacentHTML('beforeend', '<label class="check"><input type="checkbox" id="trim"> Add color strips to print and glue on</label>');
+$('#trim').onchange = e => { params.trim = e.target.checked; changed(); };
 $('#colorsMatch').onclick = () => {
-  for (const [k, input] of Object.entries(colorInputs)) input.value = params[k] = params.baseColor;
+  for (const [k, input] of Object.entries(colorInputs)) if (k !== 'trimColor') input.value = params[k] = params.baseColor;
   show();
 };
 function syncColors() {
   const rim = params.shape === 'trophy' || params.shape === 'cylinder', handles = G.handleStyle(params) !== 'none';
   for (const [k, input] of Object.entries(colorInputs)) {
     input.value = params[k];
-    input.parentElement.hidden = (k === 'rimColor' && !rim) || (k === 'handleColor' && !handles);
+    input.parentElement.hidden = (k === 'rimColor' && !rim) || (k === 'handleColor' && !handles) || (k === 'trimColor' && !((G.isJersey(params) || G.isShirt(params)) && params.trim));
   }
   $('#colorsMatch').hidden = !rim;
+  $('#trim').checked = params.trim;
+  $('#trim').parentElement.hidden = !(G.isJersey(params) || G.isShirt(params));
 }
 
 const litho = $('#lithoControls');
@@ -224,12 +235,13 @@ function applyLayout() {
   $('#layout').value = params.layout; $('#wrapFit').value = params.wrapFit;
   if (isFlatish() && face !== 'front') selectFace('front');
   $('#shape').value = params.shape; $('#laces').value = params.laces;
+  $('#nameText').value = params.nameText; $('#numberText').value = params.numberText;
   for (const el of document.querySelectorAll('[data-shapes]')) el.hidden = !shownFor(el, params.shape);
-  $('#layout').parentElement.hidden = isFlatish() || params.shape === 'football';
+  $('#layout').parentElement.hidden = isFlatish() || ownFit();
   $('#wrapBox').hidden = !wrap;
   $('#faceTabs').hidden = wrap || isFlatish();
   $('#backRow').hidden = wrap || face !== 'back';
-  for (const el of document.querySelectorAll('.panels-only')) el.hidden = wrap || isFlatish() || params.shape === 'football';
+  for (const el of document.querySelectorAll('.panels-only')) el.hidden = wrap || isFlatish() || ownFit();
   // the football sizes its photo directly, so the border sliders do nothing for it
   sliders.marginTop.el.hidden = sliders.marginBottom.el.hidden = params.shape === 'football';
   $('#chooseLabel').textContent = wrap ? 'Add photos' : 'Choose photo';
@@ -276,14 +288,40 @@ stripCanvas.onclick = e => {
   syncPhotoControls(); schedule();
 };
 
-const panel = () => G.panelSize(params, photos.wrap.length);
+const panel = (side = face) => G.panelSize(params, photos.wrap.length, side);
 const prepared = (ph, size, res) => prepare(ph.bitmap, ph.settings, size.width, size.height, res, isWrap() && params.wrapFit === 'stretch');
 
 function preparedImages(res) {
   const size = panel();
   if (isWrap()) return { wrap: photos.wrap.map(ph => prepared(ph, size, res)) };
-  const make = k => photos[k] && prepared(photos[k], size, res);
-  return { front: make('front'), back: params.backPhoto && !isFlatish() ? make('back') : null };
+  const make = k => photos[k] && prepared(photos[k], panel(k), res);
+  const out = { front: make('front'), back: params.backPhoto && !isFlatish() ? make('back') : null };
+  if (G.isShirt(params)) out.back = lettering(out.back, panel('back'), res);
+  return out;
+}
+// the name and number, drawn dark with a light edge so they stand out on any photo
+function lettering(img, size, res) {
+  const name = params.nameText.trim().toUpperCase(), number = params.numberText.trim();
+  if (!name && !number) return img;
+  const c = document.createElement('canvas');
+  if (img) paintGray(c, img);
+  else { c.width = Math.round(size.width / res); c.height = Math.round(size.height / res); }
+  const x = c.getContext('2d');
+  if (!img) { x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); }
+  const k = c.height / size.height;               // pixels per mm
+  x.textAlign = 'center'; x.textBaseline = 'top'; x.lineJoin = 'round';
+  x.strokeStyle = '#fff'; x.fillStyle = '#000';
+  const write = (text, tall, down, wide) => {
+    if (!text) return;
+    x.font = `900 ${tall * k}px "Arial Black", Impact, sans-serif`;
+    x.lineWidth = tall * k * 0.16;
+    x.strokeText(text, c.width / 2, down * k, wide * k);
+    x.fillText(text, c.width / 2, down * k, wide * k);
+  };
+  write(name, 17, size.height * 0.2, 90);
+  write(number, 52, size.height * 0.2 + 22, 90);
+  const px = x.getImageData(0, 0, c.width, c.height).data;
+  return { w: c.width, h: c.height, data: Float32Array.from({ length: c.width * c.height }, (_, i) => px[i * 4] / 255) };
 }
 // all the wrap photos side by side, the way they go round the cup
 function drawStrip(size) {
@@ -400,19 +438,22 @@ function show() {
   scene.background = new THREE.Color(lit ? 0x0b0c0f : 0x2a2e36);
   hemi.intensity = lit ? 0.45 : 1.6;
   sun.intensity = lit ? 0.5 : 1.8;
-  const lift = { base: 0, cup: 0.45, cap: 0.45, handle: 0.45, ring: 0.95, foot: 0.3, holder: 0.6 };
+  const lift = { base: 0, trim: 0.45, cup: 0.45, cap: 0.45, handle: 0.45, ring: 0.95, foot: 0.3, holder: 0.6 };
   const d = G.dims(params), H = params.shape === 'football' ? d.Rm * 1.6 : d.H;
   for (const part of parts) {
     const places = part.place2 ? [part.place, part.place2] : [part.place];
     places.forEach((place, i) => {
       const dz = view === 'exploded' ? lift[part.key] * H : 0;
       const dx = view !== 'exploded' ? 0 : part.key === 'handle' ? (i ? -1 : 1) * 45 : part.key === 'cap' ? -55 : 0;
-      const fn = (x, y, z) => { const [a, b, c] = place(x, y, z); return [a + dx, b, c + dz]; };
+      const forward = view === 'exploded' && part.key === 'trim' ? -40 : 0;
+      const fn = (x, y, z) => { const [a, b, c] = place(x, y, z); return [a + dx, b + forward, c + dz]; };
+      const mesh = part.shown || part.print;   // some parts print flat but sit curved
       const glow = lit && (part.key === 'cup' || part.key === 'cap');
       const material = glow
         ? new THREE.MeshBasicMaterial({ vertexColors: true })
         : new THREE.MeshStandardMaterial({ color: COLOR_OF[part.key] ? params[COLOR_OF[part.key]] : 0xf1efe8, roughness: 0.65, metalness: 0.05 });
-      group.add(new THREE.Mesh(glow ? geometryFor(part.print, fn, true) : geometryFor(part.print, fn, false), material));
+      if (part.key === 'trim' && lit) material.emissive.set(params.trimColor).multiplyScalar(0.35);   // keep the team color readable
+      group.add(new THREE.Mesh(glow ? geometryFor(mesh, fn, true) : geometryFor(mesh, fn, false), material));
     });
   }
 }
@@ -480,6 +521,7 @@ function updateChecks() {
     ? ['warn', `Too big for the ${$('#printer').value} plate: ${tooBig.map(p => p.name.toLowerCase()).join(', ')}. Lower the height or diameter.`]
     : ['', `Every part fits the ${$('#printer').value} plate`]);
   if (isFlatish()) items.push(['', 'Prints standing up, no supports. Use a brim so the panel stays put.']);
+  else if (G.isShirt(params)) items.push(d.overhang > 56 ? ['warn', `Overhang ${d.overhang.toFixed(0)}° from vertical. Make the jersey taller.`] : ['', 'Prints standing on its hem, no supports needed']);
   else items.push(d.overhang > 50 ? ['warn', `Overhang ${d.overhang.toFixed(0)}° from vertical. Lower the bowl curve or top diameter.`]
     : ['', `Steepest cup overhang ${d.overhang.toFixed(0)}°, no supports needed`]);
   if (d.bottomRaised) items.push(['warn', `${params.shape === 'cylinder' ? 'Diameter' : 'Bottom diameter'} raised to ${(d.rb * 2).toFixed(0)} mm so the light fits`]);

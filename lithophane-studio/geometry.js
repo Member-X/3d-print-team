@@ -3,7 +3,9 @@
 
 import { isPanel, panelDims, panelArea, buildPanelParts } from './panels.js';
 export { isPanel };
+export { isShirt } from './shirt.js';
 export { isJersey, jerseyOutline } from './jersey.js';
+import { isShirt, shirtDims, shirtArea, buildShirtParts } from './shirt.js';
 import { footballDims, footballArea, buildFootballParts } from './football.js';
 
 export const DEG = Math.PI / 180;
@@ -14,7 +16,8 @@ export const inArc = (phi, center, half) => Math.abs(angDiff(phi, center)) < hal
 export const SHAPES = {
   trophy: 'Trophy cup', cylinder: 'Cylinder', football: 'American football',
   flat: 'Flat panel', curved: 'Curved panel',
-  bbjersey: 'Basketball jersey', fbjersey: 'Football jersey',
+  bbshirt: 'Basketball jersey', fbshirt: 'Football jersey',
+  bbjersey: 'Basketball jersey (flat)', fbjersey: 'Football jersey (flat)',
 };
 export const handleStyle = p => (p.shape === 'trophy' ? p.handles : 'none');
 
@@ -42,7 +45,8 @@ export const DEFAULTS = {
   fbDia: 125, fbLength: 205, fbPhotoW: 130, fbPhotoH: 92, laces: 'top',
   flatW: 150, flatH: 120, lightAngle: 75, lightGap: 80,
   curveR: 75, curveSpan: 120, curveH: 130,
-  jerseyW: 160, jerseyH: 190,
+  jerseyW: 160, jerseyH: 190, trim: false, trimColor: '#c1272d',
+  shirtW: 180, shirtH: 190, shirtD: 84, nameText: '', numberText: '',
 };
 
 // side-handle pin: w = height, t = thickness; hole = socket height; depth = how far it goes in
@@ -54,6 +58,7 @@ export const CABLE_DEPTH = 5;   // how far the upright cable channel goes past t
 export function dims(p) {
   const lightR = p.lightDia / 2;
   if (isPanel(p)) return { ...panelDims(p), overhang: 0, bottomRaised: false };
+  if (isShirt(p)) return { ...shirtDims(p), bottomRaised: false };
   if (p.shape === 'football') return footballDims(p);
   const cyl = p.shape === 'cylinder';
   const wanted = cyl ? p.cylDia / 2 : p.bottomDia / 2;
@@ -101,8 +106,9 @@ export function dims(p) {
 }
 
 // Size in mm of the space one photo fills. n = number of photos sharing a full wrap.
-export function panelSize(p, n = 1) {
+export function panelSize(p, n = 1, face = 'front') {
   if (isPanel(p)) return panelArea(p);
+  if (isShirt(p)) return shirtArea(p, face);
   if (p.shape === 'football') return footballArea(p);
   const d = dims(p);
   const z1 = p.marginBottom, z2 = Math.max(z1 + 10, d.H - p.marginTop);
@@ -540,7 +546,7 @@ export function buildHandle(p) {
   return merge([h, ...h.curls].map(part => ribbon(part.pts, part.widths, h.thick)));
 }
 
-function ribbon(pts, widths, T) {
+export function ribbon(pts, widths, T) {
   const n = pts.length, pos = [], idx = [];
   const dir = i => {
     const dx = pts[i + 1][0] - pts[i][0], dy = pts[i + 1][1] - pts[i][1], l = Math.hypot(dx, dy);
@@ -616,6 +622,7 @@ export function bounds(mesh) {
 // Returns every part in its print orientation, sitting on z = 0, plus how to place it assembled.
 export function buildAll(p, images, res) {
   if (isPanel(p)) return buildPanelParts(p, images, res);
+  if (isShirt(p)) return buildShirtParts(p, images, res);
   if (p.shape === 'football') return buildFootballParts(p, images, res);
   const d = dims(p);
   const coarse = Math.max(res, 0.5);

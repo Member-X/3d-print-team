@@ -112,3 +112,5 @@ ul.note { padding-left:16px; margin-bottom:0; } ul.note li { margin-bottom:6px; 
   #saveProject::before { content:"Save"; font-size:12px; } .head-actions .btn::before { content:"Open"; font-size:12px; }
   h1 span { font-size:10px; letter-spacing:.1em; }
 }
+
+input[type=text] { font:inherit; width:160px; min-width:0; color:var(--text); background:var(--field); border:1px solid var(--line); border-radius:var(--radius-sm); padding:7px 10px; }

@@ -37,6 +37,8 @@ Base/stand, rim and handles each have a color picker. In the 3MF the lithophane 
 
 Basketball (tank top) and football (short sleeves) outlines, printed standing like the flat panel on the same stand, light cup and angle foot. Outlines are in `jersey.js`. The football sleeves rise at 45 degrees underneath so they print without supports.
 
+The colored outline is a separate 1.2 mm frame (5 mm wide) printed flat and glued to the plain band on the front. Printing it into the standing panel would need a filament swap on nearly every layer.
+
 ## Full wrap
 
 Set **Layout** to "Wrap all the way round" to run 1 to 8 photos right round the cup. Each gets an equal share; the middle of photo 1 faces the front and the rest follow to the right. Click a photo on the unrolled strip to crop it, move it or remove it.
@@ -72,3 +74,14 @@ Color lithophanes, nameplate, lights-hardware extras, balls, ornament, heart, he
 
 ## Not proven yet
 No part has been printed. Twist-lock fit, handle fit and shade values need a real print.
+
+## Rounded jerseys (basketball and football)
+
+A hollow jersey (`shirt.js`) that stands on its hem in an oval base with the light inside.
+
+- The front photo faces forward. The back photo wraps round the sides and back.
+- A name and number can be typed in; they are printed into the back picture.
+- Optional color strips (collar, sleeve ends or armholes) print flat and glue on.
+- Test slices on the P2S: about 7 1/2 hours for the jersey, under 2 hours for the base, 13 minutes for the strips.
+- Not yet printed: check that the light is even and that the strips bend into place.
+

@@ -40,9 +40,9 @@ export const DEFAULTS = {
   shape: 'trophy',
   cylDia: 100, cylHeight: 150,
   fbDia: 125, fbLength: 205, fbPhotoW: 130, fbPhotoH: 92, laces: 'top',
-  flatW: 150, flatH: 120, lightAngle: 75, lightGap: 50,
+  flatW: 150, flatH: 120, lightAngle: 75, lightGap: 80,
   curveR: 75, curveSpan: 120, curveH: 130,
-  jerseyW: 160, jerseyH: 190, trim: true, trimColor: '#c1272d',
+  jerseyW: 160, jerseyH: 190,
 };
 
 // side-handle pin: w = height, t = thickness; hole = socket height; depth = how far it goes in

@@ -69,37 +69,3 @@ export function edgeDistance(p) {
     return Math.sqrt(best);
   };
 }
-
-// A closed band `width` mm wide just inside the outline, starting at height `floor`, as matching
-// outer and inner points. Outer points that crowd a corner share one inner point, so it never folds.
-export function jerseyBand(p, floor, width) {
-  const s = jerseyShape(p), xs = jerseyColumns(s, 1);
-  const raw = [...xs.map(x => [x, Math.max(floor, s.bottom(x))]), ...[...xs].reverse().map(x => [x, s.top(x)])];
-  const far = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) > 0.05;
-  const outer = raw.filter((q, i) => far(q, raw[(i + raw.length - 1) % raw.length]));   // counter-clockwise
-  const n = outer.length;
-  const normal = (a, b) => { const dx = b[0] - a[0], dz = b[1] - a[1], l = Math.hypot(dx, dz); return [-dz / l, dx / l]; };
-  const dist = q => {
-    let best = Infinity;
-    for (let i = 0; i < n; i++) {
-      const a = outer[i], b = outer[(i + 1) % n], dx = b[0] - a[0], dz = b[1] - a[1];
-      const t = Math.max(0, Math.min(1, ((q[0] - a[0]) * dx + (q[1] - a[1]) * dz) / (dx * dx + dz * dz)));
-      best = Math.min(best, Math.hypot(q[0] - a[0] - dx * t, q[1] - a[1] - dz * t));
-    }
-    return best;
-  };
-  const offset = outer.map((q, i) => {
-    const a = normal(outer[(i + n - 1) % n], q), b = normal(q, outer[(i + 1) % n]);
-    const k = width / Math.max(0.3, 1 + a[0] * b[0] + a[1] * b[1]);
-    const o = [q[0] + (a[0] + b[0]) * k, q[1] + (a[1] + b[1]) * k];
-    return dist(o) > width - 0.05 ? o : null;
-  });
-  // each dropped point borrows the nearest kept one, going whichever way round is shorter
-  const inner = offset.map((o, i) => {
-    for (let step = 0; !o && step < n; step++) o = offset[(i + n - step) % n] || offset[(i + step) % n];
-    return o;
-  });
-  // points that all but coincide become one, so no sliver can fold over
-  inner.forEach((q, i) => { if (i && Math.hypot(q[0] - inner[i - 1][0], q[1] - inner[i - 1][1]) < 0.05) inner[i] = inner[i - 1]; });
-  return { outer, inner };
-}

@@ -17,7 +17,7 @@ Pick one from **Shape** at the top of the right panel.
 | Flat panel | panel, stand with a front slot, light cup, angle foot | in the light cup, tilted 40-90 degrees at the panel | one |
 | Curved panel | panel, round stand with a curved slot, light cup, angle foot | in the light cup, tilted 40-90 degrees at the panel | one |
 
-On the flat and curved panels the light starts 50 mm behind the panel at a 75° tilt (the itslitho.com layout). Both are sliders.
+On the flat and curved panels the light starts 80 mm behind the panel at a 75° tilt (itslitho.com layout, moved back). Both are sliders.
 
 ## Print settings in the 3MF
 
@@ -36,8 +36,6 @@ Base/stand, rim and handles each have a color picker. In the 3MF the lithophane 
 ## Jerseys
 
 Basketball (tank top) and football (short sleeves) outlines, printed standing like the flat panel on the same stand, light cup and angle foot. Outlines are in `jersey.js`. The football sleeves rise at 45 degrees underneath so they print without supports.
-
-The colored outline is a separate 1.2 mm frame (5 mm wide) printed flat and glued to the plain band on the front. Printing it into the standing panel would need a filament swap on nearly every layer.
 
 ## Full wrap
 

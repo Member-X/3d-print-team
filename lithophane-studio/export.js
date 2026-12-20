@@ -72,7 +72,7 @@ export function printSettings(part, shape, layer = '0.12') {
 }
 
 // Which color setting a part follows; the lithophane itself is always white.
-export const COLOR_OF = { base: 'baseColor', holder: 'baseColor', foot: 'baseColor', ring: 'rimColor', handle: 'handleColor', trim: 'trimColor' };
+export const COLOR_OF = { base: 'baseColor', holder: 'baseColor', foot: 'baseColor', ring: 'rimColor', handle: 'handleColor' };
 
 // Turns a one-filament project into one with a filament slot per color.
 function withColors(project, colors, filamentKeys) {

@@ -32,7 +32,7 @@ Some models are customizable, too. On MakerWorld, look for a Customize button. Y
 ## PICK A GOOD DOWNLOAD (2:10)
 [NARRATION]
 So how do you pick the right one out of forty spice racks?
-First, look for real photos. The designer's own pictures are often renders, computer images that look perfect but don't show the model has ever been printed. Most sites also show photos from people who actually printed the model, often called makes. Lots of makes with real photos is the best sign you'll get.
+First, look for real photos. On MakerWorld, designers have to post photos of a real print, but the cover can still be a computer render. Other sites don't always ask for real photos. So look for photos from other people who printed the model, often called makes. Lots of makes is the best sign you'll get.
 Second, read the comments. People will tell you if the parts fit too tight, or if it needs supports the designer didn't mention.
 Third, glance at the license. It says what you're allowed to do with the model, for example whether you can share a changed version, or use it for anything commercial.
 Then open it in your slicer before you print. The slicer is the program that turns a model into instructions for your printer, like Bambu Studio, PrusaSlicer or OrcaSlicer.

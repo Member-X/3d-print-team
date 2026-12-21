@@ -1,0 +1,185 @@
+0	0.0	1.8	So you got a 3D printer for Christmas.
+1	2.0	1.8	Congratulations!
+2	4.0	2.9	Now the internet wants to sell you fifty accessories for it.
+3	7.1	1.8	You don't need most of them.
+4	9.1	4.7	I'll go through the six things that are worth buying in your first month, and roughly what each one costs.
+5	13.9	2.7	Then I'll cover a few popular extras you can skip for now.
+6	16.8	3.3	This is for filament printers, the kind that melt filament off a spool.
+7	20.3	2.7	If you got a resin printer, the shopping list is different.
+8	23.2	1.8	Here's the good news first.
+9	25.2	1.9	Check your box before you buy anything.
+10	27.3	4.1	It often includes a build plate, a few basic tools and some sample filament.
+11	31.5	1.9	So none of this is urgent on day one.
+12	33.7	2.1	But a few cheap things make a big difference.
+13	36.0	3.7	They can prevent some failed prints, and they help you make parts that actually fit.
+14	39.9	4.7	I'll give prices in US dollars, and they change all the time, so check your local store for yours.
+15	44.7	1.8	I'll go roughly in the order I'd buy them.
+16	46.7	2.7	And keep one question in mind, because I'll answer it at the end.
+17	49.6	3.6	If you could only buy one of these, which one gives you the most for the least money?
+18	53.4	3.4	Number one is obvious, but people still run out on day two.
+19	57.0	3.7	If your printer came with a small sample, it may only cover a test print or two.
+20	60.8	1.8	Start with PLA.
+21	62.8	6.7	It's the easiest filament to print, it doesn't need an enclosure, and it's great for models, organizers and simple parts around the house.
+22	69.7	3.5	Just keep PLA parts out of hot places, like a car in summer.
+23	73.4	4.5	It starts to soften at around a hundred and forty Fahrenheit, that's about sixty Celsius.
+24	78.0	6.2	Basic PLA on a one kilo roll is usually somewhere around fifteen to twenty-five dollars, and less when it's on sale.
+25	84.4	2.0	A roll goes further than you might think.
+26	86.6	3.8	A small box or a phone stand might use fifty to a hundred grams.
+27	90.5	2.8	So a one kilo roll is ten or more prints like that.
+28	93.5	3.9	Your slicer shows the weight before you print, so you can see how fast you're using it.
+29	97.6	2.7	When you shop, you'll see a lot of different PLAs on the shelf.
+30	100.5	1.8	Here's what the common ones are for.
+31	102.5	3.9	Plain PLA, sometimes called PLA Basic, is the everyday one.
+32	106.7	3.8	It's cheap, it comes in loads of colors, and it prints at your printer's full speed.
+33	110.7	2.5	It's great for models, toys and organizers.
+34	113.4	5.5	PLA Plus and PLA Tough are made to be a bit less brittle, so they bend a little before they snap.
+35	119.0	2.8	They're good for brackets, clips and parts that get handled a lot.
+36	122.1	5.5	What's in them changes from brand to brand, but most print at about the same speed as plain PLA.
+37	127.7	4.9	Silk PLA has a shiny, almost metal look, so it's great for vases and decorations.
+38	132.8	4.7	It usually prints slower, and its layers often don't stick together as well, so it's usually weaker.
+39	137.8	4.6	Save it for things that look nice, and print weight-bearing parts in plain PLA or Tough.
+40	142.6	2.9	And carbon fiber PLA has tiny fibers mixed in.
+41	145.7	5.6	It's stiff, holds its shape well and has a nice matte finish, so it's good for frames and parts that shouldn't flex.
+42	151.4	5.3	Those fibers wear out a soft nozzle, though, so you need a hardened one, and it often prints a bit slower too.
+43	156.9	7.6	My advice is to start with plain PLA in a few colors you like, plus one roll of PLA Plus or Tough if you want to make useful parts.
+44	164.7	2.5	Silk and carbon fiber can wait until you're comfortable.
+45	167.4	2.4	One more check before you buy: the spool.
+46	170.0	4.0	Some printers and color changers only take certain spool sizes, so check yours.
+47	174.2	4.4	Always follow the speed and temperature on the label or your slicer's profile for that filament.
+48	178.8	2.2	Number two is a pair of digital calipers.
+49	181.2	2.5	A basic pair costs about twenty to thirty dollars.
+50	183.9	4.7	A decent pair measures much finer differences than a ruler, down to a few hundredths of a millimeter.
+51	188.8	5.1	You'll use them to measure what your print has to fit, like a cable, a shelf, a battery or a bolt.
+52	194.0	4.6	And you'll use them to check your prints, so you know if a hole came out small or a wall came out thick.
+53	198.8	1.8	Using them is easy.
+54	200.8	2.1	Close the jaws and press zero first.
+55	203.2	5.3	The big outside jaws measure the width of a thing, and the small jaws on top measure the inside of a hole.
+56	208.6	2.6	The thin rod that slides out the end measures depth.
+57	211.4	5.9	Measure in two different spots, with gentle pressure, because printed parts and real objects are rarely perfectly even.
+58	217.4	4.2	This is the tool that takes you from downloading other people's models to making your own.
+59	221.7	3.2	In my first-week video I showed that you can even print a pair.
+60	225.2	3.8	They're only as accurate as your printer, though, so a digital pair is still worth having.
+61	229.1	3.9	If you're finding this useful so far, a quick like helps more people find the video.
+62	233.2	0.6	Thank you!
+63	233.9	4.3	Number three is a small set of hand tools, and most of them cost just a few dollars each.
+64	238.4	2.0	Flush cutters are the one I use most.
+65	240.6	5.1	They snip filament ends cleanly, and they clip off supports and little bits of filament left on a print.
+66	245.8	3.7	Wear safety glasses when you clip supports, because small pieces can fly.
+67	249.7	1.8	A deburring tool is next.
+68	251.7	5.3	You drag it along the bottom edge of a print to shave off a rough edge or a little lip from the first layer.
+69	257.1	4.3	If that lip shows up on every print, it's worth checking your first layer settings too.
+70	261.6	4.1	Tweezers are handy for picking strings and stray bits off the plate and off finished prints.
+71	265.8	2.5	For stubborn prints, let the plate cool first.
+72	268.5	4.0	On most spring steel plates you can take the plate off and flex it, and the print pops off.
+73	272.7	2.3	If you still need help, use a plastic scraper.
+74	275.3	3.6	Keep metal blades off textured plates, because they can scratch the surface.
+75	279.0	3.8	A small set of hex keys is handy too, for the screws on the printer itself.
+76	283.0	3.8	Most printers come with the ones they need, so keep them somewhere you can find them.
+77	286.9	3.9	Number four is keeping your filament dry, and it's worth thinking about early.
+78	291.0	2.0	Filament soaks up moisture from the air.
+79	293.2	4.4	Wet filament can string, pop and crackle while it prints, and the parts come out weaker.
+80	297.8	5.1	PLA is fairly forgiving, but PETG and TPU are much fussier about it.
+81	303.0	1.8	How do you know a spool is wet?
+82	305.0	1.8	Listen while it prints.
+83	307.0	2.7	Popping or crackling at the nozzle is the classic sign.
+84	309.9	5.5	You might also see more stringing than usual, a rough or bubbly surface, or layers that split apart easily.
+85	315.6	1.8	The cheap fix is storage.
+86	317.6	5.9	Put spools you're not using in a sealed box or a zip bag with a pack of desiccant, the little beads that soak up moisture.
+87	323.7	4.3	Some packs change color when they're used up, so you know when to dry them out or swap them.
+88	328.2	2.6	A cheap humidity gauge inside the box helps too.
+89	331.0	1.9	You don't need anything fancy for the box.
+90	333.1	5.8	An airtight cereal container from the kitchen aisle can hold a single spool, if you get one wide enough for your spool.
+91	339.1	3.2	And a clear plastic storage box with a sealing lid holds several.
+92	342.5	3.8	Add desiccant and a humidity gauge, and that's a dry box for a few dollars.
+93	346.4	4.5	Storage keeps dry filament dry, but it won't fix a spool that's already damp.
+94	351.1	4.5	For that you need a filament dryer, and a basic one costs roughly forty to eighty dollars.
+95	355.8	6.4	PLA is usually dried at around a hundred and twenty Fahrenheit, that's about fifty Celsius, for six to eight hours.
+96	362.4	3.8	Don't go much hotter, because PLA starts to soften not far above that.
+97	366.3	2.4	Always check your filament maker's own numbers.
+98	368.9	5.4	If you only print PLA and you live somewhere dry, the box and desiccant might be all you need for now.
+99	374.4	4.1	If you live somewhere humid, or you want to print PETG, a dryer moves up the list.
+100	378.7	6.0	Stick around, because the next one tackles a problem a lot of new owners run into: prints that won't stick.
+101	384.9	5.3	Number five is looking after your build plate, because a dirty plate causes a lot of failed first layers.
+102	390.4	3.9	Fingerprints leave skin oil on the plate, and oil stops filament from sticking.
+103	394.4	3.0	The fix is cheap: dish soap and warm water.
+104	397.6	4.1	For most plates, that means taking the plate off once it's cool and washing it now and then.
+105	401.9	2.4	Dry it right away, and hold it by the edges.
+106	404.5	2.6	Wiping it with alcohol is handy between washes.
+107	407.3	6.3	Some plate makers, like Bambu Lab, say soap and water gets oil off better, and others, like Prusa, start with alcohol.
+108	413.7	1.8	So check your plate's own advice.
+109	415.7	2.9	I have a whole video on plate cleaning, linked in the description.
+110	418.9	1.8	Here's a handy first print for that.
+111	420.9	2.4	There's a free model on MakerWorld called PlateClaw.
+112	423.4	5.1	It's a handle that holds the plate while you wash it, so you have something to grip and your fingers stay off the surface.
+113	428.7	1.8	It's linked in the description too.
+114	430.7	2.0	A glue stick is worth a couple of dollars too.
+115	432.9	2.5	Some plates need a thin layer for certain filaments.
+116	435.6	5.1	For example, PETG can stick so well to smooth PEI that it pulls bits of the surface off.
+117	440.8	2.5	A thin layer of glue works as a release layer there.
+118	443.6	3.6	Then, once you've been printing for a while, a spare plate is a nice upgrade.
+119	447.4	3.2	Check the back of yours first, because a lot of plates are double-sided.
+120	450.7	4.0	Spring steel plates with a PEI surface are common, in smooth or textured.
+121	454.9	2.5	Smooth gives the bottom of a print a glossy finish.
+122	457.5	6.2	Textured gives it a matte, slightly grainy finish that hides small marks, and most parts let go easily once it cools.
+123	463.9	2.3	Buy a plate that's listed for your exact printer.
+124	466.4	3.3	Prices vary a lot, but many start at around twenty dollars.
+125	469.9	2.4	My video on build plates goes into the differences.
+126	472.5	1.9	Number six is extra nozzles.
+127	474.7	3.9	Most printers come with just one, and it's one of the cheapest parts you can buy for the printer.
+128	478.7	4.6	Depending on your printer, that's a spare nozzle, or a spare hot end if it uses a quick-swap one.
+129	483.5	6.7	Clogs can happen, from debris in a cheap spool, the wrong temperature, or heat building up inside a closed printer when you print PLA.
+130	490.4	4.3	On a lot of newer printers, swapping the hot end takes a few minutes once it has cooled down.
+131	494.9	3.4	So a spare gets you printing again the same day while you clear the clogged one.
+132	498.5	3.4	Follow your printer's own guide, and switch it off and let it cool first.
+133	502.1	5.9	Get a nozzle or hot end made for your exact printer, in the same size it came with, which is usually point four millimeters.
+134	508.2	5.9	A plain nozzle costs a few dollars, and a complete quick-swap hot end often costs around twenty dollars or more.
+135	514.3	3.0	Most new owners stick with the point four, and that's the right call.
+136	517.4	2.7	It's the everyday size, and it does most things well.
+137	520.3	1.9	But other sizes are there when you need them.
+138	522.4	4.4	A point two is for fine details, like small lettering and miniatures, but it's much slower.
+139	527.1	6.4	A point six usually prints faster, and its thicker walls often make stronger parts, so it's great for brackets and tool holders.
+140	533.6	6.1	And a point eight is for big, simple prints like storage bins, planters and vases, where speed matters more than detail.
+141	539.9	2.5	Just tell your slicer and printer which nozzle is in.
+142	542.6	1.9	My nozzle videos cover all of that.
+143	544.7	1.8	Now the stuff you can skip for now.
+144	546.7	1.8	A hardened steel nozzle.
+145	548.7	4.4	You only need one for abrasive filaments, like carbon fiber or glow in the dark blends.
+146	553.3	2.8	For PLA, the nozzle your printer came with is fine.
+147	556.3	3.3	Some newer printers even ship with a hardened one, so check yours.
+148	559.7	2.0	My nozzle video goes into the details.
+149	562.0	2.3	An enclosure, if your printer doesn't already have one.
+150	564.4	5.3	PLA doesn't need one, and some people find PLA prints better with the door open or the lid off.
+151	570.0	4.2	You'll want one later for ABS and ASA, which warp in a draft.
+152	574.3	3.6	Those filaments give off stronger fumes too, so they need good ventilation.
+153	578.1	2.3	Check what your printer's maker says before you print them.
+154	580.6	1.8	A color changer.
+155	582.6	6.5	Multicolor printing is fun, but it's a big extra cost, and most color changers waste some filament every time they swap colors.
+156	589.3	3.2	Tool changer printers waste much less, but they cost more to start with.
+157	592.6	1.9	Learn the basics on one color first.
+158	594.7	2.0	And upgrade parts you saw in a video.
+159	596.9	2.7	If the printer prints well, leave it alone for a few weeks.
+160	599.8	3.3	Change one thing at a time, and only when you have a problem to fix.
+161	603.2	3.1	One free tip before the answer, and it's about where the printer goes.
+162	606.5	2.4	Put it on a solid, flat table that doesn't wobble.
+163	609.1	4.0	A printer moves fast, and a shaky table can show up as ripples on your prints.
+164	613.4	3.8	Keep it out of drafts, so no fan or air vent blowing straight across it.
+165	617.3	3.8	And leave some room around it, for the moving parts, the cable and the filament path.
+166	621.3	4.8	Printers give off some fumes and tiny particles while they print, more with some filaments than others.
+167	626.3	6.0	So pick a well-ventilated room, with fresh air from a window or an exhaust fan, and not the spot where you sit for hours.
+168	632.5	4.4	And since it heats up and runs for hours, make sure there's a working smoke alarm in that room.
+169	637.1	2.5	It's cheap, and it's a good habit with any printer.
+170	639.8	1.8	Back to the question from the start.
+171	641.8	3.3	If you could only buy one thing, which gives you the most for the least money?
+172	645.3	1.8	For me, it's the digital calipers.
+173	647.3	2.6	You'll buy filament anyway, because you can't print without it.
+174	650.1	4.5	But for twenty or thirty dollars, calipers are what let you make parts that fit your own stuff.
+175	654.8	4.2	That's when a 3D printer goes from a fun gadget to something you use every week.
+176	659.2	5.3	Then add the rest as you need them: hand tools, dry storage, a clean plate and a spare nozzle.
+177	664.7	2.3	And some of the most useful things cost nothing.
+178	667.1	4.2	Slicers like Bambu Studio, PrusaSlicer and OrcaSlicer are free.
+179	671.5	4.7	There are millions of free models to download, and good free tools for designing your own parts.
+180	676.4	2.3	My first-week video covers all of that.
+181	678.8	3.7	If you just unwrapped your first printer, tell me in the comments which one you got.
+182	682.7	3.5	And if you've been printing for a while, what's the one thing you wish you'd bought sooner?
+183	686.4	4.2	If this helped, give it a like, share it with someone who just got a printer, and subscribe.
+184	690.8	3.6	My first-week video is a great next step, and it's linked in the description.

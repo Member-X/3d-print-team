@@ -35,6 +35,7 @@ import { LayerHeight, LH_FRAMES } from './layerheight/LayerHeight';
 import { P3C, P3C_FRAMES } from './p3c/P3C';
 import { Cost, COST_FRAMES } from './printcost/Cost';
 import { FirstWeek, FIRSTWEEK_FRAMES } from './firstweek/FirstWeek';
+import { StacksTest, STACKS_FRAMES } from './stacks/StacksTest';
 import { FWSitesShort, FWChecksShort, FWLayerShort, FWS1F, FWS2F, FWS3F } from './firstweek/FWShorts';
 import { Reading, READING_FRAMES, ReadingThumb } from './audiobooks/Reading';
 import { ShortRead, SHORT1_FRAMES, ShortStudies, SHORT2_FRAMES, ShortRoute, SHORT3_FRAMES } from './audiobooks/Shorts';
@@ -227,6 +228,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AudiobooksShort3" component={ShortRoute} durationInFrames={SHORT3_FRAMES} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="AudiobooksThumb" component={ReadingThumb} durationInFrames={1} fps={30} width={1280} height={720} />
     <Composition id="AudiobooksReading" component={Reading} durationInFrames={READING_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
+    <Composition id="StacksTest" component={StacksTest} durationInFrames={STACKS_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="FirstWeek" component={FirstWeek} durationInFrames={FIRSTWEEK_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
     <Composition id="FWSitesShort" component={FWSitesShort} durationInFrames={FWS1F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="FWChecksShort" component={FWChecksShort} durationInFrames={FWS2F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />

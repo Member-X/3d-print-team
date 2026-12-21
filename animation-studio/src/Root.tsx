@@ -19,6 +19,7 @@ import { WitnessSample2D, SAMPLE_SECONDS as WT_S } from './witnesstable/Sample2D
 import { SilverLineStyleTest, styleTestSeconds } from './silverline/StyleTest';
 import { SilverEpisode, slNums, slTotal } from './silverline/SilverEpisode';
 import { SilverLong, longTotal } from './silverline/SilverLong';
+import { FotoLong, fkTotal } from './fotokeluarga/FotoLong';
 import { HourEpisode, hbTotal, hbKeys } from './hourborrowed/HourEpisode';
 import { LostEpisode, lfTotal, lfKeys } from './lostfound/LostEpisode';
 import { CarmillaEpisode, cmTotal, cmKeys } from './carmilla/CarmillaEpisode';
@@ -203,6 +204,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="WitnessStillPainterly" component={WitnessStyleStill} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ style: 'painterly' as const }} />
     {slNums().flatMap((n) => (['id', 'en'] as const).map((l) => <Composition key={`sl${n}${l}`} id={`SilverLineEp${String(n).padStart(2, '0')}${l.toUpperCase()}`} component={SilverEpisode} durationInFrames={Math.round(slTotal(n, l) * 30)} fps={30} width={1080} height={1920} defaultProps={{ num: n, lang: l }} />))}
     {(['id', 'en'] as const).map((l) => <Composition key={`slLong${l}`} id={`SilverLineLong${l.toUpperCase()}`} component={SilverLong} durationInFrames={Math.round(longTotal(l) * 30)} fps={30} width={1920} height={1080} defaultProps={{ lang: l }} />)}
+    {(['id', 'en'] as const).map((l) => <Composition key={`fk${l}`} id={`FotoKeluargaLong${l.toUpperCase()}`} component={FotoLong} durationInFrames={Math.round(fkTotal(l) * 30)} fps={30} width={1920} height={1080} defaultProps={{ lang: l }} />)}
     <Composition id="SilverLineTestID" component={SilverLineStyleTest} durationInFrames={Math.round(styleTestSeconds('id') * 30)} fps={30} width={1080} height={1920} defaultProps={{ lang: 'id' as const }} />
     <Composition id="SilverLineTestEN" component={SilverLineStyleTest} durationInFrames={Math.round(styleTestSeconds('en') * 30)} fps={30} width={1080} height={1920} defaultProps={{ lang: 'en' as const }} />
     <Composition id="WitnessSample2D" component={WitnessSample2D} durationInFrames={Math.round(WT_S * 30)} fps={30} width={1080} height={1920} />

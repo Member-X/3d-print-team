@@ -46,13 +46,13 @@ const Stacks: React.FC<{ f: number; fps: number; start: number }> = ({ f, fps, s
           <ellipse cx={cx} cy={ys[i]} rx={205} ry={64} fill={L.c} stroke={OUT} strokeWidth={8} />
         </g>
       ))}
-      {/* face */}
-      <g>
+      {/* face (fades in once the orange layer is up, so it never floats in a gap) */}
+      <g opacity={interpolate(lay[1], [0.55, 0.85], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}>
         <ellipse cx={cx - 120} cy={faceY + 52} rx={26} ry={15} fill="#ff7b86" opacity={0.7} />
         <ellipse cx={cx + 120} cy={faceY + 52} rx={26} ry={15} fill="#ff7b86" opacity={0.7} />
         {[-72, 72].map((dx) => (
           <g key={dx}>
-            <circle cx={cx + dx} cy={faceY} r={56} fill="rgba(255,255,255,0.15)" stroke={OUT} strokeWidth={8} />
+            <circle cx={cx + dx} cy={faceY} r={56} fill="#ffffff" stroke={OUT} strokeWidth={8} />
             <ellipse cx={cx + dx} cy={faceY} rx={30} ry={33 * blink} fill={OUT} />
             {blink === 1 && <><circle cx={cx + dx + 10} cy={faceY - 12} r={10} fill="#fff" /><circle cx={cx + dx - 11} cy={faceY + 13} r={5} fill="#fff" /></>}
           </g>

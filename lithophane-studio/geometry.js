@@ -4,8 +4,10 @@
 import { isPanel, panelDims, panelArea, buildPanelParts } from './panels.js';
 export { isPanel };
 export { isShirt } from './shirt.js';
+export { isHeart, heartOutline } from './heart.js';
 export { isJersey, jerseyOutline } from './jersey.js';
 import { isShirt, shirtDims, shirtArea, buildShirtParts } from './shirt.js';
+import { isHeart, heartDims, heartArea, buildHeartParts } from './heart.js';
 import { footballDims, footballArea, buildFootballParts } from './football.js';
 
 export const DEG = Math.PI / 180;
@@ -15,7 +17,7 @@ export const inArc = (phi, center, half) => Math.abs(angDiff(phi, center)) < hal
 
 export const SHAPES = {
   trophy: 'Trophy cup', cylinder: 'Cylinder', football: 'American football',
-  flat: 'Flat panel', curved: 'Curved panel',
+  flat: 'Flat panel', curved: 'Curved panel', heart: 'Heart',
   bbshirt: 'Basketball jersey', fbshirt: 'Football jersey',
   bbjersey: 'Basketball jersey (flat)', fbjersey: 'Football jersey (flat)',
 };
@@ -46,6 +48,7 @@ export const DEFAULTS = {
   flatW: 150, flatH: 120, lightAngle: 75, lightGap: 80,
   curveR: 75, curveSpan: 120, curveH: 130,
   jerseyW: 160, jerseyH: 190, trim: false, trimColor: '#c1272d',
+  heartW: 170, heartD: 70,
   shirtW: 180, shirtH: 190, shirtD: 84, nameText: '', numberText: '',
 };
 
@@ -59,6 +62,7 @@ export function dims(p) {
   const lightR = p.lightDia / 2;
   if (isPanel(p)) return { ...panelDims(p), overhang: 0, bottomRaised: false };
   if (isShirt(p)) return { ...shirtDims(p), bottomRaised: false };
+  if (isHeart(p)) return { ...heartDims(p), bottomRaised: false };
   if (p.shape === 'football') return footballDims(p);
   const cyl = p.shape === 'cylinder';
   const wanted = cyl ? p.cylDia / 2 : p.bottomDia / 2;
@@ -109,6 +113,7 @@ export function dims(p) {
 export function panelSize(p, n = 1, face = 'front') {
   if (isPanel(p)) return panelArea(p);
   if (isShirt(p)) return shirtArea(p, face);
+  if (isHeart(p)) return heartArea(p);
   if (p.shape === 'football') return footballArea(p);
   const d = dims(p);
   const z1 = p.marginBottom, z2 = Math.max(z1 + 10, d.H - p.marginTop);
@@ -623,6 +628,7 @@ export function bounds(mesh) {
 export function buildAll(p, images, res) {
   if (isPanel(p)) return buildPanelParts(p, images, res);
   if (isShirt(p)) return buildShirtParts(p, images, res);
+  if (isHeart(p)) return buildHeartParts(p, images, res);
   if (p.shape === 'football') return buildFootballParts(p, images, res);
   const d = dims(p);
   const coarse = Math.max(res, 0.5);

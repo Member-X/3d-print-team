@@ -86,3 +86,8 @@ A hollow jersey (`shirt.js`) that stands on its hem in an oval base with the lig
 - Test slices on the P2S: about 7 1/2 hours for the jersey, under 2 hours for the base, 13 minutes for the strips.
 - Not yet printed: check that the light is even and that the strips bend into place.
 
+## Heart
+
+A hollow, puffy 3D heart (`heart.js`) with the photo on the front (and optionally one on the back).
+A short collar at its point drops into a flared pedestal that holds the light.
+Prints standing on the collar with a brim. Not yet printed.

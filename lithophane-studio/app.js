@@ -11,7 +11,7 @@ let face = 'front', view = 'lit', sel = 0;    // sel = which wrap photo is being
 const MAX_WRAP = 8;
 const isFlatish = () => G.isPanel(params);   // one photo on a panel
 // shapes with their own photo layout, so the wrap and fit options don't apply
-const ownFit = () => params.shape === 'football' || G.isShirt(params);
+const ownFit = () => params.shape === 'football' || G.isShirt(params) || G.isHeart(params);
 const isWrap = () => params.layout === 'wrap' && !isFlatish() && !ownFit();
 const active = () => (isWrap() ? photos.wrap[sel] : photos[face]);
 
@@ -66,6 +66,8 @@ forShape('curved', 'curveR', 'Curve radius', 45, 110, 1, ' mm');
 forShape('curved', 'curveSpan', 'How far it wraps', 40, 180, 1, '°');
 forShape('bbjersey fbjersey', 'jerseyW', 'Width', 100, 240, 1, 'size');
 forShape('bbjersey fbjersey', 'jerseyH', 'Height', 110, 230, 1, 'size');
+forShape('heart', 'heartW', 'Width', 130, 230, 1, 'size');
+forShape('heart', 'heartD', 'Depth, front to back', 45, 100, 1, ' mm');
 forShape('bbshirt fbshirt', 'shirtW', 'Width', 130, 240, 1, 'size');
 forShape('bbshirt fbshirt', 'shirtH', 'Height', 130, 230, 1, 'size');
 forShape('bbshirt fbshirt', 'shirtD', 'Depth, front to back', 70, 130, 1, ' mm');
@@ -352,12 +354,13 @@ function drawCropPreview() {
   $('#cropHint').textContent = isWrap() ? 'Drop photos here' : 'Drop a photo here';
   if (ph) paintGray(cropCanvas, prepared(ph, size, Math.max(size.width, size.height) / 560));
   else { cropCanvas.width = 280; cropCanvas.height = Math.round(280 * size.height / size.width); }
-  if (G.isJersey(params)) shadeOutside(size);
+  if (G.isJersey(params)) shadeOutside(size, G.jerseyOutline(params));
+  if (G.isHeart(params)) shadeOutside(size, G.heartOutline(params));
 }
-// darken the parts of the photo that the jersey outline cuts off
-function shadeOutside(size) {
+// darken the parts of the photo that the shape's outline cuts off
+function shadeOutside(size, outline) {
   const x = cropCanvas.getContext('2d'), w = cropCanvas.width, h = cropCanvas.height;
-  const pts = G.jerseyOutline(params).map(([a, z]) => [(a + size.width / 2) / size.width * w, (size.z2 - z) / size.height * h]);
+  const pts = outline.map(([a, z]) => [(a + size.width / 2) / size.width * w, (size.z2 - z) / size.height * h]);
   x.beginPath();
   x.rect(0, 0, w, h);
   pts.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b)));
@@ -521,6 +524,7 @@ function updateChecks() {
     ? ['warn', `Too big for the ${$('#printer').value} plate: ${tooBig.map(p => p.name.toLowerCase()).join(', ')}. Lower the height or diameter.`]
     : ['', `Every part fits the ${$('#printer').value} plate`]);
   if (isFlatish()) items.push(['', 'Prints standing up, no supports. Use a brim so the panel stays put.']);
+  else if (G.isHeart(params)) items.push(['', 'Prints standing on its collar. Use a brim.']);
   else if (d.football && G.isShirt(params)) items.push(['', 'Prints standing on its hem. Tree supports hold up the sleeve cuffs.']);
   else if (G.isShirt(params)) items.push(d.overhang > 56 ? ['warn', `Overhang ${d.overhang.toFixed(0)}° from vertical. Make the jersey taller.`] : ['', 'Prints standing on its hem, no supports needed']);
   else items.push(d.overhang > 50 ? ['warn', `Overhang ${d.overhang.toFixed(0)}° from vertical. Lower the bowl curve or top diameter.`]

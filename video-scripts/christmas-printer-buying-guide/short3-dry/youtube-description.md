@@ -5,7 +5,7 @@ Keep Your Filament Dry Without Buying Anything Special #Shorts
 ---
 Wet filament strings, pops and prints weaker parts. An airtight cereal container or a sealed storage box with desiccant keeps it dry. Already damp? A filament dryer, PLA at about 120°F / 50°C for 6 to 8 hours.
 
-Full guide, the first 6 things worth buying: https://youtu.be/LONG_ID
+Full guide, the first 6 things worth buying: https://youtu.be/swJ7H_ayhhA
 
 #3dprinting #3dprinter #beginners
 ---

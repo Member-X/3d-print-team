@@ -81,6 +81,10 @@ export const StacksMoment: React.FC<{ t: number; d: number; fps: number; kind: M
       {prop === 'jar' && <g opacity={0.95}><rect x={-250} y={-520} width={500} height={540} rx={50} fill="rgba(180,220,255,0.18)" stroke="#d7ecff" strokeWidth={10} /><rect x={-262} y={-560} width={524} height={60} rx={20} fill="#ff9f43" stroke={OUT} strokeWidth={8} /></g>}
       <StacksFig bulb={flickOn(t, 0.5)} glow={interpolate(t, [1.05, 1.4], [0, 1], CL)} wave={kind === 'wave' || prop === 'none' ? wave : 0} arm={1} blink={blink} crown={crownK} />
       {prop === 'caliper' && <g transform="translate(-360 -260) scale(1.3)">
+        <path d="M -30 -180 L -150 -180 L -150 -160 L -30 -140 Z" fill="#c9ced8" stroke={OUT} strokeWidth={6} />
+        <path d="M 10 -180 L 55 -180 L 55 -170 L 10 -160 Z" fill="#c9ced8" stroke={OUT} strokeWidth={6} />
+        <path d="M -90 -60 L -150 -60 L -150 -42 L -90 -30 Z" fill="#2b3444" stroke={OUT} strokeWidth={6} />
+        <path d="M 60 -60 L 95 -60 L 95 -50 L 60 -44 Z" fill="#2b3444" stroke={OUT} strokeWidth={6} />
         <rect x={-30} y={-180} width={40} height={360} rx={8} fill="#c9ced8" stroke={OUT} strokeWidth={7} />
         <rect x={-90} y={-60} width={150} height={120} rx={14} fill="#2b3444" stroke={OUT} strokeWidth={7} />
         <rect x={-75} y={-40} width={120} height={50} rx={6} fill="#bfe3c4" />

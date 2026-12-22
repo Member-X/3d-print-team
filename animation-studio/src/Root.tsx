@@ -37,6 +37,7 @@ import { Cost, COST_FRAMES } from './printcost/Cost';
 import { FirstWeek, FIRSTWEEK_FRAMES } from './firstweek/FirstWeek';
 import { StacksTest, STACKS_FRAMES } from './stacks/StacksTest';
 import { XmasGuide, XMASGUIDE_FRAMES } from './xmasguide/XmasGuide';
+import { XGCalipersShort, XGPLAShort, XGDryShort, XGS1F, XGS2F, XGS3F } from './xmasguide/XGShorts';
 import { FWSitesShort, FWChecksShort, FWLayerShort, FWS1F, FWS2F, FWS3F } from './firstweek/FWShorts';
 import { Reading, READING_FRAMES, ReadingThumb } from './audiobooks/Reading';
 import { ShortRead, SHORT1_FRAMES, ShortStudies, SHORT2_FRAMES, ShortRoute, SHORT3_FRAMES } from './audiobooks/Shorts';
@@ -229,6 +230,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AudiobooksShort3" component={ShortRoute} durationInFrames={SHORT3_FRAMES} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="AudiobooksThumb" component={ReadingThumb} durationInFrames={1} fps={30} width={1280} height={720} />
     <Composition id="AudiobooksReading" component={Reading} durationInFrames={READING_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
+    <Composition id="XGCalipersShort" component={XGCalipersShort} durationInFrames={XGS1F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
+    <Composition id="XGPLAShort" component={XGPLAShort} durationInFrames={XGS2F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
+    <Composition id="XGDryShort" component={XGDryShort} durationInFrames={XGS3F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="XmasGuide" component={XmasGuide} durationInFrames={XMASGUIDE_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true, withStacks: true }} />
     <Composition id="StacksTest" component={StacksTest} durationInFrames={STACKS_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="FirstWeek" component={FirstWeek} durationInFrames={FIRSTWEEK_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />

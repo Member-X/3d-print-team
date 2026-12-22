@@ -12,7 +12,7 @@ def words(S, T):
         for w, k in zip(ws, w8):
             d = (e - a) * k / tot; out.append([w.strip('.,?!'), round(x, 3), round(x + d, 3)]); x += d
     return out
-for key, srt in [("long", "christmas-printer-buying-guide-voiceover.srt")]:
+for key, srt in [("long", "christmas-printer-buying-guide-voiceover.srt"), ("s1", "short/one-thing-to-buy-first-short-voiceover.srt"), ("s2", "short2-pla/which-pla-to-buy-short-voiceover.srt"), ("s3", "short3-dry/keep-filament-dry-short-voiceover.srt")]:
     S, T = [], []
     for b in open(P + srt, encoding="utf8").read().strip().split("\n\n"):
         l = b.strip().splitlines(); a, e = l[1].split(" --> ")
@@ -21,4 +21,5 @@ for key, srt in [("long", "christmas-printer-buying-guide-voiceover.srt")]:
     open(os.path.join(here, f"sentences_{key}.txt"), "w", encoding="utf8").write("\n".join(f"{i}\t{s[0]:.1f}\t{s[1]-s[0]:.1f}\t{t}" for i, (s, t) in enumerate(zip(S, T))))
     shutil.copy(P + srt.replace(".srt", ".wav"), PUB + f"voice_{key}.wav")
     print(key, len(S), "sentences, end", S[-1][1])
+
 

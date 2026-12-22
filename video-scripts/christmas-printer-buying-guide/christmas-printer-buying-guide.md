@@ -28,8 +28,8 @@ PLA Plus and PLA Tough are made to be a bit less brittle, so they bend a little 
 Silk PLA has a shiny, almost metal look, so it's great for vases and decorations. It usually prints slower, and its layers often don't stick together as well, so it's usually weaker. Save it for things that look nice, and print weight-bearing parts in plain PLA or Tough.
 And carbon fiber PLA has tiny fibers mixed in. It's stiff, holds its shape well and has a nice matte finish, so it's good for frames and parts that shouldn't flex. Those fibers wear out a soft nozzle, though, so you need a hardened one, and it often prints a bit slower too.
 My advice is to start with plain PLA in a few colors you like, plus one roll of PLA Plus or Tough if you want to make useful parts. Silk and carbon fiber can wait until you're comfortable.
-One more check before you buy: the spool. Some printers and color changers only take certain spool sizes, so check yours. Always follow the speed and temperature on the label or your slicer's profile for that filament.
-[VISUAL] Three rolls of PLA pop in with a tag "about $15 to $25 / kg (US)". A heat icon on a car dashboard: PLA SOFTENS ~140°F / 60°C. Then a row of five spools, each with a label: PLA BASIC (everyday, full speed) · PLA+ / PLA TOUGH (less brittle, useful parts) · SILK PLA (shiny, slower, weaker) · PLA-CF (stiff, matte, hardened nozzle, often slower). Card: START WITH PLAIN PLA.
+One more check before you buy: the spool. Some printers, and add-on multicolor units like Bambu's AMS, only take certain spool sizes, so check yours. Always follow the speed and temperature on the label or your slicer's profile for that filament.
+[VISUAL] Three rolls of PLA pop in with a tag "about $15 to $25 / kg (US)". A heat icon on a car dashboard: PLA SOFTENS ~140°F / 60°C. Then a row of four spools, each with a label: PLA BASIC (everyday, full speed) · PLA+ / PLA TOUGH (less brittle, useful parts) · SILK PLA (shiny, slower, weaker) · PLA-CF (stiff, matte, hardened nozzle, often slower). Card: START WITH PLAIN PLA.
 
 ## 2. DIGITAL CALIPERS (2:54)
 [NARRATION]
@@ -78,16 +78,16 @@ Number six is extra nozzles. Most printers come with just one, and it's one of t
 Clogs can happen, from debris in a cheap spool, the wrong temperature, or heat building up inside a closed printer when you print PLA. On a lot of newer printers, swapping the hot end takes a few minutes once it has cooled down. So a spare gets you printing again the same day while you clear the clogged one.
 Follow your printer's own guide, and switch it off and let it cool first. Get a nozzle or hot end made for your exact printer, in the same size it came with, which is usually point four millimeters. A plain nozzle costs a few dollars, and a complete quick-swap hot end often costs around twenty dollars or more.
 Most new owners stick with the point four, and that's the right call. It's the everyday size, and it does most things well. But other sizes are there when you need them. A point two is for fine details, like small lettering and miniatures, but it's much slower. A point six usually prints faster, and its thicker walls often make stronger parts, so it's great for brackets and tool holders. And a point eight is for big, simple prints like storage bins, planters and vases, where speed matters more than detail. Just tell your slicer and printer which nozzle is in. My nozzle videos cover all of that.
-[VISUAL] A cooled printer, power off, a hot end being swapped (edited for time), then the clogged one set aside. Label: MADE FOR YOUR PRINTER · SAME SIZE (USUALLY 0.4 MM). Then three nozzles side by side: 0.2 (fine detail, slow) · 0.4 (everyday default) · 0.6 (faster, stronger) · 0.8 (big, simple prints).
+[VISUAL] A cooled printer, power off, a hot end being swapped (edited for time), then the clogged one set aside. Label: MADE FOR YOUR PRINTER · SAME SIZE (USUALLY 0.4 MM). Then four nozzles side by side: 0.2 (fine detail, slow) · 0.4 (everyday default) · 0.6 (faster, stronger) · 0.8 (big, simple prints).
 
 ## WHAT YOU CAN SKIP FOR NOW (8:46)
 [NARRATION]
 Now the stuff you can skip for now.
 A hardened steel nozzle. You only need one for abrasive filaments, like carbon fiber or glow in the dark blends. For PLA, the nozzle your printer came with is fine. Some newer printers even ship with a hardened one, so check yours. My nozzle video goes into the details.
 An enclosure, if your printer doesn't already have one. PLA doesn't need one, and some people find PLA prints better with the door open or the lid off. You'll want one later for ABS and ASA, which warp in a draft. Those filaments give off stronger fumes too, so they need good ventilation. Check what your printer's maker says before you print them.
-A color changer. Multicolor printing is fun, but it's a big extra cost, and most color changers waste some filament every time they swap colors. Tool changer printers waste much less, but they cost more to start with. Learn the basics on one color first.
+A multicolor unit, like Bambu's AMS, Creality's CFS, Anycubic's ACE or Prusa's MMU. Multicolor printing is fun, but it's a big extra cost, and most of these units waste some filament every time they swap colors. Tool changer printers waste much less, but they cost more to start with. Learn the basics on one color first.
 And upgrade parts you saw in a video. If the printer prints well, leave it alone for a few weeks. Change one thing at a time, and only when you have a problem to fix.
-[VISUAL] Card: SKIP FOR NOW, with four items crossed through one by one: HARDENED NOZZLE (abrasive filaments only) · ENCLOSURE (ABS / ASA later, check your printer) · COLOR CHANGER (learn on one color first) · UPGRADE PARTS (fix a real problem first).
+[VISUAL] Card: SKIP FOR NOW, with four items crossed through one by one: HARDENED NOZZLE (abrasive filaments only) · ENCLOSURE (ABS / ASA later, check your printer) · MULTICOLOR UNIT: AMS / CFS / ACE / MMU (learn on one color first) · UPGRADE PARTS (fix a real problem first).
 
 ## WHERE TO PUT IT (9:42)
 [NARRATION]

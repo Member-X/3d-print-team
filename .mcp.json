@@ -21,7 +21,7 @@
       "args": ["C:\\Users\\steve\\layerling\\scripts\\layerling-mcp-server.mjs"]
     },
     "solidcraft": {
-      "command": "D:\\ClaudeWork\\SolidCraft\\solidcraft-0.66.0-windows-x64-portable\\solidcraft-cli.exe",
+      "command": "D:\\ClaudeWork\\SolidCraft\\solidcraft-0.69.1-windows-x64-portable\\solidcraft-cli.exe",
       "args": ["mcp", "--headless", "--compact", "--allow-path", "D:\\ClaudeWork\\SolidCraft\\work", "--allow-path", "H:\\ClaudeStuff\\3d-print-team\\outputs"],
       "env": { "SOLIDCRAFT_NO_TELEMETRY": "1", "DO_NOT_TRACK": "1", "SOLIDCRAFT_UPDATE_CHECK": "0" }
     }

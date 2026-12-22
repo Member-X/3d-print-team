@@ -86,13 +86,13 @@ for (const [key, label] of [['baseColor', 'Base / stand'], ['rimColor', 'Rim'], 
   $('#colorControls').insertAdjacentHTML('beforeend', `<label class="field">${label}<input type="color" aria-label="${label} color"></label>`);
   const input = (colorInputs[key] = $('#colorControls').lastElementChild.querySelector('input'));
   input.value = params[key];
-  input.oninput = () => { params[key] = input.value; show(); };
+  input.oninput = () => { params[key] = input.value; recolor(); };
 }
 $('#colorControls').insertAdjacentHTML('beforeend', '<label class="check"><input type="checkbox" id="trim"> Add color strips to print and glue on</label>');
 $('#trim').onchange = e => { params.trim = e.target.checked; changed(); };
 $('#colorsMatch').onclick = () => {
   for (const [k, input] of Object.entries(colorInputs)) if (k !== 'trimColor') input.value = params[k] = params.baseColor;
-  show();
+  recolor();
 };
 function syncColors() {
   const rim = params.shape === 'trophy' || params.shape === 'cylinder', handles = G.handleStyle(params) !== 'none';
@@ -455,9 +455,19 @@ function show() {
       const material = glow
         ? new THREE.MeshBasicMaterial({ vertexColors: true })
         : new THREE.MeshStandardMaterial({ color: COLOR_OF[part.key] ? params[COLOR_OF[part.key]] : 0xf1efe8, roughness: 0.65, metalness: 0.05 });
-      if (part.key === 'trim' && lit) material.emissive.set(params.trimColor).multiplyScalar(0.35);   // keep the team color readable
-      group.add(new THREE.Mesh(glow ? geometryFor(mesh, fn, true) : geometryFor(mesh, fn, false), material));
+      const item = new THREE.Mesh(glow ? geometryFor(mesh, fn, true) : geometryFor(mesh, fn, false), material);
+      item.userData.part = part.key;
+      group.add(item);
     });
+  }
+  recolor();
+}
+
+// Repaint the colored parts only. The color picker calls this on every movement, so it must not rebuild anything.
+function recolor() {
+  for (const { material, userData: { part } } of group.children) {
+    if (!material.vertexColors && COLOR_OF[part]) material.color.set(params[COLOR_OF[part]]);
+    if (part === 'trim' && view === 'lit') material.emissive.set(params.trimColor).multiplyScalar(0.35);   // keep the team color readable
   }
 }
 

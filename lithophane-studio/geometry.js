@@ -83,7 +83,7 @@ export function dims(p) {
   const spigot = 9;                         // 6 mm straight + 3 mm chamfer
   const c = p.clearance;
   const socketR = rs + c;
-  const pocketR = lightR + 0.4;
+  const pocketR = lightR + 0.8;
   const hw = 3;                             // half width of a handle socket
   const rH = rs + 11;                        // handle socket radius on the base
   const style = handleStyle(p);

@@ -18,7 +18,7 @@ const wrapPi = a => Math.atan2(Math.sin(a), Math.cos(a));
 
 export function shirtDims(p) {
   const H = p.shirtH, half = p.shirtW / 2, football = p.shape === 'fbshirt';
-  const c = p.clearance, pocketR = p.lightDia / 2 + 0.4;
+  const c = p.clearance, pocketR = p.lightDia / 2 + 0.8;
   // the back of the hem must clear the light and its cable channel
   const least = pocketR + CABLE_DEPTH + 3 + c;
   const depth = Math.max(p.shirtD / 2, least);

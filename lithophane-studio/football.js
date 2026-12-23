@@ -9,7 +9,7 @@ const LIP = 5;           // how far the end cap plugs into the body
 const FLOOR = 10;
 
 export function footballDims(p) {
-  const pocketR = p.lightDia / 2 + 0.4;
+  const pocketR = p.lightDia / 2 + 0.8;
   const hole = pocketR + 3.2;                                  // opening in the belly, over the stand's collar
   const Rm = Math.max(p.fbDia / 2, hole / 0.62);               // inside radius at the fattest point
   const Lh = clamp(p.fbLength / 2, Rm * 1.4, Rm * 2);          // inside half length

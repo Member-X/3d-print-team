@@ -9,7 +9,7 @@ const RISE = 1.75;        // and this high above the point
 const NOTCH = 8;          // rounds off the dip between the lobes
 const COLLAR = 8;         // drops into the pedestal
 const OPENING = 0.15;     // half the opening at the point, as a share of the width
-const FLOOR = 10;         // under the light
+const FLOOR = 10;         // room under the light
 const CONE = 11;          // between the light pocket and the collar socket
 
 export function heartDims(p) {
@@ -26,7 +26,7 @@ export function heartDims(p) {
     return a < xt ? a * zt / xt : zc - Math.sqrt(Math.max(0, r * r - (a - c) ** 2));
   };
   const half = W / 2, halfD = p.heartD / 2;
-  const pocketR = p.lightDia / 2 + 0.4;
+  const pocketR = p.lightDia / 2 + 0.8;
   const waist = Math.max(pocketR + CABLE_DEPTH + 2.5, 1.35 * xw);
   const baseTop = FLOOR + p.lightHeight + 1 + CONE + COLLAR + 3;
   const seat = baseTop - COLLAR;            // collar bottom when assembled
@@ -182,6 +182,23 @@ function ringRadius(ring, phi) {
   return r1 + (r2 - r1) * (span ? clamp(at / span, 0, 1) : 0);
 }
 
+// The light goes in from underneath (the collar opening is too small for it) and rests against the
+// narrowing roof of the pocket. This cover pushes in below it. Built deck down, ready to print.
+function buildCover(p, ring, res) {
+  const d = heartDims(p);
+  const bore = Math.min(...ring.map(q => q[1])) - 1.5;
+  const ledge = d.seat - 3 - Math.max(0, d.pocketR - bore);      // where the roof starts to close in
+  const tall = Math.max(5, ledge - p.lightHeight - 0.3), body = d.pocketR - 0.25;
+  const loop = phi => {
+    // three slim ribs make it a push fit
+    const rib = [60, 180, 300].some(a => Math.abs(Math.atan2(Math.sin(phi - a * Math.PI / 180), Math.cos(phi - a * Math.PI / 180))) < 0.06);
+    const r = rib ? d.pocketR + 0.12 : body;
+    return [[0, 0], [r - 0.6, 0], [r, 0.6], [r, tall - 1], [r - 0.8, tall], [body - 2.4, tall], [body - 2.4, 2], [0, 2]];
+  };
+  const breaks = [60, 180, 300].flatMap(a => [a * Math.PI / 180 - 0.06, a * Math.PI / 180 + 0.06]);
+  return { mesh: sweep(loop, res / d.pocketR, breaks), tall };
+}
+
 // Flared pedestal: a socket for the heart's collar, the light underneath, its cable out of the back.
 function buildPedestal(p, ring, res) {
   const d = heartDims(p), c = p.clearance, W = d.waist, foot = W + 14, top = d.baseTop, seat = d.seat;
@@ -190,23 +207,23 @@ function buildPedestal(p, ring, res) {
   const loop = phi => {
     const inner = ringRadius(ring, phi), socket = inner + p.borderT + c + 0.2, bore = inner - 1.5;
     const back = Math.abs(Math.atan2(Math.sin(phi - Math.PI), Math.cos(phi - Math.PI))) < slot;
-    const wall = back ? d.pocketR + CABLE_DEPTH : d.pocketR;
-    const rh = back ? wall : Math.min(11, d.pocketR - 2);
+    const wall = back ? d.pocketR + CABLE_DEPTH : d.pocketR;   // cable channel down the back
     const z0 = r => (Math.abs(Math.atan2(Math.sin(phi - Math.PI), Math.cos(phi - Math.PI))) < backHalf(r) ? 6 : 0);
     const lip = Math.max(W + 2.5, socket + 3.5), neck = seat - 3;
     const pts = [[foot, z0(foot)], [foot, 4], [W, 18], [W, top - 14], [lip, top - 8], [lip, top - 1], [lip - 1, top],
       [socket, top], [socket, seat], [bore, seat], [bore, neck], [wall, neck - Math.max(0, wall - bore)],
-      [wall, FLOOR], [rh, FLOOR], [rh, z0(rh)]];
-    for (let i = 1; i < 16; i++) { const r = rh + (foot - rh) * i / 16; pts.push([r, z0(r)]); }
+      [wall, z0(wall)]];   // the light's pocket is open underneath
+    for (let i = 1; i < 16; i++) { const r = wall + (foot - wall) * i / 16; pts.push([r, z0(r)]); }
     return pts;
   };
   return sweep(loop, res / foot, [Math.PI - slot, Math.PI + slot]);
 }
 
 export function buildHeartParts(p, images, res) {
-  const d = heartDims(p), shell = buildHeart(p, images, res);
+  const d = heartDims(p), shell = buildHeart(p, images, res), cover = buildCover(p, shell.ring, Math.max(res, 0.6));
   return [
     { key: 'cup', name: 'Heart lithophane', qty: 1, print: shell, place: (x, y, z) => [x, y, z + d.seat] },
     { key: 'base', name: 'Heart pedestal', qty: 1, print: buildPedestal(p, shell.ring, Math.max(res, 0.6)), place: (x, y, z) => [x, y, z] },
+    { key: 'plug', name: 'Light cover', qty: 1, print: cover.mesh, place: (x, y, z) => [x, -y, cover.tall - z] },
   ];
 }

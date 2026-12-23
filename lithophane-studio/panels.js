@@ -20,7 +20,7 @@ export function panelDims(p) {
   const curved = p.shape === 'curved';
   const jersey = isJersey(p);
   const H = curved ? p.curveH : jersey ? p.jerseyH : p.flatH;   // whole panel, including the part in the slot
-  const cupR = p.lightDia / 2 + 0.4 + CUP_WALL;
+  const cupR = p.lightDia / 2 + 0.8 + CUP_WALL;
   const cupH = CUP_FLOOR + Math.min(p.lightHeight, 10);
   // a curved panel has to leave room for the light holder inside it
   const rc = Math.max(p.curveR, cupR + 14);

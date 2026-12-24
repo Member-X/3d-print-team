@@ -31,9 +31,9 @@ One video per upload. The extension's `file_upload` stops at 10 MB, so **the use
 Screen positions below were seen at 1388x825. Take a screenshot and check before trusting them.
 1. https://www.tiktok.com/tiktokstudio/upload (avatar top right must be the lips-and-knife K&C picture). Leave the "video you were editing wasn't saved" banner alone.
 2. Description starts as the file name: click it, ctrl+a, type the caption with a trailing space, click the "Details" heading to close hashtag suggestions.
-3. Leave the cover as TikTok's default.
+3. Cover: **Edit cover**, drag the frame selector to a bright frame showing a character, screenshot to check, **Save**.
 4. Scroll down. **When to post** defaults to Now: pick **Schedule**. The first time ever, a popup asks to save the video on TikTok's servers: ask the user before clicking Allow.
-5. Date: open the date box, click the day. Time: open the time box, scroll the hour and minute columns separately, then screenshot and confirm the value (the default time moves, so do not rely on a fixed number of ticks).
+5. Date: open the date box, click the day (for next month use the arrow at the top right of the calendar; 30 days ahead was offered on 2026-12-24). Time: open the time box, scroll the hour and minute columns separately, then screenshot and confirm the value (the default time moves, so do not rely on a fixed number of ticks).
 6. Who can see: Everyone.
 7. Checks: turn **Music copyright check** on if it is off. If **Content check lite** already says "No issues found", schedule. If it is still running (it can say about 10 minutes), **turn the Content check lite toggle off** and press Schedule; no popup appears then (user's choice, 2026-12-24: the videos are original).
 8. Click **Schedule**.

@@ -35,7 +35,7 @@ Screen positions below were seen at 1388x825. Take a screenshot and check before
 4. Scroll down. **When to post** defaults to Now: pick **Schedule**. The first time ever, a popup asks to save the video on TikTok's servers: ask the user before clicking Allow.
 5. Date: open the date box, click the day (for next month use the arrow at the top right of the calendar; 30 days ahead was offered on 2026-12-24). Time: open the time box, scroll the hour and minute columns separately, then screenshot and confirm the value (the default time moves, so do not rely on a fixed number of ticks).
 6. Who can see: Everyone.
-7. Checks: turn **Music copyright check** on if it is off. If **Content check lite** already says "No issues found", schedule. If it is still running (it can say about 10 minutes), **turn the Content check lite toggle off** and press Schedule; no popup appears then (user's choice, 2026-12-24: the videos are original).
+7. Checks: turn **Music copyright check** on if it is off. If **Content check lite** already says "No issues found", schedule. If it is still running (it can say about 10 minutes), **turn the Content check lite toggle off** and press Schedule; no popup appears then (user's choice, 2026-12-24: the videos are original). The content check has a daily limit (hit on 2026-12-24 after many uploads): the toggle is greyed out, so just schedule. The music check sometimes turns itself on a few seconds after the page settles, so wait, take a screenshot, and only then click it.
 8. Click **Schedule**.
    - A "Continue to post?" popup means the check is still running. Its button says **Post now**: NEVER click it. Cancel, wait, press Schedule again.
 9. Reload the post list and confirm the episode shows the right date badge before the next one.

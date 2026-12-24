@@ -35,7 +35,7 @@ Screen positions below were seen at 1388x825. Take a screenshot and check before
 4. Scroll down. **When to post** defaults to Now: pick **Schedule**. The first time ever, a popup asks to save the video on TikTok's servers: ask the user before clicking Allow.
 5. Date: open the date box, click the day. Time: open the time box, scroll the hour and minute columns separately, then screenshot and confirm the value (the default time moves, so do not rely on a fixed number of ticks).
 6. Who can see: Everyone.
-7. Checks: turn **Music copyright check** on if it is off. **Wait until Content check lite says "No issues found"** (usually under a minute).
+7. Checks: turn **Music copyright check** on if it is off. If **Content check lite** already says "No issues found", schedule. If it is still running (it can say about 10 minutes), **turn the Content check lite toggle off** and press Schedule; no popup appears then (user's choice, 2026-12-24: the videos are original).
 8. Click **Schedule**.
    - A "Continue to post?" popup means the check is still running. Its button says **Post now**: NEVER click it. Cancel, wait, press Schedule again.
 9. Reload the post list and confirm the episode shows the right date badge before the next one.
@@ -44,6 +44,8 @@ Stop and tell the user if a check flags something, a human check appears, or the
 
 ## Finish
 Report what is scheduled, what is left, and when to top up.
+
+Indonesian episodes: post 12:00 AM and 8:00 AM Eastern (noon and 8 PM Jakarta), clear of the English 7 AM / 3 PM. Captions: series, episode number and title, the Indonesian description, a next-episode line, hashtags.
 
 ## Not tried
 Playwright's `browser_file_upload` might pick large files itself (needs its own TikTok sign-in; TikTok may challenge it).

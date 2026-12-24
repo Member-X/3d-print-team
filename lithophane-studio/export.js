@@ -68,7 +68,9 @@ export function printSettings(part, shape, layer = '0.12') {
   const panel = isPanel({ shape });
   // the football sleeve cuffs hang in the air
   if (part.key === 'cup' && shape === 'fbshirt') Object.assign(s, { enable_support: '1', support_type: 'tree(auto)', support_on_build_plate_only: '1' });
-  if (part.key === 'cup' && (panel || shape === 'football' || shape === 'heart')) Object.assign(s, { brim_type: 'outer_only', brim_width: '5' });
+  if (part.key === 'cup' && (panel || shape === 'football')) Object.assign(s, { brim_type: 'outer_only', brim_width: '5' });
+  // the heart is tall and heavy on a small ring: a wide brim inside and out, touching the part
+  if (part.key === 'cup' && shape === 'heart') Object.assign(s, { brim_type: 'outer_and_inner', brim_width: '10', brim_object_gap: '0', outer_wall_speed: '60' });
   if (panel) s.outer_wall_speed = '40';   // cheap on a panel; on a cup it more than doubles the print time
   return s;
 }

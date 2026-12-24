@@ -50,13 +50,35 @@ function edgeDistance(p) {
     return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, Math.hypot(b[0] - a[0], b[1] - a[1])];
   }).filter(s => s[2] > 0);
   const C = 5 * Math.PI / 16;
+  // Close to the edge the smoothed sum ripples between its sample points, which puts a saw-tooth
+  // seam round the heart. There the exact distance is used instead, to a much finer outline: the
+  // face rises so steeply at the edge that even a few thousandths of a millimetre would show.
+  const fine = heartOutline(p, 160 * 16), N = fine.length;
+  const toSegment = (x, z, a, b) => {
+    const ux = b[0] - a[0], uz = b[1] - a[1];
+    const t = clamp(((x - a[0]) * ux + (z - a[1]) * uz) / (ux * ux + uz * uz || 1), 0, 1);
+    return (x - a[0] - t * ux) ** 2 + (z - a[1] - t * uz) ** 2;
+  };
+  const exact = (x, z) => {
+    let best = Infinity, at = 0;
+    for (let i = 0; i < pts.length; i++) {
+      const q = toSegment(x, z, pts[i], pts[(i + 1) % pts.length]);
+      if (q < best) { best = q; at = i; }
+    }
+    best = Infinity;
+    for (let i = (at - 2) * 16; i < (at + 3) * 16; i++)
+      best = Math.min(best, toSegment(x, z, fine[(i + N) % N], fine[(i + 1 + N) % N]));
+    return Math.sqrt(best);
+  };
   return (x, z) => {
+    const near = exact(x, z), mix = clamp((near - 3) / 5, 0, 1);
+    if (!mix) return near;
     let sum = 0;
     for (const [sx, sz, len] of segs) {
       const q = (x - sx) ** 2 + (z - sz) ** 2 + 1e-4;
       sum += len / (q * q * q * q);
     }
-    return (sum / C) ** (-1 / 7);
+    return near + ((sum / C) ** (-1 / 7) - near) * mix * mix * (3 - 2 * mix);
   };
 }
 
@@ -145,7 +167,11 @@ export function buildHeart(p, images, res) {
       t += (p.maxT - v * (p.maxT - p.minT) - p.borderT) * clamp((edge - 1.5) / 4, 0, 1);
     }
     const h = flat.get(k);
-    push(h ? [s[0] + h[0] * t, s[1] + h[1] * t, s[2]] : s.map((c, m) => c + N[k][m] * t), t);
+    if (h) { push([s[0] + h[0] * t, s[1] + h[1] * t, s[2]], t); return; }
+    // Just above the collar the skin is pushed out level, easing into its true direction. Pushed
+    // straight out it dipped below the collar's top and folded over, leaving a weak joint.
+    const n = N[k], ease = clamp((s[2] - d.zCut) / 6, 0, 1), l = Math.hypot(n[0], n[1], n[2] * ease) || 1;
+    push([s[0] + n[0] / l * t, s[1] + n[1] / l * t, s[2] + n[2] * ease / l * t], t);
   });
   S.forEach(s => push(s, -1));                                  // inner skin
   const tris = [...idx];

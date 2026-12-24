@@ -37,6 +37,7 @@ Screen positions below were seen at 1388x825. Take a screenshot and check before
 6. Who can see: Everyone.
 7. Checks: turn **Music copyright check** on if it is off. If **Content check lite** already says "No issues found", schedule. If it is still running (it can say about 10 minutes), **turn the Content check lite toggle off** and press Schedule; no popup appears then (user's choice, 2026-12-24: the videos are original). The content check has a daily limit (hit on 2026-12-24 after many uploads): the toggle is greyed out, so just schedule. The music check sometimes turns itself on a few seconds after the page settles, so wait, take a screenshot, and only then click it.
 8. Click **Schedule**.
+   - If nothing happens, look for the toast **"You can only schedule up to 30 posts."** (seen 2026-12-24 after 45+ videos scheduled that day; the post list held 50 scheduled, so it may be a daily cap, not confirmed). Stop and try again the next day. Do not use `navigate force` over an unscheduled upload without telling the user.
    - A "Continue to post?" popup means the check is still running. Its button says **Post now**: NEVER click it. Cancel, wait, press Schedule again.
 9. Reload the post list and confirm the episode shows the right date badge before the next one.
 

@@ -7,6 +7,9 @@ exec(compile(src, os.path.join(HERE, "build.py"), "exec"))
 
 B, T = BOTTLE_SEAT, TUBE_SEAT
 LAYOUTS = {
+    # tube at the back, two bottles side by side in the middle, tube at the front
+    "diamond": dict(tray=(125.0, 114.0), ring_out=(110.0, 92.0), ring_in=(100.0, 82.0), mid=(106.5, 88.5),
+                    petals=19, seats=[("b", -62, 0), ("b", 62, 0), ("t", 0, 45), ("t", 0, -45)]),
     # seats are (kind, x, y); tubes are taller, so they go at the back of the two-row layout
     "two_rows": dict(tray=(124.0, 110.0), ring_out=(104.0, 88.0), ring_in=(94.0, 78.0), mid=(100.5, 84.5),
                      petals=18, seats=[("b", -42.5, -30), ("b", 42.5, -30), ("t", -42.5, 33), ("t", 42.5, 33)]),
@@ -96,6 +99,9 @@ def run(name, c):
     sc.render.resolution_x, sc.render.resolution_y = 1600, 900
     look(cam, (0, -900, 430), (0, 0, 75))
     sc.render.filepath = os.path.join(HERE, name + "_preview.png")
+    bpy.ops.render.render(write_still=True)
+    look(cam, (330, -700, 720), (0, 0, 60))
+    sc.render.filepath = os.path.join(HERE, name + "_angle.png")
     bpy.ops.render.render(write_still=True)
     return rep
 

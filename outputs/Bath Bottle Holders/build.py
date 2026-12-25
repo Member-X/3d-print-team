@@ -153,6 +153,9 @@ def lotus():
             n += 1
             z0 = RING_Z0 + 0.004 * (n % 7)
             boolean(r, petal(n, theta, height, 18.0, lean, z0, radial), "UNION")
+    # keep petal roots inside the ring footprint up to the top of the tray veins, so the ring seats flat
+    boolean(r, ring("trim_out", oval(200, 140), oval(*RING_OUT), 0, 5.75), "DIFFERENCE")
+    boolean(r, prism("trim_in", oval(*RING_IN), 0, 5.75), "DIFFERENCE")
     return r
 
 

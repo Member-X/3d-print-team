@@ -7,9 +7,9 @@ exec(compile(src, os.path.join(HERE, "build.py"), "exec"))
 
 B, T = BOTTLE_SEAT, TUBE_SEAT
 LAYOUTS = {
-    # tube at the back, two bottles side by side in the middle, tube at the front
+    # tubes front and back (offset sideways so both show), bottles in the middle; back seat on a 40 mm pedestal
     "diamond": dict(tray=(125.0, 114.0), ring_out=(110.0, 92.0), ring_in=(100.0, 82.0), mid=(106.5, 88.5),
-                    petals=19, seats=[("b", -62, 0), ("b", 62, 0), ("t", 0, 45), ("t", 0, -45)]),
+                    petals=19, seats=[("b", -66, 0), ("b", 66, 0), ("t", -25, 45, 40), ("t", 12, -45)]),
     # seats are (kind, x, y); tubes are taller, so they go at the back of the two-row layout
     "two_rows": dict(tray=(124.0, 110.0), ring_out=(104.0, 88.0), ring_in=(94.0, 78.0), mid=(100.5, 84.5),
                      petals=18, seats=[("b", -42.5, -30), ("b", 42.5, -30), ("t", -42.5, 33), ("t", 42.5, 33)]),
@@ -26,10 +26,12 @@ def combined_tray(name, c):
     a, b = c["tray"]
     t = prism(name, oval(a, b), 0, FLOOR)
     boolean(t, ring("rim", oval(a, b), oval(a - 4, b - 4), FLOOR - 0.2, RIM_Z), "UNION")
-    for i, (k, x, y) in enumerate(c["seats"]):
-        boolean(t, seat("collar", B if k == "b" else T, x, y, FLOOR - 0.3 - i * 0.01, SEAT_Z, 3.0), "UNION")
-    for k, x, y in c["seats"]:
-        boolean(t, seat("hole", B if k == "b" else T, x, y, FLOOR, 30), "DIFFERENCE")
+    for i, (k, x, y, *lift) in enumerate(c["seats"]):
+        up = lift[0] if lift else 0
+        boolean(t, seat("collar", B if k == "b" else T, x, y, FLOOR - 0.3 - i * 0.01, SEAT_Z + up, 3.0), "UNION")
+    for k, x, y, *lift in c["seats"]:
+        up = lift[0] if lift else 0
+        boolean(t, seat("hole", B if k == "b" else T, x, y, FLOOR + up, 80), "DIFFERENCE")
     o, i = c["ring_out"], c["ring_in"]
     boolean(t, ring("groove", oval(o[0] + FIT, o[1] + FIT), oval(i[0] - FIT, i[1] - FIT), RING_Z0, 30), "DIFFERENCE")
     return t
@@ -70,9 +72,10 @@ def run(name, c):
     cols = [mat("black", (0.012, 0.012, 0.015), 0.25), mat("amber", (0.75, 0.2, 0.02), 0.25),
             mat("pink", (0.7, 0.35, 0.42), 0.3), mat("gold", (0.6, 0.4, 0.1), 0.3)]
     items = []
-    for i, (k, x, y) in enumerate(c["seats"]):
+    for i, (k, x, y, *lift) in enumerate(c["seats"]):
         o = bottle(x, cols[i], 155 if i == 0 else 170) if k == "b" else tube(x, cols[i])
         o.location.y = y
+        o.location.z = lift[0] if lift else 0
         items.append(o)
     bpy.context.view_layer.update()
     lt = BVHTree.FromObject(l, bpy.context.evaluated_depsgraph_get())
@@ -81,6 +84,11 @@ def run(name, c):
         vs = [o.matrix_world @ v.co for v in o.data.vertices]
         hits += len(lt.overlap(BVHTree.FromPolygons(vs, [list(p.vertices) for p in o.data.polygons])))
     rep["items_vs_lotus"] = hits
+    bpy.context.view_layer.update()
+    for o in items:
+        o.data.transform(o.matrix_world); o.matrix_world.identity()
+    rep["items_vs_items_mm3"] = sum(overlap_mm3(a, b) for i, a in enumerate(items) for b in items[i + 1:])
+    rep["items_vs_tray_mm3"] = [overlap_mm3(t, o) for o in items]
 
     sc = bpy.context.scene
     floor = prism("counter", [(-900, -500), (900, -500), (900, 500), (-900, 500)], -5, -0.05)
@@ -97,10 +105,10 @@ def run(name, c):
     sc.collection.objects.link(cam); sc.camera = cam
     sc.render.engine = "BLENDER_EEVEE"
     sc.render.resolution_x, sc.render.resolution_y = 1600, 900
-    look(cam, (0, -900, 430), (0, 0, 75))
+    look(cam, (0, -1150, 560), (0, 0, 100))
     sc.render.filepath = os.path.join(HERE, name + "_preview.png")
     bpy.ops.render.render(write_still=True)
-    look(cam, (330, -700, 720), (0, 0, 60))
+    look(cam, (420, -900, 940), (0, 0, 90))
     sc.render.filepath = os.path.join(HERE, name + "_angle.png")
     bpy.ops.render.render(write_still=True)
     return rep

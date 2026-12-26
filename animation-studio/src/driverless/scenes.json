@@ -1,0 +1,5724 @@
+[
+ {
+  "n": 1,
+  "chapter": "Would you get in?",
+  "cues": [
+   1,
+   3
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R1",
+   "R15",
+   "R2"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 0,
+    "show": "card",
+    "title": "The concert’s over",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R1"
+   },
+   {
+    "at": 2,
+    "show": "card",
+    "title": "Ben’s train",
+    "sub": "Leaves in forty minutes",
+    "value": null,
+    "unit": null,
+    "illo": "R15"
+   },
+   {
+    "at": 6.63,
+    "show": "card",
+    "title": "Nobody behind the wheel",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 2,
+  "chapter": "Would you get in?",
+  "cues": [
+   4,
+   5
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 9.66,
+    "show": "card",
+    "title": "Ben hesitates",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 11.66,
+    "show": "question",
+    "title": "Would you get in?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 3,
+  "chapter": "Would you get in?",
+  "cues": [
+   6,
+   7
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R11"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 12.64,
+    "show": "card",
+    "title": "What if the car stops?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R11"
+   },
+   {
+    "at": 17.87,
+    "show": "question",
+    "title": "Who can tell you how long?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 4,
+  "chapter": "Would you get in?",
+  "cues": [
+   8,
+   9
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R1"
+  ],
+  "layout": "illo-left",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 20.05,
+    "show": "illo",
+    "title": "",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R1"
+   },
+   {
+    "at": 22.43,
+    "show": "number",
+    "title": "Over",
+    "sub": "The previous week",
+    "value": 925000,
+    "unit": "rides",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • December 22, 2026"
+  ]
+ },
+ {
+  "n": 5,
+  "chapter": "Would you get in?",
+  "cues": [
+   10,
+   11
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 29.01,
+    "show": "card",
+    "title": "About 6 in 10 afraid",
+    "sub": "U.S. drivers",
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 36.84,
+    "show": "number",
+    "title": "Trust a self-driving car",
+    "sub": null,
+    "value": 13,
+    "unit": "%",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "AAA • January 2025 survey of U.S. drivers • Published February 25, 2025"
+  ]
+ },
+ {
+  "n": 6,
+  "chapter": "Would you get in?",
+  "cues": [
+   12,
+   13
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R3"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 39.47,
+    "show": "card",
+    "title": "How safe is this ride?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R3"
+   },
+   {
+    "at": 42.45,
+    "show": "question",
+    "title": "How often do they crash?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 7,
+  "chapter": "Would you get in?",
+  "cues": [
+   14,
+   16
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R7",
+   "R4"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 45.68,
+    "show": "card",
+    "title": "Who picks up if we’re stuck?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 48.01,
+    "show": "card",
+    "title": "Ride along",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R4"
+   },
+   {
+    "at": 50.01,
+    "show": "tag",
+    "title": "Venue",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 8,
+  "chapter": "The tap",
+  "cues": [
+   17,
+   17
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R15"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 53.34,
+    "show": "card",
+    "title": "Pickup spot",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R15"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 9,
+  "chapter": "The tap",
+  "cues": [
+   18,
+   18
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R4"
+  ],
+  "layout": "illo-left",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 56.22,
+    "show": "card",
+    "title": "Why Waymo?",
+    "sub": "Driverless service in many U.S. cities",
+    "value": null,
+    "unit": null,
+    "illo": "R4"
+   },
+   {
+    "at": 56.22,
+    "show": "tag",
+    "title": "Published safety data",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • As of December 24, 2026"
+  ]
+ },
+ {
+  "n": 10,
+  "chapter": "The tap",
+  "cues": [
+   19,
+   19
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 67.1,
+    "show": "step",
+    "title": "Waymo app",
+    "sub": "Including Los Angeles, Metro Phoenix, Miami and Nashville",
+    "value": 12,
+    "unit": "places",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • As of December 24, 2026"
+  ]
+ },
+ {
+  "n": 11,
+  "chapter": "The tap",
+  "cues": [
+   20,
+   22
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "ben",
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "compare",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 76.08,
+    "show": "card",
+    "title": "Austin and Atlanta",
+    "sub": "Book through Uber",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 79.41,
+    "show": "card",
+    "title": "The fare",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 82.54,
+    "show": "question",
+    "title": "Is it cheaper?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • As of December 24, 2026"
+  ]
+ },
+ {
+  "n": 12,
+  "chapter": "The tap",
+  "cues": [
+   23,
+   23
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 84.54,
+    "show": "card",
+    "title": "Obi",
+    "sub": "Fare quotes",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Obi • April 21, 2026 • San Francisco area average quotes, March 1 to April 14, 2026 • Tesla offer required"
+  ]
+ },
+ {
+  "n": 13,
+  "chapter": "The tap",
+  "cues": [
+   24,
+   24
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 89.72,
+    "show": "step",
+    "title": "San Francisco area",
+    "sub": "March 1 to April 14, 2026",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 89.72,
+    "show": "tag",
+    "title": "Tesla offer required",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Obi • April 21, 2026 • San Francisco area average quotes, March 1 to April 14, 2026 • Tesla offer required"
+  ]
+ },
+ {
+  "n": 14,
+  "chapter": "The tap",
+  "cues": [
+   25,
+   26
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "quotes",
+  "label": null,
+  "quiet": false,
+  "reveal": true,
+  "folder": null,
+  "beats": [
+   {
+    "at": 98.6,
+    "show": "card",
+    "title": "Tesla (safety driver)",
+    "sub": "$11.49",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 103.23,
+    "show": "card",
+    "title": "Lyft Standard",
+    "sub": "$17.29",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 105.86,
+    "show": "card",
+    "title": "UberX",
+    "sub": "$18.32",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 108.07,
+    "show": "card",
+    "title": "Waymo",
+    "sub": "$23.24",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": {
+   "title": "Average quotes · San Francisco area",
+   "axis": "Obi · March 1 to April 14, 2026",
+   "rows": [
+    {
+     "label": "Tesla (safety driver)",
+     "value": 11.49
+    },
+    {
+     "label": "Lyft Standard",
+     "value": 17.29
+    },
+    {
+     "label": "UberX",
+     "value": 18.32
+    },
+    {
+     "label": "Waymo",
+     "value": 23.24
+    }
+   ]
+  },
+  "sources": [
+   "Obi • April 21, 2026 • San Francisco area average quotes, March 1 to April 14, 2026 • Tesla offer required"
+  ]
+ },
+ {
+  "n": 15,
+  "chapter": "The tap",
+  "cues": [
+   27,
+   27
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 110.26,
+    "show": "card",
+    "title": "What about tonight?",
+    "sub": "Those averages can’t price this ride",
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Obi • April 21, 2026 • San Francisco area average quotes, March 1 to April 14, 2026 • Tesla offer required"
+  ]
+ },
+ {
+  "n": 16,
+  "chapter": "The tap",
+  "cues": [
+   28,
+   29
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R15"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 113.94,
+    "show": "card",
+    "title": "Like",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R15"
+   },
+   {
+    "at": 116.77,
+    "show": "tag",
+    "title": "Thanks for helping the channel grow",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 17,
+  "chapter": "The tap",
+  "cues": [
+   30,
+   31
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R15",
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 120.5,
+    "show": "card",
+    "title": "Request",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R15"
+   },
+   {
+    "at": 123.03,
+    "show": "card",
+    "title": "The fine print",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 18,
+  "chapter": "The tap",
+  "cues": [
+   32,
+   32
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 125.71,
+    "show": "card",
+    "title": "Section 18",
+    "sub": "Generally, individual arbitration",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 125.71,
+    "show": "card",
+    "title": "Class action and jury trial waivers",
+    "sub": "Exceptions apply",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo terms • September 29, 2026 • Section 18 • General information, not legal advice."
+  ]
+ },
+ {
+  "n": 19,
+  "chapter": "The tap",
+  "cues": [
+   33,
+   34
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 135.89,
+    "show": "card",
+    "title": "Opt out within 30 days",
+    "sub": "Of first accepting a version of the terms",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 140.32,
+    "show": "tag",
+    "title": "General information, not legal advice.",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo terms • September 29, 2026 • Section 18 • General information, not legal advice."
+  ]
+ },
+ {
+  "n": 20,
+  "chapter": "The tap",
+  "cues": [
+   35,
+   35
+  ],
+  "stop": 0,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R15"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 143.35,
+    "show": "card",
+    "title": "Request",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R15"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 21,
+  "chapter": "The pickup spot",
+  "cues": [
+   36,
+   37
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R13"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 146.78,
+    "show": "card",
+    "title": "A block over",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R13"
+   },
+   {
+    "at": 148.91,
+    "show": "question",
+    "title": "What’s it like to live here?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 22,
+  "chapter": "The pickup spot",
+  "cues": [
+   38,
+   38
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R14"
+  ],
+  "layout": "illo-full",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 153.69,
+    "show": "card",
+    "title": "Miami-Dade",
+    "sub": "Reported by WSVN",
+    "value": null,
+    "unit": null,
+    "illo": "R14"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "WSVN • Miami-Dade • December 7, 2026"
+  ]
+ },
+ {
+  "n": 23,
+  "chapter": "The pickup spot",
+  "cues": [
+   39,
+   42
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R14"
+  ],
+  "layout": "illo-left",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 160.07,
+    "show": "card",
+    "title": "Resident’s estimate",
+    "sub": "20 to 30 cars",
+    "value": null,
+    "unit": null,
+    "illo": "R14"
+   },
+   {
+    "at": 165.4,
+    "show": "tag",
+    "title": "One resident’s count",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 167.4,
+    "show": "card",
+    "title": "Passengers’ apps",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 169.4,
+    "show": "card",
+    "title": "Her address was the pickup spot",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "WSVN • Miami-Dade • December 7, 2026"
+  ]
+ },
+ {
+  "n": 24,
+  "chapter": "The pickup spot",
+  "cues": [
+   43,
+   43
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R14"
+  ],
+  "layout": "illo-full",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 171.58,
+    "show": "card",
+    "title": "A neighbor reported a blocked driveway",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R14"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "WSVN • Miami-Dade • December 7, 2026"
+  ]
+ },
+ {
+  "n": 25,
+  "chapter": "The pickup spot",
+  "cues": [
+   44,
+   45
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 174.76,
+    "show": "step",
+    "title": "Art Basel event",
+    "sub": "Venue out of reach, according to Waymo",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 174.76,
+    "show": "step",
+    "title": "Nearest pickup spot",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 183.44,
+    "show": "tag",
+    "title": "Waymo apologized",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "WSVN • Miami-Dade • December 7, 2026"
+  ]
+ },
+ {
+  "n": 26,
+  "chapter": "The pickup spot",
+  "cues": [
+   46,
+   47
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 185.44,
+    "show": "card",
+    "title": "Waymo offer",
+    "sub": "$5",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 185.44,
+    "show": "card",
+    "title": "Uber offer",
+    "sub": "$50",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 191.02,
+    "show": "tag",
+    "title": "Janet Gordy’s choice that night",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "WSVN • Miami-Dade • December 7, 2026 • Offers reported by Janet Gordy"
+  ]
+ },
+ {
+  "n": 27,
+  "chapter": "Doors close",
+  "cues": [
+   48,
+   49
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R13",
+   "R2"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 193.1,
+    "show": "card",
+    "title": "The car pulls up",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R13"
+   },
+   {
+    "at": 195.1,
+    "show": "card",
+    "title": "Empty driver’s seat",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 28,
+  "chapter": "Doors close",
+  "cues": [
+   50,
+   50
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R5"
+  ],
+  "layout": "illo-left",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 197.1,
+    "show": "card",
+    "title": "Driver assistance",
+    "sub": "A human behind the wheel must supervise",
+    "value": null,
+    "unit": null,
+    "illo": "R5"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • As of December 24, 2026",
+   "NHTSA Standing General Order page • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 29,
+  "chapter": "Doors close",
+  "cues": [
+   51,
+   52
+  ],
+  "stop": 1,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R3",
+   "R7",
+   "R2"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 202.13,
+    "show": "card",
+    "title": "Priya gets in",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R3"
+   },
+   {
+    "at": 204.13,
+    "show": "card",
+    "title": "Ben pauses",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 205.81,
+    "show": "card",
+    "title": "The train won’t wait",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 30,
+  "chapter": "Doors close",
+  "cues": [
+   53,
+   54
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R6"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 208.76,
+    "show": "card",
+    "title": "Priya’s view",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R6"
+   },
+   {
+    "at": 211.89,
+    "show": "card",
+    "title": "Cameras",
+    "sub": "Colors, signs and signals",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Simplified process • As of December 24, 2026"
+  ]
+ },
+ {
+  "n": 31,
+  "chapter": "Doors close",
+  "cues": [
+   55,
+   55
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 215.32,
+    "show": "step",
+    "title": "Lidar",
+    "sub": "Laser returns measure distance",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 215.32,
+    "show": "step",
+    "title": "Radar",
+    "sub": "Distance and speed",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Simplified process • As of December 24, 2026"
+  ]
+ },
+ {
+  "n": 32,
+  "chapter": "Doors close",
+  "cues": [
+   56,
+   56
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 221.5,
+    "show": "card",
+    "title": "Sensors and maps",
+    "sub": "What might happen next?",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 221.5,
+    "show": "card",
+    "title": "Path and speed",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Simplified process • As of December 24, 2026"
+  ]
+ },
+ {
+  "n": 33,
+  "chapter": "Doors close",
+  "cues": [
+   57,
+   58
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R6"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 229.78,
+    "show": "card",
+    "title": "A cyclist behind the van",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R6"
+   },
+   {
+    "at": 234.41,
+    "show": "card",
+    "title": "The view is blocked",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Simplified process • As of December 24, 2026"
+  ],
+  "bike": "hide"
+ },
+ {
+  "n": 34,
+  "chapter": "Doors close",
+  "cues": [
+   59,
+   60
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R6"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 236.41,
+    "show": "card",
+    "title": "Possible paths",
+    "sub": "Slow down for another look",
+    "value": null,
+    "unit": null,
+    "illo": "R6"
+   },
+   {
+    "at": 243.34,
+    "show": "tag",
+    "title": "A simplified example",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Simplified process • As of December 24, 2026"
+  ],
+  "bike": "hide"
+ },
+ {
+  "n": 35,
+  "chapter": "Doors close",
+  "cues": [
+   61,
+   63
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R6",
+   "R3",
+   "R7"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": true,
+  "folder": null,
+  "beats": [
+   {
+    "at": 245.34,
+    "show": "card",
+    "title": "There’s the bike",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R6"
+   },
+   {
+    "at": 247.37,
+    "show": "card",
+    "title": "Priya looks over",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R3"
+   },
+   {
+    "at": 249.37,
+    "show": "card",
+    "title": "Ben looks away",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "bike": "show"
+ },
+ {
+  "n": 36,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   64,
+   65
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 251.37,
+    "show": "card",
+    "title": "Ben’s question",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 253.45,
+    "show": "question",
+    "title": "Someone hits us at a red light",
+    "sub": "Does that count against this car?",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 37,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   66,
+   68
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 258.13,
+    "show": "card",
+    "title": "Yes",
+    "sub": "In these studies",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 261.56,
+    "show": "card",
+    "title": "Involved",
+    "sub": "Whoever caused the crash",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 265.84,
+    "show": "tag",
+    "title": "What does safer mean?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "Waymo dashboard and CSV3 • December 16, 2026 • Combined locations • Surface streets • All fault assignments • Through September 2026"
+  ]
+ },
+ {
+  "n": 38,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   69,
+   70
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 269.07,
+    "show": "step",
+    "title": "Crashes per mile",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 272.95,
+    "show": "step",
+    "title": "Crash involvements ÷ miles driven",
+    "sub": "Same group",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo methods page • Checked December 24, 2026 • Standard per-mile rate",
+   "NHTSA crash reports • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 39,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   71,
+   71
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 279.78,
+    "show": "card",
+    "title": "Federal crash reports alone",
+    "sub": "Miles driven by each group are missing",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NHTSA crash reports • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 40,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   72,
+   74
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 284.26,
+    "show": "card",
+    "title": "A surprise",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 286.26,
+    "show": "card",
+    "title": "Ben makes Priya’s case",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 289.44,
+    "show": "card",
+    "title": "Insurance Institute for Highway Safety",
+    "sub": "IIHS",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026"
+  ]
+ },
+ {
+  "n": 41,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   75,
+   75
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 292.62,
+    "show": "card",
+    "title": "Auto insurers help fund IIHS",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 292.62,
+    "show": "card",
+    "title": "Waymo wasn’t a research partner",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026"
+  ]
+ },
+ {
+  "n": 42,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   76,
+   76
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 297.6,
+    "show": "step",
+    "title": "Driverless Waymos and human drivers",
+    "sub": "Same places",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 297.6,
+    "show": "step",
+    "title": "Crash reports",
+    "sub": "2021–2024",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026"
+  ]
+ },
+ {
+  "n": 43,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   77,
+   77
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "bars",
+  "label": null,
+  "quiet": false,
+  "reveal": true,
+  "folder": null,
+  "beats": [
+   {
+    "at": 307.28,
+    "show": "bar",
+    "title": "Likely police-reportable crashes",
+    "sub": null,
+    "value": -68,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 315.02,
+    "show": "bar",
+    "title": "Injury crashes",
+    "sub": null,
+    "value": -81,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": {
+   "title": "Waymo crash involvements per mile",
+   "axis": "Waymo compared with human drivers (%)",
+   "rows": [
+    {
+     "label": "Likely police-reportable crashes",
+     "value": -68,
+     "text": "−68%"
+    },
+    {
+     "label": "Injury crashes",
+     "value": -81,
+     "text": "−81%"
+    }
+   ]
+  },
+  "sources": [
+   "IIHS • July 23, 2026 • 2021–2024 reports • Waymo supplied its own mileage • Involved ≠ at fault"
+  ]
+ },
+ {
+  "n": 44,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   78,
+   78
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "bars",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 321.94,
+    "show": "bar",
+    "title": "Phoenix",
+    "sub": null,
+    "value": -76,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 325.82,
+    "show": "bar",
+    "title": "Los Angeles",
+    "sub": null,
+    "value": -71,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 327.61,
+    "show": "bar",
+    "title": "San Francisco",
+    "sub": null,
+    "value": -35,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": {
+   "title": "Likely police-reportable involvements per mile",
+   "axis": "Waymo compared with human drivers (%)",
+   "rows": [
+    {
+     "label": "Phoenix",
+     "value": -76,
+     "text": "−76%"
+    },
+    {
+     "label": "Los Angeles",
+     "value": -71,
+     "text": "−71%"
+    },
+    {
+     "label": "San Francisco",
+     "value": -35,
+     "text": "−35%"
+    }
+   ]
+  },
+  "sources": [
+   "IIHS • July 23, 2026 • 2021–2024 reports • Waymo supplied its own mileage • Involved ≠ at fault"
+  ]
+ },
+ {
+  "n": 45,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   79,
+   81
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "bars",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 329.49,
+    "show": "bar",
+    "title": "Austin",
+    "sub": null,
+    "value": 4,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 329.49,
+    "show": "tag",
+    "title": "Small sample",
+    "sub": "Uncertain estimate",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 336.65,
+    "show": "tag",
+    "title": "Waymo supplied its own mileage",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": {
+   "title": "Likely police-reportable involvements per mile",
+   "axis": "Waymo compared with human drivers (%)",
+   "rows": [
+    {
+     "label": "Phoenix",
+     "value": -76,
+     "text": "−76%"
+    },
+    {
+     "label": "Los Angeles",
+     "value": -71,
+     "text": "−71%"
+    },
+    {
+     "label": "San Francisco",
+     "value": -35,
+     "text": "−35%"
+    },
+    {
+     "label": "Austin",
+     "value": 4,
+     "text": "+4%"
+    }
+   ]
+  },
+  "sources": [
+   "IIHS • July 23, 2026 • 2021–2024 reports • Waymo supplied its own mileage • Involved ≠ at fault"
+  ]
+ },
+ {
+  "n": 46,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   82,
+   83
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 338.88,
+    "show": "card",
+    "title": "Involved in a crash",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 342.06,
+    "show": "card",
+    "title": "Who caused it?",
+    "sub": "A separate question",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026"
+  ]
+ },
+ {
+  "n": 47,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   84,
+   86
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R2",
+   "R10"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 344.06,
+    "show": "card",
+    "title": "At the red light",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   },
+   {
+    "at": 346.99,
+    "show": "card",
+    "title": "Ben checks the time",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R10"
+   },
+   {
+    "at": 348.99,
+    "show": "question",
+    "title": "What does the company say?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 48,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   87,
+   87
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 350.99,
+    "show": "number",
+    "title": "Waymo dashboard",
+    "sub": "Through September 2026",
+    "value": 339,
+    "unit": "million driverless miles",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo dashboard and CSV3 • December 16, 2026 • Combined locations • Surface streets • All fault assignments • Through September 2026"
+  ]
+ },
+ {
+  "n": 49,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   88,
+   89
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 359.37,
+    "show": "card",
+    "title": "Reported injury vs. Waymo’s human benchmark",
+    "sub": "≈84% fewer crashes per mile",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 365.8,
+    "show": "card",
+    "title": "Waymo crash count",
+    "sub": "215 crashes",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo dashboard and CSV3 • December 16, 2026 • Combined locations • Surface streets • All fault assignments • Through September 2026"
+  ]
+ },
+ {
+  "n": 50,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   90,
+   92
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 369.78,
+    "show": "card",
+    "title": "Suspected serious injury or worse",
+    "sub": "≈95% fewer crashes per mile",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 374.76,
+    "show": "card",
+    "title": "Waymo crash count",
+    "sub": "4 crashes",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 376.89,
+    "show": "tag",
+    "title": "The benchmark",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo dashboard and CSV3 • December 16, 2026 • Combined locations • Surface streets • All fault assignments • Through September 2026"
+  ]
+ },
+ {
+  "n": 51,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   93,
+   93
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 378.89,
+    "show": "step",
+    "title": "Human injury benchmark",
+    "sub": "Waymo estimates 32% underreporting",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo dashboard and CSV3 • December 16, 2026 • Combined locations • Surface streets • All fault assignments • Through September 2026"
+  ]
+ },
+ {
+  "n": 52,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   94,
+   94
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 384.77,
+    "show": "card",
+    "title": "Reported injury crashes per mile",
+    "sub": "Reported human crashes only: ≈77% lower",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 384.77,
+    "show": "card",
+    "title": "Same Waymo rate",
+    "sub": "Adjusted human benchmark: ≈84% lower",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo dashboard and CSV3 • December 16, 2026 • Combined locations • Surface streets • All fault assignments • Through September 2026"
+  ]
+ },
+ {
+  "n": 53,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   95,
+   96
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "board",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 391.85,
+    "show": "card",
+    "title": "IIHS and Waymo",
+    "sub": "Fewer injury crashes per mile in the places studied",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 393.85,
+    "show": "card",
+    "title": "Shared mileage source",
+    "sub": "Waymo supplied its own mileage",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "Waymo dashboard • December 16, 2026"
+  ]
+ },
+ {
+  "n": 54,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   97,
+   97
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 399.43,
+    "show": "card",
+    "title": "Why does “involved” matter?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 55,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   98,
+   99
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 402.11,
+    "show": "card",
+    "title": "San Francisco • January 19, 2025",
+    "sub": "Speeding driver hit cars stopped at a light",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 408.34,
+    "show": "card",
+    "title": "An empty Waymo was among them",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NBC Bay Area • Updated January 21, 2025"
+  ]
+ },
+ {
+  "n": 56,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   100,
+   102
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 410.37,
+    "show": "card",
+    "title": "A passenger in another car died",
+    "sub": "A dog also died",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 413.7,
+    "show": "card",
+    "title": "NBC Bay Area",
+    "sub": "Waymo wasn’t blamed",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 417.23,
+    "show": "card",
+    "title": "Involvement and responsibility",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NBC Bay Area • Updated January 21, 2025"
+  ]
+ },
+ {
+  "n": 57,
+  "chapter": "Is it actually safer?",
+  "cues": [
+   103,
+   103
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 420.51,
+    "show": "card",
+    "title": "Lives saved?",
+    "sub": "Neither study gives a count",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "Waymo dashboard • December 16, 2026"
+  ]
+ },
+ {
+  "n": 58,
+  "chapter": "No freeway tonight",
+  "cues": [
+   104,
+   106
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R10"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 425.19,
+    "show": "card",
+    "title": "Ben checks the route",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R10"
+   },
+   {
+    "at": 427.19,
+    "show": "card",
+    "title": "City streets all the way",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 429.19,
+    "show": "question",
+    "title": "Could they take the freeway?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 59,
+  "chapter": "No freeway tonight",
+  "cues": [
+   107,
+   108
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 431.19,
+    "show": "step",
+    "title": "Closed freeway lanes",
+    "sub": "October 1 to November 9, 2026",
+    "value": 11,
+    "unit": "entries",
+    "illo": null
+   },
+   {
+    "at": 439.17,
+    "show": "tag",
+    "title": "Waymo reported no crashes or injuries",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo recall 26E086 • Filed November 19, 2026"
+  ]
+ },
+ {
+  "n": 60,
+  "chapter": "No freeway tonight",
+  "cues": [
+   109,
+   109
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "quote",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 442.7,
+    "show": "card",
+    "title": "California DMV restriction",
+    "sub": "Waymo driverless freeway operations • November 11, 2026",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 442.7,
+    "show": "quote",
+    "title": "“imminent hazard to public safety”",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "TechCrunch and CBS San Francisco • November 17, 2026"
+  ]
+ },
+ {
+  "n": 61,
+  "chapter": "No freeway tonight",
+  "cues": [
+   110,
+   111
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 451.63,
+    "show": "card",
+    "title": "Waymo paused other markets’ freeway trips",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 455.41,
+    "show": "card",
+    "title": "No report of resumed service found",
+    "sub": "Through December 24, 2026",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "TechCrunch and CBS San Francisco • November 17, 2026",
+   "Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 62,
+  "chapter": "No freeway tonight",
+  "cues": [
+   112,
+   113
+  ],
+  "stop": 2,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 459.54,
+    "show": "card",
+    "title": "Ben checks the time",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 461.54,
+    "show": "question",
+    "title": "How much room for a delay?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 63,
+  "chapter": "Past the school",
+  "cues": [
+   114,
+   115
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R2",
+   "R7"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 463.54,
+    "show": "card",
+    "title": "Past the school at night",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   },
+   {
+    "at": 466.82,
+    "show": "card",
+    "title": "What about daytime?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 64,
+  "chapter": "Past the school",
+  "cues": [
+   116,
+   116
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 468.82,
+    "show": "card",
+    "title": "Santa Monica • January 23, 2026",
+    "sub": "An empty Waymo hit a nine-year-old during school drop-off",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NTSB preliminary report • March 3, 2026",
+   "NHTSA PE26001 • January 28, 2026"
+  ]
+ },
+ {
+  "n": 65,
+  "chapter": "Past the school",
+  "cues": [
+   117,
+   117
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 479,
+    "show": "card",
+    "title": "Minor injuries reported",
+    "sub": "No medical transport",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NTSB preliminary report • March 3, 2026",
+   "NHTSA PE26001 • January 28, 2026"
+  ]
+ },
+ {
+  "n": 66,
+  "chapter": "Past the school",
+  "cues": [
+   118,
+   119
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R9"
+  ],
+  "layout": "illo-left",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 482.73,
+    "show": "card",
+    "title": "Waymo’s account",
+    "sub": "A tall SUV blocked the view",
+    "value": null,
+    "unit": null,
+    "illo": "R9"
+   },
+   {
+    "at": 486.81,
+    "show": "card",
+    "title": "About 17 mph to under 6 mph",
+    "sub": "Before contact",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo account • January 28, 2026"
+  ]
+ },
+ {
+  "n": 67,
+  "chapter": "Past the school",
+  "cues": [
+   120,
+   122
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 491.89,
+    "show": "card",
+    "title": "NTSB investigation listed as ongoing",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 495.22,
+    "show": "card",
+    "title": "NHTSA examined posted speed limits",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 500.5,
+    "show": "card",
+    "title": "No final finding found",
+    "sub": "As of December 24, 2026",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NTSB preliminary report • March 3, 2026",
+   "NHTSA PE26001 • January 28, 2026",
+   "Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 68,
+  "chapter": "Past the school",
+  "cues": [
+   123,
+   124
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 503.48,
+    "show": "step",
+    "title": "School buses",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 505.48,
+    "show": "step",
+    "title": "Software recall 25E084",
+    "sub": "December 10, 2025",
+    "value": 3067,
+    "unit": "potentially affected systems",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo software recall 25E084 • December 10, 2025"
+  ]
+ },
+ {
+  "n": 69,
+  "chapter": "Past the school",
+  "cues": [
+   125,
+   126
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 514.01,
+    "show": "card",
+    "title": "Risk of moving again",
+    "sub": "Bus signals or stop arm still active",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 520.69,
+    "show": "card",
+    "title": "Waymo reported completing the update",
+    "sub": "November 2025",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo software recall 25E084 • December 10, 2025"
+  ]
+ },
+ {
+  "n": 70,
+  "chapter": "Past the school",
+  "cues": [
+   127,
+   127
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 524.27,
+    "show": "card",
+    "title": "Austin school district reported more passes",
+    "sub": "January 2026",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Austin • January 12, 2026 • NTSB preliminary report • March 3, 2026"
+  ]
+ },
+ {
+  "n": 71,
+  "chapter": "Past the school",
+  "cues": [
+   128,
+   129
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 528.75,
+    "show": "card",
+    "title": "Austin • January 12, 2026",
+    "sub": "Were the school bus signals active?",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 537.13,
+    "show": "card",
+    "title": "Remote agent’s answer",
+    "sub": "No",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Austin • January 12, 2026 • NTSB preliminary report • March 3, 2026"
+  ]
+ },
+ {
+  "n": 72,
+  "chapter": "Past the school",
+  "cues": [
+   130,
+   131
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 539.13,
+    "show": "card",
+    "title": "The car passed",
+    "sub": "Stop arms still out",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 541.51,
+    "show": "card",
+    "title": "No crash",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Austin • January 12, 2026 • NTSB preliminary report • March 3, 2026"
+  ]
+ },
+ {
+  "n": 73,
+  "chapter": "Past the school",
+  "cues": [
+   132,
+   133
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 543.51,
+    "show": "card",
+    "title": "Did the fix work?",
+    "sub": "NHTSA opened an investigation",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 549.79,
+    "show": "card",
+    "title": "No verdict",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "NHTSA RQ26006 • November 6, 2026"
+  ]
+ },
+ {
+  "n": 74,
+  "chapter": "Past the school",
+  "cues": [
+   134,
+   135
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": "priya",
+  "kind": "T",
+  "turn": true,
+  "illos": [],
+  "layout": "board",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 552.17,
+    "show": "card",
+    "title": "Evidence about driving",
+    "sub": "Fewer injury crashes per mile in places studied",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 555.35,
+    "show": "card",
+    "title": "Still unknown",
+    "sub": "School-bus fix result • Freeway return date",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "NHTSA RQ26006 • November 6, 2026",
+   "TechCrunch and CBS San Francisco • November 17, 2026 • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 75,
+  "chapter": "Past the school",
+  "cues": [
+   136,
+   137
+  ],
+  "stop": 3,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R2"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 559.33,
+    "show": "card",
+    "title": "Slowing down",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   },
+   {
+    "at": 561.33,
+    "show": "card",
+    "title": "Stopped",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 76,
+  "chapter": "The cones",
+  "cues": [
+   138,
+   139
+  ],
+  "stop": 4,
+  "clock": "21 minutes until departure",
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R11"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 563.33,
+    "show": "card",
+    "title": "Which way through?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R11"
+   },
+   {
+    "at": 568.91,
+    "show": "card",
+    "title": "The car waits",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 77,
+  "chapter": "The cones",
+  "cues": [
+   140,
+   141
+  ],
+  "stop": 4,
+  "clock": "21 minutes until departure",
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R11"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 570.91,
+    "show": "card",
+    "title": "Ben’s train",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R11"
+   },
+   {
+    "at": 573.34,
+    "show": "question",
+    "title": "Help for the car",
+    "sub": "Help for the people inside",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 78,
+  "chapter": "The cones",
+  "cues": [
+   142,
+   143
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 576.27,
+    "show": "step",
+    "title": "Car asks for advice",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 579.6,
+    "show": "step",
+    "title": "Remote agent",
+    "sub": "Outside cameras and a three-dimensional street view",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 579.6,
+    "show": "step",
+    "title": "Lane closure or suggested path",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Remote advice • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 79,
+  "chapter": "The cones",
+  "cues": [
+   144,
+   145
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R11",
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 587.63,
+    "show": "card",
+    "title": "The car still drives itself",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R11"
+   },
+   {
+    "at": 590.06,
+    "show": "card",
+    "title": "It can reject advice",
+    "sub": "So can Ben",
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Remote advice • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 80,
+  "chapter": "The cones",
+  "cues": [
+   146,
+   146
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 595.14,
+    "show": "number",
+    "title": "About",
+    "sub": "On duty worldwide at any given time",
+    "value": 70,
+    "unit": "remote agents",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo letter to Sen. Markey • February 17, 2026"
+  ]
+ },
+ {
+  "n": 81,
+  "chapter": "The cones",
+  "cues": [
+   147,
+   148
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R10",
+   "R12"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 602.62,
+    "show": "card",
+    "title": "Rider Support",
+    "sub": "App or car screen",
+    "value": null,
+    "unit": null,
+    "illo": "R10"
+   },
+   {
+    "at": 606.2,
+    "show": "card",
+    "title": "Roadside Assistance",
+    "sub": "In person if the car can’t continue",
+    "value": null,
+    "unit": null,
+    "illo": "R12"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo help page • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 82,
+  "chapter": "The cones",
+  "cues": [
+   149,
+   150
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 610.68,
+    "show": "card",
+    "title": "Within a few minutes",
+    "sub": "Waymo estimate for roadside arrival if dispatched",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 614.56,
+    "show": "card",
+    "title": "Independent average",
+    "sub": "None found",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo ride interruptions guide • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 83,
+  "chapter": "The cones",
+  "cues": [
+   151,
+   151
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 616.89,
+    "show": "card",
+    "title": "How soon will someone answer?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 84,
+  "chapter": "The cones",
+  "cues": [
+   152,
+   153
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R3"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 620.37,
+    "show": "card",
+    "title": "Priya’s question",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R3"
+   },
+   {
+    "at": 624.55,
+    "show": "question",
+    "title": "What if many cars need help together?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 85,
+  "chapter": "The cones",
+  "cues": [
+   154,
+   154
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 627.63,
+    "show": "card",
+    "title": "San Francisco • December 20, 2025",
+    "sub": "Power outage • Traffic signals went dark",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo filing • January 30, 2026"
+  ]
+ },
+ {
+  "n": 86,
+  "chapter": "The cones",
+  "cues": [
+   155,
+   155
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 635.26,
+    "show": "step",
+    "title": "In the affected area",
+    "sub": "Noon to eleven that night",
+    "value": 829,
+    "unit": "cars",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo filing • January 30, 2026"
+  ]
+ },
+ {
+  "n": 87,
+  "chapter": "The cones",
+  "cues": [
+   156,
+   156
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 641.74,
+    "show": "step",
+    "title": "In the affected area",
+    "sub": "Noon to eleven that night",
+    "value": 829,
+    "unit": "cars",
+    "illo": null
+   },
+   {
+    "at": 641.74,
+    "show": "step",
+    "title": "Waymo’s assistance criteria",
+    "sub": "Stopped for at least two minutes",
+    "value": 1593,
+    "unit": "stops",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo filing • January 30, 2026"
+  ]
+ },
+ {
+  "n": 88,
+  "chapter": "The cones",
+  "cues": [
+   157,
+   159
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R7"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 651.22,
+    "show": "card",
+    "title": "More stops than cars?",
+    "sub": "1,593 qualifying stops • 829 cars",
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 653.22,
+    "show": "card",
+    "title": "One car could count several times",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 655.65,
+    "show": "card",
+    "title": "Some stops had other causes",
+    "sub": "Some didn’t block traffic",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo filing • January 30, 2026"
+  ]
+ },
+ {
+  "n": 89,
+  "chapter": "The cones",
+  "cues": [
+   160,
+   161
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 660.13,
+    "show": "card",
+    "title": "Over 96% of qualifying stops",
+    "sub": "Cars resumed driving, sometimes after remote advice",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 666.86,
+    "show": "card",
+    "title": "Crews retrieved the rest",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo filing • January 30, 2026"
+  ]
+ },
+ {
+  "n": 90,
+  "chapter": "The cones",
+  "cues": [
+   162,
+   162
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 668.86,
+    "show": "card",
+    "title": "About 5:55 p.m.",
+    "sub": "Waymo stopped taking rides in San Francisco",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo filing • January 30, 2026"
+  ]
+ },
+ {
+  "n": 91,
+  "chapter": "The cones",
+  "cues": [
+   163,
+   164
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 673.79,
+    "show": "card",
+    "title": "San Francisco’s account",
+    "sub": "Emergency response",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 676.62,
+    "show": "card",
+    "title": "Three incidents",
+    "sub": "Fire department response affected",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "City of San Francisco • February 13, 2026"
+  ]
+ },
+ {
+  "n": 92,
+  "chapter": "The cones",
+  "cues": [
+   165,
+   166
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 680.9,
+    "show": "card",
+    "title": "A stopped Waymo delayed an ambulance",
+    "sub": "Forty minutes",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 685.13,
+    "show": "card",
+    "title": "Dispatchers called the first-responder hotline",
+    "sub": "31 calls",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "City of San Francisco • February 13, 2026"
+  ]
+ },
+ {
+  "n": 93,
+  "chapter": "The cones",
+  "cues": [
+   167,
+   169
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": true,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 689.56,
+    "show": "card",
+    "title": "One emergency management staffer",
+    "sub": "53 minutes on the line, mostly on hold",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 695.24,
+    "show": "card",
+    "title": "City records incomplete",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 698.02,
+    "show": "card",
+    "title": "December 2025",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "City of San Francisco • February 13, 2026"
+  ]
+ },
+ {
+  "n": 94,
+  "chapter": "The cones",
+  "cues": [
+   170,
+   170
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 700.25,
+    "show": "step",
+    "title": "California • July 1, 2026",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 703.48,
+    "show": "step",
+    "title": "Covers manufacturers",
+    "sub": "Testing or deploying under state driverless permits",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 710.61,
+    "show": "step",
+    "title": "Public safety officials’ emergency line",
+    "sub": "A person must answer",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 714.76,
+    "show": "step",
+    "title": "Time limit",
+    "sub": "Within this time",
+    "value": 30,
+    "unit": "seconds",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "California Vehicle Code § 38751 • July 1, 2026"
+  ]
+ },
+ {
+  "n": 95,
+  "chapter": "The cones",
+  "cues": [
+   171,
+   172
+  ],
+  "stop": 4,
+  "clock": null,
+  "who": "ben",
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "board",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 716.28,
+    "show": "card",
+    "title": "Getting help",
+    "sub": "Officials’ line: time to answer",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 718.28,
+    "show": "card",
+    "title": "Still unknown",
+    "sub": "Rider Support wait • Crew arrival time",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo help page • Checked December 24, 2026",
+   "California Vehicle Code § 38751 • July 1, 2026"
+  ]
+ },
+ {
+  "n": 96,
+  "chapter": "The cones",
+  "cues": [
+   173,
+   175
+  ],
+  "stop": 4,
+  "clock": "21 minutes until departure",
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R11",
+   "R7"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 723.71,
+    "show": "card",
+    "title": "A possible path through",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R11"
+   },
+   {
+    "at": 727.99,
+    "show": "card",
+    "title": "Ben breathes out",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 729.99,
+    "show": "question",
+    "title": "What if they’d needed a crew?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "path": true
+ },
+ {
+  "n": 97,
+  "chapter": "The station",
+  "cues": [
+   176,
+   178
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R24"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 732.07,
+    "show": "card",
+    "title": "The station",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R24"
+   },
+   {
+    "at": 734.07,
+    "show": "card",
+    "title": "Ben gets his own bag",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R3"
+   },
+   {
+    "at": 736.4,
+    "show": "card",
+    "title": "Easy for him",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "diagram": "bag"
+ },
+ {
+  "n": 98,
+  "chapter": "The station",
+  "cues": [
+   179,
+   180
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R7",
+   "R10"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 738.4,
+    "show": "card",
+    "title": "Ben catches his train",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R7"
+   },
+   {
+    "at": 741.28,
+    "show": "card",
+    "title": "A message for Priya",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R10"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 99,
+  "chapter": "The station",
+  "cues": [
+   181,
+   181
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "ben",
+  "kind": "T",
+  "turn": true,
+  "illos": [],
+  "layout": "texts",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 743.28,
+    "show": "text",
+    "title": "Same ride next time?",
+    "sub": "Ben",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 100,
+  "chapter": "The station",
+  "cues": [
+   182,
+   182
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R2"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 745.28,
+    "show": "card",
+    "title": "An empty front seat",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "msg": {
+   "from": "Ben",
+   "text": "Same ride next time?"
+  }
+ },
+ {
+  "n": 101,
+  "chapter": "The station",
+  "cues": [
+   183,
+   184
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R18"
+  ],
+  "layout": "illo-left",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 748.71,
+    "show": "card",
+    "title": "San Francisco",
+    "sub": "Two blind riders • Waymo and CNIB arranged the ride",
+    "value": null,
+    "unit": null,
+    "illo": "R18"
+   },
+   {
+    "at": 756.64,
+    "show": "card",
+    "title": "The car announces what’s happening",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo and CNIB partner story • October 15, 2026"
+  ]
+ },
+ {
+  "n": 102,
+  "chapter": "The station",
+  "cues": [
+   185,
+   185
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R18"
+  ],
+  "layout": "quote",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 759.12,
+    "show": "card",
+    "title": "Keya Osborne",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R18"
+   },
+   {
+    "at": 759.12,
+    "show": "quote",
+    "title": "“It’s telling you everything,",
+    "sub": "so you can just sit back and relax.”",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo and CNIB partner story • October 15, 2026"
+  ]
+ },
+ {
+  "n": 103,
+  "chapter": "The station",
+  "cues": [
+   186,
+   186
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R18"
+  ],
+  "layout": "illo-full",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 765,
+    "show": "card",
+    "title": "One rider’s experience",
+    "sub": "Company-arranged ride",
+    "value": null,
+    "unit": null,
+    "illo": "R18"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo and CNIB partner story • October 15, 2026"
+  ]
+ },
+ {
+  "n": 104,
+  "chapter": "The station",
+  "cues": [
+   187,
+   187
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R19"
+  ],
+  "layout": "illo-left",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 772.33,
+    "show": "card",
+    "title": "Wheelchair-accessible Waymo ride",
+    "sub": "Human driver",
+    "value": null,
+    "unit": null,
+    "illo": "R19"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo help page • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 105,
+  "chapter": "The station",
+  "cues": [
+   188,
+   190
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R20"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 776.36,
+    "show": "card",
+    "title": "A folding walker",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R20"
+   },
+   {
+    "at": 779.24,
+    "show": "card",
+    "title": "The rider can get seated",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 782.17,
+    "show": "card",
+    "title": "The walker goes in the trunk",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "diagram": "walker"
+ },
+ {
+  "n": 106,
+  "chapter": "The station",
+  "cues": [
+   191,
+   192
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R20"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 784.17,
+    "show": "card",
+    "title": "At the destination",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R20"
+   },
+   {
+    "at": 786.17,
+    "show": "question",
+    "title": "Who gets the walker out?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "diagram": "walker"
+ },
+ {
+  "n": 107,
+  "chapter": "The station",
+  "cues": [
+   193,
+   194
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "compare",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 788.17,
+    "show": "card",
+    "title": "Regular Lyft ride",
+    "sub": "Drivers must help stow a folding walker",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 788.17,
+    "show": "card",
+    "title": "Unless physically unable",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 795.1,
+    "show": "tag",
+    "title": "Putting it in",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Lyft help page • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 108,
+  "chapter": "The station",
+  "cues": [
+   195,
+   195
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R20"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 797.1,
+    "show": "card",
+    "title": "Getting it back out?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R20"
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "diagram": "walker"
+ },
+ {
+  "n": 109,
+  "chapter": "The next fare",
+  "cues": [
+   196,
+   197
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R24"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 799.1,
+    "show": "card",
+    "title": "A driver at the curb",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R24"
+   },
+   {
+    "at": 803.18,
+    "show": "card",
+    "title": "Her next fare?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "msg": {
+   "from": "Ben",
+   "text": "Same ride next time?"
+  }
+ },
+ {
+  "n": 110,
+  "chapter": "The next fare",
+  "cues": [
+   198,
+   198
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R22"
+  ],
+  "layout": "illo-left",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 805.76,
+    "show": "card",
+    "title": "San Francisco rally",
+    "sub": "Uber and Lyft drivers, Teamsters, firefighters and city workers",
+    "value": null,
+    "unit": null,
+    "illo": "R22"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Rally • March 2, 2026 • SEIU 1021 account • March 3, 2026"
+  ]
+ },
+ {
+  "n": 111,
+  "chapter": "The next fare",
+  "cues": [
+   199,
+   199
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R22"
+  ],
+  "layout": "illo-full",
+  "label": "Illustrated reconstruction",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 815.64,
+    "show": "card",
+    "title": "Job protections",
+    "sub": "Waymos off the road until safety concerns are addressed",
+    "value": null,
+    "unit": null,
+    "illo": "R22"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Rally • March 2, 2026 • SEIU 1021 account • March 3, 2026"
+  ]
+ },
+ {
+  "n": 112,
+  "chapter": "The next fare",
+  "cues": [
+   200,
+   200
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R23"
+  ],
+  "layout": "illo-left",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 821.52,
+    "show": "card",
+    "title": "Fleet jobs Waymo points to",
+    "sub": "Mechanics and charging electricians",
+    "value": null,
+    "unit": null,
+    "illo": "R23"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo letter to Sen. Markey • February 17, 2026"
+  ]
+ },
+ {
+  "n": 113,
+  "chapter": "The next fare",
+  "cues": [
+   201,
+   202
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 827.25,
+    "show": "card",
+    "title": "U.S. Bureau of Labor Statistics",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 829.25,
+    "show": "number",
+    "title": "Taxi and ride-hailing jobs",
+    "sub": "Projected growth • 2025 to 2035",
+    "value": 12,
+    "unit": "%",
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "BLS • October 29, 2026"
+  ]
+ },
+ {
+  "n": 114,
+  "chapter": "The next fare",
+  "cues": [
+   203,
+   205
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R24"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 837.53,
+    "show": "card",
+    "title": "A forecast",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R24"
+   },
+   {
+    "at": 839.53,
+    "show": "card",
+    "title": "Robotaxi impact unknown",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 842.61,
+    "show": "question",
+    "title": "Will she wait longer?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "BLS • October 29, 2026"
+  ],
+  "msg": {
+   "from": "Ben",
+   "text": "Same ride next time?"
+  }
+ },
+ {
+  "n": 115,
+  "chapter": "The next fare",
+  "cues": [
+   206,
+   206
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "D",
+  "turn": false,
+  "illos": [],
+  "layout": "steps",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 844.61,
+    "show": "step",
+    "title": "San Francisco metro",
+    "sub": "Uber and Lyft drivers",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 844.61,
+    "show": "step",
+    "title": "Q4 2024 to Q4 2025",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Gridwise 2026 AV Impact Report, p. 21 • San Francisco metro • Q4 2024 to Q4 2025 • Cause unknown"
+  ]
+ },
+ {
+  "n": 116,
+  "chapter": "The next fare",
+  "cues": [
+   207,
+   209
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": false,
+  "illos": [],
+  "layout": "bars",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 853.19,
+    "show": "bar",
+    "title": "Quarterly gross",
+    "sub": null,
+    "value": 5.7,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 857.71,
+    "show": "bar",
+    "title": "Hourly gross",
+    "sub": null,
+    "value": -1.7,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 860.87,
+    "show": "bar",
+    "title": "Hourly base",
+    "sub": null,
+    "value": -6.3,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 863.55,
+    "show": "bar",
+    "title": "Trips per hour",
+    "sub": null,
+    "value": -4,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": {
+   "title": "Driver earnings before expenses and trip frequency",
+   "axis": "Change from Q4 2024 to Q4 2025 (%)",
+   "rows": [
+    {
+     "label": "Quarterly gross",
+     "value": 5.7,
+     "text": "+5.7%"
+    },
+    {
+     "label": "Hourly gross",
+     "value": -1.7,
+     "text": "−1.7%"
+    },
+    {
+     "label": "Hourly base",
+     "value": -6.3,
+     "text": "−6.3%"
+    },
+    {
+     "label": "Trips per hour",
+     "value": -4,
+     "text": "−4%"
+    }
+   ]
+  },
+  "sources": [
+   "Gridwise 2026 AV Impact Report, p. 21 • San Francisco metro • Q4 2024 to Q4 2025 • Cause unknown"
+  ]
+ },
+ {
+  "n": 117,
+  "chapter": "The next fare",
+  "cues": [
+   210,
+   211
+  ],
+  "stop": 5,
+  "clock": null,
+  "who": "none",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R24"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 866.08,
+    "show": "card",
+    "title": "Longer hours?",
+    "sub": "A different mix of drivers?",
+    "value": null,
+    "unit": null,
+    "illo": "R24"
+   },
+   {
+    "at": 870.66,
+    "show": "card",
+    "title": "Her wait and pay",
+    "sub": "Waymo’s effect unknown",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Gridwise 2026 AV Impact Report, p. 21 • San Francisco metro • Q4 2024 to Q4 2025 • Cause unknown"
+  ],
+  "msg": {
+   "from": "Ben",
+   "text": "Same ride next time?"
+  }
+ },
+ {
+  "n": 118,
+  "chapter": "Priya rides on",
+  "cues": [
+   212,
+   214
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": true,
+  "illos": [
+   "R2",
+   "R10",
+   "R3"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 875.89,
+    "show": "card",
+    "title": "Priya rides home alone",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R2"
+   },
+   {
+    "at": 877.89,
+    "show": "card",
+    "title": "Same ride next time?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R10"
+   },
+   {
+    "at": 879.89,
+    "show": "card",
+    "title": "Ben’s numbers",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R3"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 119,
+  "chapter": "Priya rides on",
+  "cues": [
+   215,
+   216
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "board",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 882.32,
+    "show": "card",
+    "title": "Evidence about driving",
+    "sub": "Fewer injury crashes per mile in the places studied",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 889.95,
+    "show": "card",
+    "title": "Both used mileage from Waymo",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "Waymo dashboard • December 16, 2026"
+  ]
+ },
+ {
+  "n": 120,
+  "chapter": "Priya rides on",
+  "cues": [
+   217,
+   217
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R6"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 892.18,
+    "show": "card",
+    "title": "Still unknown",
+    "sub": "Odds on this trip and lives saved",
+    "value": null,
+    "unit": null,
+    "illo": "R6"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "Waymo dashboard • December 16, 2026"
+  ]
+ },
+ {
+  "n": 121,
+  "chapter": "Priya rides on",
+  "cues": [
+   218,
+   219
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R11"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 897.71,
+    "show": "card",
+    "title": "Ben remembers the cones",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R11"
+   },
+   {
+    "at": 899.71,
+    "show": "card",
+    "title": "They got moving this time",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 122,
+  "chapter": "Priya rides on",
+  "cues": [
+   220,
+   221
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "ben",
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "board",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 901.71,
+    "show": "card",
+    "title": "Getting help",
+    "sub": "Remote advice • Rider Support • Roadside Assistance",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 901.71,
+    "show": "card",
+    "title": "Still unknown",
+    "sub": "How long until a crew arrives?",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 905.09,
+    "show": "question",
+    "title": "Who would help at the trunk?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "Waymo • Remote advice • Checked December 24, 2026",
+   "Waymo help page • Checked December 24, 2026"
+  ]
+ },
+ {
+  "n": 123,
+  "chapter": "Priya rides on",
+  "cues": [
+   222,
+   222
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R10"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 908.52,
+    "show": "card",
+    "title": "Priya replies",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R10"
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 124,
+  "chapter": "Priya rides on",
+  "cues": [
+   223,
+   223
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "priya",
+  "kind": "T",
+  "turn": true,
+  "illos": [],
+  "layout": "texts",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 910.52,
+    "show": "text",
+    "title": "I'd book it again, if the price works",
+    "sub": "Priya",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 125,
+  "chapter": "Priya rides on",
+  "cues": [
+   224,
+   224
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "priya",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R6"
+  ],
+  "layout": "illo-left",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 912.85,
+    "show": "card",
+    "title": "What about streets like mine?",
+    "sub": "I couldn’t find that street by street",
+    "value": null,
+    "unit": null,
+    "illo": "R6"
+   }
+  ],
+  "bars": null,
+  "sources": [
+   "IIHS • July 23, 2026",
+   "Waymo dashboard • December 16, 2026"
+  ],
+  "msg": {
+   "from": "Priya",
+   "text": "I'd book it again, if the price works"
+  }
+ },
+ {
+  "n": 126,
+  "chapter": "Priya rides on",
+  "cues": [
+   225,
+   225
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "ben",
+  "kind": "I",
+  "turn": false,
+  "illos": [
+   "R5"
+  ],
+  "layout": "illo-full",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 919.18,
+    "show": "card",
+    "title": "Ben’s reply?",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": "R5"
+   }
+  ],
+  "bars": null,
+  "sources": [],
+  "msg": {
+   "from": "Priya",
+   "text": "I'd book it again, if the price works"
+  }
+ },
+ {
+  "n": 127,
+  "chapter": "Priya rides on",
+  "cues": [
+   226,
+   227
+  ],
+  "stop": null,
+  "clock": null,
+  "who": "none",
+  "kind": "T",
+  "turn": false,
+  "illos": [],
+  "layout": "texts",
+  "label": "Hypothetical example",
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 921.18,
+    "show": "text",
+    "title": "Next time, I want a driver.",
+    "sub": "Ben",
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ },
+ {
+  "n": 128,
+  "chapter": "Priya rides on",
+  "cues": [
+   228,
+   230
+  ],
+  "stop": null,
+  "clock": null,
+  "who": null,
+  "kind": "C",
+  "turn": true,
+  "illos": [],
+  "layout": "cards",
+  "label": null,
+  "quiet": false,
+  "reveal": false,
+  "folder": null,
+  "beats": [
+   {
+    "at": 925.91,
+    "show": "question",
+    "title": "Would you take the ride?",
+    "sub": "What would you need to know first?",
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 929.49,
+    "show": "tag",
+    "title": "Tell me in the comments",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   },
+   {
+    "at": 931.49,
+    "show": "tag",
+    "title": "Like • Share • Subscribe",
+    "sub": null,
+    "value": null,
+    "unit": null,
+    "illo": null
+   }
+  ],
+  "bars": null,
+  "sources": []
+ }
+]

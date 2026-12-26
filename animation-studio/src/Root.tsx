@@ -20,6 +20,8 @@ import { SilverLineStyleTest, styleTestSeconds } from './silverline/StyleTest';
 import { SilverEpisode, slNums, slTotal } from './silverline/SilverEpisode';
 import { SilverLong, longTotal } from './silverline/SilverLong';
 import { FotoLong, fkTotal } from './fotokeluarga/FotoLong';
+import { VPLong, vpTotal } from './videopernikahan/VPLong';
+import { PSLong, psTotal } from './pesansuara/PSLong';
 import { HourEpisode, hbTotal, hbKeys } from './hourborrowed/HourEpisode';
 import { LostEpisode, lfTotal, lfKeys } from './lostfound/LostEpisode';
 import { CarmillaEpisode, cmTotal, cmKeys } from './carmilla/CarmillaEpisode';
@@ -41,6 +43,13 @@ import { XGCalipersShort, XGPLAShort, XGDryShort, XGS1F, XGS2F, XGS3F } from './
 import { FWSitesShort, FWChecksShort, FWLayerShort, FWS1F, FWS2F, FWS3F } from './firstweek/FWShorts';
 import { Reading, READING_FRAMES, ReadingThumb } from './audiobooks/Reading';
 import { ShortRead, SHORT1_FRAMES, ShortStudies, SHORT2_FRAMES, ShortRoute, SHORT3_FRAMES } from './audiobooks/Shorts';
+import { TrumpAccounts, TRUMP_FRAMES, TrumpThumb } from './trumpacct/TrumpAccounts';
+import { TrumpEditorialSample } from './trumpacct/EditorialSample';
+import { TrumpEditorial, ED_FRAMES } from './trumpacct/TrumpEditorial';
+import { DriverlessLong, DL_FRAMES } from './driverless/DriverlessLong';
+import { DriverlessShort1, DriverlessShort2, DriverlessShort3, DriverlessShortCover, DS1_FRAMES, DS2_FRAMES, DS3_FRAMES } from './driverless/DriverlessShorts';
+import { TrumpShort1, TrumpShort2, TrumpShort3, TrumpShortCover, SHORT1_FRAMES as TS1_FRAMES, SHORT2_FRAMES as TS2_FRAMES, SHORT3_FRAMES as TS3_FRAMES } from './trumpacct/TrumpShorts';
+import { TrumpEditorialSample2, SAMPLE2_FRAMES } from './trumpacct/EditorialSample2';
 import { Eta, ETA_FRAMES } from './eta/Eta';
 import { EtaStartShort, EtaColorsShort, EtaFormulaShort, ETS1D, ETS2D, ETS3D } from './eta/EtaShorts';
 import { EtaThumb, EtaStartCover, EtaColorsCover, EtaFormulaCover } from './eta/EtaThumb';
@@ -76,6 +85,7 @@ import { MoldDieLong, MD_TOTAL } from './molddie/MoldDieLong';
 import { StencilRibLong, SR_TOTAL } from './stencilrib/StencilRibLong';
 import { BoxDivLong, BD_TOTAL } from './boxdiv/BoxDivLong';
 import { ShapedLong, SHAPED_TOTAL } from './shaped/ShapedLong';
+import { LupJanLong, LUPJAN_TOTAL } from './lupjan/LupJanLong';
 import { SplitLong, SPLIT_TOTAL } from './split/SplitLong';
 import { SketchLong, SK_TOTAL } from './sketchvid/SketchLong';
 import { TrayLong, TRAY_TOTAL, TrayThumb } from './traysnack/TrayLong';
@@ -208,6 +218,8 @@ export const RemotionRoot: React.FC = () => (
     {slNums().flatMap((n) => (['id', 'en'] as const).map((l) => <Composition key={`sl${n}${l}`} id={`SilverLineEp${String(n).padStart(2, '0')}${l.toUpperCase()}`} component={SilverEpisode} durationInFrames={Math.round(slTotal(n, l) * 30)} fps={30} width={1080} height={1920} defaultProps={{ num: n, lang: l }} />))}
     {(['id', 'en'] as const).map((l) => <Composition key={`slLong${l}`} id={`SilverLineLong${l.toUpperCase()}`} component={SilverLong} durationInFrames={Math.round(longTotal(l) * 30)} fps={30} width={1920} height={1080} defaultProps={{ lang: l }} />)}
     {(['id', 'en'] as const).map((l) => <Composition key={`fk${l}`} id={`FotoKeluargaLong${l.toUpperCase()}`} component={FotoLong} durationInFrames={Math.round(fkTotal(l) * 30)} fps={30} width={1920} height={1080} defaultProps={{ lang: l }} />)}
+    {(['id', 'en'] as const).map((l) => <Composition key={`vp${l}`} id={`VideoPernikahanLong${l.toUpperCase()}`} component={VPLong} durationInFrames={Math.round(vpTotal(l) * 30)} fps={30} width={1920} height={1080} defaultProps={{ lang: l }} />)}
+    {(['id', 'en'] as const).map((l) => <Composition key={`ps${l}`} id={`PesanSuaraLong${l.toUpperCase()}`} component={PSLong} durationInFrames={Math.round(psTotal(l) * 30)} fps={30} width={1920} height={1080} defaultProps={{ lang: l }} />)}
     <Composition id="SilverLineTestID" component={SilverLineStyleTest} durationInFrames={Math.round(styleTestSeconds('id') * 30)} fps={30} width={1080} height={1920} defaultProps={{ lang: 'id' as const }} />
     <Composition id="SilverLineTestEN" component={SilverLineStyleTest} durationInFrames={Math.round(styleTestSeconds('en') * 30)} fps={30} width={1080} height={1920} defaultProps={{ lang: 'en' as const }} />
     <Composition id="WitnessSample2D" component={WitnessSample2D} durationInFrames={Math.round(WT_S * 30)} fps={30} width={1080} height={1920} />
@@ -229,6 +241,20 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AudiobooksShort2" component={ShortStudies} durationInFrames={SHORT2_FRAMES} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="AudiobooksShort3" component={ShortRoute} durationInFrames={SHORT3_FRAMES} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="AudiobooksThumb" component={ReadingThumb} durationInFrames={1} fps={30} width={1280} height={720} />
+    <Composition id="TrumpEditorialSample" component={TrumpEditorialSample} durationInFrames={420} fps={30} width={1920} height={1080} />
+      <Composition id="TrumpEditorialSample2" component={TrumpEditorialSample2} durationInFrames={SAMPLE2_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="TrumpShort1" component={TrumpShort1} durationInFrames={TS1_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="TrumpShort2" component={TrumpShort2} durationInFrames={TS2_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="TrumpShort3" component={TrumpShort3} durationInFrames={TS3_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="TrumpShortCover" component={TrumpShortCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ n: 1 }} />
+      <Composition id="TrumpEditorial" component={TrumpEditorial} durationInFrames={ED_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
+      <Composition id="DriverlessShort1" component={DriverlessShort1} durationInFrames={DS1_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="DriverlessShort2" component={DriverlessShort2} durationInFrames={DS2_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="DriverlessShort3" component={DriverlessShort3} durationInFrames={DS3_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="DriverlessShortCover" component={DriverlessShortCover} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{ n: 1 }} />
+      <Composition id="DriverlessLong" component={DriverlessLong} durationInFrames={DL_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
+      <Composition id="TrumpAccounts" component={TrumpAccounts} durationInFrames={TRUMP_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
+    <Composition id="TrumpAccountsThumb" component={TrumpThumb} durationInFrames={1} fps={30} width={1280} height={720} />
     <Composition id="AudiobooksReading" component={Reading} durationInFrames={READING_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ withAudio: true }} />
     <Composition id="XGCalipersShort" component={XGCalipersShort} durationInFrames={XGS1F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
     <Composition id="XGPLAShort" component={XGPLAShort} durationInFrames={XGS2F} fps={30} width={1080} height={1920} defaultProps={{ withAudio: true }} />
@@ -295,6 +321,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MoldDieLong" component={MoldDieLong} durationInFrames={Math.round(MD_TOTAL * 30)} fps={30} width={1920} height={1080} />
     <Composition id="StencilRibLong" component={StencilRibLong} durationInFrames={Math.round(SR_TOTAL * 30)} fps={30} width={1920} height={1080} />
     <Composition id="BoxDivLong" component={BoxDivLong} durationInFrames={Math.round(BD_TOTAL * 30)} fps={30} width={1920} height={1080} />
+      <Composition id="LupJanLong" component={LupJanLong} durationInFrames={Math.round(LUPJAN_TOTAL * 30)} fps={30} width={1920} height={1080} />
       <Composition id="ShapedLong" component={ShapedLong} durationInFrames={Math.round(SHAPED_TOTAL * 30)} fps={30} width={1920} height={1080} />
       <Composition id="SplitLong" component={SplitLong} durationInFrames={Math.round(SPLIT_TOTAL * 30)} fps={30} width={1920} height={1080} />
     <Composition id="StackBoxLong" component={StackBoxLong} durationInFrames={Math.round(SB_TOTAL * 30)} fps={30} width={1920} height={1080} defaultProps={{ withAudio: false }} />

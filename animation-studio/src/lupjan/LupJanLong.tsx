@@ -71,12 +71,12 @@ const CleatDiagram: React.FC<{ spacer?: boolean }> = ({ spacer }) => {
     <AbsoluteFill style={{ background: '#f4f1ea', opacity: Math.min(1, k) }}>
       <svg viewBox="0 0 1920 1080">
         <rect x="560" y="120" width="120" height="860" fill="#c9c2b2" />
-        <polygon points="680,520 770,430 770,640 680,640" fill="#2f7de1" />
+        {/* 45 degree slopes: the wall rail is high at its outer edge, the object rail drops into the pocket behind it */}
+        <polygon points="680,560 770,470 770,640 680,640" fill="#2f7de1" />
         {spacer && <rect x="680" y="830" width="90" height="110" fill="#1f9e89" />}
         <g transform={`translate(0 ${lift})`}>
-          <polygon points="775,425 865,425 865,520 685,520" fill="#ec4899" />
-          <rect x="865" y="300" width="90" height="640" fill="#8b5cf6" />
-          {spacer && <rect x="770" y="830" width="95" height="110" fill="#1f9e89" />}
+          <polygon points="680,410 770,410 770,470 680,560" fill="#ec4899" />
+          <rect x="770" y="300" width="90" height="640" fill="#8b5cf6" />
         </g>
         <g fontFamily="Fredoka" fontWeight="700" fontSize="46" fill="#1d2433">
           <text x="520" y="560" textAnchor="end">WALL</text>

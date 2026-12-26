@@ -1,12 +1,25 @@
 // Set a Short's "Related video" in YouTube Studio, using the signed-in Chrome profile D:\ClaudeWork\studio-profile.
-// Usage: node set-related.mjs <shortId> <relatedId> [shotDir] [--save]
+// Usage: node set-related.mjs <shortId> <relatedId> [shotDir] [--save] [--headless] [--channel "<channel name>"]
+// --channel switches Studio to that channel first (e.g. "Jaxon's House") and switches back to
+// TheLayersExplained-TV afterwards, so the scheduled Layers batches keep working.
 // Without --save it stops before Save (dry run) and leaves Studio unchanged.
 import { createRequire } from "node:module";
 const { chromium } = createRequire("H:/ClaudeStuff/3d-print-team/growkaz-stickman-studio/package.json")("playwright");
 const args = process.argv.slice(2);
 const save = args.includes("--save");
 const headless = args.includes("--headless");
-const [shortId, relatedId, shotDir = "."] = args.filter(a => !a.startsWith("--"));
+const ci = args.indexOf("--channel");
+const channel = ci >= 0 ? args[ci + 1] : null;
+const [shortId, relatedId, shotDir = "."] = args.filter((a, i) => !a.startsWith("--") && !(ci >= 0 && i === ci + 1));
+const HOME_CHANNEL = "TheLayersExplained-TV";
+async function switchTo(page, name) {
+  await page.goto("https://www.youtube.com/channel_switcher", { waitUntil: "domcontentloaded" });
+  const item = page.locator("ytd-account-item-renderer", { hasText: name }).first();
+  await item.waitFor({ timeout: 30000 });
+  await item.click();
+  await page.waitForTimeout(5000);
+  console.log("CHANNEL", name);
+}
 const shot = (p, n) => p.screenshot({ path: `${shotDir}/related-${n}.png` });
 
 import { execFileSync } from "node:child_process";
@@ -19,6 +32,7 @@ const ctx = await chromium.launchPersistentContext("D:/ClaudeWork/studio-profile
 });
 const page = ctx.pages()[0] || await ctx.newPage();
 try {
+  if (channel) await switchTo(page, channel);
   await page.goto(`https://studio.youtube.com/video/${shortId}/edit`, { waitUntil: "domcontentloaded" });
   const trigger = page.locator("ytcp-dropdown-trigger", { hasText: "Related video" }).first();
   await trigger.waitFor({ timeout: 30000 });
@@ -52,4 +66,9 @@ try {
   } else console.log("DRY_RUN: not saved");
 } catch (e) {
   await shot(page, "error"); console.log("RELATED_FAILED:", e.message); process.exitCode = 1;
-} finally { await ctx.close(); }
+} finally {
+  if (channel && channel !== HOME_CHANNEL) {
+    try { await switchTo(page, HOME_CHANNEL); } catch (e) { console.log("SWITCH_BACK_FAILED:", e.message); process.exitCode = 1; }
+  }
+  await ctx.close();
+}

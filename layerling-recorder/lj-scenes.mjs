@@ -1,6 +1,6 @@
 
 // ---------- helpers ----------
-const BLUE = "#2f7de1", TEAL = "#1f9e89", PURPLE = "#7a5ab5", RED = "#d81921", GREEN = "#3b9b3b";
+const BLUE = "#2f7de1", TEAL = "#1f9e89", PURPLE = "#7a5ab5", RED = "#d81921", GREEN = "#3b9b3b", ORANGE = "#f2994a";
 const extras = async (show = true) => { const d = page.locator("[data-testid=shell-extras]").first(); if (!(await d.evaluate((e) => e.open))) { if (show) await press(d.locator("summary"), "Box extras", 200); else await d.locator("summary").click(); await sleep(500); } };
 async function library(quietly = false) { const sb = page.locator('[data-group="shapes"] button, [data-group="shape"] button').filter({ visible: true }).first(); if (quietly) { await sb.click(); await sleep(900); return; } await clickOn(page, sb, { label: "Shapes", hold: 300, after: 200 }); rec?.pause(); await sleep(600); rec?.resume(); }
 const libBtn = (name) => page.getByRole("button", { name: new RegExp(`^${name}`) }).filter({ visible: true }).first();
@@ -42,11 +42,13 @@ async function drawerPanel({ rails, front, knob } = {}) {
 async function applyDrawer() {
   await page.locator(`${HP} button`).filter({ hasText: /^\s*Hollow\s*$/ }).filter({ visible: true }).last().click();
   for (let i = 0; i < 40; i++) { await sleep(500); if ((await objs()).length >= 2) break; }
-  await select([]); const o = await objs(); const box = o.find((x) => !/tray/i.test(x.name)), tray = o.find((x) => /tray/i.test(x.name));
+  await select([]); const o = await objs(); const box = o.find((x) => !/tray/i.test(x.name)), tray = o.find((x) => /tray/i.test(x.name)); await upd({ id: tray.id, color: ORANGE });
   const out = tray.position.z, seat = -42.8 + tray.dimensions.depth / 2;
   return { box: box.id, tray: tray.id, out, seat };
 }
 async function drawer(opts) { await drawerPanel(opts); return applyDrawer(); }
+/** Cut to a finished drawer (pulled out in front of its box) with this knob. */
+async function knobShot(knob, label) { await cut(async () => { await closePanels(); const d = await drawer({ rails: "At the sides", front: "Framed", knob }); await upd({ id: d.box, hidden: true }); await select([]); await look("front-right-top", 0.6); }); await lab(label); }
 const slideIn = (d, ms) => anim(d.tray, { z: d.out }, { z: d.seat }, ms);
 const slideOut = (d, ms) => anim(d.tray, { z: d.seat }, { z: d.out }, ms);
 /** Box alone, seen into the open front. */
@@ -56,6 +58,13 @@ async function insideView(d) { await upd({ id: d.tray, hidden: true }); await se
 async function bearingTurn() {
   await reset(); const id = await mk({ kind: "bearing", color: BLUE, x: 0, z: 0 }).catch(async () => null);
   return id;
+}
+/** Show a bearing in two colours: a copy split into its rings (inner ring orange) stands where the real one is; the real one stays, hidden, for its card. */
+async function twoTone(pid) {
+  const o = (await objs()).find((x) => x.id === pid); const c = await mk({ kind: "bearing", color: BLUE, x: o.position.x, z: o.position.z });
+  await upd({ id: c, width: o.dimensions.width, depth: o.dimensions.depth, height: o.dimensions.height }); await lay.call("layerling_separate_parts", { id: c });
+  const parts = (await objs()).filter((x) => /Bearing Part/.test(x.name)).sort((a, b) => a.dimensions.width - b.dimensions.width);
+  await upd({ id: parts[0].id, color: ORANGE }); await upd({ id: pid, hidden: true }); return parts.map((x) => x.id);
 }
 async function makeBearing() { await reset(); await library(true); const b = libBtn("Bearing"); await scrollTo(b); await b.click(); await sleep(400); await clickAt(page, W * 0.42, H * 0.6); await sleep(1500); await page.keyboard.press("Escape"); const id = await last(); await upd({ id, x: 0, z: 0, color: BLUE }); return id; }
 /** Simulated turn: a dot on the outer ring goes round. */
@@ -72,14 +81,14 @@ async function libPlace(name, label) {
   const id = await last(); await page.keyboard.press("Escape").catch(() => {}); await upd({ id, x: 0, z: 0 }); await select([id]); rec?.resume(); return id;
 }
 const chain = async (a = {}) => { await lay.call("layerling_create_energy_chain", { size: "10x15", lengthMm: 470, x: 0, z: 0, ...a }); const id = await last(); await upd({ id, color: TEAL, multicolor: false }); return id; };
-const roof = async (a = {}) => { const id = await mk({ kind: "houseRoof", color: RED }); await upd({ id, x: 0, z: 0, ...a }); return id; };
+const roof = async (a = {}) => { const id = await mk({ kind: "houseRoof", color: TEAL }); await upd({ id, x: 0, z: 0, ...a }); return id; };
 async function blendPair() { const a = await mk({ kind: "sphere", width: 40, depth: 40, height: 40, x: 0, z: 0, color: PURPLE }); const b = await mk({ kind: "cone", width: 20, depth: 20, height: 30, x: 0, z: 18, color: PURPLE }); await upd({ id: b, rotationX: 90, elevation: 8 }); return [a, b]; }
 async function blended(radius = 12) { const ids = await blendPair(); await lay.call("layerling_blend_objects", { ids, radius }); return last(); }
 /** Drawer, bearing, chain, roof and blend side by side. */
 async function showAll(fill = 0.8) {
   await reset(); const d = await drawer({ rails: "At the sides", front: "Framed", knob: "Bow" }); await upd({ id: d.box, x: -130 }); await upd({ id: d.tray, x: -130, z: d.seat + 45 });
-  await lay.call("layerling_create_shape", { kind: "houseRoof", color: RED }); await upd({ id: await last(), x: 20, z: -60 });
-  await chain({ lengthMm: 300 }); await upd({ id: await last(), x: 140, z: -20 });
+  await lay.call("layerling_create_shape", { kind: "houseRoof", color: TEAL }); await upd({ id: await last(), x: 20, z: -60 });
+  await chain({ lengthMm: 300 }); await upd({ id: await last(), x: 140, z: -20, color: GREEN });
   const bl = await blended(); await upd({ id: bl, x: 10, z: 60 });
   await select([]); await look("front-right-top", fill);
 }
@@ -90,7 +99,7 @@ S["HOOK"] = async () => {
   await upd({ id: d.tray, z: d.out }); await frameObj({ fill: 0.75, ms: 200, region: WIDE }); await upd({ id: d.tray, z: d.seat });
   await start("HOOK"); await cursor(false);
   await say("A drawer that slides"); await slideOut(d, 1800);
-  await say("A bearing that comes off"); await cut(async () => { await reset(); const ph = await mk({ kind: "box", width: 42, depth: 42, height: 14, color: BLUE }); await select([]); await lay.call("layerling_capture_image", { face: "front-right-top" }); await sleep(500); await frameObj({ fill: 0.6, ms: 200, region: WIDE }); await lay.call("layerling_delete_objects", { ids: [ph] }); const id = await mk({ kind: "bearing", color: BLUE, x: 0, z: 0 }); await select([]); }); await turnDot(1500);
+  await say("A bearing that comes off"); await cut(async () => { await reset(); const ph = await mk({ kind: "box", width: 42, depth: 42, height: 14, color: BLUE }); await select([]); await lay.call("layerling_capture_image", { face: "front-right-top" }); await sleep(500); await frameObj({ fill: 0.6, ms: 200, region: WIDE }); await lay.call("layerling_delete_objects", { ids: [ph] }); const id = await mk({ kind: "bearing", color: BLUE, x: 0, z: 0 }); await twoTone(id); await select([]); }); await turnDot(1500);
   await say("A cable chain"); await cut(async () => { await reset(); await chain(); await select([]); await look("front-right-top", 0.75); }); await swing(1500);
   await say("two shapes that melt"); let ids; await cut(async () => { await reset(); ids = await blendPair(); await select([]); await look("right", 0.5); });
   await sleep(900); await cut(async () => { await lay.call("layerling_blend_objects", { ids, radius: 14 }); await select([]); });
@@ -130,14 +139,15 @@ S["FRONTS AND HANDLES"] = async () => {
   await start("FRONTS AND HANDLES");
   await say("the drawer front"); await scrollTo(fr); await point(fr, "Drawer front", 1200);
   await say("add a front that sits over"); await point(tb("shell-tray-front", "Own wall"), "Own wall, or a front over the box", 1500);
-  await say("It comes flat"); await press(tb("shell-tray-front", "Flat"), "Flat", 100); await press(tb("shell-tray-front", "Bevelled"), "Bevelled", 100); await press(tb("shell-tray-front", "Framed"), "Framed", 100);
-  await say("a round knob and a grip bar"); await point(tb("shell-tray-knob", "Round knob"), "Round knob", 600); await point(tb("shell-tray-knob", "Grip bar"), "Grip bar", 600);
-  await say("a bow to put"); await press(tb("shell-tray-knob", "Bow"), "Bow", 100);
-  await say("a cup you hook"); await press(tb("shell-tray-knob", "Cup"), "Cup", 100);
-  await say("a notch in the top"); await press(tb("shell-tray-knob", "Notch"), "Notch", 100);
-  await press(tb("shell-tray-knob", "Bow"), "Bow", 100);
-  await say("Click the Hollow button"); await press(page.locator(`${HP} button`).filter({ hasText: /^\s*Hollow\s*$/ }).filter({ visible: true }).last(), "Hollow", 100);
-  let d; await cut(async () => { for (let i = 0; i < 40 && (await objs()).length < 2; i++) await sleep(500); await select([]); const o = await objs(); const t = o.find((x) => /tray/i.test(x.name)); d = { tray: t.id, out: t.position.z, seat: -42.8 + t.dimensions.depth / 2 }; await look("front-right-top", 0.65); });
+  await say("It comes flat"); await press(tb("shell-tray-front", "Flat"), "Flat", 100); await press(tb("shell-tray-front", "Bevelled"), "Beveled", 100); await press(tb("shell-tray-front", "Framed"), "Framed", 100);
+  await say("a round knob and a grip bar"); await knobShot("Round knob", "Round knob");
+  await say("grip bar already"); await knobShot("Grip bar", "Grip bar");
+  await say("a bow to put"); await knobShot("Bow", "New: Bow");
+  await say("a cup you hook"); await knobShot("Cup", "New: Cup");
+  await say("a notch in the top"); await knobShot("Notch", "New: Notch");
+  await say("Click the Hollow button"); await lab(null); await cut(async () => { await closePanels(); await drawerPanel({ rails: "At the sides", front: "Framed", knob: "Bow" }); });
+  await press(page.locator(`${HP} button`).filter({ hasText: /^\s*Hollow\s*$/ }).filter({ visible: true }).last(), "Hollow", 100);
+  let d; await cut(async () => { for (let i = 0; i < 40 && (await objs()).length < 2; i++) await sleep(500); await select([]); const o = await objs(); const t = o.find((x) => /tray/i.test(x.name)); await upd({ id: t.id, color: ORANGE }); d = { tray: t.id, out: t.position.z, seat: -42.8 + t.dimensions.depth / 2 }; await look("front-right-top", 0.65); });
   await lab("The drawer is laid in front of the box");
   await say("Slide it in"); await lab("Check the fit"); await slideIn(d, 1800);
   await say("move it back out"); await lab("Move it out again to print"); await slideOut(d, 1500);
@@ -151,7 +161,8 @@ S["A BEARING THAT PRINTS ASSEMBLED"] = async () => {
   await reset(); await start("A BEARING THAT PRINTS ASSEMBLED");
   await say("Now the bearing", 0.5); await library(); { const g = libBtn("Bearing"); await scrollTo(g); await point(g, "Mechanics & moving parts → Bearing", 1800); }
   await say("two separate rings"); await page.keyboard.press("Escape"); const id = await libPlace("Bearing", "Bearing");
-  await cut(async () => { await upd({ id, color: BLUE }); await select([]); await look("front-right-top", 0.55); });
+  await cut(async () => { await upd({ id, color: BLUE }); await twoTone(id); await select([]); await look("front-right-top", 0.55); });
+  await say("For illustrative purposes"); await lab("Inner ring recolored for illustration");
   await say("The inner ring has a ridge"); await cut(async () => { await lay.call("layerling_set_section_view", { enabled: true, axis: "z", offset: 0, cutFace: "fill", flipped: true, showPlane: false }); await look("front", 0.7); });
   await lab("Ridge on the inner ring, groove in the outer");
   await say("forty-five degrees"); await lab("45° slopes: made to print without supports");
@@ -161,14 +172,14 @@ S["A BEARING THAT PRINTS ASSEMBLED"] = async () => {
   await say("presets for a few other sizes"); await point(insp().locator("select").first(), "625 · 688 · 6001, or your own", 2000);
   await say("plain bearing with no balls"); await lab("Plain bearing, no balls");
   await say("Think of it for"); await lab("Spool holder · small turntable"); await cut(async () => { await select([]); await look("front-right-top", 0.55); }); await turnDot(2600);
-  await say("The setting that matters"); await lab(null); await cut(async () => { const o = await objs(); if (o.length > 1) await lay.call("layerling_delete_objects", { ids: o.slice(1).map((x) => x.id) }); await select([id]); await frameObj({ fill: 0.45, ms: 200, region: NARROW }); });
+  await say("The setting that matters"); await lab(null); await cut(async () => { const o = (await objs()).filter((x) => /cylinder/i.test(x.name)); if (o.length) await lay.call("layerling_delete_objects", { ids: o.map((x) => x.id) }); await select([id]); await frameObj({ fill: 0.45, ms: 200, region: NARROW }); });
   await point(ilabel(/Clearance/), "Clearance: the gap between the rings", 1800);
   await say("four tenths of a millimeter"); await point(ifield(/Clearance/), "Starts at 0.4 mm", 1500);
   await say("that test uses a pin"); await lab("Fit test: pin and hole printed apart");
   await say("type four tenths back"); await lab(null); await field(ifield(/Clearance/), 0.4, "First try: 0.4 mm", 400);
   await say("come off the bed stuck"); await lab("Stuck: a little more");
   await say("If they rattle"); await lab("Rattles: a little less");
-  await say("The fit test is still"); await lab(null); await cut(async () => { await reset(); await lay.call("layerling_printer_play", { makeFitTest: true }); await select([]); await look("front-right-top", 0.75); });
+  await say("The fit test is still"); await lab(null); await cut(async () => { await reset(); await lay.call("layerling_printer_play", { makeFitTest: true }); await sleep(2500); { const f = await objs(); if (f.length === 1) await lay.call("layerling_separate_parts", { id: f[0].id }).catch(() => {}); } { const o = (await objs()).sort((a, b) => b.dimensions.width * b.dimensions.depth - a.dimensions.width * a.dimensions.depth); for (const [k, x] of o.entries()) await upd({ id: x.id, color: k === 0 ? BLUE : ORANGE }); } await select([]); await look("front-right-top", 0.75); });
   await say("a test plate and a pin"); await lab("Test plate + pin"); await swing(2500);
   await say("save that number"); await lab("Save the snuggest hole that still turns");
   await say("Lids and snap fits"); await lab("Lids and snap fits can start from it");
@@ -226,7 +237,7 @@ S["FRENCH CLEATS FOR THE WALL"] = async () => {
 S["A ROOF FOR A MODEL HOUSE"] = async () => {
   await reset(); await start("A ROOF FOR A MODEL HOUSE");
   await say("The new House roof shape", 0.8); const id = await libPlace("House roof", "House roof");
-  await cut(async () => { await upd({ id, color: RED }); await select([id]); await frameObj({ fill: 0.45, ms: 200, region: NARROW }); });
+  await cut(async () => { await upd({ id, color: TEAL }); await select([id]); await frameObj({ fill: 0.45, ms: 200, region: NARROW }); });
   const type = (n) => n;
   await say("gable, hip"); await choose(0, "Gable", "Gable", 0); await choose(0, "Hip", "Hip", 0);
   await say("half-hip"); await choose(0, "Half-hip", "Half-hip", 0); await choose(0, "Gambrel", "Gambrel", 0); await choose(0, "Mansard", "Mansard", 0); await choose(0, "Shed", "Shed", 0);
@@ -263,7 +274,9 @@ S["ADAPTERS BETWEEN TWO SHAPES"] = async () => {
   await say("choose another side"); await lab(null); await point(page.locator("select").filter({ visible: true }).first(), "Side picker for each shape", 2000);
   await say("reach a little way"); await point(page.getByText("Reach into the bodies").first(), "Reach into the bodies", 2200);
   await say("Your two original shapes"); await press(btn(/Make adapter/), "Make adapter", 300);
-  await cut(async () => { await sleep(1500); await select([]); }); const ad = await last(); await lab("Both originals stay"); await anim(ad, { z: 0 }, { z: 60 }, 1200);
+  await cut(async () => { await sleep(1500); await select([]); }); const ad = await last(); await upd({ id: ad, color: ORANGE }); await lab("Both originals stay"); await anim(ad, { z: 0 }, { z: 60 }, 1200);
+  await say("don't have to line up"); await lab(null); await cut(async () => { await reset(); const a = await mk({ kind: "cylinder", width: 36, depth: 36, height: 36, x: -45, z: 0, color: BLUE }); const b = await mk({ kind: "box", width: 40, depth: 40, height: 40, x: 45, z: 25, color: TEAL }); await upd({ id: a, rotationZ: 90 }); await upd({ id: b, elevation: 20 }); await select([a, b]); await ribbon("Adapter").click(); await sleep(2500); await btn(/Make adapter/).click(); await sleep(3000); await select([]); await upd({ id: await last(), color: ORANGE }); await look("front-right-top", 0.6); });
+  await say("higher or off to the side"); await lab("Off-center ends: it slants across"); await swing(2500);
   await finish();
 };
 S["RE-HOOK"] = async () => {
@@ -312,7 +325,7 @@ S["TURN IT INTO A VIDEO"] = async () => {
 S["WHICH ONE FIRST"] = async () => {
   await reset(); const d = await drawer({ rails: "At the sides", front: "Framed", knob: "Bow" }); await upd({ id: d.box, x: -50 }); await upd({ id: d.tray, x: -50, z: (d.seat + d.out) / 2 });
   const b = await mk({ kind: "cylinder", width: 1, depth: 1, height: 1, x: 70, z: 20 }); await lay.call("layerling_delete_objects", { ids: [b] });
-  await library(true); { const g = libBtn("Bearing"); await scrollTo(g); await g.click(); await sleep(400); await clickAt(page, W * 0.6, H * 0.6); await sleep(1500); await page.keyboard.press("Escape"); await upd({ id: await last(), x: 60, z: 30, color: RED, width: 44, depth: 44, height: 14 }); }
+  await library(true); { const g = libBtn("Bearing"); await scrollTo(g); await g.click(); await sleep(400); await clickAt(page, W * 0.6, H * 0.6); await sleep(1500); await page.keyboard.press("Escape"); await upd({ id: await last(), x: 60, z: 30, color: BLUE, width: 44, depth: 44, height: 14 }); await twoTone(await last()); }
   await select([]); await look("front-right-top", 0.7);
   await start("WHICH ONE FIRST"); await cursor(false);
   await say("The drawer"); await lab("1. A drawer"); await swing(3000);

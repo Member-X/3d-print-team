@@ -118,7 +118,7 @@ export const LupJanLong: React.FC = () => {
         <At key={'c' + k} a={a} b={b}><Chip text={CHIP[k][0]} color={CHIP[k][1]} /></At>
       ); })}
 
-      <At a={T.free} b={setup.a}><Card lines={[{ text: 'NEW IN LAYERLING', size: 66 }, { text: 'FREE CAD IN YOUR BROWSER', size: 44, color: C.orange }]} tl /></At>
+      <At a={T.free} b={setup.a}><AbsoluteFill style={{ translate: '410px 0px' }}><Card lines={[{ text: 'NEW IN LAYERLING', size: 66 }, { text: 'FREE CAD IN YOUR BROWSER', size: 44, color: C.orange }]} y={130} /></AbsoluteFill></At>
 
       {/* what's coming */}
       <At a={T.c_drawers} b={setup.b}>
@@ -128,7 +128,7 @@ export const LupJanLong: React.FC = () => {
 
       <At a={sec('HOOK').a + 2.4} b={sec('HOOK').a + 4.8}><Tag text="TURN IS SIMULATED" /></At>
       <At a={T.think} b={T.setting}><Tag text="TURN IS SIMULATED" /></At>
-      <At a={T.like} b={T.like + 6}><ChipRow y={130} chips={[['LIKE IF THIS HELPS', C.yellow, 0.2]]} size={52} /></At>
+      <At a={T.like} b={T.like + 6}><ChipRow y={250} chips={[['LIKE IF THIS HELPS', C.yellow, 0.2]]} size={52} /></At>
       <At a={T.fitvid} b={T.fitvid + 3.2}><Card lines={[{ text: 'FIT TEST VIDEO', size: 56 }, { text: 'LINKED IN THE DESCRIPTION', size: 44, color: C.sub }]} bl /></At>
 
       <At a={T.weight} b={T.has}><CleatDiagram /></At>

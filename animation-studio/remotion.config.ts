@@ -3,3 +3,8 @@ import { Config } from '@remotion/cli/config';
 Config.setChromiumOpenGlRenderer('angle');
 Config.setVideoImageFormat('jpeg');
 Config.setOverwriteOutput(true);
+// Render temp files (bundle copy, frames) go to F: (NVMe) instead of C:\...\Temp. Without F:, the normal Temp is used.
+try {
+  require('fs').mkdirSync('F:\\RenderTemp', { recursive: true });
+  process.env.TEMP = process.env.TMP = 'F:\\RenderTemp';
+} catch {}
